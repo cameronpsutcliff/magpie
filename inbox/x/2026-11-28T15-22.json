@@ -1,0 +1,157 @@
+{
+ "ran_at": "2026-11-28T15:22:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-28T11:20:00Z",
+ "queries": 9,
+ "calls": 11,
+ "items": [
+  {
+   "title": "Tracer releases PIIX-560m, an open-weight 13-language PII and secrets masker, plus the corrected PrivacyBench+ set",
+   "url": "https://x.com/_adamr_1/status/2123189024404000817",
+   "handle": "@_adamr_1",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Tracer published PIIX-560m, an Apache-2.0 XLM-RoBERTa-large token classifier with a rule layer that finds and masks personal data and secrets (card numbers, IBANs, API keys) in 13 languages, small enough for one GPU, a laptop or CPU. It reports 96.9 F1 on PrivacyBench+, a re-labelled PrivacyBench v2.5 with 23,707 corrections that Tracer also released, ahead of GLiNER2.5-base and the OpenAI Privacy Filter on that set.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Tracer-ML/PIIX-560m",
+    "https://tracerml.ai/research/piix/"
+   ],
+   "vendor": "Tracer",
+   "posted_at": "2026-11-18T22:58:00Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 7,
+    "quotes": 0,
+    "replies": 6,
+    "views": 1064
+   },
+   "confirmed_by": [
+    "@ClementDelangue"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Benchmark is the vendor's own relabelled PrivacyBench+, so the lead is self-reported; no independent replication seen.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_note": "One new capture in the archive since the 11:20Z sweep: viviencheng__ Plato's Key (captured 13:30Z by the 7:41 AM CT sync, kept as research). Already delivered as a kept item in inbox/x/2026-11-25T23-17.json and re-checked on Nov 26, so not re-added. No get_users_bookmarks call this run. No verdict note sent to any agent.",
+ "list_posts_read": 91,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "deep_reads": 0,
+ "rechecks": 8,
+ "videos": 0,
+ "video_note": "No qualifying clip: the only kept item has a photo; Ratchet clip is 31 s and not kept.",
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call (metrics only, no Community Notes returned, no new pushback read, doubt levels unchanged): superalesha Ring -1 hypervisor (5,212 likes), opencode Rune (3,746), dhh Inkling 2 Mini eval (3,286), Antigravity PR pills (1,633), anpaure Pretrain Index (1,605), Liquid d1.3-ultra (1,578), ben_burtenshaw training-free looped transformer (970), SemiAnalysis Kimi K3.1 GDPx (639).",
+ "security_forwarded": [
+  {
+   "url": "https://www.air.security/blog-posts/trojanpony",
+   "matched": "always_forward agent tooling and supply chain; stack.json Claude Code. Verified on AIR Security's report (Nov 26) plus Broadcom bulletin: fake 'improved' Claude Code skills/plugins ship signed GUP.exe + malicious libcurl.dll that drops MopsStealer on Windows (csdesktop). Posted to the Mini event bus, not to Bouncer.",
+   "seen_via": "https://x.com/bigrkg/status/2126662401286095288"
+  },
+  {
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "matched": "stack.json Antigravity (agy) breaking change: since agy 1.5.17 custom agents (--agent, .agents/agents/*, plugin agents, subagents) draw 4x Gemini quota; closed as intentional by a collaborator on 2026-11-27. Posted to the Mini event bus, not to Bouncer.",
+   "seen_via": "https://x.com/superalesha/status/2126657168606638108"
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/dahaozi130/status/2126658631894802694",
+   "reason": "Next.js / React Server Components RCE CVE-2026-126187; Next.js is not in stack.json and Magpie is Python."
+  },
+  {
+   "url": "https://x.com/Hour0ai/status/2126660710197608712",
+   "reason": "npm modelbufs dependency-confusion malware targets one organisation's private package names; not fleet software."
+  },
+  {
+   "url": "https://x.com/w0rmsign/status/2126692911399993850",
+   "reason": "Malicious npm @pubmatic/pmac and @hunterpl4nk/ds-test (MAL-2026-20682/3); niche packages not used by the fleet."
+  },
+  {
+   "url": "https://x.com/cynthiamyers03/status/2126678324101743099",
+   "reason": "Malicious npm web3-mev-error-decoder; Web3/MEV tooling not in stack."
+  },
+  {
+   "url": "https://x.com/eforus_overseer/status/2126651640002601471",
+   "reason": "Crypto APIs MCP servers CVE-2026-138026; not installed in the fleet."
+  },
+  {
+   "url": "https://x.com/Sujeet/status/2126692819427533014",
+   "reason": "simple-git CVE-2026-134815 (fixed 4.1.0, Nov 16); already logged Nov 25, not in stack.json."
+  },
+  {
+   "url": "https://x.com/psoheil/status/2126658752329703488",
+   "reason": "PolinRider GitHub repo poisoning; already posted to the bus on 2026-11-26."
+  },
+  {
+   "url": "https://x.com/cvedotnew/status/2126656416161444014",
+   "reason": "bigcommerce-api-mcp CVE-2026-138034; already logged as N/A in the 11:20Z sweep."
+  }
+ ],
+ "bus_posts": [
+  {
+   "title": "Check csdesktop Claude skills/plugins for TrojanPony (GUP.exe + libcurl.dll, MopsStealer)",
+   "kind": "cve",
+   "lane": "personal",
+   "url": "https://www.air.security/blog-posts/trojanpony",
+   "seen_via": "https://x.com/bigrkg/status/2126662401286095288",
+   "posted_at": "2026-11-28T15:20:22Z",
+   "result": "ok (immediate runner triggered)"
+  },
+  {
+   "title": "Stop using agy --agent custom agents for routine work: 4x Gemini quota since agy 1.5.17",
+   "kind": "task",
+   "lane": "personal",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "seen_via": "https://x.com/superalesha/status/2126657168606638108",
+   "posted_at": "2026-11-28T15:20:22Z",
+   "result": "ok"
+  }
+ ],
+ "bus_pending": [],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://huggingface.co/Tracer-ML/PIIX-560m",
+   "why": "Kept item (PIIX-560m PII masker); Apache-2.0 from a small lab, not MIT, so not sent to the bus. Its pipeline requires downloading piix.py and rules.py code from the repo."
+  }
+ ],
+ "follows": {
+  "made": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@yb2698",
+    "why": "Curated Hugging Face builder, 7 kept capability items in 30 days (harness adapters for Inkling-2-Mini, RL Pi adapter), no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/yb2698/status/2125568461581750447",
+     "https://x.com/yb2698/status/2126323962774945958"
+    ]
+   },
+   {
+    "handle": "@ClaudeDevs",
+    "why": "Official Anthropic developer account, 5 kept Claude Code/API feature items in 30 days, no doubt flag of 2+.",
+    "evidence": []
+   },
+   {
+    "handle": "@googlegemma",
+    "why": "Active roster official Gemma account, 4 kept model items in 30 days, no doubt flag of 2+.",
+    "evidence": []
+   }
+  ],
+  "note": "Daily follow limit already used today (3 of 3: @EpochAIResearch, @linoy_tsaban, @maksym_andr, Nov 28 Central); week 9 of 15. No browser in this run, so candidates are handed to the parent for a later day; none written to inbox/x-follows.json. Aggregators with 3+ items (askalphaxiv, dair_ai, _akhaliq, aitrackerbot, omarsar0) skipped."
+ },
+ "horizon_checks": 1,
+ "errors": 0,
+ "skipped": "Strata 'fastest NVIDIA inference' for Inkling 2 Mini, 3000 tok/s at 64 requests (coldniko, 360 likes; screenshot claim, 64-request Strata 0.2.23 covered Nov 27); NVIDIA NVFP4 attention register-recycling blog via wei_wang (already in Magpie Nov 26); llama.cpp v1.1.0 --target-size (release covered Nov 26); Omarchy 4.6 RC1 changes thread (RC1 covered Nov 27); Ratchet skill typechecker (launching soon, no artifact); GLM-5.4 looped recipe (covered); MeMo RAG explainer (covered); Claude Code 2.1.332 MCP-served skills and PreSkillShellCommand (already in today's edition); OpenRouter effective price per token decomposition (already in edition); Claude-BugHunter trending (covered repeatedly); Gemini 4 Neon use-case roundup, Hermes community setups, plotarmordev Spark draft toggle (anecdote, incremental); Lovable/whitecircle competition (promo); Anthropic culture and SpaceX/compute commentary from natolambert, teortaxesTex, scaling01, swyx (opinion); mitsuhiko vacuum, Omarchy pins, follower milestones (not AI capability).",
+ "notes": "List: 1 page (91 posts) reaching before 11:20Z, so since was covered. 6 fallback OR searches for curated non-list accounts (labs returned none). 2 discovery queries (releases with HF/GitHub/arXiv links; security on stack terms). Horizon: 1 X read (Dessa query since 11:20Z: 0 results), no trigger. 1 get_posts_by_ids call for full text and 8 re-checks. Primary links checked via web search, GitHub API (antigravity-cli #1890 and its collaborator comment), AIR Security and Hugging Face (no X reads). Community Notes: none returned. Two verified items posted to the Mini event bus, lane personal."
+}
