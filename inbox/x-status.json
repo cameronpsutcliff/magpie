@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-28T15:22:00Z",
+  "updated_at": "2026-11-28T19:35:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 39,
+  "calls_used_today": 54,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-11-28T15:22:00Z",
-    "items": 1,
-    "queries": 9,
-    "deep_reads": 0,
+    "ran_at": "2026-11-28T19:24:00Z",
+    "items": 9,
+    "queries": 12,
+    "deep_reads": 3,
     "rechecks": 8,
-    "flagged": 1,
-    "saved_in": 1,
+    "flagged": 7,
+    "saved_in": 0,
     "saved_kept": 0,
     "videos": 0,
-    "security_forwarded": 2,
-    "list_posts_read": 91,
+    "security_forwarded": 1,
+    "list_posts_read": 98,
     "list_pages": 1,
-    "bus_posts": 2,
+    "bus_posts": 1,
     "bus_pending": 0
   },
   "roster": {
@@ -90,7 +90,8 @@
     "Sweep 03:21Z (Nov 28): first sweep of UTC day 2026-11-28, so calls_used_today restarted at 13. The owner's new save (Ring -1 hypervisor) had already been delivered from the list at 23:23Z; it is re-listed with origin saved, and the prompt could say whether a save of an already delivered post should be repeated in items or only noted. Fleet stack section still says forward to Bouncer; real-time alerts went to the Mini bus per the 2026-11-23 owner layout.",
     "Roster review 2026-11-28 (Saturday, no Sunday drafts): 1 X read (batched from:ElorianAI OR from:StefanoErmon). Owner_saves step: no new authors with 2+ kept saves (@0xCodez and @treg_ai still fail the screen, @RoundtableSpace on avoid, rest already on roster). No additions, promotions or retirements. Updated last_qualifying_post for 46 accounts from the sweep files. @ElorianAI (last qualifying 2026-10-16; only an event promo since) and @StefanoErmon (last 2026-10-19; only congrats replies since) have no qualifying post and reach the 45-day retire line on 2026-11-30 and 2026-12-03; retire next review unless a new post qualifies. @JensenHuang and @ssi (owner_requested) have no recent qualifying posts; status unchanged, flagged. Deleted 2 sweep files older than 14 days.",
     "Sweep 11:20Z (Nov 28): no new saves (archive unchanged at 135 lines, bookmark sync idle overnight). Follow candidates returned to the parent instead of written to x-follows.json, per the parent's no-browser rule. Fleet stack section still says forward to Bouncer; the verified VS Code CVE went to the Mini bus per the 2026-11-23 owner layout. stack.json does not list VS Code; if any machine runs it (or Cursor's VS Code base), it could be added.",
-    "Sweep 15:22Z: daily follow limit was already used (3 of 3) by the earlier follow pass, so candidates were only listed. The 7:41 AM CT bookmark sync captured a save (Plato's Key) that Magpie had already delivered on Nov 25; the prompt could say whether re-saved items need an origin 'saved' record. Real-time alerts still go to the Mini bus per the 2026-11-23 owner rule while the prompt's Fleet stack section says Bouncer."
+    "Sweep 15:22Z: daily follow limit was already used (3 of 3) by the earlier follow pass, so candidates were only listed. The 7:41 AM CT bookmark sync captured a save (Plato's Key) that Magpie had already delivered on Nov 25; the prompt could say whether re-saved items need an origin 'saved' record. Real-time alerts still go to the Mini bus per the 2026-11-23 owner rule while the prompt's Fleet stack section says Bouncer.",
+    "Sweep 19:24Z: no new saves (archive unchanged at 136 lines). The verified GGUF model-poisoning lead went to the Mini bus per the 2026-11-23 owner layout while the prompt's Fleet stack section still says Bouncer. stack.json has no entry for local model runtimes (llama.cpp, Ollama, LM Studio, vLLM on the Spark); adding one with match terms like gguf, ollama, llama.cpp, lm studio, vllm would make model-supply-chain leads match directly."
   ],
   "errors": [],
   "follows_today": 3,
@@ -131,6 +132,6 @@
     "sunday_drafts": false,
     "notes": "Run from the box. Skill tool unavailable; skill files read from disk. Owner saves (30d): 2+ kept saves only for @danikkk_wqs and @0xCodez (aggregator/hype-style posts, not first-hand builders); not added, no screen reads spent. Others with 2+ already on roster, curated or avoid. No doubt flags level 2+. Not Sunday: no drafts. Pruned 5 sweep files from 2026-11-10 (older than 14 days)."
   },
-  "follows_skipped": "2026-11-28T11:20Z sweep: no browser, so no follows and nothing written to inbox/x-follows.json; 3 candidates (@EpochAIResearch, @linoy_tsaban, @maksym_andr) handed to the parent for the browser follow.",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-28: 13 (03:21Z sweep) + 1 (roster review) + 14 this sweep = 28 of 450."
+  "follows_skipped": "2026-11-28T19:24Z sweep: no browser and daily limit already used (3 of 3), so no follows and nothing written to inbox/x-follows.json; candidates @yb2698, @ClaudeDevs, @antigravity handed to the parent for Sunday. Week at 9 of 15.",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-28: 13 (03:21Z sweep) + 1 (roster review) + 14 (11:20Z) + 11 (15:22Z) + 15 this sweep = 54 of 450."
 }

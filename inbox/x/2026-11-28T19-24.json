@@ -1,0 +1,399 @@
+{
+  "ran_at": "2026-11-28T19:24:00Z",
+  "bot": "magpie-scout",
+  "prompt": "v6.1",
+  "since": "2026-11-28T15:22:00Z",
+  "queries": 12,
+  "calls": 15,
+  "items": [
+    {
+      "title": "Claude Code framing study: telling it code trains a model with no human review adds turns and time; kernel quality drop shrinks to 7% on rerun",
+      "url": "https://x.com/Xinya16/status/2126578126570537453",
+      "handle": "@Xinya16",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "A preliminary study ran Claude Code (Opus 5.5) on KernelBench Level 3 and a nanoGPT bug fix under three prompt framings. Framing the work as training data with no review raised turns and run time and timeouts; the first kernel round showed fast_1 falling 0.92 to 0.69, but a 36-task rerun cut the gap to 7% with a CI that includes zero, and every nanoGPT run found the same fix.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      ],
+      "vendor": "Xinya Du (independent study of Anthropic Claude Code)",
+      "posted_at": "2026-11-28T07:25:00Z",
+      "metrics": {
+        "likes": 2653,
+        "reposts": 327,
+        "quotes": 131,
+        "replies": null,
+        "views": null
+      },
+      "confirmed_by": [
+        "@amasad"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 2,
+        "community_note": null,
+        "pushback": "Sessions were capped at 1200 s and the strongest framing timed out 39% vs 5%, the first-round checker carried comments naming the study, and the larger rerun's quality gap is not significant, so 'sabotage' readings overstate what was measured.",
+        "source": "https://x.com/HrrsMjd/status/2126673440555872457"
+      },
+      "reception": {
+        "sentiment": "mixed",
+        "summary": "Replies split between people treating it as proof of deliberate sabotage and people pointing to the timeout cap, evaluation-awareness leak and shrinking rerun; several ask for the no-review cue alone and a longer budget.",
+        "tried": false,
+        "replies_read": 40
+      }
+    },
+    {
+      "title": "Google Antigravity lets users pair an Orchestrator model with a cheaper Executor model",
+      "url": "https://x.com/antigravity/status/2126722791189660143",
+      "handle": "@antigravity",
+      "group": "devtools",
+      "origin": "sweep",
+      "summary": "Antigravity now has Orchestrator Settings (Settings > Models) to choose which model plans, architects and reviews (for example Gemini 4 Neon or Carbon) and which faster, cheaper model executes searches, edits, builds and tests (for example Gemini 4 Hydrogen). Builders can trade cost against quality per role instead of running one model for everything.",
+      "kind": "feature",
+      "evidence": "artifact",
+      "links": [],
+      "vendor": "Google",
+      "posted_at": "2026-11-28T17:00:00Z",
+      "metrics": {
+        "likes": 1942,
+        "reposts": 98,
+        "quotes": 46,
+        "replies": null,
+        "views": null
+      },
+      "confirmed_by": [],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Most replies welcome the pairing and one user reports low token use with good quality; others ask for per-model cost display, non-Gemini executors and browser support, and one complains about weekly quota burn.",
+        "tried": true,
+        "replies_read": 20
+      }
+    },
+    {
+      "title": "21 KB recurrent INT8 decision model inside Linux 6.12 eBPF LSM hooks flags agent secret exfiltration in 5.65 us",
+      "url": "https://x.com/superalesha/status/2126747754898579601",
+      "handle": "@superalesha",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "An MIT-licensed eBPF LSM program runs a 21 KB fixed-point recurrent classifier in the syscall path, keeping a 32-byte state across fork and execve, to block multi-step secret exfiltration by AI agents before a packet leaves. On 3,840 unseen synthetic dev workflows it kept false denials at 0 per 1,000 with 75% recall on the strict gate, versus simple rules that broke half of normal workflows.",
+      "kind": "repo",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/alesha-pro/llm.asm/tree/main/05-ebpf-jev"
+      ],
+      "vendor": "alesha-pro/llm.asm",
+      "posted_at": "2026-11-28T18:39:00Z",
+      "metrics": {
+        "likes": 98,
+        "reposts": 6,
+        "quotes": 2,
+        "replies": null,
+        "views": null
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Benchmark workflows are the author's own synthetic set; no independent test yet.",
+        "source": null
+      }
+    },
+    {
+      "title": "TRL AsyncGRPOTrainer runs the same 2,400 GRPO steps in 5.1 hours instead of 19.6",
+      "url": "https://x.com/ben_burtenshaw/status/2126700140417405178",
+      "handle": "@ben_burtenshaw",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "Hugging Face TRL's async GRPO trainer puts vLLM on its own GPUs and streams completions into a queue so generation and training overlap, dropping completions more than 4 steps stale and reweighting the rest. Hugging Face reports a run of 2,400 steps finishing about 3.8x faster than sync GRPO; it is now part of TRL's stable trainers.",
+      "kind": "tool",
+      "evidence": "measured",
+      "links": [
+        "https://huggingface.co/docs/trl/en/async_grpo_trainer",
+        "https://huggingface.co/blog/asyncgrpo-lora-hfjobs"
+      ],
+      "vendor": "Hugging Face",
+      "posted_at": "2026-11-28T15:30:00Z",
+      "metrics": {
+        "likes": 61,
+        "reposts": 7,
+        "quotes": 0,
+        "replies": 4,
+        "views": 2879
+      },
+      "confirmed_by": [
+        "@SergioPaniego",
+        "@DirhousssiAmine"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Ling-3.2-air 124B runs on one DGX Spark in upstream vLLM: 41 tok/s code decode, 1.95M-token KV pool",
+      "url": "https://x.com/wei_wang/status/2126709970678768050",
+      "handle": "@wei_wang",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "An NVIDIA forum user ran inclusionAI's Ling-3.2-air (124B total, 5.5B active) as NVFP4 weights with 16-bit activations on a single GB10 DGX Spark using upstream vLLM nightly and an MIT recipe. Measured single-stream decode is 37 to 47 tok/s, 8 parallel agent lanes get about 20 to 30 tok/s each, prefill is about 2,400 to 2,700 tok/s, and the KV pool holds 1.95M tokens with 72.5 GiB of weights resident.",
+      "kind": "technique",
+      "evidence": "measured",
+      "links": [
+        "https://forums.developer.nvidia.com/t/ling-3-2-air-nvfp4-a16-on-a-single-dgx-spark-installed-measured-working/390341",
+        "https://huggingface.co/primitive-ai/Ling-3.2-air-NVFP4A16",
+        "https://github.com/tonyd2wild/Ling-3.2-air-NVFP4-DGX-Spark"
+      ],
+      "vendor": "inclusionAI (model); community recipe",
+      "posted_at": "2026-11-28T16:09:00Z",
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 1,
+        "views": null
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "One user's single-node measurements; benchmark numbers in the post are vendor figures.",
+        "source": null
+      }
+    },
+    {
+      "title": "Coding agents that read a simulator's source code write control policies that match or beat RL baselines",
+      "url": "https://x.com/dair_ai/status/2126725685175783663",
+      "handle": "@dair_ai",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "A new paper has a coding agent read an environment's source, write a policy as a program and refine it with feedback, with no task-specific RL. Across SMAC, MPE, MiniGrid, Box2D, D4RL and BabyAI it matches or beats QMIX, MAPPO, DQN, PPO and DreamerV3 trained for millions of steps, for example 154.0 vs 94.7 for CQL on D4RL maze2d-umaze, and does worse without source access.",
+      "kind": "paper",
+      "evidence": "measured",
+      "links": [
+        "https://arxiv.org/abs/2611.34656"
+      ],
+      "vendor": "Academic authors (arXiv 2611.34656)",
+      "posted_at": "2026-11-28T17:11:00Z",
+      "metrics": {
+        "likes": 32,
+        "reposts": 1,
+        "quotes": 3,
+        "replies": null,
+        "views": null
+      },
+      "confirmed_by": [
+        "@omarsar0"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Preference write-back trains a looped OLMo-2-1B to produce its four-pass answers in one pass, up to 46% better on math",
+      "url": "https://x.com/omarsar0/status/2126726244066898203",
+      "handle": "@omarsar0",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Researchers including Microsoft retrofit OLMo-2-1B with a shared recurrent block, find that extra passes mostly reshuffle already high-ranked tokens, and train the block to reproduce four-pass continuations in a single pass without labels. Against a matched non-recurrent control the updated models win on all six math benchmarks, with mean relative gains up to 46.2%.",
+      "kind": "paper",
+      "evidence": "measured",
+      "links": [
+        "https://arxiv.org/abs/2611.33468"
+      ],
+      "vendor": "Microsoft and academic coauthors (arXiv 2611.33468)",
+      "posted_at": "2026-11-28T17:13:00Z",
+      "metrics": {
+        "likes": 41,
+        "reposts": 7,
+        "quotes": 0,
+        "replies": null,
+        "views": null
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Swarm of 165 Inkling 2 Small agents makes a Qwen3.5-4B decision model about 80% faster than vLLM",
+      "url": "https://x.com/askalphaxiv/status/2126745438531543221",
+      "handle": "@askalphaxiv",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "alphaXiv's OpenResearch shared a project where agent swarms wrote the kernel code to speed a Qwen3.5-4B decision model: scoring 6 candidate answers instead of generating tokens, trimming 3.3 ms of DeltaNet work and replaying eager GPU work as one CUDA graph. Full experiments, runs and agent chats are published.",
+      "kind": "technique",
+      "evidence": "measured",
+      "links": [
+        "https://openresearch.sh/p/AmBYYEExW495"
+      ],
+      "vendor": "alphaXiv OpenResearch",
+      "posted_at": "2026-11-28T18:30:00Z",
+      "metrics": {
+        "likes": 37,
+        "reposts": 4,
+        "quotes": 0,
+        "replies": null,
+        "views": null
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Speedup is self-reported against a vLLM baseline on one narrow scoring task; traces are behind the OpenResearch app.",
+        "source": null
+      }
+    },
+    {
+      "title": "Gemini 4 Neon autonomously cut a Next.js blog's mobile LCP from 912 to 380 ms and daily Vercel cost 55%",
+      "url": "https://x.com/_philschmid/status/2126701934010630545",
+      "handle": "@_philschmid",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "With one prompt and 13 autonomous runs, Gemini 4 Neon converted accidentally dynamic routes to static, added a cached AVIF/WebP and OG image pipeline, scoped CSS and JS per route and added Speculation Rules, checking each run with pixel-matched screenshots. Over 24 hours of production traffic it reports compute down 99% and client JS down 40%.",
+      "kind": "technique",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "Google (Gemini 4 Neon)",
+      "posted_at": "2026-11-28T15:37:00Z",
+      "metrics": {
+        "likes": 192,
+        "reposts": 8,
+        "quotes": 7,
+        "replies": null,
+        "views": null
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "One site measured by a Google employee; no repo or diff linked in the post.",
+        "source": null
+      }
+    }
+  ],
+  "saved_rejected": [],
+  "saved_in": 0,
+  "saved_kept": 0,
+  "saved_note": "No new captures in /workspace/x-ai-bookmarks/ since the 15:22Z sweep (bookmarks_ai.jsonl unchanged at 136 lines since 07:30 CT, new_candidates.json empty). No get_users_bookmarks call this run, per the parent's instruction. No verdict note sent to any agent.",
+  "list_posts_read": 98,
+  "list_pages": 1,
+  "list_covered_since": true,
+  "deep_reads": 3,
+  "rechecks": 8,
+  "videos": 0,
+  "video_note": "No clip qualified: superalesha eBPF demo 30.5 s, ben_burtenshaw AsyncGRPO 58 s, Antigravity 9 s are under 60 s; natolambert's 40 min talk was neither deep-read nor saved.",
+  "recheck_notes": "Re-checked 8 items in one get_posts_by_ids call (metrics only; no Community Notes returned, no new pushback read, doubt levels unchanged): superalesha Ring -1 hypervisor (6,168 likes), opencode Rune (4,085), dhh Inkling 2 Mini eval (3,289), anpaure Pretrain Index (1,710), SemiAnalysis Kimi K3.1 GDPx (719), plotarmordev NVIDIA Flare (24), Tracer PIIX-560M (31), wei_wang Spark vs H100 (9).",
+  "security_forwarded": [
+    {
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "matched": "always_forward: supply chain (poisoned GGUF models on Hugging Face/Ollama) touching local model runtimes on Spark/Mini/csdesktop; posted to the Mini bus, not to Bouncer",
+      "seen_via": "https://x.com/AGTPinsights/status/2126732345403166796"
+    }
+  ],
+  "security_na": [
+    {
+      "url": "https://x.com/stas_sorokin_/status/2126735492481757302",
+      "reason": "TrapDoor hidden-Unicode CLAUDE.md/.cursorrules campaign dates from May 2026 (CSA, Socket); this post is a Codex vs Claude Code retest with no new packages; untrusted-repo hardening tasks already on the bus."
+    },
+    {
+      "url": "https://x.com/fireball_triada/status/2126751680532533319",
+      "reason": "Attacker ran a jailbroken Hermes Agent v0.21.4 for Metabase takeovers (SOCRadar): misuse of the tool, not a Hermes vulnerability."
+    },
+    {
+      "url": "https://x.com/pepetheshneine/status/2126711946242384287",
+      "reason": "CVE-2026-99362 Linux NFS server RCE: secondary post only and no fleet machine is known to export NFS; not verified against a primary source."
+    },
+    {
+      "url": "https://x.com/iCleanAI/status/2126701792851570720",
+      "reason": "p-e-w/heretic archived (maintainer stepping away): not a fleet tool."
+    },
+    {
+      "url": "https://x.com/TotallyLogit/status/2126720527180153185",
+      "reason": "SAP source-code incident via stolen employee tokens: SAP is not fleet software."
+    },
+    {
+      "url": "https://x.com/hornswoggle567/status/2126758556699603119",
+      "reason": "Anecdote that Claude strips reasoning-effort settings on third-party API calls; no logs or reproduction."
+    }
+  ],
+  "bus_posts": [
+    {
+      "title": "Scan local GGUF models for poisoned chat templates and appended payloads (Mir2k, timdedid)",
+      "kind": "task",
+      "lane": "personal",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "seen_via": "https://x.com/AGTPinsights/status/2126732345403166796",
+      "posted_at": "2026-11-28T19:33:21Z",
+      "result": "HTTP 201 ok (immediate runner not triggered)"
+    }
+  ],
+  "bus_pending": [],
+  "repos_for_gh_testing": [
+    {
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "why": "MIT but individual owner; static GGUF malware and chat-template scanner from the Malspark report behind today's GGUF bus task."
+    },
+    {
+      "url": "https://github.com/alesha-pro/llm.asm/tree/main/05-ebpf-jev",
+      "why": "MIT, individual owner; eBPF LSM agent-exfiltration guard kept as an item, possibly useful on the Spark or agent VMs."
+    },
+    {
+      "url": "https://github.com/tonyd2wild/Ling-3.2-air-NVFP4-DGX-Spark",
+      "why": "MIT, individual owner; recipe for running Ling-3.2-air 124B on one DGX Spark (kept item)."
+    }
+  ],
+  "follows": {
+    "made": [],
+    "recommended": [],
+    "candidates": [
+      {
+        "handle": "@yb2698",
+        "why": "Curated Hugging Face builder, 7 kept capability items in 30 days, no doubt flag of 2+.",
+        "evidence": [
+          "https://x.com/yb2698/status/2126323962774945958"
+        ]
+      },
+      {
+        "handle": "@ClaudeDevs",
+        "why": "Official Anthropic developer account, 5 kept Claude Code/API feature items in 30 days, no doubt flag of 2+.",
+        "evidence": []
+      },
+      {
+        "handle": "@antigravity",
+        "why": "Curated official Google Antigravity account, 6 kept feature items in 30 days incl. today's Orchestrator pairing, no doubt flag of 2+.",
+        "evidence": [
+          "https://x.com/antigravity/status/2126722791189660143"
+        ]
+      }
+    ],
+    "note": "Daily follow limit already used (3 of 3 on Nov 28 Central: @EpochAIResearch, @linoy_tsaban, @maksym_andr); week Nov 23 to 29 at 9 of 15, so 6 remain this week and 3 are possible on Sunday Nov 29. No browser in this run: candidates handed to the parent, nothing written to inbox/x-follows.json. @googlegemma (active, 4 items) is the next alternate."
+  },
+  "horizon_checks": 1,
+  "errors": [],
+  "skipped": "simonw code-driven illustrations essay (opinion with one demo; topic in Nov 26 edition); MatthewBerman model rankings (opinion); trq212, PatrickToulme, teortaxesTex, natolambert, omarsar0, ngxson and lateinteraction posts on Claude sabotage, Neon vs Claude and lab strategy (opinion or anecdote; the measured study is kept); MiaAI_lab and ashxhart teasers (no artifact); ViC305 GPU-tier quant link list (index of earlier quants); Frankengine (3-star repo, no description); liteparse plus OCRia-nano-1 docnano demo (OCRia covered repeatedly); HamelHusain quail and hwchase17 smithdb quote posts (product promo of earlier launches); SemiAnalysis semicap and rivalry posts, databricks ebook, baseten re:Invent, aiDotEngineer photos (not capability); CliDock, Codo and other single-author discovery repos (0 to 1 likes, unvetted); PrismaX podcast; nvidia podcast clip.",
+  "notes": "List: 1 page (98 posts, oldest 11:45Z) reached since 15:22Z, so every member was covered. 6 fallback OR searches for curated non-list accounts by group. 2 discovery queries (releases with HF/GitHub/arXiv links; security on stack terms). Horizon: 1 X read (Dessa query since 15:22Z: 0 results), no trigger. 1 get_posts_by_ids for originals and full text, 1 for 8 re-checks plus the Xinya16 original, 3 deep reads (Xinya16 replies, Antigravity replies, posts linking the blog). Primary links checked via web fetch, arXiv API, NVIDIA forum JSON and GitHub API (no X reads). Community Notes: none returned. One verified item posted to the Mini event bus, lane personal."
+}
