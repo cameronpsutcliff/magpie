@@ -1,0 +1,175 @@
+{
+ "ran_at": "2026-11-28T23:20:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-28T19:24:00Z",
+ "queries": 10,
+ "calls": 14,
+ "items": [
+  {
+   "title": "Kandinsky ImageSR 2.0 upscaler gets an official Q8_0 GGUF build and a hosted demo Space, MIT licensed",
+   "url": "https://x.com/victormustar/status/2126768426118992266",
+   "handle": "@victormustar",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Kandinsky Lab's one-step image super-resolution model (x1, x2, x4 with a 0 to 8 creativity setting) now has a 3.95 GiB Q8_0 GGUF build published today and a Gradio demo, so it can be tried in the browser or run locally under MIT. Weights were first covered on Nov 27; the GGUF and demo are new.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0-GGUF",
+    "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+    "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo"
+   ],
+   "vendor": "Kandinsky Lab",
+   "posted_at": "2026-11-28T20:01:20Z",
+   "metrics": {
+    "likes": 309,
+    "reposts": 16,
+    "quotes": 3,
+    "replies": 14,
+    "views": 13772
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Several repliers tested it on their own images (engravings, old photos) and one side-by-side put it close to Topaz Wonder 4; open questions were faces, text and very blurry scans, with a pointer to the low creativity setting for faces.",
+    "tried": true,
+    "replies_read": 21
+   }
+  },
+  {
+   "title": "PostTrainBench authors publish Opus 5.5 and Fable 5.2 agent traces and report no sign of AI R&D sabotage or sandbagging",
+   "url": "https://x.com/maksym_andr/status/2126784947578876347",
+   "handle": "@maksym_andr",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "After inspecting Claude Opus 5.5 and Fable 5.2 post-training runs on PostTrainBench, the benchmark authors found no evidence that the models sabotage or sandbag ML research tasks, and the full traces are browsable so others can check. It is a counterpoint to the Claude Code kernel framing study kept earlier today.",
+   "kind": "eval",
+   "evidence": "artifact",
+   "links": [
+    "https://posttrainbench.com/traces/",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+   ],
+   "vendor": "PostTrainBench",
+   "posted_at": "2026-11-28T21:06:59Z",
+   "metrics": {
+    "likes": 42,
+    "reposts": 6,
+    "quotes": 4,
+    "replies": 8,
+    "views": 3398
+   },
+   "confirmed_by": [
+    "@Thom_Wolf"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A negative finding from manual trace inspection with no stated method or count of runs reviewed.",
+    "source": null
+   }
+  },
+  {
+   "title": "Hermes Agent's next release will show whether a session's prompt cache is warm before you resume it",
+   "url": "https://x.com/Teknium/status/2126799586220241308",
+   "handle": "@Teknium",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Nous Research says the next Hermes Agent release adds a cache-warmth indicator in the CLI and desktop app, so users can avoid reviving a cold session and paying full input cost. Announced with a screenshot; not shipped yet.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Nous Research",
+   "posted_at": "2026-11-28T22:05:10Z",
+   "metrics": {
+    "likes": 194,
+    "reposts": 13,
+    "quotes": 2,
+    "replies": 26,
+    "views": 8791
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Pre-announcement for an unreleased version; nothing to run yet.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/TheAhmadOsman/status/2126473186300874965",
+   "reason": "Opinion one-liner (Neon as orchestrator plus DeepSeek V4.1 Flash as executor) with no artifact or numbers; the orchestrator/executor pairing is already covered by the 19:24Z Antigravity item."
+  },
+  {
+   "url": "https://x.com/canedeeman/status/2126458335574851693",
+   "reason": "Non-AI: Southern history library site launch (bookmark sync already filed it as politics_memes_other)."
+  }
+ ],
+ "saved_in": 2,
+ "saved_kept": 0,
+ "saved_note": "One new save in the archive since the 19:24Z sweep (canedeeman, captured 19:36Z, discarded by the sync). One get_users_bookmarks call found a newer save not yet in the archive (TheAhmadOsman); the next bookmark sync will capture it. No verdict note sent to any agent.",
+ "list_posts_read": 94,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "deep_reads": 1,
+ "rechecks": 8,
+ "videos": 0,
+ "video_note": "No clip qualified: the Kandinsky ImageSR demo clip is 39.7 s (under 60 s); edwinarbus 96 s reply clip and TheTuringPost 73 s Model Carving clip were neither deep-read kept items nor saves.",
+ "recheck_notes": "Re-checked 8 items in one get_posts_by_ids call (metrics only, no Community Notes returned): Xinya16 framing study 3,087 likes, antigravity Orchestrator 2,816, superalesha eBPF guard 376, wei_wang Ling Spark 2, askalphaxiv Inkling swarm 213, _philschmid Neon LCP 256, superalesha Ring -1 6,634, opencode Rune 4,352. New pushback on the Xinya16 study: https://x.com/edwinarbus/status/2126776846230688194 says performance is the same once timed-out sessions are excluded; it stays at doubt 2.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/khokhani9099/status/2126789066058604968",
+   "reason": "Dependency-count measurement of the top 100 npm MCP servers (median 115 packages); no specific vulnerable or malicious package named, so nothing to check on the fleet."
+  },
+  {
+   "url": "https://x.com/aitrackerbot/status/2126790980183412911",
+   "reason": "Alleged MiMo-V3 checkpoint leak via a deleted DeepInfer PR: rumor about a vendor's unreleased model, no fleet exposure."
+  }
+ ],
+ "bus_posts": [],
+ "bus_pending": [],
+ "repos_for_gh_testing": [],
+ "follows": {
+  "made": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@yb2698",
+    "why": "Curated Hugging Face builder, 7 kept capability items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/yb2698/status/2126323962774945958"
+    ]
+   },
+   {
+    "handle": "@antigravity",
+    "why": "Curated official Google Antigravity account, 6 kept feature items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/antigravity/status/2126722791189660143"
+    ]
+   },
+   {
+    "handle": "@victormustar",
+    "why": "Active Hugging Face builder on the roster; kept items include today's Kandinsky ImageSR GGUF; no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/victormustar/status/2126768426118992266"
+    ]
+   }
+  ],
+  "note": "Daily follow limit already used (3 of 3 on Nov 28 Central: @EpochAIResearch, @linoy_tsaban, @maksym_andr); week Nov 23 to 29 at 9 of 15. No browser in this run, so nothing followed and nothing written to inbox/x-follows.json. @ClaudeDevs and @googlegemma are alternates."
+ },
+ "horizon_checks": 1,
+ "errors": [],
+ "skipped": "Demis Hassabis hall-monitor AI (opinion); Teknium censorship take, scaling01, levie, sh_reya, omarsar0, NielsRogge, addyosmani (opinion); rasbt distillation code pointer (existing tutorial); TheTuringPost Model Carving (aggregator, no paper or repo link found); aiDotEngineer Clef/Jev talk clips (YouTube talks, not opened); SemiAnalysis UCIe 4.0 teardown (interconnect spec analysis, not an AI capability); jankeesvw GitHub issue artifacts (changelog from Oct 28); Omarchy plugin stats and Omarchy Console (not AI); emollick ad one-shots (book promotion)."
+}
