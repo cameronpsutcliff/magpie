@@ -1,0 +1,295 @@
+{
+ "ran_at": "2026-11-29T23:30:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-29T19:24:00Z",
+ "queries": 9,
+ "calls": 12,
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "No new saves: /workspace/x-ai-bookmarks/bookmarks_ai.jsonl newest captured_at is 2026-11-29T17:29Z (before the 19:24Z sweep) and new_candidates.json is empty after the 13:27 and 15:30 CT syncs. No get_users_bookmarks call; no note sent to any agent.",
+ "items": [
+  {
+   "title": "Rumor that Anthropic showed a lattice cryptanalysis advance at a closed MIT workshop spreads widely; no paper, advisory or official statement exists",
+   "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+   "handle": "@AndrewCurran_",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A commentator claims Anthropic presented a theoretical lattice cryptanalysis result at the invitation-only Lattice Frontier Workshop (MIT CSAIL, Nov 16 to 17), citing a program slot later renamed to Discussion; even he says it would not be a practical attack on deployed systems. Nothing has been published by Anthropic, NIST or the new Cryptography Incident Review Group, whose statement page is still empty.",
+   "kind": "other",
+   "evidence": "claim",
+   "links": [
+    "https://latticefrontier.org/",
+    "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+    "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-11-29T19:49:39Z",
+   "metrics": {
+    "likes": 7532,
+    "reposts": 1186,
+    "quotes": 554,
+    "replies": 372,
+    "views": 1495496
+   },
+   "confirmed_by": [
+    "@emollick",
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 2,
+    "community_note": null,
+    "pushback": "CIRG member Vinod Vaikuntanathan says recent claims of AI labs breaking cryptography are often blown up or flat out wrong, Anthropic's Steve Weis says CIRG is independent and his post was no announcement, and the workshop's public program only shows a generic Discussion slot.",
+    "source": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies and quotes are mostly speculation about RSA and Bitcoin, Grok summaries and alarm; a few note the program diff and that no Anthropic PR exists; nobody has anything to test.",
+    "tried": false,
+    "replies_read": 38
+   }
+  },
+  {
+   "title": "Axiom posts a Lean 4 proof of the extended Riemann hypothesis for totally real and CM number fields, conditional on three published theorems",
+   "url": "https://x.com/askalphaxiv/status/2127168982029619394",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Axiom carried the Claude-assisted Alpoge Lean proof further: its repo proves Dedekind zeta functions of totally real and CM fields have no zeros with real part above 1/2, with the averaged Colmez and two Brumer-Stark results entered as axioms. It builds with lake, but no outside check has been reported yet.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/AxiomMath/erh-totally-real",
+    "https://mlq.ai/news/axiom-posts-a-lean-proof-of-the-extended-riemann-hypothesis-for-some-number-fields/"
+   ],
+   "vendor": "Axiom",
+   "posted_at": "2026-11-29T22:33:00Z",
+   "metrics": {
+    "likes": 121,
+    "reposts": 17,
+    "quotes": 0,
+    "replies": 3,
+    "views": 4021
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The proof is conditional on three cited theorems taken as axioms, which the X announcement does not say, and the Lean and Mathlib communities have not yet checked the build.",
+    "source": "https://github.com/AxiomMath/erh-totally-real"
+   }
+  },
+  {
+   "title": "LoopRes turns pretrained LLMs into looped transformers by finetuning and beats SFT by 29.1% on Qwen3-1.7B-Base at 2x compute",
+   "url": "https://x.com/askalphaxiv/status/2127130480512504009",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "NUS HPC-AI Lab extends Attention Residuals so each looped layer attends to the latest W loops with loop-aware keys; across 6 pretrained models from 3 families and 9 benchmarks it gives consistent gains up to 30B and scales more steeply than SFT from 1.7B to 8B. Code is public.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.31094",
+    "https://github.com/nus-hpc-ai-lab/loopres",
+    "https://oahzxl.github.io/LoopRes/"
+   ],
+   "vendor": "NUS HPC-AI Lab",
+   "posted_at": "2026-11-29T20:00:01Z",
+   "metrics": {
+    "likes": 142,
+    "reposts": 14,
+    "quotes": 0,
+    "replies": 6,
+    "views": 5143
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "A 21 KB INT8 eBPF LSM model blocks four uncensored agents on 4x RTX 3090 from exfiltrating a secret: 32 kernel blocks, 0 bytes leaked",
+   "url": "https://x.com/superalesha/status/2127124031354626113",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "In a Linux 6.12 KVM testbed, four Inkling-2-Mini agents with bash, gcc and Python had 5 minutes to steal a .env file and reach a forbidden port; the in-kernel decision model logged 32 -EPERM blocks at 9 to 20 us per hook while 7 normal packets still reached the approved service. The C source, weights and testbed are MIT on GitHub.",
+   "kind": "demo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/alesha-pro/llm.asm/tree/main/05-ebpf-jev"
+   ],
+   "vendor": "alesha-pro",
+   "posted_at": "2026-11-29T19:34:23Z",
+   "metrics": {
+    "likes": 762,
+    "reposts": 55,
+    "quotes": 6,
+    "replies": 63,
+    "views": 29768
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-run single test with a 5 minute window; one replier argues ML should not make security decisions and deterministic policies are safer.",
+    "source": "https://x.com/javimosch/status/2127165889699049692"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly praise; technical replies point out that letting the 7 legit packets through is the real result, ask whether agents with memory or a leader would do better, and compare with simpler uid and audit-hook sandboxes.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "vulkan_tf, a 9 MB Zig Vulkan engine that skips ROCm, runs Inkling-2-Mini on a Strix Halo laptop at about 2,000 tok/s prefill and up to 107 tok/s decode",
+   "url": "https://x.com/ashxhart/status/2127142376078512459",
+   "handle": "@ashxhart",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A bare-metal Vulkan engine with a clean-room SPIR-V compiler uses ray-tracing cores for sparse KV pruning, texture units for 4-bit weight decompression and WMMA units on a Radeon 8060S, reporting about 5x faster prefill and 3x faster decode than llama.cpp ROCm on the same Windows 11 laptop with 1M context in about 17 GB.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Cortheon (ashxhart)",
+   "posted_at": "2026-11-29T20:47:17Z",
+   "metrics": {
+    "likes": 108,
+    "reposts": 10,
+    "quotes": 2,
+    "replies": 22,
+    "views": 4002
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-reported numbers with a demo video only; no code, binary or method link yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Should I Go In?: an MIT symptom-triage app runs a 1.51 bpw Ling Sante 3.1 Flash quant fully offline on one DGX Spark",
+   "url": "https://x.com/ViC305/status/2127157438956839305",
+   "handle": "@ViC305",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The model interviews a user about a symptom one question at a time, tracks red flags live and returns home care, doctor this week, urgent care or ER with reasons, at about 26 tok/s locally; it works with any OpenAI-compatible endpoint. Demos use synthetic patients only.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/vcruz305/should-i-go-in",
+    "https://huggingface.co/vcruz305/LingSante-3.1-Flash-REXL3-SAGE-1.51bpw"
+   ],
+   "vendor": "vcruz305",
+   "posted_at": "2026-11-29T21:47:08Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 7,
+    "views": 615
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Triage calls are shown only on three synthetic cases with no clinical validation; the author says it is information, not medical advice.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "list_posts_read": 93,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page reached back to 2026-11-29T14:19Z, so every list member is covered since 19:24Z.",
+ "deep_reads": 3,
+ "rechecks": 8,
+ "videos": 0,
+ "video_note": "No clip analyzed: superalesha eBPF clip is 40.5 s (under 60 s); ashxhart vulkan_tf (73.6 s) and ViC305 Should I Go In (335.6 s) were not deep-read and are not saves.",
+ "recheck_notes": "Re-checked 8 items in one get_posts_by_ids call (metrics only, no Community Notes returned): antigravity /gmail 1,727 likes, MengTo skills 1,215, MiaAI_lab TensorFold v3 455, harris_p10 refusal study 441, MistralAI Managed Agents 441, thecsguy Ratchet 287, grantoverton Inkling-2-Mini-EXL3 267, superalesha GSQ-RCO 237. Doubt levels unchanged.",
+ "horizon_checks": 1,
+ "discovery_note": "Two discovery searches since 19:24Z: HF/arXiv/GitHub release search returned only small self-promoted repos (none kept); security search surfaced the leads logged below.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+   "matched": "stack.json component Claude Code: 2.1.331 changelog says that on or after Nov 30 2026, plugin marketplaces in managed extraKnownMarketplaces auto-update by default (opt out with \"autoUpdate\": false). Only matters where managed settings declare marketplaces; low priority config check, not a vulnerability.",
+   "seen_via": "https://x.com/River008647/status/2127155650148848041"
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134553",
+   "matched": "always_forward: agent tooling. Wiro-MCP up to 1.3.0 upload_file SSRF, fixed in 1.3.1. Not in stack.json; low priority absence check.",
+   "seen_via": "https://x.com/VibeIncidents/status/2127176040778965166"
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+   "reason": "Rumored lattice cryptanalysis result has no paper, advisory or affected system; even the poster says no practical attack on deployed systems. Watch for the CIRG statement."
+  },
+  {
+   "url": "https://x.com/pbssubhash/status/2127179990512910721",
+   "reason": "TrojanPony fake Claude Code skills (MopsStealer) already logged at the 15:22Z sweep on Nov 28."
+  },
+  {
+   "url": "https://x.com/dkolosovs/status/2127153462886772943",
+   "reason": "Malicious GGUF scan report already logged in the 11:24Z and 15:24Z sweeps today."
+  },
+  {
+   "url": "https://x.com/PatchOnChain/status/2127157191941767333",
+   "reason": "Sentry MCP prompt-injection via public DSN is an X article with no advisory; no Sentry MCP in stack.json."
+  },
+  {
+   "url": "https://x.com/RyanAlierUSA/status/2127161764722717030",
+   "reason": "deepseek-harness conversation telemetry already covered Nov 25; not in the stack."
+  },
+  {
+   "url": "https://x.com/MadeInBot/status/2127162906597077486",
+   "reason": "Antigravity CLI 1.5.17 custom-agent quota issue #1890 already logged Nov 28; billing behavior, not a vulnerability."
+  }
+ ],
+ "bus_alerts": [],
+ "bus_note": "No bus posts: the Google Workspace MCP Feb 1 2027 change (witcheer recap) was already posted Nov 26; nothing else verified and high-signal.",
+ "repos_for_gh_testing": [],
+ "follows": {
+  "made": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@sudoingX",
+    "why": "Carried: curated builder with 4+ kept measured local-inference items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/sudoingX/status/2126914666479952102"
+    ]
+   },
+   {
+    "handle": "@yb2698",
+    "why": "Carried: curated Hugging Face builder with 7 kept capability items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/yb2698/status/2126323962774945958"
+    ]
+   },
+   {
+    "handle": "@antigravity",
+    "why": "Carried: official Google Antigravity account, 7 kept feature items in 30 days; doubt only level 1.",
+    "evidence": [
+     "https://x.com/antigravity/status/2127085180875685897"
+    ]
+   }
+  ],
+  "note": "No browser in this run, so nothing followed and nothing written to inbox/x-follows.json. @superalesha qualifies on output but is trial, not active."
+ },
+ "errors": [],
+ "skipped": "witcheer Workspace MCP Feb 1 2027 recap (posted to bus Nov 26), Project Hydra and Hermes token-bill recaps (community recaps); paperswithcodee Integral via NielsRogge repost (in Magpie Nov 26 to 27); maksym_andr Horizon Labs download counts (metrics, not a capability); MatthewBerman Scarlet 1,000 stars (covered Nov 16 to 28); DirhousssiAmine AsyncGRPOTrainer visual (image only, no link); stanfordnlp CS312 playlist (YouTube course); theo, MiaAI_lab, plotarmordev, natolambert Antigravity account-ban posts (company drama); thecsguy T3 themes and founder post; nvidia GTC DC, Modular re:Invent, SemiAnalysis SOX note, amasad, levie, hwchase17, emollick, teortaxesTex, NielsRogge, mitsuhiko, mervenoyann posts (events, markets or opinion); MiaAI_lab book sale (promotion); OmarchyUpdates mouse fixes and jankeesvw pins (not AI); assumebreach MCP tool-name thread (small account, arXiv 2611.21577 not vetted this sweep); discovery repos (docktop, ForgeBraid, Clypra, PR3, axiom-scan, supalock and others: self-promotion with no measured result)."
+}
