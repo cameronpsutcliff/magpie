@@ -1,0 +1,374 @@
+{
+ "ran_at": "2026-11-29T11:24:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-29T03:17:00Z",
+ "queries": 9,
+ "calls": 14,
+ "items": [
+  {
+   "title": "Inkling-2-Mini-EXL3: a 10.1 GB build with a bundled DFlash2 drafter reaches 259 tok/s single stream and 692 tok/s at 8 streams on an M5 Ultra Mac Studio",
+   "url": "https://x.com/grantoverton/status/2126950352880816144",
+   "handle": "@grantoverton",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A new EXL3 quant of Thinking Machines' Inkling 2 Mini packs the model and a DFlash2 draft model into 10.1 GB with native Metal kernels, and reports 154 to 259 tok/s decode at one stream, up to 692 tok/s at eight, about 6,000 tok/s cold prefill to 32K, and 0.059 KLD with 92.6% top-1 agreement against the source. The recipe and eval code are published, and the format also runs on NVIDIA.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/grant-ai/Inkling-2-Mini-EXL3"
+   ],
+   "vendor": "grant-ai (Grant Overton)",
+   "posted_at": "2026-11-29T08:04:15Z",
+   "metrics": {
+    "likes": 80,
+    "reposts": 2,
+    "quotes": 4,
+    "replies": 7,
+    "views": 11053
+   },
+   "confirmed_by": [
+    "@plotarmordev"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Speeds are self-reported on one 64-core M5 Ultra; a roster builder links it to an open, unmerged TensorFold PR rather than a release.",
+    "source": "https://x.com/plotarmordev/status/2126976582531297474"
+   }
+  },
+  {
+   "title": "Inkling 2 Mini vs Qwen 3.8 27B on one RTX 3090: Inkling decodes 1.7x faster in one chat, Qwen wins at 8 parallel requests and ties on a 122-question eval",
+   "url": "https://x.com/sudoingX/status/2126914666479952102",
+   "handle": "@sudoingX",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A same-build llama.cpp comparison with Unsloth 4-bit quants on a 24 GB RTX 3090: Inkling 2 Mini (MoE, 3.4B active) does 73.5 vs 42.4 tok/s for a single chat and 50.2 vs 23.1 tok/s 128K deep, while dense Qwen 3.8 27B moves more tokens at 8 concurrent requests (251.8 vs 201.7 tok/s), answers a 128K prompt sooner (156 vs 174 s) and scores 107 vs 105 of 122. Useful for picking a local model by workload: single-user chat favors Inkling, agent fan-out favors Qwen.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Independent (Sudo su)",
+   "posted_at": "2026-11-29T05:42:27Z",
+   "metrics": {
+    "likes": 131,
+    "reposts": 6,
+    "quotes": 3,
+    "replies": 29,
+    "views": 17335
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "LingSante 3.1 Air VL on two DGX Sparks answers 451 VQA-RAD radiology questions in 6.5 minutes: 90.8% on yes/no, 53.0% exact on open questions",
+   "url": "https://x.com/sudoingX/status/2126968764805837233",
+   "handle": "@sudoingX",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A seeded test harness ran InclusionAI's medical vision-language model in FP8 on vLLM with tensor parallel 2 across two DGX Sparks over the full VQA-RAD test split: 228/251 yes/no correct, 106/200 open answers exact, 0.65 s first token and 47.8 tok/s decode. It shows a local medical VLM can be benchmarked end to end on desk-side hardware; it is not a clinical validation.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Independent (Sudo su) / InclusionAI",
+   "posted_at": "2026-11-29T09:17:25Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 1136
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single personal run of one test split; open-answer scoring is exact-word match, and medical accuracy here is not clinical evidence.",
+    "source": null
+   }
+  },
+  {
+   "title": "Mistral opens Managed Agents and the Agents SDK in public preview: durable agents that survive crashes, run locally, self-hosted or on Mistral",
+   "url": "https://x.com/MistralAI/status/2126964391413252367",
+   "handle": "@MistralAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Mistral's Agents SDK (mistralai-agents) defines an agent as model plus harness with tools, MCP servers, skills, sandboxed environments and per-tool approvals, records every step in a session, and can run in your process, self-hosted with agents serve, or deployed on Mistral with agents deploy so sessions survive crashes and run for hours. The docs mark the API as preview and subject to change.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://docs.mistral.ai/studio/agents",
+    "https://docs.mistral.ai/studio/agents/learn/where-it-runs/deploy"
+   ],
+   "vendor": "Mistral AI",
+   "posted_at": "2026-11-29T09:00:02Z",
+   "metrics": {
+    "likes": 233,
+    "reposts": 21,
+    "quotes": 9,
+    "replies": 40,
+    "views": 14766
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask whether retries after a side-effecting tool call are deduplicated and whether tool calls are sandboxed by default; the post itself does not say.",
+    "source": "https://x.com/nika_metaSI/status/2126994618126352465"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Mostly questions and agreement that silent 3 am failures are the real problem; repliers asked about resume points, retry side effects, connector health checks and default sandboxing; a Mistral staffer said any model can be brought.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Meng To ships three MIT agent skills (procedural cars, retro-futuristic worlds, image-to-3D characters) used to build a three.js driving game with Astra 6.2",
+   "url": "https://x.com/MengTo/status/2126904192682033293",
+   "handle": "@MengTo",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A three-day agent run with GPT-6.2 Astra produced a three.js driving game whose cars and city are generated in code; only the characters came from Tripo 3D. The three skills that drove it are published in his MIT Skills repo, so other coding agents can reuse the same procedural-3D workflow.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/model-procedural-3d-cars",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-retrofuturistic-3d-worlds",
+    "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/image-to-3d-character"
+   ],
+   "vendor": "Design+Code (Meng To)",
+   "posted_at": "2026-11-29T05:00:50Z",
+   "metrics": {
+    "likes": 470,
+    "reposts": 36,
+    "quotes": 3,
+    "replies": 27,
+    "views": 29496
+   },
+   "confirmed_by": [
+    "@reach_vb"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No playable build or token cost is given; repliers ask for a link to play, GPU cost and how the agent judged realism, and one doubts complex models come from code alone.",
+    "source": "https://x.com/johnpolacek/status/2126914617381212214"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Praise for the look mixed with requests for a playable link, token and GPU cost, and some skepticism that the models are purely code; nobody reported running the skills.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Hermit Dave requantizes SparkLLM's Spark-X2.6 1.7B and 4B with MACaQ to 4.25 bits per weight for MLX, reported statistically lossless",
+   "url": "https://x.com/hermitdave/status/2126308466729824672",
+   "handle": "@hermitdave",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Updated MLX builds of the small Spark-X2.6 models use MACaQ with Hadamard rotation at 4.25 bits per weight, which the author reports as statistically lossless against the full-precision models, giving a compact on-device option for Macs.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/hermitdave/Spark-X2.6-4B-MLX-MACaQ-Hadamard-4.25bpw"
+   ],
+   "vendor": "Hermit Dave / SparkLLM",
+   "posted_at": "2026-11-27T13:33:38Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 519
+   },
+   "confirmed_by": [
+    "@SparkLLM"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post gives no numbers behind 'statistically lossless'.",
+    "source": null
+   }
+  },
+  {
+   "title": "Talkinghead: open-source real-time lip sync from one photo and any voice in a 169 MB model that runs on a laptop or in the browser",
+   "url": "https://x.com/SD_Tutorial/status/2126942005880373444",
+   "handle": "@SD_Tutorial",
+   "group": "applied",
+   "origin": "discovery",
+   "summary": "Ampixa released Talkinghead under Apache 2.0, with code and weights, turning a single portrait plus an audio track into a lip-synced talking video in real time on a laptop, with a browser build. It makes local avatar video possible without a GPU server.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Ampixa/talkinghead",
+    "https://huggingface.co/ampixa/talkinghead"
+   ],
+   "vendor": "Ampixa",
+   "posted_at": "2026-11-29T07:31:05Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 1170
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Surfaced by an aggregator; the repo is three days old with no independent speed or quality numbers.",
+    "source": null
+   }
+  },
+  {
+   "title": "Spec2Weights: a language model writes small network weights from a plain-language spec with no data, and formal checks certify 25 of 30 exact",
+   "url": "https://x.com/AIbreakingnew/status/2126887049781191050",
+   "handle": "@AIbreakingnew",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "The paper has Claude Opus 5.5 write MLP, CNN, RNN and GNN weights directly from specifications, then certifies them exact in float32 over every input of a stated domain using enumeration, SMT and induction, each in a minute of CPU or less; 25 of 30 fresh specs pass on the first try and an open 27B model passes 23 to 25. It also proves two limits of learning such functions from examples.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.34711"
+   ],
+   "vendor": "Bhattacharjee et al.",
+   "posted_at": "2026-11-29T03:52:42Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 7
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/VadimStrizheus/status/2126409481017868620",
+   "reason": "Unverified viral claim (Gemini 4 Neon 'found' Claude sabotage files on a MacBook) with no files, logs or prompt shown; repliers asked for evidence and none came, and the author's follow-up in the thread is a marketing link. Builds on the stale Fable 5 wording covered at 03:17Z."
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_note": "One new save in /workspace/x-ai-bookmarks since the 03:17Z sweep (VadimStrizheus, captured 05:30Z by the 23:30 CT bookmark sync); deep-read and rejected. No get_users_bookmarks call this run; no note sent to any agent.",
+ "list_posts_read": 94,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "First get_lists_posts call with write_to_file came back truncated (6.6 KB of a 180 KB body), so the page was re-read inline; both calls counted. One page reached back to 2026-11-28T21:49Z, so every list member is covered.",
+ "deep_reads": 3,
+ "rechecks": 8,
+ "videos": 0,
+ "video_note": "No clip qualified: the deep-read Mistral clip is 47 s and Meng To's is 55 s (both under 60 s); the rejected save has no video.",
+ "recheck_notes": "Re-checked 8 items in one get_posts_by_ids call (metrics only, no Community Notes returned): kevinnbass Fable 5 wording 6,261 likes, antigravity Orchestrator 4,575, victormustar Kandinsky GGUF 1,298, superalesha eBPF guard 746, aibuilderclub_ Pi Google sign-in PR 709, Teknium Hermes cache indicator 508, _philschmid Neon LCP 347, ashxhart Cortheon Evolve 63. No new pushback; doubt levels unchanged.",
+ "horizon_checks": 1,
+ "security_forwarded": [],
+ "bus_pending": [
+  {
+   "title": "Update llama.cpp to b12658+ (llama-server sleep UAF and RPC heap write)",
+   "kind": "cve",
+   "file": "/workspace/security/bus-pending/20261129-0524-llamacpp-server-rpc-cves.json",
+   "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1079/"
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/vuldb/status/2126915168114446816",
+   "reason": "VulDB CTI note on Hermes Agent CVE-2026-130164 (GHSA-p22p-9ph6-gmrh, Bot Desktop terminal backend env file); already covered by the Nov 23 Hermes v0.23.2 advisory work, no live desktop gateway in the fleet inventory."
+  },
+  {
+   "url": "https://x.com/bargainquest001/status/2126909035190665336",
+   "reason": "MCP Python SDK CVE-2026-115563 OAuth issuer leak; already in the Nov 23 advisory notes (fix 1.30.0 / 2.2.0)."
+  },
+  {
+   "url": "https://x.com/Afaq_iffi03/status/2126888923720782043",
+   "reason": "Electerm MCP widget DNS-rebinding CVE-2026-136630; Electerm is not in stack.json and no fleet machine is known to run it."
+  },
+  {
+   "url": "https://x.com/SiuHarry202601/status/2126979491738394652",
+   "reason": "Crypto APIs MCP server CVE-2026-138026; already logged N/A on Nov 27 and Nov 28, not run by the fleet."
+  },
+  {
+   "url": "https://x.com/pbssubhash/status/2126948082155991065",
+   "reason": "Malspark malicious GGUF models (HF disabled them Nov 28; an Ollama mirror remained); already sent to the Mini bus as a GGUF scan task at 19:24Z Nov 27."
+  },
+  {
+   "url": "https://x.com/theomlondhe/status/2126917993452249275",
+   "reason": "'Inspector 2.17' NAT64 metadata SSRF (GHSA-v2gx-m79c-pvxj) from a personal article; the product is not identified as anything in stack.json and the claim was not verified."
+  },
+  {
+   "url": "https://x.com/YourAnonCentral/status/2126985988157456511",
+   "reason": "FBI warning about the ARTEX AI hacking tool; general threat news via an article, no component the fleet runs."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/Ampixa/talkinghead",
+   "why": "Kept item: real-time lip sync model; Apache-2.0 (not MIT), small org created 2026-11-26, 47 stars."
+  },
+  {
+   "url": "https://github.com/MengTo/Skills",
+   "why": "Kept item: agent skills meant to be loaded into coding agents; MIT but a personal account, so skills content should be vetted before any agent loads it."
+  }
+ ],
+ "follows": {
+  "made": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@sudoingX",
+    "why": "Curated builder (signal 4) with 4 kept measured items in 30 days (2 this sweep), first-hand local-inference benchmarks, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/sudoingX/status/2126914666479952102",
+     "https://x.com/sudoingX/status/2126968764805837233"
+    ]
+   },
+   {
+    "handle": "@yb2698",
+    "why": "Carried from 03:17Z: curated Hugging Face builder with 7 kept capability items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/yb2698/status/2126323962774945958"
+    ]
+   },
+   {
+    "handle": "@antigravity",
+    "why": "Carried from 03:17Z: official Google Antigravity account, 6 kept feature items in 30 days, owner saved its Orchestrator post.",
+    "evidence": [
+     "https://x.com/antigravity/status/2126722791189660143"
+    ]
+   },
+   {
+    "handle": "@victormustar",
+    "why": "Carried from 03:17Z: active Hugging Face builder; Kandinsky ImageSR GGUF item drew tested replies; no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/victormustar/status/2126768426118992266"
+    ]
+   }
+  ],
+  "note": "No browser in this run, so nothing followed and nothing written to inbox/x-follows.json. Nov 29 Central daily limit (3) unused; week Nov 23 to 29 at 9 of 15."
+ },
+ "errors": 0,
+ "skipped": "MiaAI_lab Inkling 2 Mini prefill numbers (image only, update not released) and recipe roadmap (announcement); coldniko and redStapler GSQ-RCO IQ3_S praise (anecdote, covered Nov 27); vllm_project new committers (community news); superalesha eBPF architecture thread (covered 19:24Z Nov 28) and 'own your weights' post (opinion); mokhalil01 and superalesha Heretic read-only (repo archived, not a capability, N/A at 19:24Z); OmarchyUpdates hardware scripts and per-monitor workspaces poll (not AI); jankeesvw Omarchy lock-screen shake PR (not AI); 0xMarsel Tailscale remote play (not AI); OrcaRouter leaderboard (own-product promotion); CommandCodeAI GOAT plan (pricing promotion); plotarmordev giveaway; PatrickToulme, teortaxesTex, scaling01, kitlangton, levelsio, emollick, swyx, lateinteraction, divagr1925, MiaAI_lab and can1357 posts (opinion, meetups, memes); emollick Astra 6.2 anti-distillation chart (analysis without method); aitrackerbot nemotron-3-5-bolt-e2b code reference (rumor, not a release) and DeepInfer PR deletion follow-up (already N/A at 23:20Z); _philschmid Neon prompt quote (no result); ngxson quote of the Fable 5 post (covered 03:17Z); zxlzr event wrap; thecsguy grok-bot video tips (third-party usage tips); demishassabis reposts of Neon praise (reposts); discovery hits from aggregators: AiThoughtson Kandinsky (covered Nov 28), MikoReports SenseNova U1.6 GGUF and GigaChat 3.5 Omni (covered earlier), muminim9 MAGI-2 4-bit and image-detector notes, PaceyCrypto FLUX.2 klein (old), anshuman1 'LMs can rewrite their own weights' (arXiv 2611.21885, in Magpie Nov 21 to 23), Zaid_ind05 llama.cpp AMD dashboards (no primary link); security-query self-promotion (patchgate, BAS Guard, boxling, Clouds-Against-Humanity, career advice); securigeek NVIDIA SkillSpector (covered Nov 24); samsom32450 Eclipse Enclave 1.0 (in Magpie Nov 19 and 24)."
+}
