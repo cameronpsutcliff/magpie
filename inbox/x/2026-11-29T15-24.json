@@ -1,0 +1,257 @@
+{
+ "ran_at": "2026-11-29T15:24:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-29T11:24:00Z",
+ "queries": 9,
+ "calls": 13,
+ "items": [
+  {
+   "title": "OpenCode ships a free iPhone and iPad companion app: browse sessions, send prompts, approve tool calls and review diffs while the agent runs on your own machine",
+   "url": "https://x.com/ryanvogel/status/2126683294880199024",
+   "handle": "@ryanvogel",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "After about two months in App Store review, OpenCode's iOS app is live. It pairs with an OpenCode server on your computer by scanning a pairing code, so you can watch a session, send prompts, approve permissions and review diffs from a phone while the work stays local.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://apps.apple.com/us/app/opencode/id6788226734"
+   ],
+   "vendor": "Anomaly (OpenCode)",
+   "posted_at": "2026-11-28T14:23:04Z",
+   "metrics": {
+    "likes": 3481,
+    "reposts": 130,
+    "quotes": 52,
+    "replies": 164,
+    "views": 235656
+   },
+   "confirmed_by": [
+    "@thecsguy"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier asked what keeps others out once 'pair --remote' exposes the local server behind a public tunnel URL, with no answer in the thread; the app also requires iOS 26.",
+    "source": "https://x.com/trevorlasn/status/2127009155894362541"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly congratulations on clearing App Store review, requests for iOS 16 to 18 support, one question on remote-pairing security and one note that T3 Code already had an iOS client.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "prune-moe-kit removes the MoE experts your own workload never routes to, with no retraining; Inkling 2 Mini cut to 112 of 128 experts passes a +3% loss gate",
+   "url": "https://x.com/wei_wang/status/2127028062537576480",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An MIT pipeline from a single DGX Spark owner records which experts a workflow actually uses, then prunes the cold ones from safetensors weights and gates each cut on loss, an 85-task tool-call suite and blind judging. Hand prunes cut DeepSeek V4 Flash by 27% and Qwen3.6-35B-A3B by 20%, enough to hold both on one Spark; it needs vLLM 0.33 with routed-expert output.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/czhou578/prune-moe-kit",
+    "https://forums.developer.nvidia.com/t/simplified-pipeline-for-pruning-moe-models-on-dgx-spark/390339",
+    "https://czhou578.github.io/blog/2026/11/26/prune-moe-kit.html"
+   ],
+   "vendor": "czhou578 (independent)",
+   "posted_at": "2026-11-29T13:13:03Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Author's own numbers from one machine and two model types; the Qwen cuts fail the loss gate and the repo has 1 star.",
+    "source": "https://github.com/czhou578/prune-moe-kit"
+   }
+  },
+  {
+   "title": "Custom Tensor Core kernels take GSQ-RCO quants of Inkling 2 Mini from 68 to 231 tok/s on one RTX 3090 with DSpark drafting",
+   "url": "https://x.com/superalesha/status/2127011116492464228",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An updated maya-ik2 engine adds Tensor Core MMA kernels for the IST DASLab GSQ-RCO builds and fixes DSpark speculative decoding, so all four GSQ-RCO quants now beat the 4-bit UD-Q4_K_XL reference (124 plain, 179.3 with DSpark) on a 24 GB card with 8.9 GiB of VRAM left. The published pack is the uncensored variant with runtime ablation.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/alesha-pro/maya-inkling-mini",
+    "https://huggingface.co/alesha-pro/Inkling-2-Mini-GSQ-RCO-Uncensored-GGUF"
+   ],
+   "vendor": "alesha-pro (independent)",
+   "posted_at": "2026-11-29T12:05:42Z",
+   "metrics": {
+    "likes": 125,
+    "reposts": 10,
+    "quotes": 1,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-reported benchmarks; the weights are an 'uncensored' Inkling 2 Mini repack, the same category the Malspark GGUF campaign impersonated, so scan files before loading.",
+    "source": null
+   }
+  },
+  {
+   "title": "Omarchy adds 'omarchy agent resume' to reopen a coding agent session after a reboot",
+   "url": "https://x.com/OmarchyUpdates/status/2127009743826993474",
+   "handle": "@OmarchyUpdates",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A merged Omarchy change arms a one-shot resume of the last coding agent session on the next graphical login, so an agent fixing a kernel, driver or boot setting can pick up after the reboot it needed. The shared launcher gains --session and --continue for agy, claude, codex, pi, opencode and kilo.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/omacom/omarchy/pull/20454"
+   ],
+   "vendor": "Omarchy",
+   "posted_at": "2026-11-29T12:00:15Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Amp tests Sideviews: custom sidebars the agent designs for you",
+   "url": "https://x.com/sqs/status/2127039038070870277",
+   "handle": "@sqs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Amp has quietly shipped Sideviews to users as an experiment: you describe a sidebar panel and the agent builds it inside the app. Users are posting their own panels, though Amp calls it a concept and has no docs page yet.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/dingyi/status/2126918336051323134",
+    "https://x.com/Janhrhr/status/2126058603454828587"
+   ],
+   "vendor": "Amp",
+   "posted_at": "2026-11-29T13:56:39Z",
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 1349
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Described by Amp's CEO as an experiment and concept; no changelog or docs page to check.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/HermesWatcher/status/2122026878387290301",
+   "reason": "Unofficial watcher account announcing a future feature (Gemini plan sign-in for Hermes) from Nov 15 with no date and no primary link; replies two weeks later still ask when, and a Dec 2 date is only rumor. 12 s clip, not analyzed."
+  },
+  {
+   "url": "https://x.com/Presidentlin/status/2126736914137157665",
+   "reason": "Opinion on a screenshot of an Anthropic rumor said to come from LinkedIn; no primary source, no capability."
+  }
+ ],
+ "saved_in": 2,
+ "saved_kept": 0,
+ "saved_note": "Two new saves in /workspace/x-ai-bookmarks since the 11:24Z sweep (both captured 13:27Z by the 07:27 CT bookmark sync; the Presidentlin save was already discarded as politics by the sync). HermesWatcher deep-read. No get_users_bookmarks call; no note sent to any agent.",
+ "list_posts_read": 97,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One inline page (lean fields, no write_to_file) reached back to 2026-11-29T01:03Z, so every list member is covered.",
+ "deep_reads": 2,
+ "rechecks": 8,
+ "videos": 0,
+ "video_note": "No clip qualified: the HermesWatcher save clip is 12 s and the OpenCode post has only an image.",
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call as the quote lookups (metrics only, no notes returned): kevinnbass Fable 5 wording 6,788 likes, antigravity Orchestrator 5,085, Xinya16 Claude Code framing study 3,670, MengTo skills 774, aibuilderclub_ Pi Google sign-in PR 719, hgarrereyn STITCH++ 568, MistralAI Managed Agents 336, grantoverton Inkling EXL3 155. No new pushback; doubt levels unchanged.",
+ "horizon_checks": 1,
+ "discovery_note": "Two discovery searches (HF/arXiv releases, GitHub agent tools) since 11:24Z found only low-engagement self-promotion, aggregator reposts of older HF releases (DepthPro2, ERNIE-5.5-Flash-Preview, Ling-3.2-air, Kandinsky ImageSR 2.0) and a paper already in today's edition; nothing kept.",
+ "security_forwarded": [],
+ "bus_posts": [],
+ "security_na": [
+  {
+   "url": "https://x.com/wei_wang/status/2127059266716541138",
+   "reason": "Malspark malicious GGUF models (Mir2k, timdedid) recap; already posted to the Mini bus as the GGUF scan task at 19:24Z Nov 28."
+  },
+  {
+   "url": "https://x.com/javierbits/status/2127026917761077568",
+   "reason": "RepoBeagle demo of known poisoned Hugging Face pickles (star23/baller13 reported by JFrog in Feb 2024, a public reverse-shell PoC, a trust_remote_code lure); no new campaign or stack component, covered by the existing GGUF/model scan task. Quoted by @MiaAI_lab."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/czhou578/prune-moe-kit",
+   "why": "Kept item: MoE expert pruning for DGX Spark; MIT but a personal account, 1 star, created 2026-11-25; needs vLLM with routed-expert output."
+  },
+  {
+   "url": "https://github.com/alesha-pro/maya-inkling-mini",
+   "why": "Kept item: custom CUDA engine plus an uncensored Inkling 2 Mini GGUF pack; MIT but a personal account, 197 stars; uncensored Inkling repacks were the lure in the Malspark campaign, so scan the HF files too."
+  }
+ ],
+ "follows": {
+  "made": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@sudoingX",
+    "why": "Carried from 11:24Z: curated builder with 4 kept measured items in 30 days, first-hand local-inference benchmarks, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/sudoingX/status/2126914666479952102",
+     "https://x.com/sudoingX/status/2126968764805837233"
+    ]
+   },
+   {
+    "handle": "@superalesha",
+    "why": "Trial builder with 4 kept first-hand items in 30 days (bare-metal OS, hypervisor, eBPF guard, GSQ-RCO kernels), artifacts every time, no doubt flag of 2+; not yet active.",
+    "evidence": [
+     "https://x.com/superalesha/status/2127011116492464228",
+     "https://x.com/superalesha/status/2126747754898579601"
+    ]
+   },
+   {
+    "handle": "@yb2698",
+    "why": "Carried: curated Hugging Face builder with 7 kept capability items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/yb2698/status/2126323962774945958"
+    ]
+   },
+   {
+    "handle": "@antigravity",
+    "why": "Carried: official Google Antigravity account, 6 kept feature items in 30 days.",
+    "evidence": [
+     "https://x.com/antigravity/status/2126722791189660143"
+    ]
+   }
+  ],
+  "note": "No browser in this run, so nothing followed and nothing written to inbox/x-follows.json."
+ },
+ "errors": 0,
+ "skipped": "plotarmordev TensorFold prefill PRs 0029-0030 (landed Nov 27, covered by the Nov 27 MiaAI recipe item) and MiaAI new prefill numbers (image only); MiaAI Inkling 2 Small creative demo (showcase); coldniko Strata 'fastest NVIDIA inference' quoted by wei_wang (skipped Nov 28 as screenshot claim); SparkLLM Linger hardware table row (incremental); maria_rcks T3 Code bots naming poll (teaser); can1357 rerankers (image only); akshay_pachaar looped transformers explainer (covered repeatedly); TheTuringPost Lean proof tools list (listicle); aiDotEngineer ontology talk (talk clip, no result); sudoingX koi pond first impression, LingSante 4x Spark and Ling 3.2 Air tree (follow-ups and anecdotes); natolambert Antigravity permissions complaint, Thom_Wolf SALP letter, rasbt SLOP joke, teortaxesTex Mistral V4.1 Flash screenshot (opinion or image only); plotarmordev neocloud distributor report (secondhand news, no official document); levelsio, MichaelThiessen, divagr1925 reposts, jankeesvw Omarchy merge (not AI or no capability)."
+}

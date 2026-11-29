@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-29T11:26:00Z",
+  "updated_at": "2026-11-29T15:30:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 27,
+  "calls_used_today": 40,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-11-29T11:24:00Z",
-    "items": 8,
+    "ran_at": "2026-11-29T15:24:00Z",
+    "items": 5,
     "queries": 9,
-    "deep_reads": 3,
+    "deep_reads": 2,
     "rechecks": 8,
-    "flagged": 6,
-    "saved_in": 1,
+    "flagged": 4,
+    "saved_in": 2,
     "saved_kept": 0,
     "videos": 0,
     "security_forwarded": 0,
-    "list_posts_read": 94,
+    "list_posts_read": 97,
     "list_pages": 1,
     "bus_posts": 0,
-    "bus_pending": 1
+    "bus_pending": 0
   },
   "roster": {
     "curated": 223,
@@ -94,7 +94,8 @@
     "Sweep 19:24Z: no new saves (archive unchanged at 136 lines). The verified GGUF model-poisoning lead went to the Mini bus per the 2026-11-23 owner layout while the prompt's Fleet stack section still says Bouncer. stack.json has no entry for local model runtimes (llama.cpp, Ollama, LM Studio, vLLM on the Spark); adding one with match terms like gguf, ollama, llama.cpp, lm studio, vllm would make model-supply-chain leads match directly.",
     "Sweep 23:20Z: get_users_bookmarks found a save (TheAhmadOsman) newer than the 15:30 CT bookmark sync, so the archive alone can miss up to 2 hours of saves; one bookmarks call per sweep closes the gap. search_posts_all ignores min_likes/min_reposts and caps max_results at 25 (the tool stripped them), so discovery queries should filter engagement after the call. X reported 940 of 1000 shared reads left at 23:2xZ. Real-time alerts still follow the 2026-11-23 Mini bus layout while the Fleet stack section says Bouncer.",
     "Sweep 03:17Z (Nov 29): get_lists_posts with write_to_file plus media/entities expansions returned a truncated 6.6 KB body (2 posts plus includes), so the list was re-read inline; consider noting in the prompt that list reads should request lean fields. Also: a viral post (4.6k likes) recirculated the withdrawn June Fable 5 'silent limits' wording; kept as one item at doubt 2 because three or more roster accounts amplified it.",
-    "Sweep 11:24Z (Nov 29): get_lists_posts with write_to_file truncated again (6.6 KB of a 180 KB body) even with lean fields, so write_to_file looks unusable for list reads; read inline. The new save (VadimStrizheus) came only from the archive since the parent asked for no bookmark API call. Two verified llama.cpp server CVEs went to bus-pending per the 2026-11-23 Mini bus layout; stack.json still has no local-runtime component (llama.cpp, Ollama, LM Studio, vLLM), so these leads match only through the parent's stack list, not stack.json."
+    "Sweep 11:24Z (Nov 29): get_lists_posts with write_to_file truncated again (6.6 KB of a 180 KB body) even with lean fields, so write_to_file looks unusable for list reads; read inline. The new save (VadimStrizheus) came only from the archive since the parent asked for no bookmark API call. Two verified llama.cpp server CVEs went to bus-pending per the 2026-11-23 Mini bus layout; stack.json still has no local-runtime component (llama.cpp, Ollama, LM Studio, vLLM), so these leads match only through the parent's stack list, not stack.json.",
+    "Sweep 15:24Z (Nov 29): curated non-list accounts needed 6 OR searches (one per group, each 490 to 650 characters) because two groups do not fit one 1,024-character query; returns were thin on a Sunday morning (17 posts total). The 11:24Z llama.cpp bus-pending file is gone from /workspace/security/bus-pending/ with no posted record in the repo, so its bus status is unknown to this lane."
   ],
   "errors": [],
   "follows_today": 3,
@@ -138,5 +139,5 @@
     "notes": "Run from the box; skill read from disk. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (not on roster). Not added: @0xCodez is a hype-style aggregator of someone else's setup (same call as 2026-11-25), @treg_ai is a people/identity lookup API with phone and email search (privacy-invasive, repo pending GH Testing), @aibuilderclub_ relays a leaked draft PR rather than first-hand work. No screen reads spent; no X calls made. @RoundtableSpace already on avoid. Sunday drafts written to inbox/x-drafts/2026-11-29.json (3, never posted). Pruned 4 sweep files dated before 2026-11-15. No source leads added."
   },
   "follows_skipped": "2026-11-29T11:24Z sweep: no browser, so no follows and nothing written to inbox/x-follows.json; candidates @sudoingX, @yb2698, @antigravity, @victormustar handed to the parent. Nov 29 Central daily limit unused; week Nov 23 to 29 at 9 of 15.",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-29: 13 at the 03:17Z sweep plus 14 at 11:24Z (2 list incl. one truncated retry, 4 roster OR searches, 2 get_posts_by_ids, 3 deep reads, 2 discovery, 1 horizon) = 27 of 450. X header showed 977 of 1000 shared reads left."
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-29: 13 at 03:17Z, 14 at 11:24Z and 13 at 15:24Z (1 list page, 6 roster OR searches, 1 get_posts_by_ids for quotes, saves and 8 rechecks, 2 deep reads, 2 discovery, 1 horizon) = 40 of 450. X header showed 965 of 1000 shared reads left."
 }
