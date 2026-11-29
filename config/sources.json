@@ -33,16 +33,6 @@
    "window_hours": 96
   },
   {
-   "id": "the-rundown",
-   "name": "The Rundown AI",
-   "kind": "newsletter",
-   "url": "https://www.therundown.ai/feed",
-   "trust": 0.5,
-   "vendor": null,
-   "product": null,
-   "window_hours": 36
-  },
-  {
    "id": "simon-willison",
    "name": "Simon Willison",
    "kind": "blog",
@@ -571,16 +561,6 @@
    "vendor": null,
    "product": null,
    "window_hours": 72
-  },
-  {
-   "id": "understanding-ai",
-   "name": "Understanding AI (Timothy B. Lee)",
-   "kind": "newsletter",
-   "url": "https://www.understandingai.org/feed",
-   "trust": 0.8,
-   "vendor": null,
-   "product": null,
-   "window_hours": 96
   },
   {
    "id": "zvi",
@@ -1259,14 +1239,60 @@
    "window_hours": 336
   },
   {
-   "id": "noodle-releases",
-   "name": "Poteto Noodle releases",
-   "kind": "changelog",
-   "url": "https://github.com/poteto/noodle/releases.atom",
-   "trust": 0.75,
+   "id": "nl-investmentbrief-ai",
+   "name": "investmentbrief.ai",
+   "kind": "newsletter",
+   "url": "https://investmentbrief.ai/feed",
+   "trust": 0.6,
    "vendor": null,
-   "product": "Noodle",
-   "window_hours": 336
+   "product": null,
+   "window_hours": 72,
+   "why": "Discovered 2026-11-28: cited by Exponential View, Understanding AI (Timothy B. Lee) within a week.",
+   "origin": "discovery",
+   "since": "2026-11-28",
+   "discovered_as": "newsletter:investmentbrief.ai",
+   "evidence": [
+    {
+     "date": "2026-11-22",
+     "source": "Exponential View",
+     "title": "🔮 Certified human, twin primes, Anthropic++ #611",
+     "url": "https://www.exponentialview.co/p/ev-611"
+    },
+    {
+     "date": "2026-11-22",
+     "source": "Understanding AI (Timothy B. Lee)",
+     "title": "19 charts that explain the state of AI",
+     "url": "https://www.understandingai.org/p/19-charts-that-explain-the-state"
+    }
+   ]
+  },
+  {
+   "id": "nl-newsletter-forethought-org",
+   "name": "newsletter.forethought.org",
+   "kind": "newsletter",
+   "url": "https://newsletter.forethought.org/feed",
+   "trust": 0.6,
+   "vendor": null,
+   "product": null,
+   "window_hours": 72,
+   "why": "Discovered 2026-11-28: cited by Don't Worry About the Vase (Zvi), Dwarkesh Podcast within a week.",
+   "origin": "discovery",
+   "since": "2026-11-28",
+   "discovered_as": "newsletter:newsletter.forethought.org",
+   "evidence": [
+    {
+     "date": "2026-11-22",
+     "source": "Don't Worry About the Vase (Zvi)",
+     "title": "On Dwarkesh Patel’s November 2026 Podcast With Paul Christiano",
+     "url": "https://thezvi.substack.com/p/on-dwarkesh-patels-november-2026"
+    },
+    {
+     "date": "2026-11-28",
+     "source": "Dwarkesh Podcast",
+     "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+     "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
+    }
+   ]
   }
  ],
  "apis": [
@@ -1601,27 +1627,6 @@
    ]
   },
   {
-   "org": "rikiyat",
-   "why": "Discovered 2026-11-07: cited by Simon Willison, X: @simonw within a week.",
-   "origin": "discovery",
-   "since": "2026-11-07",
-   "discovered_as": "github:rikiyat",
-   "evidence": [
-    {
-     "date": "2026-11-04",
-     "source": "X: @simonw",
-     "title": "Simon Willison: Qwen 3.8 27B on a laptop also identifies games from raw policy-network weights",
-     "url": "https://x.com/simonw/status/2117655816581071203"
-    },
-    {
-     "date": "2026-11-04",
-     "source": "Simon Willison",
-     "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
-     "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
-    }
-   ]
-  },
-  {
    "org": "dsx-ai-factory",
    "why": "Discovered 2026-11-07: cited by GitHub, Hacker News within a week.",
    "origin": "discovery",
@@ -1864,6 +1869,96 @@
    "since": "2026-11-25",
    "discovered_as": "github:xai-org",
    "evidence": []
+  },
+  {
+   "org": "alesha-pro",
+   "why": "Discovered 2026-11-28: cited by Hacker News, Latent Space within a week.",
+   "origin": "discovery",
+   "since": "2026-11-28",
+   "discovered_as": "github:alesha-pro",
+   "evidence": [
+    {
+     "date": "2026-11-24",
+     "source": "Latent Space",
+     "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+     "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/"
+    },
+    {
+     "date": "2026-11-26",
+     "source": "Hacker News",
+     "title": "Bare Metal Qwen",
+     "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os"
+    }
+   ]
+  },
+  {
+   "org": "pingdotgg",
+   "why": "Discovered 2026-11-28: cited by GitHub, Latent Space within a week.",
+   "origin": "discovery",
+   "since": "2026-11-28",
+   "discovered_as": "github:pingdotgg",
+   "evidence": [
+    {
+     "date": "2026-11-22",
+     "source": "GitHub",
+     "title": "pingdotgg/t3code",
+     "url": "https://github.com/pingdotgg/t3code"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Latent Space",
+     "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+     "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+    }
+   ]
+  },
+  {
+   "org": "sous-labs",
+   "why": "Discovered 2026-11-28: cited by Hacker News, Latent Space within a week.",
+   "origin": "discovery",
+   "since": "2026-11-28",
+   "discovered_as": "github:sous-labs",
+   "evidence": [
+    {
+     "date": "2026-11-25",
+     "source": "Latent Space",
+     "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+     "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
+    },
+    {
+     "date": "2026-11-25",
+     "source": "Hacker News",
+     "title": "A training engine for your local model, using your idle compute",
+     "url": "https://github.com/sous-labs/songe"
+    },
+    {
+     "date": "2026-11-26",
+     "source": "Latent Space",
+     "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+     "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/"
+    }
+   ]
+  },
+  {
+   "org": "cursor",
+   "why": "Discovered 2026-11-28: cited by GitHub, Will Larson (Irrational Exuberance) within a week.",
+   "origin": "discovery",
+   "since": "2026-11-28",
+   "discovered_as": "github:cursor",
+   "evidence": [
+    {
+     "date": "2026-11-22",
+     "source": "GitHub",
+     "title": "cursor/plugins",
+     "url": "https://github.com/cursor/plugins"
+    },
+    {
+     "date": "2026-11-26",
+     "source": "Will Larson (Irrational Exuberance)",
+     "title": "Shipping 100+ PRs to production in a week",
+     "url": "https://lethain.com/passing-100-prs-in-a-week/"
+    }
+   ]
   }
  ],
  "policy_feeds": [
@@ -2324,6 +2419,73 @@
    ],
    "benched": {
     "date": "2026-11-21",
+    "reason": "zero kept items in the last 21 live editions"
+   }
+  },
+  {
+   "id": "the-rundown",
+   "name": "The Rundown AI",
+   "kind": "newsletter",
+   "url": "https://www.therundown.ai/feed",
+   "trust": 0.5,
+   "vendor": null,
+   "product": null,
+   "window_hours": 36,
+   "benched": {
+    "date": "2026-11-28",
+    "reason": "zero kept items in the last 21 live editions"
+   }
+  },
+  {
+   "id": "understanding-ai",
+   "name": "Understanding AI (Timothy B. Lee)",
+   "kind": "newsletter",
+   "url": "https://www.understandingai.org/feed",
+   "trust": 0.8,
+   "vendor": null,
+   "product": null,
+   "window_hours": 96,
+   "benched": {
+    "date": "2026-11-28",
+    "reason": "zero kept items in the last 21 live editions"
+   }
+  },
+  {
+   "id": "noodle-releases",
+   "name": "Poteto Noodle releases",
+   "kind": "changelog",
+   "url": "https://github.com/poteto/noodle/releases.atom",
+   "trust": 0.75,
+   "vendor": null,
+   "product": "Noodle",
+   "window_hours": 336,
+   "benched": {
+    "date": "2026-11-28",
+    "reason": "zero kept items in the last 21 live editions"
+   }
+  },
+  {
+   "org": "rikiyat",
+   "why": "Discovered 2026-11-07: cited by Simon Willison, X: @simonw within a week.",
+   "origin": "discovery",
+   "since": "2026-11-07",
+   "discovered_as": "github:rikiyat",
+   "evidence": [
+    {
+     "date": "2026-11-04",
+     "source": "X: @simonw",
+     "title": "Simon Willison: Qwen 3.8 27B on a laptop also identifies games from raw policy-network weights",
+     "url": "https://x.com/simonw/status/2117655816581071203"
+    },
+    {
+     "date": "2026-11-04",
+     "source": "Simon Willison",
+     "title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+     "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
+    }
+   ],
+   "benched": {
+    "date": "2026-11-28",
     "reason": "zero kept items in the last 21 live editions"
    }
   }
