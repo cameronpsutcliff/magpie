@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T03:30:00Z",
-  "job": "sweep",
+  "updated_at": "2026-11-29T10:30:00Z",
+  "job": "roster",
   "prompt": "v6.1",
   "calls_used_today": 13,
   "notes_via_api": false,
@@ -22,8 +22,8 @@
   },
   "roster": {
     "curated": 223,
-    "trial": 81,
-    "active": 66,
+    "trial": 79,
+    "active": 68,
     "retired": 7
   },
   "follows_this_week": 9,
@@ -121,18 +121,20 @@
   "roster_review_calls": 0,
   "follows_note": "2026-11-20 11:20Z sweep: no browser available, follows skipped (follow_mode browser).",
   "roster_review": {
-    "ran_at": "2026-11-25T10:35:00Z",
+    "ran_at": "2026-11-29T10:30:00Z",
     "reads_used": 0,
     "added": 0,
     "promoted": [
-      "@actualinc",
-      "@METR_Evals",
-      "@PrunaAI"
+      "@SergioPaniego",
+      "@jundotkim"
     ],
     "retired": [],
-    "flagged": [],
-    "sunday_drafts": false,
-    "notes": "Run from the box. Skill tool unavailable; skill files read from disk. Owner saves (30d): 2+ kept saves only for @danikkk_wqs and @0xCodez (aggregator/hype-style posts, not first-hand builders); not added, no screen reads spent. Others with 2+ already on roster, curated or avoid. No doubt flags level 2+. Not Sunday: no drafts. Pruned 5 sweep files from 2026-11-10 (older than 14 days)."
+    "flagged": [
+      "@plotarmordev: 1 doubt flag level 2+ in 30 days (retire threshold is 2)",
+      "@ElorianAI: last qualifying post 2026-10-20, retire threshold of 45 days reached 2026-12-04"
+    ],
+    "sunday_drafts": true,
+    "notes": "Run from the box; skill read from disk. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (not on roster). Not added: @0xCodez is a hype-style aggregator of someone else's setup (same call as 2026-11-25), @treg_ai is a people/identity lookup API with phone and email search (privacy-invasive, repo pending GH Testing), @aibuilderclub_ relays a leaked draft PR rather than first-hand work. No screen reads spent; no X calls made. @RoundtableSpace already on avoid. Sunday drafts written to inbox/x-drafts/2026-11-29.json (3, never posted). Pruned 4 sweep files dated before 2026-11-15. No source leads added."
   },
   "follows_skipped": "2026-11-29T03:17Z sweep: no browser and the Nov 28 Central daily limit already used (3 of 3), so no follows and nothing written to inbox/x-follows.json; candidates @yb2698, @antigravity, @victormustar handed to the parent. Week Nov 23 to 29 at 9 of 15.",
   "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-29: 13 this sweep (2 list incl. one truncated retry, 4 roster OR searches, 1 get_posts_by_ids, 2 deep reads, 2 discovery, 1 STITCH++ author lookup, 1 horizon) = 13 of 450. X header showed 989 of 1000 shared reads left."

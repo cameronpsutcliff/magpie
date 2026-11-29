@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-29",
+  "posting_enabled": false,
+  "note": "Drafts only. Never posted.",
+  "drafts": [
+    {
+      "text": "Hugging Face's async GRPO trainer in TRL runs the same 2,400 steps in 5.1 hours instead of 19.6. vLLM gets its own GPUs, completions stream into a queue, and samples more than 4 steps stale are dropped and the rest reweighted.",
+      "evidence": [
+        "https://x.com/ben_burtenshaw/status/2126700140417405178",
+        "https://huggingface.co/docs/trl/en/async_grpo_trainer",
+        "https://huggingface.co/blog/asyncgrpo-lora-hfjobs"
+      ],
+      "why": "Measured training speedup with docs and a write-up, usable in a normal TRL setup."
+    },
+    {
+      "text": "Ling-3.2-air (124B total, 5.5B active) runs on a single DGX Spark in upstream vLLM as NVFP4 weights. A forum user measured 37 to 47 tok/s single-stream decode and a 1.95M-token KV pool. The recipe is MIT.",
+      "evidence": [
+        "https://x.com/wei_wang/status/2126709970678768050",
+        "https://forums.developer.nvidia.com/t/ling-3-2-air-nvfp4-a16-on-a-single-dgx-spark-installed-measured-working/390341",
+        "https://huggingface.co/primitive-ai/Ling-3.2-air-NVFP4A16"
+      ],
+      "why": "A large open model with measured local speed and a reproducible recipe on hardware owners already have."
+    },
+    {
+      "text": "The PostTrainBench authors published full Claude Opus 5.5 and Fable 5.2 post-training traces and found no sign of AI R&D sabotage or sandbagging. The traces are browsable, so anyone can check the claim themselves.",
+      "evidence": [
+        "https://x.com/maksym_andr/status/2126784947578876347",
+        "https://posttrainbench.com/traces/",
+        "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      ],
+      "why": "Open evidence on a widely circulated safety claim, with the raw traces released."
+    }
+  ]
+}
