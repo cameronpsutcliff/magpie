@@ -1,0 +1,344 @@
+{
+ "ran_at": "2026-11-29T03:17:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-28T23:20:00Z",
+ "queries": 8,
+ "calls": 13,
+ "items": [
+  {
+   "title": "Viral post recirculates Anthropic's June Fable 5 wording on silent limits for frontier LLM development; current Fable 5.2 card says blocked requests visibly fall back to Opus 5",
+   "url": "https://x.com/kevinnbass/status/2126678476174610761",
+   "handle": "@kevinnbass",
+   "group": "applied",
+   "origin": "discovery",
+   "summary": "A screenshot of the original Claude Fable 5 system card text, saying the model would quietly limit help with pretraining pipelines, distributed training and ML accelerator design through prompt changes, steering vectors or PEFT, is circulating as current policy and driving cancel-your-subscription posts. Anthropic replaced that wording within about 48 hours in June; the Nov 9 Fable 5.2 card says a narrow set of frontier LLM development requests is blocked and falls back to Opus 5, and that training also limited some AI R&D capabilities.",
+   "kind": "other",
+   "evidence": "artifact",
+   "links": [
+    "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf",
+    "https://assets.claude.com/2f9323abbcc4abe219577539efe19a623c9ca2bd.pdf",
+    "https://www.fortune.com/2026/06/10/anthropic-accu-claude-fable-5-limits-capabilities-ai-researchers-developers/"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-11-28T14:03:55Z",
+   "metrics": {
+    "likes": 4603,
+    "reposts": 561,
+    "quotes": 90,
+    "replies": 138,
+    "views": 544382
+   },
+   "confirmed_by": [
+    "@wei_wang",
+    "@ngxson",
+    "@ashxhart",
+    "@MiaAI_lab",
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 2,
+    "community_note": null,
+    "pushback": "The screenshot is the June Fable 5 system card wording ('Fable 5 will not fall back to a different model'), which Anthropic withdrew within 48 hours; its current Fable 5.2 card describes visible fallback to Opus 5 for blocked frontier-development requests.",
+    "source": "https://assets.claude.com/27d60918d218125e7504bc7354c4b4626ec56b11.pdf"
+   },
+   "reception": {
+    "sentiment": "negative",
+    "summary": "Replies are mostly anger at Anthropic and calls to switch tools, plus anecdotes of Claude failing ML or RSI tasks; none of the 25 read pointed out that the quoted wording was withdrawn in June.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "KindlingAI gr8 recipe runs full GLM-5.3 (743B) on two DGX Sparks: 24 to 38 tok/s single stream, 293K context with NVMe KV",
+   "url": "https://x.com/CK2084/status/2126432207564665333",
+   "handle": "@CK2084",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "KindlingAI published an MIT recipe that fits the full 743B GLM-5.3 on two DGX Sparks using about 2.25-bit mixed-precision experts, 4-bit MLA latent KV and a 48 GB NVMe KV spill, reporting 24.1 tok/s on tool-call decode (up to 38.7 on long prose), 98 tok/s across 4 streams, roughly 400 tok/s prefill and 69/80 on HumanEval+. Two months ago the same model struggled on four Sparks.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/kindlingai/recipes/tree/main/glm-5.3/dgx-spark/2x/exlr8-gr8"
+   ],
+   "vendor": "KindlingAI",
+   "posted_at": "2026-11-27T21:45:20Z",
+   "metrics": {
+    "likes": 183,
+    "reposts": 20,
+    "quotes": 10,
+    "replies": 22,
+    "views": 0
+   },
+   "confirmed_by": [
+    "@wei_wang"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-reported numbers with a house 'Realmark' score and an 80-problem HumanEval+ subset; @wei_wang notes prefill means a 100K-token context takes 3.5 to 4.5 minutes on first read.",
+    "source": "https://x.com/wei_wang/status/2126859696657084862"
+   }
+  },
+  {
+   "title": "STITCH++ lets coding agents build fuzz harnesses for libraries in nine languages, then fuzz offline in CI",
+   "url": "https://x.com/hgarrereyn/status/2126378963819978939",
+   "handle": "@hgarrereyn",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "STITCH++ has an agent such as Claude or Gemini write code blocks describing a library's functions and fuzzable inputs once; a LibAFL-based coverage-guided engine then explores combinations in Docker without further model use, so the harness can be committed and run in CI. It supports C/C++, Python, JS, Java, Go, Rust, Ruby, Swift and Obj-C under MIT; the earlier STITCH fuzzed 1,000+ projects.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/hgarrereyn/STITCHplusplus",
+    "https://stitch.c.mov/"
+   ],
+   "vendor": "Harrison Green (CMU SquaresLab)",
+   "posted_at": "2026-11-27T18:13:45Z",
+   "metrics": {
+    "likes": 549,
+    "reposts": 35,
+    "quotes": 5,
+    "replies": 14,
+    "views": 27258
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Launch thread from the author; the 131-bugs-across-1,365-repos figure comes from a third-party post, not the repo.",
+    "source": null
+   }
+  },
+  {
+   "title": "Cortheon v2.5.0 Evolve trains a local 7B only on sandbox-verified traces and auto-rolls back changes that fail a McNemar gate",
+   "url": "https://x.com/ashxhart/status/2126819139658350732",
+   "handle": "@ashxhart",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Cortheon's new Evolve loop fine-tunes dual LoRAs only on Python traces that pass independent sandboxed execution consensus, merges them with TIES and blocks any checkpoint that fails an exact McNemar test; the first run took a 4-bit 7B from 0/30 to 3/30 on held-out AIME 2025 and rolled back a variant that did not improve. JSON receipts are in the MIT repo.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/ashhart/Cortheon",
+    "https://github.com/ashhart/Cortheon/releases/tag/v2.5.0"
+   ],
+   "vendor": "Cortheon (Ash Hart)",
+   "posted_at": "2026-11-28T23:22:51Z",
+   "metrics": {
+    "likes": 29,
+    "reposts": 6,
+    "quotes": 1,
+    "replies": 9,
+    "views": 2005
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A 3-of-30 gain on one run is a small sample; the v2.5.0 GitHub release notes list only a Pi print-mode fix.",
+    "source": null
+   }
+  },
+  {
+   "title": "Draft Pi PR adds Google AI plan sign-in so Gemini 4 models run in Pi without separate API billing",
+   "url": "https://x.com/aibuilderclub_/status/2126499305876062709",
+   "handle": "@aibuilderclub_",
+   "group": "devtools",
+   "origin": "saved",
+   "summary": "An open pull request in the Pi coding agent adds sign-in with a Google account so paying Google AI plan users can call Gemini 4 Hydrogen, Neon and Carbon through the Interactions API on their own quota. The PR text says Google approved Pi's OAuth client for Pi only, which would make Pi one of the first third-party harnesses on Google subscriptions.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/earendil-works/pi/pull/12614"
+   ],
+   "vendor": "Pi (Earendil)",
+   "posted_at": "2026-11-28T02:11:57Z",
+   "metrics": {
+    "likes": 672,
+    "reposts": 40,
+    "quotes": 18,
+    "replies": 16,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Unmerged PR; the Google approval claim comes only from the PR's own README and code comments, with no Google statement.",
+    "source": "https://x.com/grok/status/2126819528868761698"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers are keen on one Google plan working across harnesses; one says Google will support it from Dec 2 (unsourced), others ask whether only paid tiers qualify and note the PR is not merged.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "All 51 papers from CoRL 2026's Science of Physical AI Safety workshop on robot foundation model safety are online",
+   "url": "https://x.com/paisi_ai/status/2126794864159314357",
+   "handle": "@paisi_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The SPAIS workshop posted 10 spotlight and 41 more papers with posters on interpretability, alignment and control of robot foundation models, a single collection for anyone working on safety of policies that act in the physical world.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://spais-ws.org/#papers"
+   ],
+   "vendor": "Physical AI Safety Institute",
+   "posted_at": "2026-11-28T21:46:00Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [
+    "@robocurve"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Open-source plate checker gives per-person allergy and health answers from one photo with Ling Sante 3.1 Air VL on a DGX Spark",
+   "url": "https://x.com/ViC305/status/2126871311733715294",
+   "handle": "@ViC305",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "can-i-eat-this sends one meal photo to any OpenAI-compatible vision model and returns yes, with changes, or no for each person's allergies and conditions; the demo runs a 5.12 bpw EXL3 quant of inclusionAI's Ling Sante 3.1 Air VL locally on one Spark. App is MIT; the quant is on Hugging Face.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/vcruz305/can-i-eat-this",
+    "https://huggingface.co/vcruz305/LingSante-3.1-Air-VL-REXL3-SAGE-5.12bpw",
+    "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL"
+   ],
+   "vendor": "vcruz305",
+   "posted_at": "2026-11-29T02:50:10Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 1,
+    "views": 237
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single demo on synthetic people; no accuracy numbers, and the author says it is not medical advice.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/antigravity/status/2126722791189660143",
+   "reason": "Already delivered in the 19:24Z sweep (Antigravity Orchestrator/Executor pairing); no new facts."
+  },
+  {
+   "url": "https://x.com/aibuilderclub_/status/2126499308166054182",
+   "reason": "Link-only reply in the same thread as the kept Pi Google AI plan post; merged into that item."
+  }
+ ],
+ "saved_in": 3,
+ "saved_kept": 1,
+ "saved_note": "Three new saves in /workspace/x-ai-bookmarks since the 23:20Z sweep (captured 01:32Z): two aibuilderclub_ Pi posts and the antigravity Orchestrator post. TheAhmadOsman was already rejected at 23:20Z. No get_users_bookmarks call this run. No verdict note sent to any agent.",
+ "list_posts_read": 91,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "The first get_lists_posts call (write_to_file with media expansions) came back truncated to 2 posts, so the page was read again inline; both calls are counted.",
+ "deep_reads": 2,
+ "rechecks": 8,
+ "videos": 0,
+ "video_note": "No clip qualified: neither deep-read kept item has video; the saved antigravity clip is 9 s and the Pi + CUA RuneScape clip is 20 s.",
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call (metrics only, no Community Notes returned): Xinya16 framing study 3,333 likes, antigravity Orchestrator 3,549, superalesha eBPF guard 535, victormustar Kandinsky GGUF 723, maksym_andr PostTrainBench traces 70, Teknium Hermes cache indicator 374, _philschmid Neon LCP 294, askalphaxiv Inkling swarm 382. No new pushback found; doubt levels unchanged.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/plotarmordev/status/2126844369458090293",
+   "reason": "Verified (sgl-project/sglang PR #51564 merged 2026-11-28T15:19Z): SGLang 0.5.23 diffusion /rollout/generate allowed unauthenticated arbitrary file writes; fix only on main, no release yet. SGLang is not in stack.json and no fleet machine is known to run it."
+  },
+  {
+   "url": "https://x.com/Islaladrones/status/2126855640186552482",
+   "reason": "Rehash of the Oct 29 Cursor marketplace trojanized Claude Code 2.1.312/2.1.313 incident, already logged N/A on Nov 24 and Nov 26."
+  },
+  {
+   "url": "https://x.com/HealthRanger/status/2126864215663427607",
+   "reason": "Claim that Claude Code injects malicious code, with no artifact; it builds on the stale Fable 5 safeguard screenshot (see items). Not a verified security lead."
+  },
+  {
+   "url": "https://x.com/alfw_ai/status/2126864767612817848",
+   "reason": "MCP reference servers v2.6.0 fixes, already posted to the Mini bus on Nov 27 (19:24Z sweep)."
+  },
+  {
+   "url": "https://x.com/prak_gup/status/2126875905481974201",
+   "reason": "Malspark Hugging Face appended-payload scan, already covered in the 19:24Z sweep (GGUF scan task)."
+  }
+ ],
+ "bus_posts": [],
+ "bus_pending": [],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/hgarrereyn/STITCHplusplus",
+   "why": "Agentic library fuzzer (MIT, personal account, created Nov 20); its quick start tells agents to fetch instructions from stitch.c.mov and run Docker."
+  },
+  {
+   "url": "https://github.com/kindlingai/recipes",
+   "why": "MIT recipe for full GLM-5.3 on two DGX Sparks; small org (13 stars, created Nov 25), touches Spark setup."
+  },
+  {
+   "url": "https://github.com/ashhart/Cortheon",
+   "why": "Local reasoning runtime with a self-training Evolve loop (MIT, personal account); runs model-generated code in a sandbox."
+  },
+  {
+   "url": "https://github.com/vcruz305/can-i-eat-this",
+   "why": "Plate-photo health checker for local vision models (MIT, personal account, 0 stars, created Nov 28)."
+  }
+ ],
+ "follows": {
+  "made": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@yb2698",
+    "why": "Curated Hugging Face builder with 7 kept capability items in 30 days and no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/yb2698/status/2126323962774945958"
+    ]
+   },
+   {
+    "handle": "@antigravity",
+    "why": "Curated official Google Antigravity account with 6 kept feature items in 30 days and no doubt flag of 2+; the owner saved its Orchestrator post.",
+    "evidence": [
+     "https://x.com/antigravity/status/2126722791189660143"
+    ]
+   },
+   {
+    "handle": "@victormustar",
+    "why": "Active Hugging Face builder on the roster; Kandinsky ImageSR GGUF item drew positive tested replies; no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/victormustar/status/2126768426118992266"
+    ]
+   }
+  ],
+  "note": "No browser in this run, so nothing followed and nothing written to inbox/x-follows.json. Daily limit for Nov 28 Central already used (3 of 3: @EpochAIResearch, @linoy_tsaban, @maksym_andr); week of Nov 23 to 29 at 9 of 15, so 6 left this week and 3 available tomorrow (Nov 29)."
+ },
+ "horizon_checks": 1,
+ "errors": [],
+ "skipped": "wei_wang Heretic archive (repo retired, not a capability; already N/A at 19:24Z); OmarchyUpdates boot-screen theming (not AI); thepirateface, MiaAI_lab, ashxhart cancel-Claude quote posts (opinion, folded into the Anthropic item); wei_wang TensorFold 1.3.7 CUDA notes (minor fixes to a release covered Nov 27); wei_wang KernelBench framing recap (covered 19:24Z); xingyudang Fable LR-ladder complaint (anecdote); simonw vector-graphics tip (technique pointer, no artifact); GChongkai talk announcement; trycua Pi + CUA RuneScape repost (20 s clip, no new artifact); MiaAI_lab GLM 5.4 benchmark complaint (opinion); superalesha GPT-6.2-Astra Three.js showcase (one-off demo); omarsar0 NVIDIA auto-ontology (existing library, v1.3.0 from Nov 24, 17k stars); witcheer hermes bundles tip (feature not new); mitsuhiko, teortaxesTex, scaling01, OfirPress, MichaelThiessen, eliebakouch quote posts (opinion); SemiAnalysis teardown hiring post; discovery results were mostly self-promotion (PulseFeed x402, agent-learn-skills, privatelm, Asterism, Agent Vigilo), aggregator release notes (Qwen Code v0.29.0, OpenCode v2.4.2) and a journal post on sage-med-preview (not the original)."
+}
