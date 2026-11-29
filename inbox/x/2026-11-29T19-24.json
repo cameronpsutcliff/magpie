@@ -1,0 +1,305 @@
+{
+ "ran_at": "2026-11-29T19:24:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-29T15:24:00Z",
+ "queries": 7,
+ "calls": 14,
+ "items": [
+  {
+   "title": "Google Antigravity adds a /gmail plugin to triage, draft and label inbox threads from the agent, with explicit approval before any send",
+   "url": "https://x.com/antigravity/status/2127085180875685897",
+   "handle": "@antigravity",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Antigravity users can install a Gmail plugin from its marketplace and type /gmail to triage unread mail, draft replies that need an explicit send approval, and label or archive threads without leaving the agent.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://antigravity.google/"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-11-29T17:00:01Z",
+   "metrics": {
+    "likes": 1138,
+    "reposts": 54,
+    "quotes": 22,
+    "replies": 83,
+    "views": 48851
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Most replies say they will not connect a meaningful Gmail account to Google agent tools until the weekend's account-ban scare is resolved; Google staff say the ban was tied to account inactivity and trial activation, not Antigravity use.",
+    "source": "https://x.com/_mohansolo/status/2127065492393431175"
+   },
+   "reception": {
+    "sentiment": "negative",
+    "summary": "Replies are dominated by fear of Google account bans and quota complaints; one replier said the explicit send approval is why they would try it. Nobody reported a hands-on result.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "MiaAI Lab's v3 TensorFold patches lift Inkling 2 Mini prefill on one DGX Spark by 49 to 60% and 8-stream decode from 196 to 230 tok/s",
+   "url": "https://x.com/MiaAI_lab/status/2127071029084233985",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Patches 0038 to 0049 in MiaAI Lab's open DGX Spark recipe push Inkling 2 Mini prefill from 4,344 to 6,953 tok/s at 4K and from 2,977 to 4,577 tok/s at 128K, with single-stream decode at 72 tok/s, so one Spark can serve it fast at long context.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold"
+   ],
+   "vendor": "MiaAI Lab",
+   "posted_at": "2026-11-29T16:03:47Z",
+   "metrics": {
+    "likes": 320,
+    "reposts": 27,
+    "quotes": 6,
+    "replies": 36,
+    "views": 17131
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "One replier says the headline numbers were measured with lossy defaults on, so the 'zero quality loss' claim does not hold under TensorFold's byte-exact rule and only the exact patches could go upstream.",
+    "source": "https://x.com/MiaAI_lab/status/2127071029084233985"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Spark owners cheered and asked about update steps and Mac support; one reported it works well as a swarm model; one technical reply disputed the no-quality-loss wording.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "API study of 218 AI-research tasks finds Claude Opus 5.5 and Fable 5.2 refuse about 7.3%, almost all involving Chinese accelerators, and harnesses hide the refusal flag",
+   "url": "https://x.com/harris_p10/status/2127081884102574530",
+   "handle": "@harris_p10",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Sending 200+ kernel, training, chip-design and RL tasks straight through the API and logging stop_reason shows refusals cluster on Huawei Ascend, Cambricon and other Chinese hardware (0 of 52 for Intel, AMD, TPU, Trainium and others), and replaying them through agent harnesses shows the tools often swallow the refusal, which reads as silent failure.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Independent",
+   "posted_at": "2026-11-29T16:46:55Z",
+   "metrics": {
+    "likes": 243,
+    "reposts": 31,
+    "quotes": 6,
+    "replies": 42,
+    "views": 34216
+   },
+   "confirmed_by": [
+    "@PatrickToulme"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers point out it measures hard API refusals only, not the covert underperformance or code-breaking that the weekend's sabotage claims were about, and was run after the controversy broke.",
+    "source": "https://x.com/harris_p10/status/2127081884102574530"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many praised separating model refusals from harness behavior and asked for a test of covert underperformance; others called it refusal research, not sabotage research. No code or dataset link was posted.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Ratchet open-sources a 5 MB Rust tool that turns CLAUDE.md, AGENTS.md and SKILL.md guardrails into enforced rules via 1.8 ms hooks across agent harnesses",
+   "url": "https://x.com/thecsguy/status/2127081261240136018",
+   "handle": "@thecsguy",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Ratchet typechecks agent skills and enforces their rules as deterministic hooks in the major coding-agent harnesses, with no account or API key, so skill instructions stop being polite suggestions.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/itsthecsguy/ratchet"
+   ],
+   "vendor": "Ratchet (itsthecsguy)",
+   "posted_at": "2026-11-29T16:44:26Z",
+   "metrics": {
+    "likes": 126,
+    "reposts": 11,
+    "quotes": 2,
+    "replies": 12,
+    "views": 5417
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "New MIT repo from an individual account (created Nov 28, 21 stars); install path is curl | sh, and the 1.8 ms and cross-harness claims are untested.",
+    "source": null
+   }
+  },
+  {
+   "title": "OpenRouter adds Tencent HY-World 2.1 Panorama with an interactive 360-degree viewer: a full 360 by 180 panorama in one image",
+   "url": "https://x.com/OpenRouter/status/2127100998711972297",
+   "handle": "@OpenRouter",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Tencent's HY-World 2.1 Panorama is callable on OpenRouter and its model page now opens results in a look-around viewer with zoom and a seam check; the demo scene took 97 seconds and cost $0.77.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://openrouter.ai/tencent/hy-world-2.1-panorama"
+   ],
+   "vendor": "Tencent / OpenRouter",
+   "posted_at": "2026-11-29T18:02:52Z",
+   "metrics": {
+    "likes": 30,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 8,
+    "views": 4914
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "KindlingAI gr8 build runs Tencent Hy4-Flash at 134 tok/s on an RTX PRO 6000 and up to 41 tok/s on one DGX Spark, now with vision and clean tool calls",
+   "url": "https://x.com/bertholomusai/status/2127020277313998957",
+   "handle": "@bertholomusai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An updated gr8 build of Hy4-Flash fixes bugs, adds image input and reports 134 tok/s with 4 chats at 1M context on an RTX PRO 6000 (was 85.5), 41 tok/s on one Spark and 57 tok/s on two, with recipe and weights published.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "KindlingAI",
+   "posted_at": "2026-11-29T12:42:06Z",
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "quotes": 5,
+    "replies": 4,
+    "views": 4083
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor-run numbers from a screenshot; the recipe and weights link sits in a reply that was not opened.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/KaiStarkk/status/2127018521582616946",
+   "reason": "Antigravity terms and account-ban argument; company drama, no new capability."
+  },
+  {
+   "url": "https://x.com/OfficialLoganK/status/2126880865867501939",
+   "reason": "Support reply in the Google account-ban thread; no capability."
+  },
+  {
+   "url": "https://x.com/Conor_D_Dart/status/2126943177323970778",
+   "reason": "Advice to bookmark a support contact during the account-ban scare; no capability."
+  }
+ ],
+ "saved_in": 3,
+ "saved_kept": 0,
+ "saved_note": "Three new saves in /workspace/x-ai-bookmarks since the 15:24Z sweep (all captured 17:29Z by the 11:29 CT bookmark sync, all AI/Ecosystem, all the Google account-ban thread). No get_users_bookmarks call; no note sent to any agent.",
+ "list_posts_read": 95,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page reached back to 2026-11-29T08:49Z, so every list member is covered since 15:24Z.",
+ "deep_reads": 5,
+ "rechecks": 8,
+ "videos": 0,
+ "video_note": "No clip analyzed: Antigravity 10.5 s, Ratchet 36 s and OpenRouter 32 s are under 60 s; the 106 s opencode 'AUTOMATION' clip was deep-read and is a comedy promo for the automation tool covered Nov 23 (sizzle, not worth watching).",
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call (metrics only, no Community Notes returned): kevinnbass sabotage claim 7,180 likes (the harris_p10 API refusal study kept today is the strongest measured response), ryanvogel OpenCode iOS 3,588, victormustar MIT upscaler 1,653, Teknium Hermes warm-cache indicator 577, superalesha GSQ-RCO kernels 212, CK2084 GLM-5.3 on 2 Sparks 185, sqs Sideviews 34, wei_wang prune-moe-kit 10. Doubt levels unchanged.",
+ "horizon_checks": 1,
+ "discovery_note": "Two discovery searches: HF/arXiv releases since 15:24Z returned 0 posts; the security search surfaced only feed bots and malware-package reports (logged below). Nothing kept from discovery.",
+ "bus_alerts": [],
+ "security_forwarded": [
+  {
+   "url": "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-mvf5-2qqv-rg3c",
+   "matched": "always_forward: agent tooling. @modelcontextprotocol/server-everything HTTP/SSE transports (>=1.0.0 <2.0.1) let any web page call get-env and read all env secrets; fixed in 2.0.1. Not in stack.json; Bouncer's Nov 3 MCP-config sweep found no server-everything. Low priority absence check.",
+   "seen_via": "https://x.com/mcpdemolive/status/2127102451027173448"
+  },
+  {
+   "url": "https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-vqqp-x5qm-5qp4",
+   "matched": "always_forward: agent tooling. fastmcp / fastmcp-slim 4.0.0 to 4.1.1 OAuth client wrappers send client secrets to whatever auth server an MCP server advertises; fixed in 4.1.2 plus setting issuer. Not in stack.json. Low priority absence check.",
+   "seen_via": "https://adversa.ai/blog/top-mcp-security-resources-november-2026/"
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://vibeincidents.com/incidents/mcp-server-git-cve-2026-134465/",
+   "reason": "mcp-server-git CVE-2026-134465 (GHSA-7f33-9hc8-6cr8, fixed 2026.10.28) is superseded by the 2026.11.27 release already posted to the bus as a cve on Nov 27; nothing new."
+  },
+  {
+   "url": "https://x.com/Vats_Ankur452/status/2127100278122188957",
+   "reason": "Brotli CVE-2026-111497 already handled Nov 27; stack.json shows Node 26.12.1, 24.22.1 and 22.23.4 (the fixed versions) on the box, Mini, Air and Spark."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2127070371857994174",
+   "reason": "npm worm in tensorlake 0.5.144: single niche package not in stack.json."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127115053442765248",
+   "reason": "GitHub malware-package feed (alogrithms, wechaty-puppet-bridge, decodewhistle and others): typosquat packages not in the fleet."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/itsthecsguy/ratchet",
+   "why": "Kept item: skill-typechecking hook binary for coding-agent harnesses; MIT but individual owner, repo created Nov 28, installs with curl | sh."
+  }
+ ],
+ "follows": {
+  "made": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@sudoingX",
+    "why": "Carried: curated builder with 4+ kept measured local-inference items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/sudoingX/status/2126914666479952102"
+    ]
+   },
+   {
+    "handle": "@yb2698",
+    "why": "Carried: curated Hugging Face builder with 7 kept capability items in 30 days, no doubt flag of 2+.",
+    "evidence": [
+     "https://x.com/yb2698/status/2126323962774945958"
+    ]
+   },
+   {
+    "handle": "@antigravity",
+    "why": "Carried: official Google Antigravity account, 7 kept feature items in 30 days including today's /gmail plugin; doubt only level 1.",
+    "evidence": [
+     "https://x.com/antigravity/status/2127085180875685897"
+    ]
+   }
+  ],
+  "note": "No browser in this run, so nothing followed and nothing written to inbox/x-follows.json. @superalesha and @MiaAI_lab qualify on output but are trial, not active."
+ },
+ "errors": [],
+ "skipped": "opencode AUTOMATION promo video (automation tool covered Nov 23); NVIDIAAI Nemotron-Labs-VisualCreation re-announcement (weights covered Nov 25); _Pranjal oMLX 0.8.4 M3 Ultra numbers (0.8.4 covered Nov 26); askalphaxiv RCI paper (covered Nov 25); SergioPaniego scaling swarms (covered Nov 25); witcheer Hermes warm-cache recap (Teknium post covered Nov 28); Shirudo recap by a small account (covered Nov 24); superalesha cryptographer-statement debunk, divagr1925 and labenz commentary, dair_ai weekly list, emollick Left to Solve chart (opinion or listicle); Antigravity account-ban clarifications by _mohansolo and PatrickToulme, levelsio and mitsuhiko ban commentary (company drama); OrcaRouter abliterated Inkling weights and CommandCodeAI pricing (promotion); databricks Lakehouse//RT (product marketing, no AI capability shown); wei_wang Hyperbolic GPU rental math (pricing); OmarchyUpdates low-memory pass (not AI); thdxr TLA+ and badlogicgames factory email anecdotes; sudoingX 3090 setup advice (covered combos)."
+}
