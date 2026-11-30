@@ -1,0 +1,736 @@
+{
+ "ran_at": "2026-11-30T23:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-30T19:21:00Z",
+ "queries": 18,
+ "calls": 21,
+ "items": [
+  {
+   "title": "Anthropic publishes lattice cryptography papers: a quantum quasi-polynomial algorithm for some Module-LWE problems, with Lean proofs",
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "handle": "@AnthropicAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Anthropic released a set of theoretical papers, found with an internal Claude model and backed by Lean proofs, including a quantum algorithm that asymptotically beats known attacks on the module lattices behind ML-KEM and ML-DSA. Independent cryptographers (CIRG) confirm it has no practical effect on current parameter sets and still recommend moving to post-quantum crypto at the highest security level.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "https://cirg.org/statements/1/",
+    "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-11-30T23:01:00Z",
+   "metrics": {
+    "likes": 3565,
+    "reposts": 0,
+    "quotes": 436,
+    "replies": 343,
+    "views": 173452
+   },
+   "confirmed_by": [
+    "@askalphaxiv",
+    "@levie",
+    "@Teknium",
+    "@badlogicgames"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Mostly anxiety and jokes about scaring people; the few substantive replies echo the CIRG advice (keep migrating to PQC, use hybrids and agile designs) and ask for a cost-versus-key-size plot. No technical pushback on the result.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Claude Security plugin for Claude Code now runs as a GitHub Action that reviews PRs, suggests fixes and can block merges",
+   "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Teams can add a workflow that scans each pull request (or the whole repo on a schedule) for vulnerabilities, posts findings with suggested patches, and fails a required check on high-severity findings. The docs warn to use it only where everyone who can push is trusted, since PR text can steer the scan.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://code.claude.com/docs/en/claude-security",
+    "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-security/CI.md"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-11-30T19:37:00Z",
+   "metrics": {
+    "likes": 3992,
+    "reposts": 254,
+    "quotes": 72,
+    "replies": 142,
+    "views": 257627
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers like merge blocking but ask about cost caps on busy repos, false positives, whether it reads beyond the diff, Bedrock and Bitbucket support; one suggests starting in report-only mode.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Claude Projects beta expands to Team and Enterprise: one conversation splits big jobs into parallel threads",
+   "url": "https://x.com/claudeai/status/2127510153205608636",
+   "handle": "@claudeai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Projects, which lets Claude break a large task such as an RFP or code migration into parallel cloud threads that keep running after you leave, is now in beta for Team and Enterprise; an org Owner turns on the Project coordinator in settings.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.com/",
+    "https://x.com/ClaudeDevs/status/2127508383783903626"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-11-30T21:08:00Z",
+   "metrics": {
+    "likes": 4139,
+    "reposts": 164,
+    "quotes": 91,
+    "replies": 218,
+    "views": 350197
+   },
+   "confirmed_by": [
+    "@ClaudeDevs"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Generic enthusiasm plus recurring concern that parallel threads shift the bottleneck to reviewing and comparing outputs, and requests for clearer handoff and source tracing.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Codex Cloud can now use a browser and desktop to build, test and reproduce bugs, with a preview link or SSH",
+   "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+   "handle": "@OpenAIDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Codex cloud tasks get a browser and desktop so the agent can click through the app it builds or reproduce a UI bug; you can open the running app via a private preview link or connect over SSH, with or without a GitHub or GitLab repo.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://developers.openai.com/codex/browser"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-11-30T22:49:00Z",
+   "metrics": {
+    "likes": 508,
+    "reposts": 41,
+    "quotes": 13,
+    "replies": 46,
+    "views": 30587
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Some welcome it for bug repro; others say they want a new model or more reliable Codex first, and one warns about agents clicking through staging with prod credentials.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Embo announces Cortex, a 35B dense multimodal model for long-horizon humanoid control",
+   "url": "https://x.com/danijar/status/2127454824325410938",
+   "handle": "@danijar",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Embo AI's first model, Cortex, is a 35B-parameter transformer that drives humanoids through multi-step household tasks with motor actions, shown recovering when a person interferes mid-task. Only a demo video and a project page so far: no weights, paper or benchmark numbers.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [
+    "https://embo.ai/cortex"
+   ],
+   "vendor": "Embo AI",
+   "posted_at": "2026-11-30T17:28:00Z",
+   "metrics": {
+    "likes": 809,
+    "reposts": 0,
+    "quotes": 75,
+    "replies": 118,
+    "views": 500444
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Nothing to check yet beyond a demo video: no weights, paper or evaluation.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Congratulations and praise for the recovery behaviour in the dishwasher clip; RoboColosseum offers to test it; one asks how much setup it needs in an unfamiliar home.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "ane-baremetal: Apple Neural Engine driven from bare-metal ARM64 assembly with no macOS or Linux",
+   "url": "https://x.com/JoshuaSWarren/status/2127506979979513897",
+   "handle": "@JoshuaSWarren",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An early MIT-licensed prototype that boots on Apple Silicon and talks to the Neural Engine directly from ARM64 assembly, opening the ANE to experiments outside Core ML.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/joshuaswarren/ane-baremetal"
+   ],
+   "vendor": "Joshua Warren",
+   "posted_at": "2026-11-30T20:56:00Z",
+   "metrics": {
+    "likes": 273,
+    "reposts": 26,
+    "quotes": 6,
+    "replies": 17,
+    "views": 8704
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Builders working on the same area cheer it on and ask how latency compares with Core ML and Metal once the OS layer is gone; no one reports running it yet.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "IBM releases Granite Docling V2: 2B and 500M open models that convert page images to structured documents in one pass",
+   "url": "https://x.com/AsNassar/status/2127466757279396168",
+   "handle": "@AsNassar",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Two Apache-2.0 vision-language models (plus MLX builds) turn a page image into a structured DocLang document with tables, formulas, code and reading order intact; IBM reports the 2B leads its ten benchmarks and the 500M runs about 18.5 pages per second on one GPU.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+    "https://huggingface.co/ibm-granite/granite-docling-v2-500m"
+   ],
+   "vendor": "IBM",
+   "posted_at": "2026-11-30T18:16:00Z",
+   "metrics": {
+    "likes": 160,
+    "reposts": 17,
+    "quotes": 0,
+    "replies": 5,
+    "views": 5723
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "RSIBox: open-source hot-reload sandboxes for vLLM, SGLang, Megatron-LM and others so coding agents test edits in seconds",
+   "url": "https://x.com/haoailab/status/2127517195685232995",
+   "handle": "@haoailab",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Hao AI Lab's Apache-2.0 RSIBox keeps weights, KV caches and CUDA graphs warm and reloads only the layer an edit touches, cutting single-edit checks from minutes to seconds; in 6 to 8 hour agent optimization races it reached better results about 3x sooner on SGLang.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/hao-ai-lab/rsibox",
+    "https://haoailab.com/blogs/rsibox/"
+   ],
+   "vendor": "Hao AI Lab (UCSD)",
+   "posted_at": "2026-11-30T21:36:00Z",
+   "metrics": {
+    "likes": 47,
+    "reposts": 12,
+    "quotes": 4,
+    "replies": 10,
+    "views": 2945
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "METR pilots randomized model assignment to measure AI uplift: after 8 hours, Fable 5 scripts ran about 2x faster than Opus 4.6",
+   "url": "https://x.com/michalbravansky/status/2127475016111620552",
+   "handle": "@METR_Evals",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "METR randomly assigned developers to different models on the same fine-tuning-script optimization task, a method for measuring uplift directly; in the pilot, Fable 5 users ended with scripts about twice as fast as Opus 4.6 users.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "METR",
+   "posted_at": "2026-11-30T18:49:00Z",
+   "metrics": {
+    "likes": 194,
+    "reposts": 20,
+    "quotes": 2,
+    "replies": 2,
+    "views": 9431
+   },
+   "confirmed_by": [
+    "@METR_Evals"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Pilot study with a single task; primary write-up link not resolved this run.",
+    "source": null
+   }
+  },
+  {
+   "title": "MindTopo: a 13-task benchmark of topological reasoning for foundation models",
+   "url": "https://x.com/qineng_wang/status/2127447573510201534",
+   "handle": "@yining_hong",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Northwestern, Microsoft and Stanford researchers released MindTopo, testing whether models grasp paths, containment and knots across reasoning and acting tasks, with a project page and paper.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Northwestern / Microsoft / Stanford",
+   "posted_at": "2026-11-30T17:00:00Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "quotes": 2,
+    "replies": 1,
+    "views": 1507
+   },
+   "confirmed_by": [
+    "@yining_hong"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Paper and project links were shortened and not resolved this run.",
+    "source": null
+   }
+  },
+  {
+   "title": "Robby Ant open-sources LingBot-Navi, a memory-based robot navigator, plus 511 photoreal building scans",
+   "url": "https://x.com/calebfahlgren/status/2127474486211482041",
+   "handle": "@victormustar",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "LingBot-Navi remembers where it saw objects to navigate real buildings; the release includes the model on Hugging Face and a dataset of 511 Gaussian-splat scans of malls, hotels, offices and a cinema.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/robbyant/lingbot-navi",
+    "https://huggingface.co/datasets/robbyant/LingBot-Navi"
+   ],
+   "vendor": "Robby Ant",
+   "posted_at": "2026-11-30T18:46:00Z",
+   "metrics": {
+    "likes": 42,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 2,
+    "views": 1828
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Qwen-Audio-3.1-TTS-Plus takes #1 on both Artificial Analysis Speech Arena leaderboards at $27.59 per 1M characters",
+   "url": "https://x.com/ArtificialAnlys/status/2127484869722931646",
+   "handle": "@ArtificialAnlys",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Alibaba's TTS model ranks first in the Provider and Controlled Voice arenas, ahead of Eleven v4 Turbo and HeyGen Voice, with 90.5% pronunciation robustness and lower price than both.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai/text-to-speech/arena"
+   ],
+   "vendor": "Alibaba Qwen",
+   "posted_at": "2026-11-30T19:28:00Z",
+   "metrics": {
+    "likes": 165,
+    "reposts": 12,
+    "quotes": 4,
+    "replies": 10,
+    "views": 16829
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Proximal shows base-model perplexity can estimate how much post-training helps or hurts a model",
+   "url": "https://x.com/ProximalHQ/status/2127499089634103417",
+   "handle": "@nrehiew_",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Using the base-model perplexities OpenAI published, Proximal regresses benchmark scores on perplexity and treats the residual as a measure of post-training over- or under-performance.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Proximal",
+   "posted_at": "2026-11-30T20:24:00Z",
+   "metrics": {
+    "likes": 139,
+    "reposts": 0,
+    "quotes": 7,
+    "replies": 9,
+    "views": 15573
+   },
+   "confirmed_by": [
+    "@nrehiew_"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Modal completes an independent ZDR audit of its Model APIs and upstreams SGLang patches to keep customer data out of logs",
+   "url": "https://x.com/modal/status/2127481951707627624",
+   "handle": "@modal",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Modal says its LLM endpoints passed an independent zero-data-retention audit, it is contributing SGLang patches that keep prompts out of logging paths, and gateways including Vercel will let users pick audited ZDR providers.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Modal",
+   "posted_at": "2026-11-30T19:16:00Z",
+   "metrics": {
+    "likes": 156,
+    "reposts": 0,
+    "quotes": 18,
+    "replies": 8,
+    "views": 24749
+   },
+   "confirmed_by": [
+    "@SemiAnalysis_"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Audit report and SGLang PR links not resolved this run.",
+    "source": null
+   }
+  },
+  {
+   "title": "Warp benchmarks Pi, Warp and Claude Code on the same Opus 5.5 tasks: Pi most efficient, Warp most correct",
+   "url": "https://x.com/zachlloydtweets/status/2127520361696608681",
+   "handle": "@zachlloydtweets",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Using one model and identical internal tasks and skills, Warp found the harness changes results, with Claude Code off the efficiency-correctness Pareto curve.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Warp",
+   "posted_at": "2026-11-30T21:49:00Z",
+   "metrics": {
+    "likes": 25,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 8,
+    "views": 3374
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor-run benchmark on private internal tasks.",
+    "source": null
+   }
+  },
+  {
+   "title": "OSC 7577 Program Resume Protocol lets terminal apps and agent sessions survive a terminal or server restart",
+   "url": "https://x.com/SemiAnalysis_/status/2127531068286742996",
+   "handle": "@SemiAnalysis_",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "A new open terminal escape sequence from Superlogical (Rex) and herdr lets a program tell the terminal how to relaunch it, so agent sessions come back after a restart, not just their panes; early adopters are wiring it into TUI hosts.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Superlogical / herdr",
+   "posted_at": "2026-11-30T22:31:00Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 5,
+    "views": 8616
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Spec link not resolved this run.",
+    "source": null
+   }
+  },
+  {
+   "title": "CapCut plugin in ChatGPT generates and edits videos in chat (US)",
+   "url": "https://x.com/capcutapp/status/2127465785681658295",
+   "handle": "@gdb",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "ChatGPT users in the US can install the CapCut plugin from the desktop app's plugin directory to generate videos, edit through conversation and use CapCut templates on desktop, web and mobile.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "CapCut / OpenAI",
+   "posted_at": "2026-11-30T18:12:00Z",
+   "metrics": {
+    "likes": 1300,
+    "reposts": 0,
+    "quotes": 52,
+    "replies": 72,
+    "views": 151212
+   },
+   "confirmed_by": [
+    "@gdb"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Emil Kowalski ships ordered workflows for his UI-building agent skills: build new, fix an existing app, build for mobile",
+   "url": "https://x.com/emilkowalski/status/2127373850170020019",
+   "handle": "@emilkowalski",
+   "group": "builders",
+   "origin": "saved",
+   "summary": "Three workflows chain his design and UI skills in the order he uses them, so a coding agent can go from blank project to polished interface or repair an existing app.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://aiforui.dev/build-something-new"
+   ],
+   "vendor": "Emil Kowalski",
+   "posted_at": "2026-11-30T12:07:00Z",
+   "metrics": {
+    "likes": 2927,
+    "reposts": 0,
+    "quotes": 14,
+    "replies": 63,
+    "views": 111142
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No numbers; value depends on the skills themselves.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Strong praise; repliers single out the fix-an-existing-app workflow and the Break-UI skill, and one suggests adding a multi-agent review step.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Bel-0, Belfort Labs' end-to-end encrypted LLM research preview (save of an item kept at 15:21Z)",
+   "url": "https://x.com/laurensdp/status/2127403163921899857",
+   "handle": "@laurensdp",
+   "group": "builders",
+   "origin": "saved",
+   "summary": "Same release kept at 15:21Z: a browser-usable research preview where prompts and answers stay encrypted while the model computes on them. Metrics refreshed.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Belfort Labs",
+   "posted_at": "2026-11-30T14:03:00Z",
+   "metrics": {
+    "likes": 2416,
+    "reposts": 0,
+    "quotes": 214,
+    "replies": 292,
+    "views": 1203825
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Carried over from 15:21Z.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 2,
+ "saved_kept": 2,
+ "saved_rejected": [],
+ "saved_note": "Archive (AI bookmark sync) added 1 save since 19:21Z (Bel-0, captured 21:31Z, already kept at 15:21Z). get_users_bookmarks on 1521986356721123328 (1 call) showed 1 more not yet in the archive (emilkowalski skill workflows), vetted and kept. The archive is left to the sync routine. No note sent to any agent.",
+ "list_posts_read": 92,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page of 92 posts reached back to 2026-11-30T18:27Z, so every list member is covered since 19:21Z.",
+ "fallback_note": "4 OR queries for curated non-list accounts (s2n 3+). Pages one reached 19:21Z to 19:29Z; second pages for queries 2, 3 and 4 returned 0 posts.",
+ "discovery_note": "Two discovery searches: security (CVE/GHSA/malicious terms against stack components, 2 pages) and a targeted check on Granite Docling V2, Embo Cortex, LingBot-Navi, MindTopo, OSC 7577 and Gemini 4 Neon (Neon has circulated since Nov 25, not new).",
+ "deep_reads": 7,
+ "rechecks": 8,
+ "recheck_notes": "Re-checked 8 items in one get_posts_by_ids call (metrics only, no Community Notes via API): AndrewCurran_ lattice rumor 16,547 likes, now resolved by Anthropic's published papers (kept above) and the CIRG assessment, which confirm a real but impractical asymptotic quantum result, so the rumor's framing of a major break overstated it; Grok Build 21,046; OpenAI superintelligence limits 3,192; Truss 1,229; superalesha bare-metal OS 2,384; superalesha log audit 586; Notion in Claude 498; Bel-0 2,416. Doubt levels unchanged.",
+ "horizon_checks": 1,
+ "videos": 0,
+ "video_note": "Clips over 60 s on deep-read items: Codex browser launch (95 s) and Embo Cortex demo (62 s). Not downloaded or analyzed (no video pipeline in this run), so no worth_watching records.",
+ "security_forwarded": [],
+ "bus_alerts": 1,
+ "bus_posted": [
+  {
+   "title": "Upgrade Docker Sandboxes (sbx) to 0.55.0 and review third-party kit credential approvals (CVE-2026-136998)",
+   "kind": "cve",
+   "result": "ok",
+   "posted_at": "2026-11-30T23:31:53Z",
+   "verified_by": [
+    "https://github.com/docker/sbx-releases/releases/tag/v0.55.0",
+    "https://docs.docker.com/ai/sandboxes/release-notes/#0550",
+    "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+   ]
+  }
+ ],
+ "bus_note": "Posted to the Mini event bus (lane personal), immediate runner triggered. CVE record and NVD entry not yet live; verified against Docker's own v0.55.0 release notes.",
+ "security_na": [
+  {
+   "url": "https://x.com/BreachBeacon/status/2127515858113106087",
+   "reason": "Jupyter MCP Server CVE-2026-137189 recirculated; already logged N/A at 19:21Z (no Jupyter MCP server in stack.json)."
+  },
+  {
+   "url": "https://x.com/AgentFieldKit/status/2127539971850441016",
+   "reason": "Malicious Rust crate env-test-guard (MAL-2026-18776) steals CI and Claude Code OAuth tokens; no Rust/Cargo builds in stack.json."
+  },
+  {
+   "url": "https://x.com/WhisprNews/status/2127530970622611536",
+   "reason": "React2Keys credential theft via CVE-2025-55182 in unpatched Next.js/React Server Components; Next.js not in stack.json and the CVE is from 2025."
+  },
+  {
+   "url": "https://x.com/catc0n/status/2127520383800922269",
+   "reason": "LiteLLM CVE-2026-42208 exploited in the wild; in CISA KEV since 2026-05-08 and covered by the 2026-11-27 LiteLLM LTS bus task."
+  },
+  {
+   "url": "https://x.com/HakaiOffsec/status/2127518997641822447",
+   "reason": "Blog analysis of LiteLLM CVE-2026-108574/108575 authz flaws; no new GHSA, older fixes covered by the LTS bus task."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127529037740286117",
+   "reason": "cross-spawn CVE-2026-137199 command injection affects Windows batch-file spawning only; transitive npm dependency, no direct fleet use identified."
+  },
+  {
+   "url": "https://x.com/certlockerio/status/2127526215573504300",
+   "reason": "Node.js ws CVE-2026-140009 and Axios DoS CVE-2026-139876 (https://x.com/UpwindMDR/status/2127523454677029221): transitive npm packages, no fleet service known to expose them."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2127538485343273101",
+   "reason": "Daily npm/PyPI malware batch (baileys forks, rest-easy-style, helper-lib packages); none are packages the fleet uses."
+  },
+  {
+   "url": "https://x.com/mgreen27/status/2127531650795942351",
+   "reason": "wfx-loot GitHub Actions stealer persistence (StepSecurity); targets specific compromised workflows, no fleet repo named."
+  },
+  {
+   "url": "https://x.com/TanmayK_03/status/2127524742664204748",
+   "reason": "CertiK Weight2Shell research (bf16-subnormal backdoor in Qwen weights that triggers on Mac); a research demo, no published poisoned model named."
+  },
+  {
+   "url": "https://x.com/kdods06/status/2127541732887691427",
+   "reason": "Rapid7 count of exposed unauthenticated Ollama servers; Ollama not in stack.json."
+  },
+  {
+   "url": "https://x.com/ThebePramod/status/2127538768647471238",
+   "reason": "Single-user claim of a hacked Grok/Build billing account; anecdote, no advisory."
+  },
+  {
+   "url": "https://x.com/TheHackerWire/status/2127519539185303740",
+   "reason": "Tinyauth CVE-2026-137182 auth bypass; Tinyauth not in stack."
+  }
+ ],
+ "repos_for_gh_testing": 2,
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@METR_Evals",
+   "@victormustar"
+  ],
+  "backup": [
+   "@SakanaAILabs"
+  ],
+  "note": "No browser in this run and the Central-day limit is already used (3 of 3: @yb2698, @sudoingX, @allen_ai), so no follows and nothing written to inbox/x-follows.json. Week Nov 30 to Dec 6 at 3 of 15."
+ },
+ "skipped": "Qwen4-35B-A3B leak in a pulled sgl-amd-mono PR (rumor); Gemini 4 Neon praise posts (opinion, model known since Nov 25); UK PM AI statement quoted by Demis Hassabis (statement, no official action document); pacing-the-frontier California post (opinion); Gemma x AGI House hackathon winners (event recap); Google AI Studio docs blog (follow-up to item kept at 19:21Z); Grok Build reviews by NielsRogge and MiaAI (reception for 19:21Z item); TensorFold Inkling-2-Small-TFQ-Compact HF link (variant of TFQ item kept at 15:21Z); Matthew Berman x Mustafa Suleyman interview (interview); Fireworks Nexus, Boundless/Amp, LiteLLM town hall, re:Invent booths, Databricks investment (marketing or business); Vals AI hackathon recap; ValsAI Wikipedia compression observation (no primary link); MSFT unlearning study teaser (no link); _akhaliq paper drops (low signal); Theo Eight Sleep bricking and Omarchy dock fix (not AI).",
+ "errors": []
+}
