@@ -1,0 +1,352 @@
+{
+  "ran_at": "2026-11-30T03:25:00Z",
+  "bot": "magpie-scout",
+  "prompt": "v6.1",
+  "since": "2026-11-29T23:30:00Z",
+  "queries": 10,
+  "calls": 13,
+  "saved_in": 0,
+  "saved_kept": 0,
+  "saved_note": "No new saves: /workspace/x-ai-bookmarks/bookmarks_ai.jsonl newest captured_at is still 2026-11-29T17:29Z (before the 23:30Z sweep); new_candidates.json is empty after the 7:35 PM CT sync. No bookmark tool call; no note sent to any agent.",
+  "items": [
+    {
+      "title": "SemiAnalysis GDPx legal domain: no model reliably finishes the tasks; GPT-6.2 Astra fully passes 1.7%, Gemini 4 Neon leads partial credit at 41.3%",
+      "url": "https://x.com/SemiAnalysis_/status/2127190909913579862",
+      "handle": "@SemiAnalysis_",
+      "group": "applied",
+      "origin": "sweep",
+      "summary": "SemiAnalysis published the legal slice of its private GDPx benchmark (research, drafting, redlining and issue spotting across corporate practice areas). Full passes are near zero for every model, while partial credit tops out around 41%, with GPT-6.2 Sol scoring 36.2% at about $0.75 a task.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://gdpx.semianalysis.com/domains/legal"
+      ],
+      "vendor": "SemiAnalysis",
+      "posted_at": "2026-11-30T00:00:08Z",
+      "metrics": {
+        "likes": 230,
+        "reposts": 12,
+        "quotes": 7,
+        "replies": 40,
+        "views": 28536
+      },
+      "confirmed_by": [],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "mixed",
+        "summary": "Repliers mostly stress the gap between 41% partial credit and 1.7% full pass as the real headline and ask how redlines and citations are graded; one reply calls the tests junk while promoting the author's own legal tool. Nobody reports running the tasks.",
+        "tried": false,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Shanghai AI Lab releases Sage-Med-Preview, a 35B-A3B medical multimodal MoE with its full training recipe and a scaling study on 164M verified pairs",
+      "url": "https://x.com/sageai_official/status/2127227505803432050",
+      "handle": "@sageai_official",
+      "group": "labs",
+      "origin": "sweep",
+      "summary": "Open weights for a 35B MoE (3B active) medical vision-language model built on Intern-S2-Preview, plus a paper on medical multimodal scaling laws and the data and training recipe. The team reports 58.26% across 31 public benchmarks, ahead of Hulu-Med-235B-A22B, and first place on 9 private hospital tasks.",
+      "kind": "model",
+      "evidence": "artifact",
+      "links": [
+        "https://huggingface.co/internlm/Sage-Med-Preview",
+        "https://arxiv.org/abs/2611.34575",
+        "https://sage-med-preview.github.io/"
+      ],
+      "vendor": "Shanghai AI Lab (InternLM)",
+      "posted_at": "2026-11-30T02:25:34Z",
+      "metrics": {
+        "likes": 17,
+        "reposts": 4,
+        "quotes": 0,
+        "replies": 3,
+        "views": 522
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Benchmark wins are self-reported and the private hospital tasks cannot be checked independently.",
+        "source": null
+      }
+    },
+    {
+      "title": "ZJU's Mechanist-Light audits fine-tuned LLMs for safety from weights and activations, classifying safe vs unsafe copies correctly in 60 of 60 trials",
+      "url": "https://x.com/zxlzr/status/2127228717676253311",
+      "handle": "@zxlzr",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "An MIT-licensed tool that compares a fine-tuned model to its base weights (and activations when needed) to flag whether fine-tuning made it comply with harmful requests. On paired Qwen and Llama fine-tunes it picked the unsafe copy in all 60 trials, which gives model hubs and buyers a way to screen checkpoints without running red-team prompts.",
+      "kind": "repo",
+      "evidence": "measured",
+      "links": [
+        "https://github.com/zjunlp/Mechanist/tree/Mechanist-Light",
+        "https://mechanist.openkg.cn/#/research/weight-audit-poisoning"
+      ],
+      "vendor": "ZJUNLP (Zhejiang University)",
+      "posted_at": "2026-11-30T02:30:22Z",
+      "metrics": {
+        "likes": 18,
+        "reposts": 3,
+        "quotes": 0,
+        "replies": 0,
+        "views": 368
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "60 trials on two model families the authors fine-tuned themselves; no outside replication yet.",
+        "source": null
+      }
+    },
+    {
+      "title": "Neo4j's Relate: open-source embedded graph database for agent memory in Rust, with Cypher 25, vector search, WASM and an MCP server",
+      "url": "https://x.com/TheTuringPost/status/2127241473922142252",
+      "handle": "@TheTuringPost",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Relate runs inside the app (in memory, on disk or in the browser via WASM) so agents can store and traverse connected data such as code dependencies and past decisions without a database server. It ships an MCP endpoint and a skill installer for Claude Code, Cursor, Codex and Gemini CLI; Apache-2.0, v1.4.0.",
+      "kind": "tool",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/relatedb/relate",
+        "https://relatedb.ai/"
+      ],
+      "vendor": "Neo4j",
+      "posted_at": "2026-11-30T03:21:04Z",
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 1,
+        "views": 246
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "vLLM and llama.cpp merge day-zero support for OpenBMB's MiniCPM5-15B-A2.5B MoE (512K context) while its weights are still private",
+      "url": "https://x.com/aitrackerbot/status/2127223191311356158",
+      "handle": "@aitrackerbot",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Both runtimes merged MiniCPM5MoEForCausalLM support on Nov 29: 28 layers, 160 routed experts with top-16 active plus one shared, about 2.5B active parameters and a 524,288-token window. Once OpenBMB opens the weights, the model should run locally on day one.",
+      "kind": "repo",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/vllm-project/vllm/pull/69127",
+        "https://github.com/ggml-org/llama.cpp/pull/32644"
+      ],
+      "vendor": "OpenBMB",
+      "posted_at": "2026-11-30T02:08:25Z",
+      "metrics": {
+        "likes": 17,
+        "reposts": 3,
+        "quotes": 1,
+        "replies": 1,
+        "views": 1117
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "The Hugging Face repo still returns 401, so the model itself is not usable yet.",
+        "source": null
+      }
+    },
+    {
+      "title": "KindlingAI gr8 recipe runs GLM-5.3-Flash on one RTX PRO 6000 at full 1M context: 168 to 180 tok/s single stream on 2-bit experts, 51.7 on 3-bit",
+      "url": "https://x.com/bertholomusai/status/2126996854554714181",
+      "handle": "@bertholomusai",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "An MIT recipe and weights fit GLM-5.3-Flash with a 1M-token window on a single 96 GB card, with 2,800 tok/s prefill and about 142 tok/s across 4 chats. A follow-up breakdown shows the speed depends on 2.01-bit experts; the 3-bit quality tier spills to system RAM and drops to 51.7 tok/s.",
+      "kind": "technique",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/bertholomus/glm-5.3-flash-exlr8-gr8-pro6000"
+      ],
+      "vendor": "KindlingAI",
+      "posted_at": "2026-11-29T11:09:02Z",
+      "metrics": {
+        "likes": 23,
+        "reposts": 2,
+        "quotes": 2,
+        "replies": 8,
+        "views": 2119
+      },
+      "confirmed_by": [
+        "@wei_wang"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Headline speed relies on about 2-bit experts; quality at that setting is only shown as 48/48 on the author's own agent tasks.",
+        "source": null
+      }
+    },
+    {
+      "title": "TideLM runs full GLM-5.3 on two DGX Sparks at 2.80 bpw: 69% of experts resident, 27.6 tok/s on code, plus prefetch of missing experts",
+      "url": "https://x.com/raspy135/status/2126827106487488788",
+      "handle": "@raspy135",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A new exlr8 bit280 build keeps more of GLM-5.3's routed experts in the two Sparks' memory and preloads missing experts during long prompts, cutting routing to substitute experts from about 30% to 5%. Decode reaches 22.1 tok/s on prose and 27.6 on code, in line with the earlier gr8 two-Spark recipe.",
+      "kind": "technique",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "TideLM",
+      "posted_at": "2026-11-28T23:54:31Z",
+      "metrics": {
+        "likes": 25,
+        "reposts": 4,
+        "quotes": 3,
+        "replies": 6,
+        "views": 2166
+      },
+      "confirmed_by": [
+        "@wei_wang"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "No repo or download link in the post; numbers are the author's own.",
+        "source": null
+      }
+    },
+    {
+      "title": "Inkling 2 Mini on a 128 GB Strix Halo (Ryzen AI Max+ 395): 24.1 tok/s with Unsloth's 4-bit quant in llama.cpp on ROCm, twice Qwen 3.8 27B dense",
+      "url": "https://x.com/sudoingX/status/2127221828422672587",
+      "handle": "@sudoingX",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "A Framework Desktop test shows the Inkling 2 Mini MoE running at usable speed on AMD unified memory with stock llama.cpp and ROCm, versus 11.8 tok/s for Qwen 3.8 27B dense on the same box. The same author also drove it through Hermes Agent on a 24 GB laptop to design a printable enclosure.",
+      "kind": "technique",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "Unsloth / llama.cpp",
+      "posted_at": "2026-11-30T02:03:00Z",
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 5,
+        "views": 940
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Single-user benchmark with no published command line or context length.",
+        "source": null
+      }
+    },
+    {
+      "title": "Sipeed claims its MaixStation (AX8860P, 128 GB LPDDR5X) matches DGX Spark on Qwen 27B at about one sixth the power; preproduction, deposits only",
+      "url": "https://x.com/SipeedLab/status/2126874398481338860",
+      "handle": "@SipeedLab",
+      "group": "applied",
+      "origin": "sweep",
+      "summary": "Sipeed's own measurements put the box at 28 W under prefill and 25 W in decode against 186 W and 127 W for a Spark, with the same 273 GB/s memory bandwidth. It is a preproduction unit taking $30 deposits ahead of a Kickstarter, so it is a pointer to cheaper local-AI hardware, not something to buy yet.",
+      "kind": "other",
+      "evidence": "claim",
+      "links": [
+        "https://sipeed.com/maixstation/"
+      ],
+      "vendor": "Sipeed",
+      "posted_at": "2026-11-29T03:02:26Z",
+      "metrics": {
+        "likes": 191,
+        "reposts": 17,
+        "quotes": 8,
+        "replies": 32,
+        "views": 12604
+      },
+      "confirmed_by": [
+        "@wei_wang"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Vendor-measured on a preproduction unit; waitlist and deposit only.",
+        "source": null
+      }
+    }
+  ],
+  "saved_rejected": [],
+  "list_posts_read": 95,
+  "list_pages": 1,
+  "list_covered_since": true,
+  "list_note": "One page of 95 posts reached back to 2026-11-29T17:00Z, so every list member is covered since 23:30Z.",
+  "deep_reads": 1,
+  "rechecks": 8,
+  "videos": 0,
+  "video_note": "No clip analyzed: the only deep-read item (SemiAnalysis GDPx) carries a short chart video, not a demo; no saves.",
+  "recheck_notes": "Re-checked 8 items in one get_posts_by_ids call (metrics only, no Community Notes returned): AndrewCurran_ lattice rumor 12,112 likes and 2,001 reposts (still doubt 2, no paper), antigravity /gmail 2,031, superalesha eBPF LSM 1,029, harris_p10 refusal study 557, MiaAI_lab TensorFold v3 523, AxiomMathAI Lean proof 443, Ratchet 409, vulkan_tf 226. Doubt levels unchanged.",
+  "horizon_checks": 1,
+  "discovery_note": "Two discovery searches since 23:30Z: the HF/arXiv/GitHub release search returned only small self-promoted repos and crypto (none kept; min_likes appears ignored by the search tool); the security search surfaced the leads logged below. Sage-Med-Preview was skipped at 03:17Z Nov 29 as a journal repost; this sweep has the lab account's own post.",
+  "security_forwarded": [
+    {
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/security/advisories/GHSA-rxf3-qgpv-wxvr",
+      "matched": "always_forward: agent tooling. mcp-gateway-registry CVE-2026-100307 (missing authorization on /api/servers/*, privilege escalation to gateway admin, >=1.0.9 <=1.24.7, fixed 1.25.0) and GHSA-fc39-fwh3-wv5r / CVE-2026-125926 (SSRF in server registration, >=1.0.3 <=1.34.0, fixed 1.35.0). Published Nov 11; not in stack.json. Low priority absence check.",
+      "seen_via": "https://x.com/hoshino_popopo_/status/2127203960008372691"
+    }
+  ],
+  "security_na": [
+    {
+      "url": "https://x.com/idkwhoisbhavesh/status/2127229633993056631",
+      "reason": "Malicious GGUF files on Hugging Face (Malspark) recap; already sent to the Mini bus as the GGUF scan task at 19:24Z Nov 28."
+    },
+    {
+      "url": "https://x.com/JeffLiford/status/2127231101949087757",
+      "reason": "npm malware @whuthj/dsh-frpc-darwin-arm64 (GHSA-wh6x-wm4x-mjw8) is an obscure frpc binary wrapper with no tie to the fleet's npm use."
+    },
+    {
+      "url": "https://x.com/Npj8448/status/2127236106748068248",
+      "reason": "D-Link R18 router CVE-2026-138361 is not fleet hardware; the Linux NFS CVE-2026-99362 mention is an aggregator post with no advisory link and the fleet runs no NFS server."
+    },
+    {
+      "url": "https://x.com/AndrewCurran_/status/2127127873802911864",
+      "reason": "Lattice cryptanalysis rumor still has no paper or advisory (re-check only)."
+    }
+  ],
+  "bus_alerts": [],
+  "bus_note": "No new verified CVE or breaking tool change touching the stack this window; nothing marked posted-to-bus.",
+  "repos_for_gh_testing": [
+    {
+      "url": "https://github.com/relatedb/relate",
+      "why": "Neo4j's Relate embedded graph DB for agent memory with an MCP server and a coding-agent skill installer; Apache-2.0, not clean MIT, and the relatedb org is not a verified Neo4j org on GitHub."
+    }
+  ],
+  "follows": {
+    "done": [],
+    "candidates": [
+      "@sudoingX",
+      "@yb2698",
+      "@antigravity"
+    ],
+    "note": "No browser, so no follows; candidates handed to the parent."
+  },
+  "errors": [],
+  "skipped": "Sakana Defense subsidiary (business); Google account-suspension and Gemini Neon fingerprint threads (drama); natolambert/moxie RSA commentary and teortaxesTex quote posts (opinion); StepFun Step 5 'about to release' (rumor, no artifact); Unitree default DeepSeek Harness claim (no artifact); witcheer `hermes send` tip (feature from May 2026, not new); simonw podcast; poteto 'empirical' prompt tip (no measured result); emollick, swyx, gabriberton, scaling01 posts (opinion); wei_wang Claude Code framing rerun (covered 19:24Z Nov 28); OmarchyUpdates Ladybird menu (not AI); thepirateface torrent list (aggregator); ViC305 weekly open-weights roundup (aggregator); amasad quote post (non-AI politics); NVIDIA GTC DC teaser; JoshuaSWarren workshop post; superalesha GPT-6.2-Astra Three.js demo (one-off showcase); jerryjliu0 OCRia-nano-1 (covered Nov 24)."
+}
