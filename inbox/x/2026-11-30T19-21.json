@@ -1,0 +1,833 @@
+{
+ "ran_at": "2026-11-30T19:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-30T15:21:00Z",
+ "queries": 20,
+ "calls": 23,
+ "items": [
+  {
+   "title": "Cursor becomes Grok Build, with a rewritten Agents Window that loads faster and uses less memory",
+   "url": "https://x.com/build/status/2127470300136964424",
+   "handle": "@build",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Cursor's desktop app is now the Grok Build app, and the Cursor CLI harness now runs under the Grok Build TUI with third-party models, code-mode workflows, memory and agent-to-agent messaging. The rewritten Agents Window (open beta) moves heavy work to worker threads and is no longer built on VS Code internals; the vendor claims 3x more responsive, the post says 3-10x faster.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://grok.com/news/cursor-is-now-grok-build",
+    "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+   ],
+   "vendor": "Grok Build (SpaceXSI, formerly Cursor)",
+   "posted_at": "2026-11-30T18:30:20Z",
+   "metrics": {
+    "likes": 5829,
+    "reposts": 547,
+    "quotes": 527,
+    "replies": 457,
+    "views": 248074
+   },
+   "confirmed_by": [
+    "@poteto",
+    "@thecsguy"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Speed figures are vendor-stated only (3x in the blog, 3-10x in the post) with no benchmark method, and many replies object to the name change.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies are mostly about the rename (nostalgia for the Cursor name, subscription confusion over which models come with the X plan); a few ask whether the app left Electron, and Grok replies say the core IDE is still a VS Code fork on Electron.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "OpenAI proposes evolving limits on how far superintelligence may exceed human capability",
+   "url": "https://x.com/OpenAI/status/2127474840118702200",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "OpenAI published two principles under 'People must remain in control of the future', proposing a shared standard that caps how much smarter than people AI systems may become, with the cap rising as safety measures and human capabilities improve. Altman says near-term limiters will center on monitorability. It is a policy position, not an official action.",
+   "kind": "other",
+   "evidence": "claim",
+   "links": [
+    "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-11-30T18:48:23Z",
+   "metrics": {
+    "likes": 1299,
+    "reposts": 133,
+    "quotes": 126,
+    "replies": 273,
+    "views": 119268
+   },
+   "confirmed_by": [
+    "@sama",
+    "@gdb"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers read it as positioning from a lab that is behind and ask how such a limit would be measured or enforced; the post names no mechanism.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "negative",
+    "summary": "Mostly skeptical or off-topic replies: 'we are behind but have reasons', calls for open source, and one asking who can override the model and what gets logged.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Ai2 releases Olmicro: five fully open small language models (275M to 2.7B) with checkpoints from across training",
+   "url": "https://x.com/allen_ai/status/2127440274473292054",
+   "handle": "@allen_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Ai2's Olmicro is a family of five small, fully open models with intermediate training checkpoints (repliers note optimizer states too) and a tech report, aimed at research into how abilities emerge at modest compute budgets.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/allenai/olmicro"
+   ],
+   "vendor": "Ai2",
+   "posted_at": "2026-11-30T16:31:02Z",
+   "metrics": {
+    "likes": 908,
+    "reposts": 104,
+    "quotes": 18,
+    "replies": 27,
+    "views": 26266
+   },
+   "confirmed_by": [
+    "@ariG23498"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Researchers welcome the checkpoints for interpretability and scaling studies, compare it to Pythia, and one notes the 2.7B trend fit should be checked per benchmark, not only on the average.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Inkling-2-Mini-pi-adapted: a harness-adapted model lifts Terminal-Bench 2.1 pass@3 from 56.2% to 70.8% in the same hour",
+   "url": "https://x.com/ClementDelangue/status/2127438618348146891",
+   "handle": "@ClementDelangue",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Hugging Face's harness-hub released Thinking Machines' Inkling 2 Mini fine-tuned for the Pi agent harness, with GGUF, recipe, eval traces and the UltraTerminals dataset. It matches the base score in 25 minutes instead of 60 and uses 38% fewer output tokens and 22% fewer tool calls on shared solves.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+    "https://huggingface.co/datasets/harness-hub/UltraTerminals",
+    "https://huggingface.co/blog/harness-adapters-at-scale"
+   ],
+   "vendor": "Hugging Face (harness-hub), Thinking Machines base model",
+   "posted_at": "2026-11-30T16:24:27Z",
+   "metrics": {
+    "likes": 1428,
+    "reposts": 132,
+    "quotes": 24,
+    "replies": 102,
+    "views": 48611
+   },
+   "confirmed_by": [
+    "@yb2698",
+    "@huggingface"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers value the shipped eval traces and GGUF; one user reports adding the adapter and getting 20% fewer output tokens on low thinking while passing local tests; others note the gain is speed per solved task rather than new skills.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Truss: Bret Taylor's open programming language designed for agent-written, formally checkable code",
+   "url": "https://x.com/btaylor/status/2127403713572806907",
+   "handle": "@btaylor",
+   "group": "builders",
+   "origin": "discovery",
+   "summary": "Truss assumes code is written by agents, so it trades human ergonomics for contracts, effects and proofs that a checker verifies once, spending tokens at authoring time to get lasting guarantees. Apache-2.0 repo.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/finiteloop/truss"
+   ],
+   "vendor": "Bret Taylor (personal project)",
+   "posted_at": "2026-11-30T14:05:45Z",
+   "metrics": {
+    "likes": 962,
+    "reposts": 54,
+    "quotes": 49,
+    "replies": 86,
+    "views": 103495
+   },
+   "confirmed_by": [
+    "@Thom_Wolf",
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask whether agents can actually discharge the proofs, and what happens when verification fails; it is a weekend project with no measured results yet.",
+    "source": "https://x.com/illulachy_"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly enthusiastic; comparisons to Dafny, with questions about proof discharge loops and how readable the code needs to stay.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Axiom publishes a Lean-verified proof of the generalized Ramanujan-Petersson conjecture",
+   "url": "https://x.com/axiommathai/status/2127432477455364502",
+   "handle": "@axiommathai",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Axiom says its prover reused its formal libraries for the Stacks Project and the Weil conjectures to build and machine-check the full general proof, which Deligne never wrote out. The Lean formalization and a paper are public.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/AxiomMath/RamanujanPetersson",
+    "https://axiommath.ai/research/ramanujan-tau-function/"
+   ],
+   "vendor": "Axiom Math",
+   "posted_at": "2026-11-30T16:00:03Z",
+   "metrics": {
+    "likes": 356,
+    "reposts": 51,
+    "quotes": 20,
+    "replies": 20,
+    "views": 124110
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers celebrate a step-by-step Lean verification and ask where the full formalization can be browsed; no technical pushback found.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "A 113 KB hand-written x86-64 assembly OS runs a 2.5B LLM on bare-metal CPU and assembles generated programs at runtime",
+   "url": "https://x.com/superalesha/status/2127470584405565897",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The author shows a Multiboot kernel with no Linux, compiler or apps that runs a 2.5B model on CPU, has it write Flappy Bird in assembly, assembles it in place and launches it; crash details are fed back to the model. Demo video only, no repo linked.",
+   "kind": "demo",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Alexey Fateev (independent)",
+   "posted_at": "2026-11-30T18:31:28Z",
+   "metrics": {
+    "likes": 320,
+    "reposts": 25,
+    "quotes": 12,
+    "replies": 35,
+    "views": 7047
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No code, weights or reproducible build linked; the evidence is a 30-second clip.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Amazed reactions and TempleOS jokes; one builder singles out feeding the faulting line and CR2 back to the model. Nobody reports running it.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Log audit of 42,625 Claude Code turns finds only 3.7% edited a file",
+   "url": "https://x.com/superalesha/status/2127375139016757667",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "saved",
+   "summary": "Using Gemini 4 Neon, the author audited 40 days and 6.5 GB of his own Claude Code logs plus 884 commits: 3.7% of Opus 5.5 turns wrote a file, idle polling and sleeps burned about 11% of quota, and he publishes the cost breakdown. One person's logs, analyzed by another model.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/superalesha/status/2127375139016757667"
+   ],
+   "vendor": "Alexey Fateev (independent)",
+   "posted_at": "2026-11-30T12:12:12Z",
+   "metrics": {
+    "likes": 487,
+    "reposts": 46,
+    "quotes": 8,
+    "replies": 80,
+    "views": 20868
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers say a low write ratio is normal for read-heavy agent work, and that the compared model started from Opus's handoff notes, so the comparison is not like for like.",
+    "source": "https://x.com/fuzz_loop"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Some see confirmation of wasted spend and share fixes (cheaper models for search, per-task caps, a waitfor tool); others say 3.7% is expected and question the handoff comparison.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "The real Notion editor now runs inside Claude",
+   "url": "https://x.com/NotionHQ/status/2127451919413117227",
+   "handle": "@NotionHQ",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Notion can be opened, edited and shared from inside Claude: users create docs or databases, edit them directly or ask Claude to change them, and collaborate with their team without leaving the chat.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/NotionHQ/status/2127451919413117227"
+   ],
+   "vendor": "Notion",
+   "posted_at": "2026-11-30T17:17:18Z",
+   "metrics": {
+    "likes": 325,
+    "reposts": 15,
+    "quotes": 10,
+    "replies": 26,
+    "views": 30581
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask how it differs from the existing Notion MCP and who can open it today; availability and plan limits are not stated in the post.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Interest mixed with confusion about the difference from Notion's MCP connector and about free-plan block limits; one asks for the same in Antigravity.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Artificial Analysis adds iPhone 18 Pro, Pixel 11 Pro and 12 phone-scale models to its on-device benchmark; LFM3-1.7B tops it",
+   "url": "https://x.com/ArtificialAnlys/status/2127454247935762661",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The on-device results batch counts a model as phone-scale if it fits in 8 GB at 8K context. On the iPhone 18 Pro, Liquid's LFM3-1.7B leads at about 80 tok/s in roughly 1.5 GB, ahead of new Granite 4.2 and Bonsai 2 entries.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai/hardware-inference-stack/mobile-phones",
+    "https://huggingface.co/LiquidAI/LFM3-1.7B"
+   ],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-11-30T17:26:33Z",
+   "metrics": {
+    "likes": 270,
+    "reposts": 23,
+    "quotes": 15,
+    "replies": 32,
+    "views": 32298
+   },
+   "confirmed_by": [
+    "@liquidai",
+    "@helloiamleonie"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Speeds are for a 1,024-token prompt and 256-token reply; repliers note phones throttle under sustained load and ask for battery and long-context numbers.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Welcomed as a realistic fit bar; repeated asks for thermal, battery and full-context speed data.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "ocr-decision-0.8b: an Apache-2.0 model that triages pages before and after OCR in about 22 ms with no generated tokens",
+   "url": "https://x.com/vanstriendaniel/status/2127426480481435816",
+   "handle": "@vanstriendaniel",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A 0.8B classifier fine-tuned for about $20 on Hugging Face Jobs flags blank pages, tables, equations, handwriting, orientation and script before OCR, and catches garbled text layers, hallucinations and repetition loops after it.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/davanstrien/ocr-decision-0.8b"
+   ],
+   "vendor": "Daniel van Strien (Hugging Face)",
+   "posted_at": "2026-11-30T15:36:13Z",
+   "metrics": {
+    "likes": 173,
+    "reposts": 17,
+    "quotes": 0,
+    "replies": 5,
+    "views": 6164
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA shows how to post-train Nemotron 3.5 Super VL for specialized computer-use agents",
+   "url": "https://x.com/NVIDIAAI/status/2127448790567211253",
+   "handle": "@NVIDIAAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A developer guide walks through customizing Nemotron 3.5 Super VL to drive browser tasks, demonstrated finding a customer record and filing a support request with the right priority.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://developer.nvidia.com/blog/post-train-nvidia-nemotron-3-5-super-vl-for-specialized-computer-use-agents/"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-11-30T17:04:52Z",
+   "metrics": {
+    "likes": 153,
+    "reposts": 10,
+    "quotes": 7,
+    "replies": 15,
+    "views": 10796
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Google AI Studio now hosts all Gemini API docs with an OpenAPI spec, llms.txt and per-page markdown for agents",
+   "url": "https://x.com/GoogleAIStudio/status/2127481942493037009",
+   "handle": "@GoogleAIStudio",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The full API reference and OpenAPI spec now sit beside the guides, every page has llms.txt and .md versions, and agents get markdown automatically to cut token cost.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://ai.studio/docs"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-11-30T19:16:36Z",
+   "metrics": {
+    "likes": 124,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 5,
+    "views": 4469
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "VS Code adds Inbox mode to triage parallel agent sessions",
+   "url": "https://x.com/code/status/2127462669619728617",
+   "handle": "@code",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Inbox mode lists which agent sessions need attention, which are still running and which are ready to wrap up, so a developer can prioritize and follow up from one view.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/code/status/2127462669619728617"
+   ],
+   "vendor": "Microsoft (VS Code)",
+   "posted_at": "2026-11-30T18:00:01Z",
+   "metrics": {
+    "likes": 51,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 8,
+    "views": 6787
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "REE: a 100-problem research entrance exam where agents get 12 hours to beat a working expert solution",
+   "url": "https://x.com/TokenWaveai/status/2127425131446419766",
+   "handle": "@TokenWaveai",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "REE covers open-ended problems across 23 scientific domains; each agent starts from a working solution and is scored against the strongest public expert method run under comparable time. The paper reports GPT-6.1 Sol beating the expert method on one time-series task within an hour. Data, code and paper are open.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.34646",
+    "https://huggingface.co/datasets/Tokenwave-AI/REE",
+    "https://github.com/TokenWave-AI/REE"
+   ],
+   "vendor": "TokenWave AI",
+   "posted_at": "2026-11-30T15:30:51Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 7,
+    "quotes": 7,
+    "replies": 10,
+    "views": 5641
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TVP loss for speculative-decoding drafters yields 9.8% more tokens per verification step than cross-entropy",
+   "url": "https://x.com/AaryamSharma/status/2127479406406795504",
+   "handle": "@AaryamSharma",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Baseten researchers derive a total-variation power loss from expected acceptance length that anneals from coverage to acceptance; in their DSpark draft fine-tune it beat cross-entropy by 9.8% and KL by 8.2% on tokens per verify step.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/baseten/status/2127480722483282317"
+   ],
+   "vendor": "Baseten",
+   "posted_at": "2026-11-30T19:06:31Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 1,
+    "views": 245
+   },
+   "confirmed_by": [
+    "@baseten"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ByteDance Seedream 5.5 enters Arena at #8 in multi-image edit at a median $0.02 per task",
+   "url": "https://x.com/arena/status/2127445063131410530",
+   "handle": "@arena",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Arena reports Seedream 5.5 at 1,430 points in Multi-Image Edit, 13 points above Gemini Nano Banana 2.1 at about 60% lower cost, shifting the cost-quality frontier across its image arenas.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/arena/status/2127445063131410530"
+   ],
+   "vendor": "ByteDance Seed",
+   "posted_at": "2026-11-30T16:50:03Z",
+   "metrics": {
+    "likes": 55,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 9,
+    "views": 8649
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Open tutorial trains Qwen3-1.7B to play Wordle with SFT then GRPO using TRL and OpenEnv",
+   "url": "https://x.com/SergioPaniego/status/2127424916219920553",
+   "handle": "@SergioPaniego",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A step-by-step notebook and scripts show a first RL-environment training run end to end, a practical starting point for training agents with RL on a single small model.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://openenv.github.io/OpenEnv/main/tutorials/wordle-grpo"
+   ],
+   "vendor": "Hugging Face TRL / OpenEnv",
+   "posted_at": "2026-11-30T15:30:00Z",
+   "metrics": {
+    "likes": 71,
+    "reposts": 9,
+    "quotes": 2,
+    "replies": 2,
+    "views": 2791
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "StepFun's Step 5 agentic flagship goes live in Command Code, Qoder and OpenCode Go",
+   "url": "https://x.com/StepFun_ai/status/2127448226731311268",
+   "handle": "@StepFun_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Step 5 (600B total, 27B active, multimodal, 1M-token context per Command Code) is now selectable in several coding agents after a week of anonymous trials as HungerG.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/CommandCodeAI/status/2127438045427507304",
+    "https://x.com/opencode/status/2127435851017916564"
+   ],
+   "vendor": "StepFun",
+   "posted_at": "2026-11-30T17:02:37Z",
+   "metrics": {
+    "likes": 138,
+    "reposts": 12,
+    "quotes": 4,
+    "replies": 11,
+    "views": 4747
+   },
+   "confirmed_by": [
+    "@CommandCodeAI",
+    "@opencode"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Specs come from a reseller post and StepFun shares no benchmark numbers in these posts; a quoted third-party tally puts its Artificial Analysis score at 40.",
+    "source": null
+   }
+  },
+  {
+   "title": "Bria Upscale Exact on fal restores detail up to 72 MP without inventing content",
+   "url": "https://x.com/fal/status/2127442612831322171",
+   "handle": "@fal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Bria's upscaler, now on fal's API, targets faithful restoration of compressed or low-resolution images, keeping text, color and fine texture, with output up to 72 MP.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/fal/status/2127442612831322171"
+   ],
+   "vendor": "Bria",
+   "posted_at": "2026-11-30T16:40:19Z",
+   "metrics": {
+    "likes": 40,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 3,
+    "views": 2970
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Fidelity claims are shown only in a short promo clip.",
+    "source": null
+   }
+  },
+  {
+   "title": "China places high-performance legged robots, their joints, software and model-training systems under export control from Dec 29",
+   "url": "https://x.com/jukan05/status/2127378887458132447",
+   "handle": "@jukan05",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "MOFCOM and Customs Announcement No. 63 of 2026 requires export licenses for quadruped and wheel-legged robots past set weight, speed, range or jump thresholds, for high-torque integrated joints, and for software and technology specially designed for any legged robot, including data-collection and model-training systems. Basic-research motion control is exempt.",
+   "kind": "constraint",
+   "evidence": "artifact",
+   "links": [
+    "https://www.mofcom.gov.cn/zcfb/dwmygl/art/2026/art_4eb550b2111c437ba73954be696bd8f9.html",
+    "https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html"
+   ],
+   "vendor": "MOFCOM / General Administration of Customs (China)",
+   "posted_at": "2026-11-30T12:27:06Z",
+   "metrics": {
+    "likes": 302,
+    "reposts": 49,
+    "quotes": 16,
+    "replies": 23,
+    "views": 49191
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "jurisdiction": "China",
+   "issuer": "Ministry of Commerce and General Administration of Customs",
+   "status": "final"
+  }
+ ],
+ "saved_in": 4,
+ "saved_kept": 1,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/0xCodila/status/2125623560689369440",
+   "reason": "Engagement-bait 'most underrated setup' thread pointing to an article, no tested result."
+  },
+  {
+   "url": "https://x.com/0xCodila/status/2127126027600023896",
+   "reason": "Hype repost of someone else's GEMINI.md and repo with an unexplained 'beats 75%' claim; repo owner unverified."
+  },
+  {
+   "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+   "reason": "Already delivered as a kept item in the 2026-11-30T11:24Z sweep."
+  }
+ ],
+ "saved_note": "The 11:31 CT AI bookmark sync added 3 saves after the last sweep (two @0xCodila posts and the @superalesha log audit); get_users_bookmarks on 1521986356721123328 (1 call) showed 1 more not yet in the archive (Qwen-Audio-3.1-Live, already kept at 11:24Z). The archive is left to the sync routine. No note sent to any agent.",
+ "list_posts_read": 94,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page of 94 posts reached back to 2026-11-30T13:45Z, so every list member is covered since 15:21Z.",
+ "fallback_note": "4 OR queries for curated non-list accounts (s2n 3+); queries 1, 3 and 4 had next tokens, so a second page was read for each (0, 1 and 0 more posts). Query 2 reached 15:27Z on page one.",
+ "discovery_note": "Two discovery searches: security (CVE/GHSA/malicious terms against stack components) and a targeted release check (StepFun, Thinking Machines, Qwen, DeepMind, Axiom, Bret Taylor, LightSage). Truss, Axiom and REE originals were reached through roster quotes and resolved with one get_posts_by_ids call.",
+ "deep_reads": 10,
+ "rechecks": 8,
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call (metrics only, no Community Notes via API): AndrewCurran_ lattice rumor 16,351 likes, 2,787 reposts, still no published paper so doubt stays 2; Bel-0 1,534; Clipstral 1,791; Dario part 2 11,763; Hy3D 3.6 972; Sakana CMM 565; RightNow Duplex 533; TensorFold TFQ 312. Doubt levels unchanged.",
+ "horizon_checks": 1,
+ "videos": 0,
+ "video_note": "Clips over 60 s on deep-read items: Grok Build launch film (171 s) and Axiom proof video (183 s). Not downloaded or analyzed this run (text and description only), so no video records.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/CVEnew/status/2127479368347713573",
+   "reason": "Jupyter MCP Server CVE-2026-137189 (GHSA-f8rf-rcrx-h6r9, Host-header spoof, fixed 2.1.3; CVE published today, advisory from Sep 1). No Jupyter MCP server in stack.json, so it was not filed."
+  },
+  {
+   "url": "https://x.com/CVEnew/status/2127479372575649824",
+   "reason": "@zereight/mcp-gitlab CVE-2026-137187; GitLab is listed as checked_not_present."
+  },
+  {
+   "url": "https://x.com/VibeIncidents/status/2127478028506661257",
+   "reason": "Electerm MCP DNS rebinding CVE-2026-136630; Electerm not in the stack."
+  },
+  {
+   "url": "https://x.com/SAINwatch/status/2127467095265030490",
+   "reason": "Malspark poisoned GGUF models (Mir2k, timdedid) with an Ollama mirror still live; already filed as the 2026-11-28 GGUF scan bus task."
+  },
+  {
+   "url": "https://x.com/cutetoxicguy/status/2127478519995195511",
+   "reason": "TrojanPony fake Claude Code skills; already filed 2026-11-28 (trojanpony-agy-quota)."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127479973510332803",
+   "reason": "Batch of GitHub npm malware advisories (fca-uzair-dev, baileys forks, rest-easy-style and others); none are packages the fleet uses."
+  },
+  {
+   "url": "https://x.com/SeanMathena/status/2127463637346381935",
+   "reason": "LiteLLM MCP test-endpoint RCE recirculated; covered by the 2026-11-27 LiteLLM LTS bus task."
+  },
+  {
+   "url": "https://x.com/wei_wang/status/2127434747592794115",
+   "reason": "DGX Spark GB10 stuck at 507 to 513 MHz in multi-Spark rings (NVIDIA forum, open since February); a performance bug on ring clusters, not a vulnerability, and the fleet runs one Spark."
+  }
+ ],
+ "bus_alerts": [
+  {
+   "title": "Check Cursor CLI automations after Cursor became Grok Build",
+   "kind": "task",
+   "file": "/workspace/security/bus-pending/2026-11-30T19-21-cursor-grok-build-rename.json",
+   "status": "pending (Mini offline)"
+  }
+ ],
+ "bus_note": "One verified breaking tool change touching the stack (Cursor renamed to Grok Build; Cursor CLI users move to the Grok Build TUI). Written to bus-pending because the Mini is offline. No new CVE touching the stack.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/finiteloop/truss",
+   "why": "Truss, an agent-oriented verified programming language (kept item); individual owner, Apache-2.0 rather than MIT."
+  },
+  {
+   "url": "https://github.com/TokenWave-AI/REE",
+   "why": "REE research-agent benchmark harness (kept item); unverified small org, Apache-2.0, 1 star."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@allen_ai"
+  ],
+  "backup": [
+   "@SakanaAILabs"
+  ],
+  "note": "No browser in this run, so no follows and nothing written to inbox/x-follows.json. Central day at 2 of 3 (@yb2698, @sudoingX), so 1 candidate; week Nov 30 to Dec 6 at 2 of 15."
+ },
+ "skipped": "OpenCode mobile (iPhone and Android) repost of the Nov 29 companion-app launch; MiaAI Inkling 2 Mini prefill update (same v3.5 release kept at 15:21Z); Clipstral reposts (kept at 15:21Z); OpenRouter Google spend, NVIDIA board, Qwen4-35B sighting and GLM 5.4 benchmark complaints (business or rumor); ChatGPT 4th birthday posts; LightSage launch, Braintrust and Fireworks cost posts (vendor marketing); TheTuringPost multi-agent paper list (recap); Teknium Nous Portal promo; AWS re:Invent booth posts; Omarchy plugins (not AI); thdxr codemode tease (internal test, no artifact); cognitive-load NeurIPS paper (no primary link resolved).",
+ "errors": []
+}
