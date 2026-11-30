@@ -1,0 +1,778 @@
+{
+ "ran_at": "2026-11-30T15:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-30T11:24:00Z",
+ "queries": 14,
+ "calls": 17,
+ "items": [
+  {
+   "title": "Mistral releases Clipstral (Mistral Multimodal Embed), a 1.2B open-weight model that embeds images, video and multilingual text in one space",
+   "url": "https://x.com/MistralAI/status/2127405079850271079",
+   "handle": "@MistralAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Mistral published weights, code and a tech report for a 1.2B embedding model that puts images, videos and text in many languages into a single vector space, so search, classification and dedup across media become one nearest-neighbour lookup. Mistral says it is the strongest open-weight image and video retriever up to 4B parameters and runs on one H100 or H200.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/mistralai/Mistral-Multimodal-Embed",
+    "https://mistral.ai/news/mistral-multimodal-embed",
+    "https://docs.mistral.ai/models/mistral-multimodal-embed"
+   ],
+   "vendor": "Mistral AI",
+   "posted_at": "2026-11-30T14:11:10Z",
+   "metrics": {
+    "likes": 903,
+    "reposts": 89,
+    "quotes": 37,
+    "replies": 79,
+    "views": 30445
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers liked the small size for self-hosted video and catalog search; open questions were text-heavy images such as charts and screenshots, and whether future versions will keep vectors compatible so archives need not be re-embedded. Nobody reported a run yet.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Reflection launches Project Iris: open safety evals, an inference-time cyber-misuse probe and a content guard, with day-0 SGLang and vLLM support",
+   "url": "https://x.com/reflection_ai/status/2127372081947901958",
+   "handle": "@reflection_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Reflection released reproducible safety evaluations across 15 harm categories, a probe that reads live hidden states to flag cyber misuse during inference, and a post-hoc conversation reviewer. SGLang ships the probe and guard as optional off-by-default features at about 0.7% throughput cost on B300, and vLLM merged online activation monitors that score each token alongside CUDA graphs and speculative decoding.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://reflection.ai/blog/iris-safety-release"
+   ],
+   "vendor": "Reflection AI",
+   "posted_at": "2026-11-30T12:00:03Z",
+   "metrics": {
+    "likes": 136,
+    "reposts": 29,
+    "quotes": 6,
+    "replies": 4,
+    "views": 11873
+   },
+   "confirmed_by": [
+    "@sgl_project",
+    "@vllm_project"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Sakana's Continuous Memory Machine adds separate short- and long-term memory stores to the Continuous Thought Machine",
+   "url": "https://x.com/SakanaAILabs/status/2127383746383130663",
+   "handle": "@SakanaAILabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "The CMM keeps a short-term store that feeds neuron-level models and a long-term store a Transformer reads, writes and reorganizes; Sakana reports it beats Gated DeltaNet, DNC and Transformer baselines on copy, recall, sort and parity tasks, keeps 72.1% sorting accuracy at length 50 after training on lengths 4 to 16, and reaches 30.63% 20-shot accuracy against 8.78% for the CTM. A companion Plastic CTM adds synchronization-driven fast weights.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://pub.sakana.ai/cmm",
+    "https://arxiv.org/abs/2610.07907",
+    "https://openreview.net/forum?id=8z0trg6tku"
+   ],
+   "vendor": "Sakana AI",
+   "posted_at": "2026-11-30T12:46:24Z",
+   "metrics": {
+    "likes": 310,
+    "reposts": 38,
+    "quotes": 12,
+    "replies": 19,
+    "views": 20203
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Researchers engaged with the design: questions about how the matrix memory scales past DeltaNet on long sequences, whether memory persists across tasks (making inference stateful), and the Transformer controller's overhead; one reply restated the length-50 sorting result from the paper. No reproductions yet.",
+    "tried": false,
+    "replies_read": 20
+   },
+   "video": {
+    "duration_s": 85,
+    "shows": "An animated walkthrough of the CMM architecture and its results: the two memory stores, per-task loss bars against CTM, Transformer, DNC and RMT, the sorting length-generalization curve, few-shot regression, maze solving and attention maps.",
+    "worth_watching": true,
+    "why": "It shows the measured results and the memory-attention behaviour clearly in under 90 seconds, not just a teaser.",
+    "learn": [
+     "How short- and long-term stores read from each other on copy tasks",
+     "Where CMM beats baselines on length generalization (72.1% at length 50)",
+     "That the CTM's interpretable maze and image attention survives the memory upgrade"
+    ],
+    "audience": "Researchers and builders working on agent memory or recurrent architectures.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2127383640158109696/img/8Rtq9kzTlo15rEMc.jpg"
+   }
+  },
+  {
+   "title": "Tencent releases Hy3D 3.6: high-poly 3D assets up to 2M faces with 8K PBR materials via the TokenHub API, also live on fal",
+   "url": "https://x.com/TencentHunyuan/status/2127381848011731395",
+   "handle": "@TencentHunyuan",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Hy3D 3.6 generates production-oriented 3D models from text, a single image or up to 8 views, with cleaner high-poly geometry and PBR textures up to 8K, aimed at characters, creatures, clothing and complex props. It is available through Tencent Cloud TokenHub and the Hunyuan 3D site, and fal added it the same morning; weights are not open.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://www.tencentcloud.com/document/product/1300/86390",
+    "https://3d.hunyuan.tencent.com/",
+    "https://console.tencentcloud.com/tokenhub/models/detail?modelId=hy-3d-3.6&regionId=9&from=all"
+   ],
+   "vendor": "Tencent Hunyuan",
+   "posted_at": "2026-11-30T12:38:52Z",
+   "metrics": {
+    "likes": 508,
+    "reposts": 38,
+    "quotes": 12,
+    "replies": 37,
+    "views": 19210
+   },
+   "confirmed_by": [
+    "@fal"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers praised silhouette fidelity on concept art and summarized API input limits and the free daily web quota; the main criticism was that it is closed and cloud-only while vertical vendors such as Tripo already offer low-poly, rigging and batch tools.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Hugging Face transformers makes the kernels library a default dependency, so optimized device kernels download automatically",
+   "url": "https://x.com/art_zucker/status/2127384327608561802",
+   "handle": "@art_zucker",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "transformers merged its first new default dependency in years: the kernels library fetches only the kernels that match your hardware and software, so CUDA, ROCm, Metal and XPU users get device-specific acceleration without installs like FlashAttention builds.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/docs/kernels/en/index"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-11-30T12:48:43Z",
+   "metrics": {
+    "likes": 186,
+    "reposts": 30,
+    "quotes": 2,
+    "replies": 9,
+    "views": 8853
+   },
+   "confirmed_by": [
+    "@LysandreJik",
+    "@vanstriendaniel"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "specbench: a CLI that sweeps speculative-decoding settings to find the best drafter speed-up for your own workload",
+   "url": "https://x.com/mervenoyann/status/2127395430220664834",
+   "handle": "@mervenoyann",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Merve Noyan released a small Apache-2.0 tool that benchmarks speculative decoding across draft-token counts, drafters and quantization setups on your own prompts, since speed-ups depend heavily on how much your use case overlaps the drafter's training data.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/merveenoyan/specbench"
+   ],
+   "vendor": "Merve Noyan (Hugging Face)",
+   "posted_at": "2026-11-30T13:32:50Z",
+   "metrics": {
+    "likes": 47,
+    "reposts": 7,
+    "quotes": 0,
+    "replies": 11,
+    "views": 2525
+   },
+   "confirmed_by": [
+    "@DirhousssiAmine"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "CoreWeave Skills preview lets Claude Code build a CKS GPU cluster, serve a model with vLLM and check GPU utilization",
+   "url": "https://x.com/CoreWeave/status/2127406618904035549",
+   "handle": "@CoreWeave",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "CoreWeave published agent skills in public preview from its official GitHub repo so Claude Code can create a CoreWeave Kubernetes Service cluster, add a GPU node pool, deploy a vLLM model server and verify the GPUs are busy.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/coreweave/skills"
+   ],
+   "vendor": "CoreWeave",
+   "posted_at": "2026-11-30T14:17:17Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 7,
+    "views": 2056
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold TFQ tiers replace GGUF-style quant names: pass your RAM and it pulls only the bytes that fit",
+   "url": "https://x.com/ashxhart/status/2127366621937217759",
+   "handle": "@ashxhart",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "TensorFold now labels quants as Ultra, Pro, Balanced, Compact and Micro, or picks one from a memory budget (tensorfold pull <model> --tfq 128g) and uses HTTP range requests to fetch only the needed bytes from one repo; the same zero-copy checkpoint runs on Apple Silicon Metal and NVIDIA CUDA.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "http://tensorfold.dev"
+   ],
+   "vendor": "TensorFold",
+   "posted_at": "2026-11-30T11:38:21Z",
+   "metrics": {
+    "likes": 244,
+    "reposts": 16,
+    "quotes": 6,
+    "replies": 33,
+    "views": 10493
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post gives no quality numbers for 'virtually indistinguishable'; repliers asked for each tier's measured gap vs BF16 and whether tiers fix byte size or average bpw.",
+    "source": "https://x.com/ashxhart/status/2127366621937217759"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers liked choosing by RAM instead of quant codes; one quoted the Hugging Face cards (GLM-5.3 Ultra about 4.51 bpw on MoE weights, Flash Pro 47.8% less weight RAM than FP8 at +2.1% WikiText-2 perplexity), others asked for published per-tier quality gaps.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Inkling 2 Mini v3.5 rescues code the model hides in stray tool calls: long agent test passes 130 of 384 checkpoints instead of 3",
+   "url": "https://x.com/MiaAI_lab/status/2127398503361974383",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "MiaAI Lab's TensorFold recipe now recovers runnable code when Inkling 2 Mini writes it inside a tool call although the request sent no tools, which lifted passing checkpoints in their long agent test from 3 to 130 of 384 with no speed change. DHH pulled the recipe into Omarchy's local-AI recipes.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold",
+    "https://github.com/omacom/omarchy-local-ai/pull/148"
+   ],
+   "vendor": "MiaAI Lab",
+   "posted_at": "2026-11-30T13:45:03Z",
+   "metrics": {
+    "likes": 91,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 6,
+    "views": 5840
+   },
+   "confirmed_by": [
+    "@wei_wang"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Results come from the author's own agent test; no independent run yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "BAAI launches REAL, a Physical AI benchmark of 66 models on 158 metrics across world models, embodied reasoning, sim and real-robot manipulation",
+   "url": "https://x.com/BAAIBeijing/status/2127394719734825054",
+   "handle": "@BAAIBeijing",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "REAL scores world models, embodied reasoners and robot policies on one leaderboard from more than 30,000 sim and real rollouts. Headline findings: every tested robot policy scored 0% on fully unseen tasks, world-action models were 2.7x slower than VLAs in real inference, and models that reasoned longest did worst on real robots.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "http://realphysical.ai"
+   ],
+   "vendor": "BAAI with PKU, Tsinghua, HKU, NTU",
+   "posted_at": "2026-11-30T13:30:00Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 215
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "PocketRL trains a competitive 7B model with RLVR on one RTX 5090 in under 8 hours for $4.71",
+   "url": "https://x.com/dair_ai/status/2127406301357691022",
+   "handle": "@dair_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper cuts RL post-training memory 84% at 7B by projecting each layer's gradient and optimizer state onto a QR-fitted basis from its input activations and keeping 16-bit weights with half a byte of rounding error per weight; a 27B model trains on four GPUs without CPU offload. Code is open.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.37942"
+   ],
+   "vendor": "PocketRL authors",
+   "posted_at": "2026-11-30T14:16:02Z",
+   "metrics": {
+    "likes": 77,
+    "reposts": 14,
+    "quotes": 0,
+    "replies": 4,
+    "views": 4379
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "MemRSI: an agent's memory manager edits the harness that trains it, gaining up to 11.3 points on unseen settings",
+   "url": "https://x.com/omarsar0/status/2127411837423751468",
+   "handle": "@omarsar0",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Meta and colleagues train a memory manager with SFT and a GRPO variant, then let it diagnose its failures and revise its own training harness, keeping a revision only if the next round improves memory utility. Gains hold across 4B, 9B and 27B managers and with GPT and Claude as answer models, with an 8.6-point average judge-score lift over the strongest baseline.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.36706"
+   ],
+   "vendor": "Meta and collaborators",
+   "posted_at": "2026-11-30T14:38:02Z",
+   "metrics": {
+    "likes": 49,
+    "reposts": 7,
+    "quotes": 14,
+    "replies": 33,
+    "views": 3745
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ByteDance Seed Audio 1.5 is out: speech, music and sound effects with video-guided soundtracks, 30-language dubbing and stem separation",
+   "url": "https://x.com/fal/status/2127374788666544446",
+   "handle": "@fal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "ByteDance Seed released Seed Audio 1.5 and fal made it available by API the same day; it generates speech, music and effects, scores video from video and voice references, translates dialogue across 30 languages and splits audio into editable vocal, effect and music stems.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "ByteDance Seed",
+   "posted_at": "2026-11-30T12:10:48Z",
+   "metrics": {
+    "likes": 119,
+    "reposts": 4,
+    "quotes": 4,
+    "replies": 22,
+    "views": 7061
+   },
+   "confirmed_by": [
+    "@aitrackerbot"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "RightNow Duplex open-sources a full-duplex reasoning speech model: 96 of 100 correct when it thinks first, first sound 1.0 s after you stop",
+   "url": "https://x.com/runinfrai/status/2127345101328523568",
+   "handle": "@runinfrai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "RightNow released code, weights and measurements for a phone-call style voice model that listens while you speak, reasons, answers aloud and stops when interrupted; it scores 96 of 100 on their test when thinking first versus 65 when answering directly. Repliers note it runs on Step-Audio R1.1 through a custom vLLM backend on Linux NVIDIA GPUs, tested on 4x H100-class cards.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/RightNowAI/duplex-v0"
+   ],
+   "vendor": "RightNow AI",
+   "posted_at": "2026-11-30T10:12:50Z",
+   "metrics": {
+    "likes": 383,
+    "reposts": 40,
+    "quotes": 7,
+    "replies": 21,
+    "views": 37522
+   },
+   "confirmed_by": [
+    "@ClementDelangue"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier calls it a cascade orchestrator wrapped around a fixed reasoning model, and the eval used English and synthetic callers only, with one person listening to a sample.",
+    "source": "https://x.com/runinfrai/status/2127345101328523568"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers welcomed open full-duplex weights and the 65 to 96 jump, but flagged heavy hardware (about 65 GB model, Linux CUDA only, no Apple Silicon), English-only synthetic evaluation, and questioned whether it is a cascade under a wrapper. Nobody reported a run.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Belfort Labs releases Bel-0, a research preview it calls the first end-to-end encrypted LLM, usable in the browser",
+   "url": "https://x.com/laurensdp/status/2127403163921899857",
+   "handle": "@laurensdp",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Belfort says prompts and answers stay encrypted throughout inference so neither the provider nor the cloud can read them, and offers a browser demo. The post gives no method details or throughput numbers.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "http://bel.belfortlabs.com"
+   ],
+   "vendor": "Belfort Labs",
+   "posted_at": "2026-11-30T14:03:34Z",
+   "metrics": {
+    "likes": 545,
+    "reposts": 83,
+    "quotes": 113,
+    "replies": 113,
+    "views": 99789
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No technical report, method or speed figures in the post; repliers asked how attention and the KV cache stay encrypted and how encryption affects decoding speed, without answers.",
+    "source": "https://x.com/laurensdp/status/2127403163921899857"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly congratulations from the team and supporters; the substantive replies asked whether it uses a TEE or homomorphic encryption and what it costs in decode speed. Nobody reported testing it.",
+    "tried": false,
+    "replies_read": 20
+   },
+   "video": {
+    "duration_s": 70,
+    "shows": "Founder interview footage with animated graphics of encrypted tokens, a brief demo frame of an encrypted chat about blood test results, and a closing card announcing the live site.",
+    "worth_watching": false,
+    "why": "It is a launch film with one fleeting UI shot and no measured output.",
+    "learn": [
+     "The team frames Bel-0 as encryption during inference, not just a no-logging promise",
+     "Earlier encrypted inference ran at about one token per second",
+     "A browser preview is live"
+    ],
+    "audience": "Only those tracking private inference who want the pitch.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2127401391463579648/img/a4Ivs2MKyv37Rclw.jpg"
+   }
+  },
+  {
+   "title": "RoboColosseum loads Unitree's open 6B UnifoLM-WLA-1.0 humanoid policy and starts in-the-wild zero-shot and fine-tune tests",
+   "url": "https://x.com/RoboColosseum/status/2127387549815779768",
+   "handle": "@RoboColosseum",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "The robot-eval service deployed Unitree's open-source whole-body policy, which maps camera input and language instructions to whole-body actions, and posted first footage of zero-shot and fine-tuned tasks on real hardware to check Unitree's benchmark claims.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "RoboColosseum",
+   "posted_at": "2026-11-30T13:01:31Z",
+   "metrics": {
+    "likes": 32,
+    "reposts": 3,
+    "quotes": 5,
+    "replies": 3,
+    "views": 2355
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "First-look footage only; no success rates yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Qwen3.8 Flash-Next on one RTX PRO 6000: W4A4 MoE kernel and fused prefill lift single-stream decode 8% to about 279 tok/s at 512K context",
+   "url": "https://x.com/wei_wang/status/2127408810012864970",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The builder's NVFP4 KV recipe added a single-kernel W4A4 MoE path checked against BF16 by KL divergence, three env flags and a lossless fused MQA prefill (1.34x microbenchmark), giving 9.95 to 9.22 ms per step, +11.7% average single-stream decode across 32 benchmarks, and zero errors in a 768-stream stress test. Patches, scripts and data are in the repo.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/Lesilva/qwen38-flashnext-nvfp4-kv"
+   ],
+   "vendor": "Lesilva (community)",
+   "posted_at": "2026-11-30T14:26:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 128
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-reported numbers on one machine.",
+    "source": null
+   }
+  },
+  {
+   "title": "LingSante 3.1 Flash, a 560B medical reasoning model, holds 12.98 tok/s at 128K context on four DGX Sparks",
+   "url": "https://x.com/sudoingX/status/2127390062229020809",
+   "handle": "@sudoingX",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A builder ran the 560B model locally across 4x DGX Spark: 14.65 tok/s at 1K and 12.98 at 128K context, 22 of 30 on his exam versus 23 for Sante 3.0, with a much shorter median answer (3,435 vs 6,118 tokens), making fully local medical reasoning possible where records must not touch an API.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "community (sudoingX)",
+   "posted_at": "2026-11-30T13:11:30Z",
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 5,
+    "views": 1251
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-person 30-question exam, no link to recipe or weights in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Snowflake Model Registry adds model_init_once to load a model before workers fork and share read-only pages",
+   "url": "https://x.com/Snowflake/status/2127417471871144137",
+   "handle": "@Snowflake",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Batch inference with eight Python workers no longer needs eight copies of a 5 GB model: the registry loads it once pre-fork so read-only memory pages are shared, with the caveat that writes copy pages and model setup must be fork-safe.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://www.snowflake.com/en/blog/engineering/improving-model-loading-batch-inference-model-registry/"
+   ],
+   "vendor": "Snowflake",
+   "posted_at": "2026-11-30T15:00:25Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 344
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Dario Amodei publishes five principles for AI legislation and says Anthropic delayed its next model's pretraining by at least six weeks",
+   "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+   "handle": "@DarioAmodei",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "In part 2 of We Must Pace the Frontier, Anthropic's CEO proposes legislative principles including a limit on recursive self-improvement, and lists steps Anthropic is taking on its own: delaying pretraining of its next model by at least six weeks for security and alignment work and not applying a newly trained frontier model to capability research for its first 14 days.",
+   "kind": "other",
+   "evidence": "claim",
+   "links": [
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-11-30T13:34:21Z",
+   "metrics": {
+    "likes": 6755,
+    "reposts": 892,
+    "quotes": 1149,
+    "replies": 1636,
+    "views": 850698
+   },
+   "confirmed_by": [
+    "@scaling01",
+    "@casper_hansen_",
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A position piece and self-reported company commitments, not an official rule; repliers argue the pause can double as regulatory positioning.",
+    "source": "https://x.com/DarioAmodei/status/2127395811915145423"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers split between support for the pacing approach and charges of regulatory capture; several summarized the five principles (risk assessments, third-party testing, embedded evaluators, waiting periods before using stronger models internally) and noted rivals are not pausing.",
+    "tried": false,
+    "replies_read": 20
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "Owner saves read from /workspace/x-ai-bookmarks/ (AI bookmark sync owns capture): the 07:27 CT sync (bookmarks_20261130_0727.json) added nothing; bookmarks_ai.jsonl newest capture is 2026-11-29T17:29Z and discarded.jsonl 2026-11-30T03:31Z, both before since. No X read spent on bookmarks. No note sent to any agent.",
+ "list_posts_read": 97,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page of 97 posts reached back to 2026-11-30T09:35Z, so every list member is covered since 11:24Z.",
+ "fallback_note": "4 OR queries cover the curated non-list accounts (s2n 3+), returning 7, 15, 20 and 9 posts (all under 25, oldest near since), so second pages were not fetched.",
+ "discovery_note": "Two discovery searches: security (agent tooling and supply chain terms) and releases (url:huggingface.co/arxiv/github). Releases returned listicles and small self-promoted repos, none kept. Security leads are logged below.",
+ "deep_reads": 7,
+ "rechecks": 8,
+ "recheck_notes": "Re-checked 8 items in one get_posts_by_ids call (metrics only, no Community Notes via API): AndrewCurran_ lattice rumor now 15,865 likes and 2,694 reposts; a quote today from @kaepora says he has a copy of the cryptanalytic result and it is not an RSA or crypto-asset break, with publication expected this week, so doubt stays 2 until the paper is out; Qwen-Audio-3.1-Live 1,801; superalesha eBPF LSM 1,631; Flare v0.4.4 367; SipeedLab MaixStation 198; looped Qwen3.8-27B 160; javierbits Spark ring 18; TensorFold drafter 13. Doubt levels unchanged.",
+ "horizon_checks": 1,
+ "videos": 2,
+ "video_note": "Analyzed 2 clips over 60 s on deep-read items via frame sheets: Sakana CMM (worth watching) and Bel-0 (launch film, not worth watching). vLLM's 95 s Iris probe demo was not on a deep-read item.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/BursaMatus/status/2127386421279313969",
+   "reason": "LiteLLM CVE-2026-37004 (/prompts/test SSTI, CVSS 9.8) is real (GHSA-6wvf-77m9-58rm, NVD) but dates from 2026-08-27 and is fixed in 1.83.7; already covered by the 2026-11-27 bus task to move LiteLLM to the v1.108.x LTS line, so no new post."
+  },
+  {
+   "url": "https://x.com/latenightfoundr/status/2127414352001339506",
+   "reason": "LiteLLM CVE-2026-40217 (KEV) recirculated; already posted to the bus on 2026-11-27 (fixed 1.83.10+)."
+  },
+  {
+   "url": "https://x.com/theomlondhe/status/2127402243003691173",
+   "reason": "Claimed Gemini CLI A2A server 0.70.0 self-approval bug matches the Antigravity/Gemini CLI terms, but no GHSA or vendor advisory exists (checked GitHub advisories for google-gemini/gemini-cli and @google/gemini-cli); single 60-view post, unverified, not posted."
+  },
+  {
+   "url": "https://x.com/UndercodeUpdate/status/2127376767719485925",
+   "reason": "TrojanPony malicious Claude Code skill forks: already verified and posted to the bus on 2026-11-28."
+  },
+  {
+   "url": "https://x.com/Priosweep/status/2127419989414011002",
+   "reason": "MCP Python SDK OAuth issuer validation leak (CVE-2026-115563) is already handled in the Nov 23 and Nov 29 sweeps (fix 1.30.0 / 2.2.0)."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127406499014008997",
+   "reason": "Malicious PyPI package spaproject (GHSA-qr47-qrq2-9rvx) is an obscure name with no tie to fleet dependencies."
+  },
+  {
+   "url": "https://x.com/2logics/status/2127404368039194973",
+   "reason": "React2Keys credential theft targets unpatched Next.js apps; no Next.js app is listed in stack.json."
+  },
+  {
+   "url": "https://x.com/wei_wang/status/2127403924801888398",
+   "reason": "SGLang 0.5.23 diffusion endpoint file-write recirculated; already logged NA on 2026-11-29 (SGLang not in stack.json, fix on main only)."
+  }
+ ],
+ "bus_alerts": [],
+ "bus_note": "No new verified CVE, security issue or breaking tool change touching the stack this window; nothing posted to the Mini bus.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/coreweave/skills",
+   "why": "CoreWeave Skills for Claude Code (kept item); official CoreWeave org but GitHub reports no clear license (NOASSERTION), and the skills drive cloud infrastructure."
+  },
+  {
+   "url": "https://github.com/merveenoyan/specbench",
+   "why": "specbench speculative-decoding sweep CLI (kept item), useful for tuning drafters on the Spark; individual owner, Apache-2.0, 3 stars."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@SakanaAILabs",
+   "@antigravity"
+  ],
+  "note": "No browser, so no follows and nothing written to inbox/x-follows.json; candidates handed to the parent. Central day 2 of 3 used (@yb2698, @sudoingX), week Nov 30 to Dec 6 at 2 of 15."
+ },
+ "skipped": "StepFun Step 5 (scheduled 16:00Z, not yet live); Anthropic lattice cryptanalysis result (unpublished, recheck only); Google account-ban threads and Antigravity telemetry tips (drama, no capability); LeRobot Live and AI Dev NYC event promos; PyTorch certification discount; Lovable launch recap; OpenBMB Materia app; EmbeddingGemma 2 coverage repost without link; listicles from discovery.",
+ "errors": []
+}
