@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-11-30T10:30:00Z",
- "job": "roster",
+ "updated_at": "2026-11-30T11:35:00Z",
+ "job": "sweep",
  "prompt": "v6.1",
- "calls_used_today": 13,
+ "calls_used_today": 30,
  "notes_via_api": false,
  "last_sweep": {
-  "ran_at": "2026-11-30T03:25:00Z",
-  "items": 9,
-  "queries": 10,
-  "deep_reads": 1,
+  "ran_at": "2026-11-30T11:24:00Z",
+  "items": 14,
+  "queries": 14,
+  "deep_reads": 4,
   "rechecks": 8,
   "flagged": 7,
   "saved_in": 0,
   "saved_kept": 0,
   "videos": 0,
-  "security_forwarded": 1,
-  "list_posts_read": 95,
+  "security_forwarded": 0,
+  "list_posts_read": 93,
   "list_pages": 1,
   "bus_posts": 0,
   "bus_pending": 0
@@ -97,7 +97,8 @@
   "Sweep 11:24Z (Nov 29): get_lists_posts with write_to_file truncated again (6.6 KB of a 180 KB body) even with lean fields, so write_to_file looks unusable for list reads; read inline. The new save (VadimStrizheus) came only from the archive since the parent asked for no bookmark API call. Two verified llama.cpp server CVEs went to bus-pending per the 2026-11-23 Mini bus layout; stack.json still has no local-runtime component (llama.cpp, Ollama, LM Studio, vLLM), so these leads match only through the parent's stack list, not stack.json.",
   "Sweep 15:24Z (Nov 29): curated non-list accounts needed 6 OR searches (one per group, each 490 to 650 characters) because two groups do not fit one 1,024-character query; returns were thin on a Sunday morning (17 posts total). The 11:24Z llama.cpp bus-pending file is gone from /workspace/security/bus-pending/ with no posted record in the repo, so its bus status is unknown to this lane.",
   "Sweep 19:24Z (Nov 29): 14 calls (list 1, fallback 4, horizon 1, discovery 2, batch lookup 1, deep reads 5); calls_used_today 54 on the UTC day. X shared counter showed 959 of 1000 left. Three new saves were all the Google account-ban thread, rejected as drama. No browser, so no follows; 3 per day and 6 more this week remain (9 of 15 used Nov 23-29). The MCP server-everything and fastmcp advisories are not in stack.json; an absence check would settle them.",
-  "Sweep 03:25Z Nov 30: search_posts_all appears to ignore min_likes in queries (discovery returned 0-like posts), so discovery stays noisy; the tool also caps max_results at 25, so roster OR batches were split into 6 queries to stay under 25 results each. No bus items this window."
+  "Sweep 03:25Z Nov 30: search_posts_all appears to ignore min_likes in queries (discovery returned 0-like posts), so discovery stays noisy; the tool also caps max_results at 25, so roster OR batches were split into 6 queries to stay under 25 results each. No bus items this window.",
+  "Sweep 11:24Z Nov 30: full-archive search returns a next_token even when the window is exhausted (second pages for all 3 roster batches came back empty), costing 3 reads; a page with result_count well under 25 and oldest post near since could be treated as complete. The prompt still routes security leads to Bouncer via security_forwarded while the 2026-11-23 layout sends verified stack items to the Mini bus; the two rules could be reconciled in the prompt."
  ],
  "errors": [],
  "follows_today": 3,
@@ -121,7 +122,7 @@
   "updated_at": "2026-11-23T19:57:00Z"
  },
  "horizon_triggered": [],
- "calls_day": "2026-11-29",
+ "calls_day": "2026-11-30",
  "roster_review_calls": 0,
  "follows_note": "2026-11-20 11:20Z sweep: no browser available, follows skipped (follow_mode browser).",
  "roster_review": {
@@ -138,6 +139,6 @@
   "sunday_drafts": false,
   "notes": "Run from the box; Monday so no drafts. Owner saves (30d): 2+ kept saves only for @0xCodez, @treg_ai, @aibuilderclub_, same three as 2026-11-29, not added for the same reasons. No X calls made. No source leads added. Pruned sweep files dated before 2026-11-16."
  },
- "follows_skipped": "2026-11-30T03:25Z sweep: no browser, so no follows and nothing written to inbox/x-follows.json; candidates @sudoingX, @yb2698, @antigravity handed to the parent. New week Nov 30 to Dec 6 at 0 of 15 (week Nov 23 to 29 ended at 9).",
- "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-30: 13 at 03:25Z (1 list page, 6 roster OR searches, 1 get_posts_by_ids for 8 rechecks, 1 deep read, 2 discovery, 1 horizon, 1 get_posts_by_ids for 3 original posts) = 13 of 450. X header showed 989 of 1000 shared reads left (shared counter resets 2026-12-01T00:00Z)."
+ "follows_skipped": "2026-11-30T11:24Z sweep: no browser, so no follows and nothing written to inbox/x-follows.json; candidates @sudoingX, @yb2698 handed to the parent. Week Nov 30 to Dec 6 at 0 of 15.",
+ "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-30: 13 at 03:25Z plus 17 at 11:24Z (1 list page, 4 roster OR searches plus 3 empty second pages, 2 discovery, 1 horizon, 1 bookmarks, 1 get_posts_by_ids for candidates and 8 rechecks, 4 deep reads) = 30 of 450. X header showed 977 of 1000 shared reads left (shared counter resets 2026-12-01T00:00Z)."
 }

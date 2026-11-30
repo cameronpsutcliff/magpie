@@ -1,0 +1,520 @@
+{
+ "ran_at": "2026-11-30T11:24:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-11-30T03:25:00Z",
+ "queries": 14,
+ "calls": 17,
+ "items": [
+  {
+   "title": "Qwen-Audio-3.1-Live: a full-duplex real-time speech model on QwenCloud that keeps talking while a custom backend agent runs tools",
+   "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+   "handle": "@Alibaba_Qwen",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Qwen opened a hosted full-duplex speech model whose user audio and assistant state share one timeline, so it handles barge-ins and false stops and keeps the conversation going while a backend model or your own agent does reasoning and tool calls. Developers building voice agents can try it now through the QwenCloud API; there are no open weights.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1"
+   ],
+   "vendor": "Alibaba Qwen",
+   "posted_at": "2026-11-30T09:35:19Z",
+   "metrics": {
+    "likes": 834,
+    "reposts": 86,
+    "quotes": 60,
+    "replies": 107,
+    "views": 46549
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers welcomed the full-duplex design and custom backend; the open questions were whether barge-in works beyond English and Chinese, how in-flight tool calls are cancelled on interruption, per-audio-second cost on long sessions, and requests for open weights. Quote posts were mostly translations and recaps.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "NVIDIA Flare (hyperflare-inference) v0.4.4 adds disk lookahead prefetch: NVMe-backed DeepSeek 4.1 Flash prefill reported at 40.9k tok/s, up from 22.9k",
+   "url": "https://x.com/plotarmordev/status/2127243726443430231",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The v0.4.4 release adds graph-driven lookahead prefetch and continuously refilled io_uring lanes for disk-backed Engram tables, plus DGX Spark CX7 preflight checks in flare doctor. A builder reports cold 250K-prompt prefill on NVMe-backed DeepSeek 4.1 Flash nearly doubling while keeping about 200 GB of weights out of RAM, which matters for home rigs.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/NVIDIA/hyperflare-inference/releases/tag/v0.4.4",
+    "https://github.com/NVIDIA/hyperflare-inference/pull/566"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-11-30T03:30:01Z",
+   "metrics": {
+    "likes": 289,
+    "reposts": 14,
+    "quotes": 0,
+    "replies": 19,
+    "views": 14072
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 22.9k to 40.9k tok/s figure comes from the poster's reading of upstream tests, not the release notes, and no decode or tail-latency numbers were given.",
+    "source": "https://x.com/YXxquf/status/2127249916754112578"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies were enthusiastic about the RAM savings; the substantive ones asked what decode speed looks like with NVMe offload, whether a Gen5 drive is needed, and for p50/p95 time-to-first-token on cold versus warm cache.",
+    "tried": false,
+    "replies_read": 18
+   }
+  },
+  {
+   "title": "Looped Qwen3.8-27B: a 240 MB adapter loops frozen Qwen3.8-27B's middle layers in latent space, +6.3 points on LiveCodeBench v6 with 52% fewer think tokens",
+   "url": "https://x.com/superalesha/status/2127343947093590272",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An MIT-licensed 62.8M-parameter adapter wraps layers 24 to 39 of frozen Qwen3.8-27B and lets the model iterate 2 or 3 passes in latent space before answering. The author's EvalScope run reports LiveCodeBench v6 72.6% to 78.9% and AIME 2024 93.3% to 96.7% with roughly half the reasoning tokens; plugins for mlx-serve and vLLM are included.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+    "https://github.com/jasontitus/loopedqwen"
+   ],
+   "vendor": "jasontitus (independent)",
+   "posted_at": "2026-11-30T10:08:15Z",
+   "metrics": {
+    "likes": 38,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 8,
+    "views": 1965
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single self-reported eval run with small sample sizes (n=175 on LiveCodeBench); no independent reproduction yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Tencent Hy Translation browser plugin now runs fully offline on AMD Ryzen AI NPUs via FastFlowLM",
+   "url": "https://x.com/TencentHunyuan/status/2127316261755609486",
+   "handle": "@TencentHunyuan",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "The Chrome and Edge plugin translates pages, selections and text locally on Ryzen AI 300, 400 and Max devices with XDNA 2 NPUs, using a 4-bit Hy-MT2-1.8B model (Hy-MT3-1.8B also supported) served by FastFlowLM. It is a practical example of a small translation model running on a laptop NPU with no cloud.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://fastflowlm.com/",
+    "https://hunyuan.tencent.com/",
+    "http://chromewebstore.google.com/detail/plkeongecagdacbbldjkoaijdogfkhof"
+   ],
+   "vendor": "Tencent Hunyuan / FastFlowLM",
+   "posted_at": "2026-11-30T08:18:15Z",
+   "metrics": {
+    "likes": 133,
+    "reposts": 10,
+    "quotes": 3,
+    "replies": 10,
+    "views": 6435
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ModelScope open-sources Diffutoon-2, a re-engineered anime-style video-to-video model built on current video generation backbones",
+   "url": "https://x.com/ModelScope2022/status/2127342158793634173",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "The DiffSynth-Studio team replaced its SD 1.5-era Diffutoon pipeline with a new architecture on modern video generation models for anime-style rendering of input video, and released the weights on ModelScope.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.ai/models/DiffSynth-Studio/Diffutoon-2",
+    "https://github.com/modelscope/DiffSynth-Studio"
+   ],
+   "vendor": "ModelScope DiffSynth-Studio",
+   "posted_at": "2026-11-30T10:01:09Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 1,
+    "views": 784
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "CCORE's Inkling 2 Mini-3D-Coder preview turns prompts into Three.js scenes with 34.7% fewer tokens than the base model",
+   "url": "https://x.com/ModelScope2022/status/2127296578729705510",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "An Apache-2.0 fine-tune of Inkling 2 Mini for interactive Three.js scenes. On the maker's panel it used 34.7% fewer generated tokens across 75 matched runs, and in a 70-run test rendered 56 working pages in the browser against 44 for the base model.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://www.modelscope.ai/models/ccore/Inkling-2-Mini-3D-Coder"
+   ],
+   "vendor": "CCORE",
+   "posted_at": "2026-11-30T07:00:02Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 907
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Early preview evaluated only on the maker's own small scene panel.",
+    "source": null
+   }
+  },
+  {
+   "title": "MIT's PEAR trains Qwen3.8-27B with RL in simulation alone to control robot arms from camera images: LIBERO success 1.6% to 74.4%",
+   "url": "https://x.com/askalphaxiv/status/2127319219532333507",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper trains a reasoning LLM to output robot-arm actions directly from images through trial and error in simulation, without demonstrations or external planners. It reports LIBERO success rising from 1.6% to 74.4% and 60% success over 30 trials on a real dual-arm robot it never saw in training.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.18562",
+    "https://www.alphaxiv.org/abs/2611.18562"
+   ],
+   "vendor": "MIT",
+   "posted_at": "2026-11-30T08:30:00Z",
+   "metrics": {
+    "likes": 88,
+    "reposts": 6,
+    "quotes": 0,
+    "replies": 5,
+    "views": 3669
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA SANA-Video 2.5: a 16B hybrid linear-attention model that generates 5 to 15 s 768p video with synchronized sound in seconds on one GPU",
+   "url": "https://x.com/_akhaliq/status/2127325016010400189",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper scales SANA-Video's linear-attention backbone to 16B with a parallel 2B audio stream cross-attending every layer, and distills 4- and 8-step students from MiniMax-H3 in its own latent space. It targets fast single-GPU audio-video generation for longer clips.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/papers/2611.37711"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-11-30T08:53:02Z",
+   "metrics": {
+    "likes": 45,
+    "reposts": 2,
+    "quotes": 4,
+    "replies": 15,
+    "views": 6255
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "FiatLux: interactive video relighting driven by lightgrams, with real-time shader previews that also condition the generator",
+   "url": "https://x.com/_akhaliq/status/2127282105625571386",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper renders pixel-aligned approximate lighting responses (lightgrams) so creators can preview light types and 3D trajectories in real time and then use the same signal to condition a video model for the final relight.",
+   "kind": "paper",
+   "evidence": "claim",
+   "links": [
+    "https://huggingface.co/papers/2611.35735"
+   ],
+   "vendor": "FiatLux authors",
+   "posted_at": "2026-11-30T06:02:31Z",
+   "metrics": {
+    "likes": 104,
+    "reposts": 11,
+    "quotes": 2,
+    "replies": 11,
+    "views": 11369
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Paper page only; no code or weights link seen and no numbers in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Grouped Mixture-of-Experts gives each low-dimensional slice of the hidden state its own router and experts, scaled to 69B-A3.8B on 5T tokens",
+   "url": "https://x.com/rosinality/status/2127339529350639866",
+   "handle": "@rosinality",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper projects hidden states into groups, each with an independent router and expert pool, and fits power laws showing fine-grained MoE needs about 1.79x GMoE's sparsity ratio for the same validation loss, with a parameterization that reuses existing MoE recipes without retuning.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.36205"
+   ],
+   "vendor": "Meituan LongCat (per @teortaxesTex)",
+   "posted_at": "2026-11-30T09:50:42Z",
+   "metrics": {
+    "likes": 40,
+    "reposts": 3,
+    "quotes": 2,
+    "replies": 2,
+    "views": 4104
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "H3 Style-Transfer LoRA restyles MiniMax H3 video from a single reference image or clip in ComfyUI",
+   "url": "https://x.com/Machinedelusion/status/2127086938788417701",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A LoRA for MiniMax H3's reference-to-video node renders a subject in the look of one style reference plus a plain prompt, giving local ComfyUI users one-shot video style transfer.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA"
+   ],
+   "vendor": "Ashmotv",
+   "posted_at": "2026-11-29T17:07:00Z",
+   "metrics": {
+    "likes": 267,
+    "reposts": 19,
+    "quotes": 3,
+    "replies": 4,
+    "views": 11999
+   },
+   "confirmed_by": [
+    "@linoy_tsaban"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Only short praise replies; nobody reported trying it or raised criticism. License on the model card is 'other'.",
+    "tried": false,
+    "replies_read": 4
+   }
+  },
+  {
+   "title": "TensorFold merges a bit-exact drafter: Inkling 2 Mini on one DGX Spark goes from 27.9 to 38.0 tok/s solo and 109.3 tok/s across 4 coding streams",
+   "url": "https://x.com/plotarmordev/status/2127311683366371798",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A TensorFold PR adds an opt-in --drafter mode that keeps outputs token-identical while raising single-Spark Inkling 2 Mini decode (solo chat 27.9 to 38.0, solo code 27.6 to 37.3, 4-stream chat 66.3 to 73.8 tok/s); the same project also published a GLM-5.3 TFQ-Ultra quant.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/ashhart/TensorFold/pull/5346",
+    "https://huggingface.co/TensorFold/GLM-5.3-TFQ-Ultra"
+   ],
+   "vendor": "TensorFold",
+   "posted_at": "2026-11-30T08:00:03Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 4,
+    "views": 589
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Numbers are from the project's own runs; the poster says results differ on his device.",
+    "source": null
+   }
+  },
+  {
+   "title": "Switchless 4x DGX Spark ring for MiaAI's GLM-5.3 recipe: RoCE ring all-gather lifts decode about 7% with identical outputs",
+   "url": "https://x.com/javierbits/status/2127360939833901110",
+   "handle": "@javierbits",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A new start-switchless.sh detects the ring from cabling, gives each Spark its own NCCL graph and enables ring all-gather for decode, so four Sparks run GLM-5.3 (EXL3 4bpw, 196K context) without a switch; decode rose from 36.6 to 39.2 tok/s on code with 12 of 12 outputs identical.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "MiaAI Lab recipe (javierbits)",
+   "posted_at": "2026-11-30T11:15:47Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 2,
+    "views": 360
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No repo link in the post; numbers are the contributor's own single setup.",
+    "source": null
+   }
+  },
+  {
+   "title": "Amp ships SharePoint and Outlook integration for its coding agent",
+   "url": "https://x.com/sqs/status/2127271840934752490",
+   "handle": "@sqs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Amp's agent can now reach SharePoint and Outlook, extending it from code to Microsoft 365 documents and mail.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Amp",
+   "posted_at": "2026-11-30T05:21:44Z",
+   "metrics": {
+    "likes": 64,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 11,
+    "views": 2840
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Announced in one post with no docs or changelog link.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "get_users_bookmarks (id 1521986356721123328, 20 newest) returned only posts already in /workspace/x-ai-bookmarks/seen_ids.json; archive newest capture is still 2026-11-29 and new_candidates.json is empty. No note sent to any agent.",
+ "list_posts_read": 93,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page of 93 posts reached back to 2026-11-30T00:00Z, so every list member is covered since 03:25Z.",
+ "fallback_note": "4 OR queries cover the 195 curated non-list accounts (s2n 3+); each was paged once and the second pages were empty.",
+ "discovery_note": "Two discovery searches since 03:25Z: the security search returned mostly bulk GitHub malware-package reports for obscure PyPI/npm names; the release search returned self-promoted small repos and listicles. None kept.",
+ "deep_reads": 4,
+ "rechecks": 8,
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call (metrics only, no Community Notes returned): AndrewCurran_ lattice rumor 14,961 likes and 2,526 reposts, still no paper or advisory (doubt 2 unchanged); antigravity /gmail 2,443; superalesha eBPF LSM 1,403; harris_p10 refusal study 678; MiaAI_lab TensorFold v3 625; SemiAnalysis GDPx 377; SipeedLab MaixStation 197; sageai_official Sage-Med 93. Doubt levels unchanged.",
+ "horizon_checks": 1,
+ "videos": 0,
+ "video_note": "No qualifying video: Diffutoon-2 clip is 43 s; FiatLux (213 s) and the Step 5 teaser were not deep-read items.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/JeffLiford/status/2127259310505734237",
+   "reason": "Bulk GitHub malware-package reports (shellapp, boogishell*, myshellcode*, saazsdz, @ngp-ui/*, @kui-react/checkbox, feature-orchestra) are obscure typosquat names with no tie to fleet dependencies."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2127356460459831299",
+   "reason": "Ash (Elixir) keyset pagination CVE-2026-124283; the fleet runs no Elixir/Ash apps."
+  },
+  {
+   "url": "https://x.com/KarincaAI/status/2127349647068815727",
+   "reason": "General claim that installed MCP server packages can differ from their GitHub source; no advisory, package names or affected versions, so nothing specific to check."
+  },
+  {
+   "url": "https://x.com/OrcaRouter/status/2127352432405713156",
+   "reason": "Product launch post alleging backdoors in unnamed offensive-security codebases; no advisory or named project, and the fleet runs none of the named tools."
+  },
+  {
+   "url": "https://x.com/plotarmordev/status/2127341870212923767",
+   "reason": "Antigravity CLI custom-agent 4x Gemini quota charge (google-antigravity/antigravity-cli issue 1890) was already reverted by Google; not a security issue and no action needed."
+  }
+ ],
+ "bus_alerts": [],
+ "bus_note": "No new verified CVE, security issue or breaking tool change touching the stack this window; nothing posted to the Mini bus.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/jasontitus/loopedqwen",
+   "why": "Looped Qwen3.8-27B latent-loop adapter with mlx-serve and vLLM plugins (kept item); MIT but owned by an individual, not a trusted org."
+  },
+  {
+   "url": "https://github.com/NVIDIA/hyperflare-inference",
+   "why": "Flare v0.4.4 NVMe Engram prefetch and DGX Spark CX7 preflight in flare doctor (kept item); NVIDIA org but Apache-2.0, not clean MIT."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@sudoingX",
+   "@yb2698"
+  ],
+  "note": "No browser, so no follows and nothing written to inbox/x-follows.json; candidates handed to the parent."
+ },
+ "skipped": "StepFun Step 5 teaser and CyouSakura post-training notes (unreleased, no artifact); ViC305 stealth engine numbers (unreleased engine); zuri_1557 Inkling 2 Mini code-answer fix (early test, no artifact); teortaxesTex RingLWE rumor and political posts (rumor, opinion); sundarpichai/GeminiApp account-lockdown statements (drama); Open-fMIND and Xing4.1 (already covered); Omarchy 4.6 dock and battery features, Steam fixes, dotnet fix (not AI); HartsyInference CPU parity check (minor); pidotdev, zeddotdev, levelsio, sudoingX hardware-price chart and opinion posts; HamelHusain evals book post (promotion); OrcaPod launch (promotion).",
+ "errors": []
+}
