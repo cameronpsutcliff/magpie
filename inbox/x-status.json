@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-01T15:30:00Z",
+  "updated_at": "2026-12-01T19:34:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 41,
+  "calls_used_today": 59,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-01T15:30:00Z",
-    "items": 15,
-    "queries": 10,
-    "deep_reads": 2,
+    "ran_at": "2026-12-01T19:32:00Z",
+    "items": 27,
+    "queries": 9,
+    "deep_reads": 6,
     "rechecks": 8,
-    "flagged": 4,
-    "saved_in": 5,
-    "saved_kept": 4,
+    "flagged": 9,
+    "saved_in": 1,
+    "saved_kept": 0,
     "videos": 0,
-    "security_forwarded": 0,
-    "list_posts_read": 90,
-    "list_pages": 1,
-    "bus_posts": 0,
+    "security_forwarded": 2,
+    "list_posts_read": 185,
+    "list_pages": 2,
+    "bus_posts": 1,
     "bus_pending": 0
   },
   "roster": {
@@ -104,7 +104,8 @@
     "Sweep 03:21Z Dec 1: Vite CVE-2026-140097 (critical dev-server RCE, fixed 7.3.8) surfaced in Japanese CVE roundups; Vite is not in stack.json, yet a read-only check found four vulnerable copies under ~/masterportfolio on the Mini. Suggest adding Vite (and other dev servers reachable over Tailscale) to stack.json. Also, newly written MCP result files under /cursor/stores stayed unreadable to shell cp for over 5 minutes this run; Read with byte ranges worked.",
     "Roster review 2026-12-01: previous review put the @ElorianAI retire date at 2026-12-04 from a wrong last_qualifying_post; the roster field said 2026-10-16, so it reached 45 days today. Promotion rule (2+ sweep items) is only checkable over the 14 days of kept sweep files.",
     "Sweep 11:25Z Dec 1: the security discovery search was flooded by @JeffLiford GitHub malware-report bot posts (about 20 baileys npm forks in one hour), so 25 results covered only 10:09Z to 11:23Z and a second search excluding them was needed. Suggest the prompt allow -from: exclusions for known advisory-relay bots in security discovery. Also, min_likes: in search_posts_all did not filter the capability discovery search.",
-    "Sweep 15:30Z Dec 1: inbox/x-follows.json did not log the @METR_Evals and @victormustar follows recorded in the 11:25Z sweep file (commit 89eb414), and x-status had follows_today 3 / follows_this_week 3 against the file's 2 of 3 and 5 of 15. I added both to x-follows.json from that record and set the counters to 2 and 5. The X search ignored min_likes in the security query (it returned 0-like posts), so the security search is still noisy."
+    "Sweep 15:30Z Dec 1: inbox/x-follows.json did not log the @METR_Evals and @victormustar follows recorded in the 11:25Z sweep file (commit 89eb414), and x-status had follows_today 3 / follows_this_week 3 against the file's 2 of 3 and 5 of 15. I added both to x-follows.json from that record and set the counters to 2 and 5. The X search ignored min_likes in the security query (it returned 0-like posts), so the security search is still noisy.",
+    "Sweep 19:32Z: search_posts_all returns at most about 25 posts per call regardless of max_results, and the min_likes operator did not appear to filter the discovery query (0-like posts came back). A busy 4-hour window needs a second page for some roster OR queries; one gap of 15:30 to 15:36Z on query 2 was left to save reads."
   ],
   "errors": [],
   "follows_today": 3,
@@ -154,6 +155,6 @@
     "sunday_drafts": false,
     "notes": "Run from the box; Tuesday so no drafts. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (declined earlier) and @0xCodila (engagement-bait hype posts, not added); others already on roster. Promoted 5 trials with 2+ sweep items in the kept files. Retired @ElorianAI (verified with 1 get_users_posts read) and removed from the List. No candidates searched. No source leads added. Pruned sweep files dated before 2026-11-17."
   },
-  "follows_skipped": "2026-12-01T15:30Z sweep: no browser in the run; @antigravity was then followed in the browser as @sutcliffcc at about 9:32 AM CT (15:32Z). Remaining candidates @claudedevs, @sergiopaniego carry over. Central day Dec 1: 3 of 3 used; week Nov 30 to Dec 6: 6 of 15.",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-01 (X reset at 00:00Z): 27 through the 11:25Z sweep + 14 at 15:30Z (1 list page, 4 roster OR searches plus 3 second pages, 1 discovery, 1 security, 1 horizon, 1 get_posts_by_ids for originals plus 8 rechecks, 2 reply searches for deep reads; owner saves from the archive) = 41 of 450. X header showed 961 of 1000 shared reads left (resets 2026-12-02T00:00Z)."
+  "follows_skipped": "2026-12-01T19:32Z sweep: no follows done (owner follows in the browser). Central day Dec 1 already has 3 logged follows (@METR_Evals, @victormustar, @antigravity), so the daily limit is used; week Nov 30 to Dec 6: 6 of 15. Candidates for Dec 2: @ClaudeDevs, @SergioPaniego, @googlegemma.",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-01 (X reset at 00:00Z): 41 through the 15:30Z sweep + 18 at 19:32Z (2 list pages, 4 roster OR searches plus 1 second page, 1 discovery, 1 security, 1 horizon, 1 bookmarks, 1 get_posts_by_ids for originals plus 8 rechecks, 6 reply searches for deep reads) = 59 of 450. X header showed 953 of 1000 shared reads left mid-sweep (resets 2026-12-02T00:00Z)."
 }

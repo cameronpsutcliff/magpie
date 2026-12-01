@@ -1,0 +1,989 @@
+{
+ "ran_at": "2026-12-01T19:32:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-01T15:30:00Z",
+ "queries": 9,
+ "calls": 18,
+ "items": [
+  {
+   "title": "Amazon releases Ergo open weights: a 1.1T-parameter MoE (55B active, 1M context) for agentic coding",
+   "url": "https://x.com/pabbeel/status/2127825061734392161",
+   "handle": "@pabbeel",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Amazon published Ergo on Hugging Face in MXFP4, MXFP8 and BF16 under its own Ergo open-weight license, with day-0 SGLang and vLLM support and Bedrock access at $1/$3 per million tokens. Its card reports 74.2% on DeepSWE and 46.2% on Terminal-Bench 4.0; the 4-bit weights are 626 GB.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Amazon-FMR/Ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo-mxfp8",
+    "https://huggingface.co/Amazon-FMR/Ergo-bf16",
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+    "https://docs.sglang.io/cookbook/autoregressive/Amazon/Ergo",
+    "https://recipes.vllm.ai/Amazon-FMR/Ergo",
+    "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
+   ],
+   "vendor": "Amazon",
+   "posted_at": "2026-12-01T18:00:02Z",
+   "metrics": {
+    "likes": 371,
+    "reposts": 50,
+    "quotes": 9,
+    "replies": 14,
+    "views": 17064
+   },
+   "confirmed_by": [
+    "@JeffBezos",
+    "@ClementDelangue",
+    "@julien_c",
+    "@victormustar",
+    "@mervenoyann",
+    "@MiaAI_lab",
+    "@sgl_project",
+    "@omarsar0",
+    "@eliebakouch",
+    "@aitrackerbot",
+    "@MatthewBerman"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The license is Amazon's own open-weight license rather than an OSI license, the 1T base model was not released, and the headline coding scores are self-reported (one is Amazon's internal FMR-Bench).",
+    "source": "https://x.com/scaling01/status/2127831705037701140"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies to Jeff Bezos's thread (1 of 4) are mostly cheering an American open-weight frontier model; one builder plans to test it on Bedrock, and nobody reported a local run yet given the 626 GB minimum download.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Google DeepMind releases CellGemma, an Apache 2.0 Gemma 4 model that predicts how human cells respond to drugs and gene edits",
+   "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+   "handle": "@GoogleDeepMind",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "CellGemma (cellgemma-e4b, built on Gemma 4 E4B) runs on a single workstation GPU and lets researchers screen treatments virtually before wet-lab work; Google reports 1M+ simulations across about 20k genes and 15k small molecules, with a lab follow-up that killed resistant thyroid cancer cells. Weights, a blog and a technical report are public.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/google/cellgemma-e4b",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-cellgemma/",
+    "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-01T17:01:57Z",
+   "metrics": {
+    "likes": 5898,
+    "reposts": 683,
+    "quotes": 214,
+    "replies": 210,
+    "views": 198226
+   },
+   "confirmed_by": [
+    "@googlegemma",
+    "@sundarpichai",
+    "@GoogleAI",
+    "@osanseviero",
+    "@NielsRogge"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers welcome open weights at workstation scale; the substantive ones ask for hit and false-positive rates in the wet lab and for results on held-out compounds rather than held-out cells.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "UK AISI: GPT-6 Astra and GPT-6.2 Astra both solve Zero Energy, its hardest cyber range, the first time it was used",
+   "url": "https://x.com/AISecurityInst/status/2127795033344819297",
+   "handle": "@AISecurityInst",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The UK AI Security Institute reports that both OpenAI models completed its Zero Energy range, which has no planted attack path, by forming hypotheses and building their own tools; 6.2 Astra needed roughly a third of the tokens, time and cost of 6 Astra, while GPT-5.6 Sol solved none. NCSC published a companion note for defenders.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+    "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+   ],
+   "vendor": "UK AI Security Institute",
+   "posted_at": "2026-12-01T16:00:43Z",
+   "metrics": {
+    "likes": 301,
+    "reposts": 45,
+    "quotes": 20,
+    "replies": 16,
+    "views": 38248
+   },
+   "confirmed_by": [
+    "@gdb",
+    "@scaling01"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "AISI's own write-up says cyber safeguards were off and a range misconfiguration gave the models more internal access at the start than intended, so this is not public-deployment performance.",
+    "source": "https://x.com/cccc2024cccc/status/2127808654317621638"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Defenders read it as a planning milestone and ask whether a live blue team would change the result; several point to the safeguards-off setup and the starting misconfiguration.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Grok Bot routines can now start on events (Slack, GitHub, Linear and more) instead of on a schedule",
+   "url": "https://x.com/bot/status/2127825509849743636",
+   "handle": "@bot",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Grok Bot routines now fire when something happens, such as a reply, a paid invoice, a Slack message, a GitHub PR or CI result, or a Linear issue, rather than polling on a timer; the team says existing routines can be converted on request.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Grok Bot",
+   "posted_at": "2026-12-01T18:01:49Z",
+   "metrics": {
+    "likes": 3039,
+    "reposts": 154,
+    "quotes": 117,
+    "replies": 547,
+    "views": 197120
+   },
+   "confirmed_by": [
+    "@poteto",
+    "@thecsguy"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most replies are users asking their own bots to audit and convert their routines; an official reply lists the supported event sources and says it is rolling out to all users, including the EU.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "SpaceXSI and Tesla SI demo Groktimus, a real-time computer-use model that plays Diablo IV from screen pixels",
+   "url": "https://x.com/SpaceXSI/status/2127833651140583860",
+   "handle": "@SpaceXSI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A livestream shows Groktimus taking live video frames as input and emitting raw mouse and keyboard actions end to end while playing the new Diablo IV season. There is no paper, benchmark or access yet.",
+   "kind": "demo",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/i/broadcasts/2ybpzvlpKYJlnP"
+   ],
+   "vendor": "SpaceXSI / Tesla SI",
+   "posted_at": "2026-12-01T18:34:10Z",
+   "metrics": {
+    "likes": 1624,
+    "reposts": 218,
+    "quotes": 115,
+    "replies": 148,
+    "views": 106093
+   },
+   "confirmed_by": [
+    "@TeslaSI",
+    "@poteto"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Livestream only: no paper, numbers, weights or API to check.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers are entertained and ask whether it is really autonomous; official replies say it sees only pixels and outputs inputs like a human, described as an early beta.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Hugging Face releases UltraTerminal RL environments; a harness adapter lifts Qwen3.8-27B from 39% to 55% on Terminal-Bench 2.1",
+   "url": "https://x.com/ben_burtenshaw/status/2127787319482630542",
+   "handle": "@ben_burtenshaw",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "UltraTerminal is a suite of validated, runnable RL environments built from merged PRs (Repo2RLEnv) plus converted SWE-smith and SWE-Gym tasks in Harbor format, screened for learnable tasks. Training in the Pi harness raised Qwen3.8-27B pass@1 from 39% to 55% and Inkling 2 Mini from 56.2% to 70.8% with a full hour.",
+   "kind": "dataset",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+    "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
+    "https://huggingface.co/blog/harness-adapters-at-scale"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-01T15:30:03Z",
+   "metrics": {
+    "likes": 118,
+    "reposts": 18,
+    "quotes": 2,
+    "replies": 14,
+    "views": 9303
+   },
+   "confirmed_by": [
+    "@huggingface",
+    "@yb2698"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "268 MB looped adapter on frozen Qwen3.8-Flash-Next raises LiveCodeBench v6 from 77.7% to 85.7% with 33.5% fewer thinking tokens",
+   "url": "https://x.com/superalesha/status/2127826341831553100",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Looping core layers 16 to 31 twice (70.2M trainable parameters) on the frozen 125B model improved pass rate by 8 points on full 64k LiveCodeBench v6, cut 64k truncations from 30 to 11, and ran faster in wall-clock time. Adapter, GGUF and code are published.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+    "https://github.com/alesha-pro/Strata/tree/feat/looped-qwen4exp",
+    "https://huggingface.co/alesha-pro/Qwen3.8-Flash-Next-abliterated-GSQ-RCO-Strata-GGUF"
+   ],
+   "vendor": "alesha-pro",
+   "posted_at": "2026-12-01T18:05:07Z",
+   "metrics": {
+    "likes": 131,
+    "reposts": 13,
+    "quotes": 0,
+    "replies": 14,
+    "views": 3998
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Ai2 releases DR Tulu 2, an open 4B deep research agent that beats Tongyi DeepResearch by 9.7 points on average",
+   "url": "https://x.com/allen_ai/status/2127798089943556132",
+   "handle": "@allen_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "DR Tulu 2 is trained with Ai2's new DR-Anything framework in simulated search environments; across 10 benchmarks it averages 9.7 points above Tongyi DeepResearch with a page summarizer. Code is on GitHub.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/allenai/dr-tulu2"
+   ],
+   "vendor": "Ai2",
+   "posted_at": "2026-12-01T16:12:51Z",
+   "metrics": {
+    "likes": 196,
+    "reposts": 35,
+    "quotes": 17,
+    "replies": 21,
+    "views": 13786
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Pruna open-sources decoder-free DWD versions of Qwen-Image-2.1-Turbo and FLUX.2 Klein 4B",
+   "url": "https://x.com/PrunaAI/status/2127810001754370104",
+   "handle": "@PrunaAI",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Following the DWD paper, Pruna removed the VAE decoder so P-Q-Image-2.1-DWD and P-Flux-2-Klein-4B-DWD generate images without one; diffusers and ComfyUI weights are on Hugging Face, the first drop of a 24-day release calendar.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/PrunaAI/P-Q-Image-2.1-DWD",
+    "https://huggingface.co/PrunaAI/P-Flux-2-Klein-4B-DWD",
+    "https://huggingface.co/PrunaAI/P-Q-Image-2.1-DWD-Comfy",
+    "https://huggingface.co/PrunaAI/P-Flux-2-Klein-4B-DWD-Comfy"
+   ],
+   "vendor": "Pruna AI",
+   "posted_at": "2026-12-01T17:00:11Z",
+   "metrics": {
+    "likes": 41,
+    "reposts": 11,
+    "quotes": 3,
+    "replies": 10,
+    "views": 2170
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Modal's Spindle: an open-source, Tinker-compatible training API, about 83% cheaper than Tinker on some workloads in alphaXiv's tests",
+   "url": "https://x.com/modal/status/2127822312099688800",
+   "handle": "@modal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Spindle is a customizable training API that keeps Tinker's interface. An alphaXiv case study across evals, training a 4B decision model and a multi-run RL job found consistent cost wins and competitive throughput.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Modal",
+   "posted_at": "2026-12-01T17:49:06Z",
+   "metrics": {
+    "likes": 58,
+    "reposts": 7,
+    "quotes": 1,
+    "replies": 0,
+    "views": 3266
+   },
+   "confirmed_by": [
+    "@askalphaxiv"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ShengShu open-sources Motubrain 2.0, a 20B world action model plus an 8B Nano, with 288 hours of real robot data",
+   "url": "https://x.com/motubrain/status/2127807601115091123",
+   "handle": "@motubrain",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The release includes pretrain, distilled, SFT and eval checkpoints, real-robot execution code, 36k+ episodes and an editable agent harness; serving support is live in SGLang Diffusion and vLLM-Omni.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "ShengShu",
+   "posted_at": "2026-12-01T16:50:39Z",
+   "metrics": {
+    "likes": 23,
+    "reposts": 2,
+    "quotes": 2,
+    "replies": 4,
+    "views": 1974
+   },
+   "confirmed_by": [
+    "@sgl_project"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The posts carry no weights or repo link to check.",
+    "source": null
+   }
+  },
+  {
+   "title": "DesignWorld: open RL environments and 3,000+ hours of computer-use data for recreating designs across 14+ design apps",
+   "url": "https://x.com/adithya_s_k/status/2127825084417212705",
+   "handle": "@adithya_s_k",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A model gets a target design and an empty canvas and must rebuild it layer by layer with mouse and keyboard; the authors post-trained Qwen3.6-35B-A3B with SFT and RL and report state of the art for its size, with Daytona sandboxes.",
+   "kind": "dataset",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "DesignWorld (with Perpetual SI)",
+   "posted_at": "2026-12-01T18:00:07Z",
+   "metrics": {
+    "likes": 102,
+    "reposts": 8,
+    "quotes": 0,
+    "replies": 10,
+    "views": 2688
+   },
+   "confirmed_by": [
+    "@SergioPaniego"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No dataset, repo or benchmark numbers linked in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Claude as trusted issuer for plugin auto-connect is now generally available on Team and Enterprise",
+   "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "MCP servers that accept Claude as a trusted issuer can now auto-connect for whole teams when members sign in to Claude, moving the November launch to GA with enterprise-managed auth docs.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.com/docs/connectors/building/enterprise-managed-auth"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-01T18:55:27Z",
+   "metrics": {
+    "likes": 548,
+    "reposts": 29,
+    "quotes": 9,
+    "replies": 47,
+    "views": 62438
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Kiro memories now carry across Kiro and Kiro Crew, with import from other coding agents",
+   "url": "https://x.com/kirodotdev/status/2127794960292290616",
+   "handle": "@kirodotdev",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Kiro's learned memory follows the user between the IDE and the shared Kiro Crew workspace, and memories can be brought over from another coding agent.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://kiro.dev/blog/memory/"
+   ],
+   "vendor": "AWS Kiro",
+   "posted_at": "2026-12-01T16:00:25Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 7,
+    "views": 2093
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "GitHub Copilot technical report: merging three code-editing models into one unified inline suggestions model",
+   "url": "https://x.com/code/status/2127814898730033158",
+   "handle": "@code",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The VS Code team published the research, training approach and experiments behind combining Copilot's separate inline editing models into a single model.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model"
+   ],
+   "vendor": "GitHub / Microsoft",
+   "posted_at": "2026-12-01T17:19:39Z",
+   "metrics": {
+    "likes": 35,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 4,
+    "views": 5758
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Warp Factory Blueprints: define agent workflow stages, transitions and human gates as code",
+   "url": "https://x.com/warpdotdev/status/2127817777096384544",
+   "handle": "@warpdotdev",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Blueprints is an open code format for software-factory workflows with live diagrams and self-improvement, meant to replace hard-to-measure prompt and skill-file pipelines.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/i/article/2127818674778124288"
+   ],
+   "vendor": "Warp",
+   "posted_at": "2026-12-01T17:31:05Z",
+   "metrics": {
+    "likes": 39,
+    "reposts": 7,
+    "quotes": 4,
+    "replies": 3,
+    "views": 4708
+   },
+   "confirmed_by": [
+    "@zachlloydtweets"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No repo or measurements linked.",
+    "source": null
+   }
+  },
+  {
+   "title": "RoboColosseum: Gemini 4 Neon overtakes Gemini 4 Hydrogen in hundreds of blind zero-shot real-robot comparisons",
+   "url": "https://x.com/RoboColosseum/status/2127803557172940895",
+   "handle": "@RoboColosseum",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "In one day of blind, zero-shot head-to-heads on bimanual YAM and SO-101 robots, Neon quickly moved ahead of Hydrogen, showing a general-purpose model controlling real arms out of the box.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "RoboColosseum",
+   "posted_at": "2026-12-01T16:34:35Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 6,
+    "views": 927
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "LightX2V releases H3 Turbo Fusion, a merged 4-step and 8-step H3 video finetune with a Space",
+   "url": "https://x.com/linoy_tsaban/status/2127802431530795421",
+   "handle": "@linoy_tsaban",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "The finetune combines three LoRAs (LightX2V turbo, Pika Flex and Larry Turbo v4 EMA) and ships a lighter r32 per-layer SVD variant.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion",
+    "https://huggingface.co/spaces/hugging-apps/minimax-h3-turbo-fusion"
+   ],
+   "vendor": "LightX2V",
+   "posted_at": "2026-12-01T16:30:06Z",
+   "metrics": {
+    "likes": 41,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 2,
+    "views": 2355
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "4K4World reconstructs a 4K 3D Gaussian Splatting scene in about 2 seconds on one RTX 4090",
+   "url": "https://x.com/YuanLiu41955461/status/2127796162032005492",
+   "handle": "@YuanLiu41955461",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Feed-forward reconstruction of forward-facing scenes at 4K, with code and a Hugging Face demo.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://weiyixue999.github.io/4K4World.github.io/",
+    "https://huggingface.co/spaces/WEIYIXUE/4K4World"
+   ],
+   "vendor": "4K4World authors",
+   "posted_at": "2026-12-01T16:05:12Z",
+   "metrics": {
+    "likes": 64,
+    "reposts": 10,
+    "quotes": 1,
+    "replies": 1,
+    "views": 2302
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "GEPA-Curator: an agent that picks which tasks and past successes a self-improving agent should learn from",
+   "url": "https://x.com/sehoonkim418/status/2127608615079223603",
+   "handle": "@sehoonkim418",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "It sits on top of optimizers like GEPA without changing them and filters noisy experience (broken pages, missing tools, flaky judges, infeasible tasks); paper, code and project page are public.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2610.37651",
+    "https://github.com/gepa-ai/gepa/pull/560",
+    "https://zack041.github.io/project/gepa-curator"
+   ],
+   "vendor": "GEPA",
+   "posted_at": "2026-12-01T03:39:57Z",
+   "metrics": {
+    "likes": 100,
+    "reposts": 20,
+    "quotes": 2,
+    "replies": 5,
+    "views": 3739
+   },
+   "confirmed_by": [
+    "@FanNie1208"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Colleague-bench measures how well agents collaborate with people: who to ask, when, and what to do when answers are wrong or late",
+   "url": "https://x.com/canz101/status/2127447590396428459",
+   "handle": "@canz101",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A benchmark of human-collaboration skills for agents in enterprise settings, with results in the thread; OpenAI's Greg Brockman cited GPT-6.2's score.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://zavo.ai/colleague-bench"
+   ],
+   "vendor": "Zavo",
+   "posted_at": "2026-11-30T17:00:06Z",
+   "metrics": {
+    "likes": 905,
+    "reposts": 58,
+    "quotes": 57,
+    "replies": 96,
+    "views": 540621
+   },
+   "confirmed_by": [
+    "@gdb"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Prime Intellect fuses load balancing into its Mega MoE kernel for up to 6x faster MoE layers under skewed routing",
+   "url": "https://x.com/PrimeIntellect/status/2127846579549900979",
+   "handle": "@PrimeIntellect",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "When one expert is flooded with tokens, the kernel splits its work across GPUs with spare capacity instead of waiting on the busiest GPU.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Prime Intellect",
+   "posted_at": "2026-12-01T19:25:32Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 285
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Omarchy comes to NVIDIA RTX Spark laptops with TensorFold local inference built in (experimental builds)",
+   "url": "https://x.com/dhh/status/2127793121744314526",
+   "handle": "@dhh",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "DHH and NVIDIA's community team are shipping experimental Linux builds for RTX Spark laptops, with Omarchy picking default local models and integrating TensorFold.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Omarchy / NVIDIA",
+   "posted_at": "2026-12-01T15:53:07Z",
+   "metrics": {
+    "likes": 898,
+    "reposts": 53,
+    "quotes": 17,
+    "replies": 58,
+    "views": 47935
+   },
+   "confirmed_by": [
+    "@ashxhart",
+    "@MiaAI_lab",
+    "@gerdelgado",
+    "@Teknium"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Experimental builds announced at GTC D.C.; no download or numbers linked.",
+    "source": null
+   }
+  },
+  {
+   "title": "GLM 5.3 Derisked on four DGX Sparks: decode up 7.1% by default and an opt-in 5-bit KV cache for 33% more context",
+   "url": "https://x.com/javierbits/status/2127824776173367701",
+   "handle": "@javierbits",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Measured on four Sparks in a ring with byte-identical outputs: prose 25.1 to 27.1 tok/s, code 39.2 to 42.0; the q5 KV cache cut KV memory 25% and ran a 196,608-token window for 30 minutes with no failures.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "community recipe",
+   "posted_at": "2026-12-01T17:58:54Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 1,
+    "views": 873
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Wall-power test of four DGX Sparks: prefill peaks near 810 W, decode settles at 620 to 630 W",
+   "url": "https://x.com/wei_wang/status/2127797128508424577",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Running DeepSeek V4.1 Flash across four Sparks drew about 220 W idle, about 808 W during long-prompt prefill and 620 to 630 W while generating; the thread also sizes a UPS for clean shutdown.",
+   "kind": "other",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "NVIDIA forum users",
+   "posted_at": "2026-12-01T16:09:02Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 376
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Granite Docling V2 2B ranks #2 of 28 on a historical-books OCR benchmark; cap scans near 2048 px",
+   "url": "https://x.com/vanstriendaniel/status/2127831926564102316",
+   "handle": "@vanstriendaniel",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Daniel van Strien's run puts IBM's new 2B model second; raw 300 to 400 DPI scans gave worse CER (0.0401) and took 2.25x longer than downscaled input.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "IBM Granite",
+   "posted_at": "2026-12-01T18:27:19Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 3,
+    "views": 895
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Notion Notetaker captures meetings into long-term memory that Notion agents can use",
+   "url": "https://x.com/NotionHQ/status/2127810930700386391",
+   "handle": "@NotionHQ",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "A built-in meeting notetaker records ideas, decisions and next steps and feeds them to memory for users, teams and their agents.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Notion",
+   "posted_at": "2026-12-01T17:03:53Z",
+   "metrics": {
+    "likes": 334,
+    "reposts": 21,
+    "quotes": 14,
+    "replies": 26,
+    "views": 31716
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/cgtwts/status/2127821224630006185",
+   "reason": "Reaction post contrasting lab leaders' quotes; the CellGemma release it quotes is kept from the sweep."
+  }
+ ],
+ "saved_note": "The archive (last AI bookmark sync 2026-12-01T17:28Z) added nothing since 15:30Z, so 1 get_users_bookmarks read (20 newest) was spent; 1 save is new and not yet in the archive (cgtwts, rejected above). No note was sent to any agent.",
+ "list_posts_read": 185,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (95 posts) reached 16:34Z, page 2 (90 posts) reached 09:05Z, so every list member is covered since 15:30Z.",
+ "fallback_note": "4 OR queries for the curated non-list accounts returned 23, 25, 23 and 25 posts; one second page for query 2 returned 10 posts back to 15:36Z. Queries 1, 3 and 4 reached 15:30 to 15:32Z, and query 2 leaves 15:30 to 15:36Z unread, a small gap.",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links, release words) returned 25 posts, mostly Ergo reposts, listicles and non-AI repos; min_likes seemed not to filter. Nothing new kept from it. 1 security search.",
+ "deep_reads": 6,
+ "deep_read_note": "Replies read (20 each) for Ergo (Bezos thread), CellGemma, AISI Zero Energy, Grok Bot events, Groktimus and ty 1.0. ty 1.0 was then dropped as a non-AI Python tool. No Community Notes through the API.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call as the originals (metrics only): AGY terms 15,790 likes; Embo Cortex 1,260; AA-PersonalityBench 1,177; RightNow Duplex 757; HF State of Open Source 723; Warp harness benchmark 58; Inkling 2 Mini vs Qwen on Spark 55; TensorFold 1,020 tok/s recipe 31. Doubt levels unchanged; no Community Notes or retractions. A widely shared claim (3,727 likes) of an Antigravity suspension for wrapping antigravity-cli in omp was read but not kept: it is one user's report, and a Google DevRel reply says only the unmodified ACP or headless CLI path is allowed.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 15:30Z, 0 results; block.xyz/dessa still shows a waitlist and demo clips. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read or saved kept item has a clip over 60 s: Ergo, CellGemma (GoogleDeepMind post), AISI and ty have no video, Grok Bot's clip is 25 s, and Groktimus is a live broadcast. Motubrain 2.0 (5 min) and Warp Blueprints (4 min) were not deep-read.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-mgxv-x66r-gh74",
+   "matched": "LiteLLM (stack.json): CVE-2026-136538 virtual-key model alias authorization flaw, fixed in v1.104.0+; Spark and Mini versions unverified"
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-v36f-rjg3-3v46",
+   "matched": "Node.js / npm (stack.json match term npm): websocket-driver < 0.8.0 CVE-2026-140004, critical 9.1, crash or duplicated messages from an unauthenticated client on draft75/76 handshakes; fixed 0.8.0. Not found on the box; fleet presence unknown (transitive dep of faye-websocket and sockjs-based dev servers)."
+  }
+ ],
+ "bus_posted": [
+  {
+   "title": "Check LiteLLM proxy is 1.104.0 or later (CVE-2026-136538)",
+   "kind": "cve",
+   "http": 201,
+   "at": "2026-12-01T19:32:13Z"
+  }
+ ],
+ "bus_note": "websocket-driver was not posted: a server-side DoS that needs an exposed WebSocket server on the old draft protocols, and nothing shows the fleet running one. Docker Sandboxes CVE-2026-136998 was recirculated and was already posted on 2026-11-30.",
+ "security_na": [
+  {
+   "url": "https://x.com/securigeek/status/2127835101073670544",
+   "reason": "Docker Sandboxes CVE-2026-136998 (fixed 0.55.0) recirculated; already posted to the Mini bus 2026-11-30T23:31Z."
+  },
+  {
+   "url": "https://x.com/omniline_app/status/2127840388920627275",
+   "reason": "PyTables (tables) CVE-2026-134019 unpickling crafted .h5 files; PyTables is not in stack.json."
+  },
+  {
+   "url": "https://x.com/bghsecurityllc/status/2127832708273312116",
+   "reason": "CryptoAPIs MCP servers CVE-2026-138026 (no auth) recirculated in a weekly recap; logged Nov 27 to 29 and not in the fleet."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127822044314079392",
+   "reason": "GitHub malware advisories for obscure npm packages (polyfill-es-shims, @bellachu/bails and baileys, shadowx-database, tunnel-zx-*, runtime-htch, ts-hyper-utils, transform-flow-strip-types, yuliawhh); none are fleet dependencies."
+  },
+  {
+   "url": "https://x.com/lmcache/status/2127820521924665447",
+   "reason": "LMCache v0.5.8 security fixes; LMCache is not in stack.json."
+  },
+  {
+   "url": "https://x.com/bitbisonlabs/status/2127836107123413315",
+   "reason": "Commentary on the earlier LiteLLM release-pipeline compromise; no new incident."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/alesha-pro/Strata",
+   "why": "Code for the looped Qwen3.8-Flash-Next adapter (kept); individual author, license unchecked."
+  },
+  {
+   "url": "https://github.com/allenai/dr-tulu2",
+   "why": "Ai2's open 4B deep research agent (kept); Ai2 is a trusted org, but check the license before any run."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@ClaudeDevs",
+   "@SergioPaniego",
+   "@googlegemma"
+  ],
+  "note": "No follows done in this run (browser follows are the owner's). Central day Dec 1 already has 3 logged follows (@METR_Evals and @victormustar at about 5:45 AM CT, @antigravity at about 9:32 AM CT), so the daily limit is used; week Nov 30 to Dec 6 is 6 of 15. Candidates carry to Dec 2."
+ },
+ "skipped": "ty 1.0 Python type checker (not AI); Mirai on-device Mac assistant (closed beta waitlist); Nemotron 4 Super (expected early 2027) and Cartesia joining the Nemotron Coalition (announcement and business); Kiro enterprise management GA and Snowflake CoCo Bots private preview (enterprise and preview); TorchTLX (merged with TLX.ops kept at 15:30); ElevenLabs Scribe in Nothing Ear and Hume in Human+ (partnerships); Obvious and Axe Build (launch and business); Halo competition prize pool (contest); AA BioBench-Hard partnership and AA Progress Index (no results or commentary); Qwen-Audio-3.1-TTS-Plus #1, OCRia-nano-1 stats, Olmicro, Unlimited-SVG, specbench-cli, Reflection Iris and the HF State of Open Source reposts (kept earlier); Antigravity omp suspension claim (single user report); superalesha's Anthropic lobbying post (political commentary, sensational); Kylon CRM, Replit and LangChain events and courses (promotion); turbopuffer percentiles, Mojo Advent of Code, Hetzner and 1Password posts (not AI); levelsio, scaling01 and adarshsolanki threads (opinion).",
+ "errors": []
+}
