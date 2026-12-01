@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-01T11:25:00Z",
+  "updated_at": "2026-12-01T15:30:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 27,
+  "calls_used_today": 41,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-01T11:25:00Z",
-    "items": 14,
+    "ran_at": "2026-12-01T15:30:00Z",
+    "items": 15,
     "queries": 10,
-    "deep_reads": 1,
+    "deep_reads": 2,
     "rechecks": 8,
     "flagged": 4,
-    "saved_in": 0,
-    "saved_kept": 0,
+    "saved_in": 5,
+    "saved_kept": 4,
     "videos": 0,
     "security_forwarded": 0,
-    "list_posts_read": 97,
+    "list_posts_read": 90,
     "list_pages": 1,
     "bus_posts": 0,
     "bus_pending": 0
@@ -26,7 +26,7 @@
     "active": 73,
     "retired": 8
   },
-  "follows_this_week": 3,
+  "follows_this_week": 5,
   "unfollow_suggestions": [],
   "prompt_feedback": [
     "Sweep 02:57Z: calls_used_today counted for UTC day 2026-11-12 (5 so far; X shows 997 of 1000 left shared). No new saves in the 20 newest bookmarks (all in the archive). Follows skipped, no browser.",
@@ -103,10 +103,11 @@
     "Sweep 23:25Z: the prompt's Fleet stack section still says to forward security leads to Bouncer via security_forwarded; in practice (owner routing since 2026-11-23) verified stack-touching items go straight to the Mini event bus, so this run used bus_posted and left security_forwarded empty. Suggest updating that section. Also consider adding Docker Sandboxes (sbx) as its own stack.json component or match term, since two sbx CVEs (CVE-2026-126139, CVE-2026-136998) landed in a week and fleet presence is unknown.",
     "Sweep 03:21Z Dec 1: Vite CVE-2026-140097 (critical dev-server RCE, fixed 7.3.8) surfaced in Japanese CVE roundups; Vite is not in stack.json, yet a read-only check found four vulnerable copies under ~/masterportfolio on the Mini. Suggest adding Vite (and other dev servers reachable over Tailscale) to stack.json. Also, newly written MCP result files under /cursor/stores stayed unreadable to shell cp for over 5 minutes this run; Read with byte ranges worked.",
     "Roster review 2026-12-01: previous review put the @ElorianAI retire date at 2026-12-04 from a wrong last_qualifying_post; the roster field said 2026-10-16, so it reached 45 days today. Promotion rule (2+ sweep items) is only checkable over the 14 days of kept sweep files.",
-    "Sweep 11:25Z Dec 1: the security discovery search was flooded by @JeffLiford GitHub malware-report bot posts (about 20 baileys npm forks in one hour), so 25 results covered only 10:09Z to 11:23Z and a second search excluding them was needed. Suggest the prompt allow -from: exclusions for known advisory-relay bots in security discovery. Also, min_likes: in search_posts_all did not filter the capability discovery search."
+    "Sweep 11:25Z Dec 1: the security discovery search was flooded by @JeffLiford GitHub malware-report bot posts (about 20 baileys npm forks in one hour), so 25 results covered only 10:09Z to 11:23Z and a second search excluding them was needed. Suggest the prompt allow -from: exclusions for known advisory-relay bots in security discovery. Also, min_likes: in search_posts_all did not filter the capability discovery search.",
+    "Sweep 15:30Z Dec 1: inbox/x-follows.json did not log the @METR_Evals and @victormustar follows recorded in the 11:25Z sweep file (commit 89eb414), and x-status had follows_today 3 / follows_this_week 3 against the file's 2 of 3 and 5 of 15. I added both to x-follows.json from that record and set the counters to 2 and 5. The X search ignored min_likes in the security query (it returned 0-like posts), so the security search is still noisy."
   ],
   "errors": [],
-  "follows_today": 3,
+  "follows_today": 2,
   "last_roster_review": {
     "date": "2026-12-01",
     "reads": 1,
@@ -153,6 +154,6 @@
     "sunday_drafts": false,
     "notes": "Run from the box; Tuesday so no drafts. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (declined earlier) and @0xCodila (engagement-bait hype posts, not added); others already on roster. Promoted 5 trials with 2+ sweep items in the kept files. Retired @ElorianAI (verified with 1 get_users_posts read) and removed from the List. No candidates searched. No source leads added. Pruned sweep files dated before 2026-11-17."
   },
-  "follows_skipped": "2026-12-01T11:25Z sweep: no browser, so no follows; @METR_Evals and @victormustar remain candidates for Central day Dec 1 (0 of 3 used). Week Nov 30 to Dec 6 at 3 of 15.",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-01 (X reset at 00:00Z): 14 by the 10:30Z roster review (incl. the 03:21Z sweep) + 13 at 11:25Z (1 list page, 5 roster OR searches incl. one second page, 2 security searches, 1 capability discovery, 1 horizon, 1 get_posts_by_ids for originals plus 8 rechecks, 1 reply search and 1 quote read for the deep read; owner saves from the archive) = 27 of 450. X header showed 978 of 1000 shared reads left mid-run (resets 2026-12-02T00:00Z)."
+  "follows_skipped": "2026-12-01T15:30Z sweep: no browser, so no follows. Candidates @antigravity, @claudedevs, @sergiopaniego (first-hand, 5+ items in 30 days, no doubt 2+). Central day Dec 1: 2 of 3 used; week Nov 30 to Dec 6: 5 of 15.",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-01 (X reset at 00:00Z): 27 through the 11:25Z sweep + 14 at 15:30Z (1 list page, 4 roster OR searches plus 3 second pages, 1 discovery, 1 security, 1 horizon, 1 get_posts_by_ids for originals plus 8 rechecks, 2 reply searches for deep reads; owner saves from the archive) = 41 of 450. X header showed 961 of 1000 shared reads left (resets 2026-12-02T00:00Z)."
 }

@@ -1,0 +1,557 @@
+{
+ "ran_at": "2026-12-01T15:30:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-01T11:25:00Z",
+ "queries": 10,
+ "calls": 14,
+ "items": [
+  {
+   "title": "AA-PersonalityBench: Gemini 4 Neon scores highest on expressiveness and informativeness but lowest on conviction",
+   "url": "https://x.com/ArtificialAnlys/status/2127769424635568295",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Artificial Analysis compares how models talk rather than how capable they are: Neon scores 92 on expressiveness and 88 on informativeness against Claude Fable 5.2 (82, 59) and GPT-6.2 Astra (63, 30), but only 35 on conviction (Fable 73, Astra 59) and 70 on slop, where higher means more filler. Useful for picking a model by style, for example one that commits to a recommendation.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai/"
+   ],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-01T14:18:00Z",
+   "metrics": {
+    "likes": 480,
+    "reposts": 30,
+    "quotes": 12,
+    "replies": 44,
+    "views": 28572
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask whether slop is judged by an LLM from one model family and whether Neon's higher scores partly reflect much longer answers (about 800 words vs a 446 median, per one reply).",
+    "source": "https://x.com/xdezzyy/status/2127784818192638282"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many replies stress that this is a style benchmark, not a capability ranking, and that a high slop score is bad; some question the judge setup and length effects, others say conviction matters most for coding.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Hugging Face State of Open Source AI, Fall 2026: 3M public models, open models lead AA's Cyber Index, 1 in 7 new repos made by agents",
+   "url": "https://x.com/ClementDelangue/status/2127775213890744673",
+   "handle": "@ClementDelangue",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Hugging Face's twice-yearly report counts over 3 million public models, 1 million datasets and 1.5 million Spaces. It finds that papers using only open models outnumber closed-only papers 3 to 1 at recent NeurIPS, ICLR and ICML, that agent-tagged clients created about 1 in 7 new repos in September, and that Qwen has over 170,000 derivatives.",
+   "kind": "other",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-01T14:41:00Z",
+   "metrics": {
+    "likes": 203,
+    "reposts": 49,
+    "quotes": 11,
+    "replies": 34,
+    "views": 8485
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies focus on the Qwen derivative count and the papers ratio; a few say discovery among millions of repos and dead weights is the real problem now.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Rapid-MLX 1.1.3 adds native LoRA fine-tuning on Apple Silicon and speeds Inkling 2 Mini from 56 to 80 tok/s",
+   "url": "https://x.com/rapidmlx/status/2127759314035311038",
+   "handle": "@rapidmlx",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The Apache 2.0 MLX inference server for Macs now fine-tunes LoRA adapters natively, from its CLI, desktop app or local OpenAI-compatible API. The project reports 98.75% top-1 token match against baseline over 47k positions and 85.7% GPQA Diamond for Inkling 2 Mini, against the publisher's 86.6%.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/raullenchai/Rapid-MLX"
+   ],
+   "vendor": "Rapid-MLX",
+   "posted_at": "2026-12-01T13:38:00Z",
+   "metrics": {
+    "likes": 123,
+    "reposts": 33,
+    "quotes": 1,
+    "replies": 8,
+    "views": 5441
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "transformers serve splits the model and API servers into separate processes and streams 58k tokens/s on one server, 124k on two",
+   "url": "https://x.com/LysandreJik/status/2127771821680587192",
+   "handle": "@LysandreJik",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Hugging Face moved generation into its own process and cut the work done per token: tokenization runs on a dedicated thread and there is one message per generation step. In a fake-model benchmark with 256 clients, one API server streams 58k tokens/s and two servers sharing one model copy reach 124k, so the GPU, not Python, becomes the bottleneck.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/huggingface/transformers/pull/50927"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-01T14:28:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 339
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Meta and AMD publish TLX.ops: GEMM and LayerNorm kernels for Blackwell, Hopper, MI350x and MI300x with code",
+   "url": "https://x.com/PyTorch/status/2127764837757329659",
+   "handle": "@PyTorch",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A PyTorch blog post explains, from first principles, how GEMM and LayerNorm kernels are tuned for each GPU architecture on both NVIDIA and AMD, links the kernel code, and covers the hardware features and design tradeoffs.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/"
+   ],
+   "vendor": "Meta, AMD",
+   "posted_at": "2026-12-01T14:00:00Z",
+   "metrics": {
+    "likes": 110,
+    "reposts": 8,
+    "quotes": 1,
+    "replies": 2,
+    "views": 4465
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Google DeepMind finds off-the-shelf video models learn from example clips in the prompt, cutting error about 5.9% per doubling",
+   "url": "https://x.com/dair_ai/status/2127769193009573911",
+   "handle": "@dair_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Gemini Omni 1.1 and Seedance 2.5 improve over zero-shot when given example clips, with no fine-tuning or architecture changes. Error falls steadily as examples are added, and combining examples with best-of-N sampling helps more than either does alone.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.40122"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-01T14:18:00Z",
+   "metrics": {
+    "likes": 34,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 6,
+    "views": 2790
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "On one DGX Spark at a 128K prompt, Inkling 2 Mini starts answering in 29 s against 142 s for Qwen3.8-27B",
+   "url": "https://x.com/niklaslenz_ai/status/2127764918510174355",
+   "handle": "@niklaslenz_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A builder measured time to first token on a single DGX Spark with a 128K-token prompt and found Inkling 2 Mini about 5x faster to start than Qwen3.8-27B, and faster at writing code too. This matters for long-context agent work, where prefill time dominates.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Thinking Machines (model)",
+   "posted_at": "2026-12-01T14:01:00Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 2,
+    "quotes": 2,
+    "replies": 6,
+    "views": 6237
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-user measurement shown in a 26 s clip; runtime, quantization and settings are not published.",
+    "source": "https://x.com/niklaslenz_ai/status/2127764918510174355"
+   }
+  },
+  {
+   "title": "Recipe: Inkling 2 Mini at 1,020 tok/s on TensorFold with a MacBook linked over Thunderbolt 5 to an RTX 5090",
+   "url": "https://x.com/petruspennanen/status/2127737477372735564",
+   "handle": "@petruspennanen",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A published recipe splits Inkling 2 Mini across a MacBook and an RTX 5090 connected by Thunderbolt 5 using TensorFold, building on earlier Mac plus CUDA cluster work, and reports 1,020 tokens per second.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/ThinkOffApp/mac-amd-cuda-llm-cluster/blob/main/recipes%2Finkling-2-mini-rtx5090-mac%2FREADME.md"
+   ],
+   "vendor": "ThinkOffApp",
+   "posted_at": "2026-12-01T12:12:00Z",
+   "metrics": {
+    "likes": 27,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 4,
+    "views": 2102
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post does not say whether 1,020 tok/s is prefill, decode or batched throughput; the repo has no license.",
+    "source": "https://github.com/ThinkOffApp/mac-amd-cuda-llm-cluster"
+   }
+  },
+  {
+   "title": "90 seconds of ocr-decision-0.8b labeling ($0.28) distils a CPU-only XGBoost PDF router that beats the FinePDFs router",
+   "url": "https://x.com/vanstriendaniel/status/2127748354524279193",
+   "handle": "@vanstriendaniel",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Using the 0.8B decision model only as a labeler for 6,560 Common Crawl 2026 PDF pages, then training an XGBoost router on CPU, lifts needs-OCR F1 from 0.595 to 0.777 and missing-layer recall from 84% to 97%, and cuts VLM OCR GPU spend by 37%.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/davanstrien/ocr-decision-0.8b"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-01T12:55:00Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 0,
+    "views": 1185
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "tiny-voca-de: a 20 MB German TTS with two voices that runs 270x faster than real time on a CPU",
+   "url": "https://x.com/0xMarsel/status/2127733169105309869",
+   "handle": "@0xMarsel",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An Apache 2.0 German port of tiny-voca with 4.5M parameters generates speech without a neural vocoder. It runs 270x real time on a CPU (124x on one core) against Piper's 58x, and Whisper recognizes about 95% of its words. Keeping the phonemizer loaded took it from 55x to 270x.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/marselnenaj/tiny-voca-de",
+    "https://huggingface.co/n4ze3m/tiny-voca"
+   ],
+   "vendor": "Independent",
+   "posted_at": "2026-12-01T11:54:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 171
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Terrain-Grounded Imagination: legged-robot locomotion trained inside a world model matches sim policies and trains up to 6.1x faster",
+   "url": "https://x.com/MatthiasCaro/status/2127725765936500746",
+   "handle": "@MatthiasCaro",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "ETH Zurich's Robotic Systems Lab trains perceptive locomotion in a world model with differentiable terrain lookups, matching policies trained in simulation, extending to 3D perception and transferring to real hardware. Paper and MIT code are public.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2611.41771",
+    "https://github.com/leggedrobotics/terrain-grounded-imagination"
+   ],
+   "vendor": "ETH Zurich",
+   "posted_at": "2026-12-01T11:25:00Z",
+   "metrics": {
+    "likes": 50,
+    "reposts": 6,
+    "quotes": 1,
+    "replies": 3,
+    "views": 1553
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Google rewrites the Antigravity terms so other harnesses may call AGY (save of an item kept at 03:21Z)",
+   "url": "https://x.com/_mohansolo/status/2127598572006744189",
+   "handle": "@_mohansolo",
+   "group": "labs",
+   "origin": "saved",
+   "summary": "The updated terms allow calling the unmodified AGY harness from other harnesses, and a violation now affects only Antigravity access, with an appeal path, not the wider Google account.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://antigravity.google/terms"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-01T03:00:03Z",
+   "metrics": {
+    "likes": 14987,
+    "reposts": 1171,
+    "quotes": 1106,
+    "replies": 1463,
+    "views": 1806497
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers whose AGY access was already banned say their appeals have gone unanswered, so whether the new appeal path works is untested.",
+    "source": "https://x.com/m0xu_lab/status/2127606442186493990"
+   }
+  },
+  {
+   "title": "Google AI Studio now hosts all Gemini API docs with an OpenAPI spec, llms.txt and per-page markdown for agents (save of an item kept Nov 30 19:21Z)",
+   "url": "https://x.com/GoogleAIStudio/status/2127481942493037009",
+   "handle": "@GoogleAIStudio",
+   "group": "labs",
+   "origin": "saved",
+   "summary": "The full API reference and OpenAPI spec now sit beside the guides, and every page has llms.txt and .md versions so agents can read docs cheaply.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://aistudio.google.com/social_preview/docs/"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-11-30T19:16:36Z",
+   "metrics": {
+    "likes": 2002,
+    "reposts": 151,
+    "quotes": 40,
+    "replies": 126,
+    "views": 131685
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Gemini API CLI: one-line install for Google's official command line for the Gemini API (save of an older post; CLI already kept Nov 22)",
+   "url": "https://x.com/BkashJosi/status/2115926451501531397",
+   "handle": "@BkashJosi",
+   "group": "builders",
+   "origin": "saved",
+   "summary": "The post points to Google's install script and announcement for the Gemini API CLI. Magpie already covered the CLI, so this adds no new capability.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/google-gemini/gemini-api-cli",
+    "https://aistudio.google.com/social_preview/learn/introducing-the-gemini-api-cli"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-10-29T21:59:12Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 4781
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Build Google Maps Platform apps in AI Studio from a description (save of a Nov 9 post Magpie covered Nov 10)",
+   "url": "https://x.com/GoogleAIStudio/status/2119837788937896234",
+   "handle": "@GoogleAIStudio",
+   "group": "labs",
+   "origin": "saved",
+   "summary": "AI Studio sets up Maps Platform in one click and builds map apps from a prompt, using tiles, places, weather, routing, 3D buildings and Street View.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-11-09T17:01:28Z",
+   "metrics": {
+    "likes": 4150,
+    "reposts": 399,
+    "quotes": 124,
+    "replies": 148,
+    "views": 508693
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 5,
+ "saved_kept": 4,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/LyalinDotCom/status/2119838692135055626",
+   "reason": "Reply that only links the blog post for the Maps-in-AI-Studio save kept above; duplicate."
+  }
+ ],
+ "saved_note": "The archive (AI bookmark sync run at 2026-12-01T13:28Z) added 5 records since 11:25Z: 4 kept (Antigravity terms and the AI Studio docs, both already kept earlier; the Gemini API CLI install post from Oct 29; the Maps-in-AI-Studio post from Nov 9) and 1 discarded (LyalinDotCom reply). Read from the archive only, so no bookmark X read was spent. No note was sent to any agent.",
+ "list_posts_read": 90,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page of 90 posts reached back to 2026-12-01T05:47Z, so every list member is covered since 11:25Z.",
+ "fallback_note": "4 OR queries for the 195 curated non-list accounts (s2n 3+) returned 6, 14, 25 and 10 posts; second pages for queries 1, 2 and 3 returned 0, so the window is covered.",
+ "discovery_note": "1 capability discovery search (GitHub, Hugging Face or arXiv links) and 1 security search. Discovery mostly surfaced listicles, self-promotion and items already covered (Unlimited-SVG, Olmicro, Qwen-Audio-Jev, Clairic-flash, which Magpie already covered Nov 21); Terrain-Grounded Imagination kept.",
+ "deep_reads": 2,
+ "deep_read_note": "AA-PersonalityBench (20 replies) and the HF State of Open Source report (20 replies). No Community Notes via the API. Quote posts not read to save budget.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked 8 items in the same get_posts_by_ids call as the originals (metrics only): Grok Build 34,747 likes; AGY ToS 14,987; AGY quota reset 14,447; OpenAI tensor preprint 2,541; Unlimited-SVG (aitrackerbot) 1,374; HyBioBench 207; MiniCPM5 Midtrain 46; LingSante 1.51-bit 17. Doubt levels unchanged; no Community Notes or retractions surfaced.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 11:25Z, 0 results; block.xyz/dessa still shows a waitlist and demo clips. No trigger.",
+ "videos": 0,
+ "video_note": "No kept item that was deep-read or newly saved has a new clip over 60 s worth analysing: the AI Studio docs and Maps saves are product sizzle for items covered earlier; the tiny-voca-de clip (82 s) was not deep-read.",
+ "security_forwarded": [],
+ "bus_posted": [],
+ "bus_note": "Nothing posted to the Mini bus. No new verified CVE or breaking change touching the stack: llama.cpp ZDI GGUF flaws, malicious GGUF payloads, Docker Sandboxes CVE-2026-136998 and React2Keys were all recirculated and handled in earlier sweeps.",
+ "security_na": [
+  {
+   "url": "https://www.knostic.ai/blog/an-mcp-config-doctor-that-drops-an-infostealer",
+   "reason": "Knostic: npm @guicai777/mcp-doctor 1.0.1 dropped StealC v2 on Windows. The npm registry already serves only a 0.0.1-security placeholder (package removed), it is an obscure scoped package, and nothing in stack.json installs it. Agent-tooling category noted; no action."
+  },
+  {
+   "url": "https://x.com/plyra/status/2127777890922111013",
+   "reason": "llama.cpp ZDI GGUF/mmproj parsing flaws (fixed by mid-November) recirculated; handled Nov 25 to 29."
+  },
+  {
+   "url": "https://x.com/Gael_DDOS/status/2127767810742911100",
+   "reason": "Malicious GGUF with a trailing Windows exe triggered by the chat template recirculated; logged Nov 29 to 30."
+  },
+  {
+   "url": "https://x.com/vulnipulse/status/2127770695736394080",
+   "reason": "Docker Sandboxes CVE-2026-136998 (fixed 0.55.0) recirculated; already posted to the Mini bus 2026-11-30T23:31Z."
+  },
+  {
+   "url": "https://x.com/likasanma/status/2127730437376049260",
+   "reason": "PowerShell MCP winrm_exec CVE-2026-137184 / GHSA-mf4q-589h-8gwx (password on the process command line); IMRRD/powershell-mcp is not in the fleet."
+  },
+  {
+   "url": "https://x.com/1844gun/status/2127753633379070298",
+   "reason": "React2Keys credential-theft campaign (CloudSEK) recirculated; logged Nov 30."
+  },
+  {
+   "url": "https://x.com/Jason4Barnes/status/2127774963461488931",
+   "reason": "GTIG MIDNIGHT NEPTUNE Claude Code settings backdoor (Nov 16) recirculated; logged Nov 27."
+  },
+  {
+   "url": "https://x.com/plotarmordev/status/2127730429025189969",
+   "reason": "CertiK Weight2Shell Mac-only weight backdoor research recirculated; logged Nov 30 23:25Z."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127752102239736077",
+   "reason": "GitHub malware reports for npm alwaysrizz, @rizzzdcc/alwaysrizz and cantarelas; not used anywhere in the fleet."
+  }
+ ],
+ "repos_for_gh_testing": [
+  "https://github.com/marselnenaj/tiny-voca-de",
+  "https://github.com/ThinkOffApp/mac-amd-cuda-llm-cluster",
+  "https://github.com/raullenchai/Rapid-MLX"
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@antigravity",
+   "@claudedevs",
+   "@sergiopaniego"
+  ],
+  "note": "No browser in this run, so no follows. Central day Dec 1: 2 of 3 used (@METR_Evals and @victormustar at about 5:45 AM CT); week Nov 30 to Dec 6: 5 of 15."
+ },
+ "skipped": "Physis-v1-Preview world model from BAAI (no weights, paper or benchmark link, only a teaser clip); hermes-pulse Hermes plugin (no repo link found); yb2698 spec-decoding for RL (no numbers); ReAPO prompt-optimization paper (no numbers in the post); M3 Code Control (coming soon); DeepSeek DeepInfer traffic stats (SemiAnalysis commentary; DeepInfer kept Nov 28); NVIDIA GTC DC space computing and US manufacturing (business); Gemini 4 Neon usage share on OpenRouter, Neon praise and Tinker LoRA tweet follow-ups (stats or opinion); Reflection Iris, Unlimited-SVG, Olmicro, Grok Build, Inkling v3.5 stray-call rescue (kept earlier); Cohere North for Microsoft 365 beta, LangSmith Agent Platform (enterprise features with no link or detail); Antithesis AWS Emulator (not AI); herdr Omarchy notification mod (not AI); How to Lie With Tokens/sec threads (commentary); ScaleDown and Kernel (funding); MiniCPM scholarship, ModelScope DevCon, OpenMAIC course (events or promotion); levelsio, amasad and teortaxesTex non-AI threads (politics or off-topic).",
+ "errors": []
+}
