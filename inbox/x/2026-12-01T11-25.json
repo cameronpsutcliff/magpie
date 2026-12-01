@@ -1,0 +1,524 @@
+{
+ "ran_at": "2026-12-01T11:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-01T03:21:00Z",
+ "queries": 10,
+ "calls": 13,
+ "items": [
+  {
+   "title": "Antigravity resets Gemini quota for all users and drops Gemini 3.8 Flash and Argon from the AGY model selector",
+   "url": "https://x.com/_mohansolo/status/2127648858826223888",
+   "handle": "@_mohansolo",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Google's Antigravity lead says every user's Gemini quota has been reset and that Gemini 3.8 Flash and Gemini 4 Argon are leaving AGY so capacity can be consolidated on Gemini 4 Neon. Workflows or CLI scripts that pin either model should be checked; no removal date or changelog entry was given.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [
+    "https://antigravity.google/docs/models"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-01T06:19:52Z",
+   "metrics": {
+    "likes": 11851,
+    "reposts": 702,
+    "quotes": 794,
+    "replies": 1541,
+    "views": 611255
+   },
+   "confirmed_by": [
+    "@thecsguy",
+    "@plotarmordev",
+    "@OfficialLoganK"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No date or changelog entry; the AGY models page still lists Gemini 3.8 Flash and Argon at 11:30Z, while one replier reports 3.8 Flash already gone from agy 1.5.20 with Orchestrator (Argon) still listed, and several report faster quota burn.",
+    "source": "https://x.com/dgtl_chika/status/2127721811630862584"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most replies and quotes welcome the reset and the push to Neon; a few ask whether scripts pinned to 3.8 Flash or Argon will auto-migrate, report Gemini-model errors, or say quota now drains faster.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "OpenMOSS releases ETA0-preview-27B, an Apache 2.0 open-weight embodied task agent for robots",
+   "url": "https://x.com/ModelScope2022/status/2127719356645974343",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A 27B open-weight model that plans, acts and checks task completion for robots; OpenMOSS reports 64.27% vs 56.59% for MIT PEAR on 1,640 matched simulated tasks and 9 of 10 real pick-and-place trials on a Franka arm, with a DFlash2 draft model for faster decoding.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/OpenMOSS-Team/ETA0-preview-27B",
+    "https://github.com/OpenMOSS/OpenETA",
+    "https://openmoss.ai/OpenETA/",
+    "https://modelscope.ai/collections/openmoss/OpenETA"
+   ],
+   "vendor": "OpenMOSS",
+   "posted_at": "2026-12-01T11:00:00Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 273
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Qwen-Audio-Jev: two open-weight audio judge models that classify, score and verify speech in one forward pass",
+   "url": "https://x.com/ModelScope2022/status/2127675720348647529",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Qwen-Audio-3.1-Jev (Qwen3.5-35B-A3B backbone plus a 636M audio encoder) reports 79.23% on MMAU Full, 82.38% on MMSU and 94.20% on VoxCeleb1-O; the Tiny variant (0.8B plus 160M encoder) streams voice-activity and SNR estimates every 160 ms. Weights are CC BY-NC-SA 4.0, inference code MIT.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.ai/collections/FunAudioLLM/Qwen-Audio-31-Jev"
+   ],
+   "vendor": "Alibaba Qwen",
+   "posted_at": "2026-12-01T08:06:36Z",
+   "metrics": {
+    "likes": 80,
+    "reposts": 13,
+    "quotes": 9,
+    "replies": 6,
+    "views": 3588
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Tencent HyBioBench: 19 real life-science research tasks for agents, gated against expert reference solutions",
+   "url": "https://x.com/TencentHunyuan/status/2127698207656583670",
+   "handle": "@TencentHunyuan",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Tasks come from Tencent lab researchers' own projects (genomics, single-cell, protein structure, clinical genetics, drug modeling) and run in offline containers; in a Claude Code harness GPT-6 Astra passes 78.5% of end-to-end runs and Hy4 50.8%. Tasks, grading code and environments are promised in stages.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/Tencent-Hunyuan/HyBioBench",
+    "https://tencent.ai/research"
+   ],
+   "vendor": "Tencent",
+   "posted_at": "2026-12-01T09:35:58Z",
+   "metrics": {
+    "likes": 127,
+    "reposts": 17,
+    "quotes": 6,
+    "replies": 19,
+    "views": 7768
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Task packages, grading code and environments are listed as not yet released, so results cannot be reproduced yet.",
+    "source": "https://github.com/Tencent-Hunyuan/HyBioBench"
+   }
+  },
+  {
+   "title": "Artificial Analysis launches a Safety Index scoring refusal of harmful requests, compliance on harmless ones and robustness to common attacks",
+   "url": "https://x.com/ArtificialAnlys/status/2127706704251171029",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A composite of five evals (CyberSecEval-AA, FORTRESS-AA, Iris Safety-AA, OR-Bench-AA and a new AA-Safety-Adversarial) covering offensive cyber, CBRNE, child safety and self-harm; open-weight models are run locally without safety classifiers. Anthropic and Google models take the top five places at launch.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+    "https://artificialanalysis.ai/methodology/safety-index"
+   ],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-01T10:09:43Z",
+   "metrics": {
+    "likes": 94,
+    "reposts": 6,
+    "quotes": 12,
+    "replies": 21,
+    "views": 10433
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Floodgates: lossless self-speculative decoding for looped models drafts many tokens from one loop, up to 7.5x faster",
+   "url": "https://x.com/askalphaxiv/status/2127700481937977571",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper appends mask-token slots and trains small low-rank adapters so one shallow loop drafts several future tokens, verified by the full-depth model; across seven looped models and five benchmarks it is the fastest lossless method in most settings. Code and pretrained drafters are public under Apache 2.0.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2611.33896",
+    "https://github.com/MisakiTaro0414/floodgates",
+    "https://huggingface.co/MisakiTaro0414/floodgates"
+   ],
+   "vendor": "Academic",
+   "posted_at": "2026-12-01T09:45:00Z",
+   "metrics": {
+    "likes": 102,
+    "reposts": 14,
+    "quotes": 1,
+    "replies": 5,
+    "views": 4453
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Meta FAIR's universal scaling law predicts the whole training trajectory, not just the final loss",
+   "url": "https://x.com/askalphaxiv/status/2127653080678449510",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Combining end-point scaling laws, convex-optimization theory and a sharpened scaling-collapse transform, the paper predicts loss, eval metrics and parameter norms at any step and scale; it reports under 0.5% deviation forecasting 7B runs from 1.2B to 4.2B fits.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.35517"
+   ],
+   "vendor": "Meta",
+   "posted_at": "2026-12-01T06:36:38Z",
+   "metrics": {
+    "likes": 82,
+    "reposts": 10,
+    "quotes": 0,
+    "replies": 6,
+    "views": 4455
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "transformers use_kernels=True pulls Hub training kernels and lifts distributed MoE training throughput 26% with no build step",
+   "url": "https://x.com/FerdinandMom/status/2127674334902944255",
+   "handle": "@FerdinandMom",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Hugging Face shows a one-line switch that loads prebuilt FlashAttention and MoE kernels from the Kernels Hub at model load; on Qwen3-30B-A3B with 8x B200, FSDP2 and TRL, throughput rose 26%.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/docs/transformers/kernels",
+    "https://huggingface.co/docs/transformers/kernel_doc/loading_kernels"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-01T08:01:00Z",
+   "metrics": {
+    "likes": 38,
+    "reposts": 7,
+    "quotes": 2,
+    "replies": 4,
+    "views": 0
+   },
+   "confirmed_by": [
+    "@DirhousssiAmine",
+    "@ariG23498"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Voxtral Small 24B ranks first of 33 open-weight models on Voice Arena's entity benchmark",
+   "url": "https://x.com/MistralAI/status/2127701393465311549",
+   "handle": "@MistralAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Voice Arena scores Voxtral Small 24B at 68.4% entity accuracy (names, emails, digits) and a 21.1% task success rate, the best among open-weight speech models it tested.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/voicearena_ai/status/2127427543808741854"
+   ],
+   "vendor": "Mistral AI",
+   "posted_at": "2026-12-01T09:48:37Z",
+   "metrics": {
+    "likes": 308,
+    "reposts": 25,
+    "quotes": 6,
+    "replies": 38,
+    "views": 11888
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Shared Kiro Crew: one agent workspace per team with shared memory, skills, schedules and budget",
+   "url": "https://x.com/kirodotdev/status/2127613708549439792",
+   "handle": "@kirodotdev",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "A Kiro Crew can now be shared across a team, so a correction made once becomes a reusable skill for every teammate's sessions, with per-person attribution of actions.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://kiro.dev/blog/crew-for-teams/",
+    "https://kiro.dev/docs/crew/shared-crews/",
+    "https://kiro.dev/changelog/crew/0-14/"
+   ],
+   "vendor": "AWS",
+   "posted_at": "2026-12-01T04:00:11Z",
+   "metrics": {
+    "likes": 81,
+    "reposts": 19,
+    "quotes": 5,
+    "replies": 8,
+    "views": 5578
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "LiteLLM Lens adds Reports: an agent answers questions about your agent traces with a grounded report",
+   "url": "https://x.com/mokhalil01/status/2127625281972375773",
+   "handle": "@mokhalil01",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Ask a question in Lens, LiteLLM's tracing platform, and an agent researches your stored agent traces to report on spend, knowledge gaps and behavior.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/BerriAI/lens",
+    "https://docs.litellm.ai/blog/lens-reports"
+   ],
+   "vendor": "LiteLLM",
+   "posted_at": "2026-12-01T04:46:11Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 2,
+    "views": 295
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "vLLM ships day-0 serving support for Baidu's Unlimited-SVG image-to-SVG model",
+   "url": "https://x.com/vllm_project/status/2127693088911200408",
+   "handle": "@vllm_project",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The 3.34B (0.5B active) image-to-editable-SVG model can now be served with vLLM on NVIDIA GPUs using the setup in Baidu's repo.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/baidu/Unlimited-SVG#vllm"
+   ],
+   "vendor": "vLLM",
+   "posted_at": "2026-12-01T09:15:37Z",
+   "metrics": {
+    "likes": 33,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 4,
+    "views": 2422
+   },
+   "confirmed_by": [
+    "@ModelScope2022"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OpenBMB's unannounced MiniCPM5-15B-A2.5B-Midtrain weights appear on ModelScope under Apache 2.0",
+   "url": "https://x.com/aitrackerbot/status/2127655711827996803",
+   "handle": "@aitrackerbot",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A 30 GB BF16 mid-training checkpoint of the MiniCPM5 MoE, whose vLLM and llama.cpp support merged on Nov 29, reportedly went up on ModelScope before any announcement or benchmarks; the Hugging Face repos were still private.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.cn/models/OpenBMB/MiniCPM5-15B-A2.5B-Midtrain"
+   ],
+   "vendor": "OpenBMB",
+   "posted_at": "2026-12-01T06:47:06Z",
+   "metrics": {
+    "likes": 39,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 5,
+    "views": 1870
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Unannounced upload with no benchmarks; ModelScope's model API returned not-found for the repo at 11:40Z, so it may have been pulled.",
+    "source": null
+   }
+  },
+  {
+   "title": "1.51-bit quant of LingSante 3.1 Flash keeps 87.4% on MedQA (full model 92.6%) on one DGX Spark",
+   "url": "https://x.com/ViC305/status/2127638303478575254",
+   "handle": "@ViC305",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A community SAGE-REXL3 quant runs the 560B medical MoE locally on a single 128 GB DGX Spark; on 350 identical MedQA questions it scored 306 vs 324 for the full model via API, with more answers cut off at the 16K thinking limit.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/vcruz305/LingSante-3.1-Flash-REXL3-SAGE-1.51bpw"
+   ],
+   "vendor": "Community (vcruz305)",
+   "posted_at": "2026-12-01T05:37:55Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 5,
+    "views": 758
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-run comparison on a 350-question subset against pre-release API access; not independently reproduced.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "Bookmark archive (AI bookmark sync, last run 2026-12-01T03:26Z; overnight window 7:41 AM to 11:41 PM CT) has no records newer than the six already reported at 03:21Z. Read from the archive only, so no bookmark X read was spent.",
+ "list_posts_read": 97,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "One page of 97 posts reached back to 2026-12-01T02:45Z, so every list member is covered since 03:21Z.",
+ "fallback_note": "4 OR queries for the 195 curated non-list accounts (s2n 3+): 8, 18, 25 (plus a second page of 9 reaching 03:24Z) and 5 results.",
+ "discovery_note": "Two security searches (the first was flooded by GitHub malware-report bots, so a second excluded them for 03:21Z to 10:10Z) and one capability search for posts with GitHub, Hugging Face or arXiv links; the capability search returned only listicles, self-promotion and items already covered.",
+ "deep_reads": 1,
+ "deep_read_note": "AGY quota reset and model removal: 25 replies and 19 quote posts read. No Community Notes via API. Voxtral (308 likes) qualified but was not deep-read.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked 8 items from the last 24 hours in the same get_posts_by_ids call as the originals (metrics only): Grok Build rename 33,108 likes; Dario pacing essay 15,976; _mohansolo AGY terms 13,046; Claude Projects 7,556; OpenAI people-in-control 4,856; Bel-0 4,135; emilkowalski workflows 3,423; Truss 1,541. Doubt levels unchanged.",
+ "horizon_checks": 1,
+ "videos": 0,
+ "video_note": "No kept item that was deep-read or saved carries a clip over 60 s (FerdinandMom kernels clip 15 s, not deep-read). No worth_watching records.",
+ "security_forwarded": [],
+ "bus_posted": [],
+ "bus_note": "Nothing posted. The AGY Gemini 3.8 Flash and Argon removal touches the stack (Antigravity) but has no date, changelog or docs confirmation yet (models page still lists both), so it is kept as an item only. Docker Sandboxes CVE-2026-136998 recirculated and was already posted at 2026-11-30T23:31Z.",
+ "security_na": [
+  {
+   "url": "https://x.com/ie_webengineer/status/2127719655892820191",
+   "reason": "Docker Sandboxes CVE-2026-136998 (fixed v0.55.0) recirculated; already verified and posted to the Mini bus at 2026-11-30T23:31Z."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127717983115980914",
+   "reason": "Batch of malicious npm forks of the WhatsApp library baileys (GHSA-3f6h-wf9q-v593 and about 15 siblings); no WhatsApp bot code in the fleet per stack.json."
+  },
+  {
+   "url": "https://x.com/Skysht3Life/status/2127723699478601799",
+   "reason": "NFS2ROOT CVE-2026-99362 (nfsd pre-auth heap overflow, fixed 6.12.117/6.18.61/7.3.2; verified via oss-security 2026/11/28/2 and CCB Belgium) only hits hosts serving NFSv4.1/4.2 on tcp/2049; no fleet machine is known to run an NFS server (logged N/A Nov 28 and Nov 30). RabbitMQ and Umami items in the same roundup are not in the stack."
+  },
+  {
+   "url": "https://x.com/pentestlabwiki/status/2127680883029426538",
+   "reason": "Cursor removing a malicious extension named Claude Code is a Nov 2 report recirculated; handled during the November Cursor/extension checks."
+  },
+  {
+   "url": "https://x.com/johnmoore2026/status/2127632889659662472",
+   "reason": "Engine.IO CVE-2026-137200 (DoS, fixed 6.6.12); no Socket.IO server known in the fleet."
+  },
+  {
+   "url": "https://x.com/likasanma/status/2127661731455348853",
+   "reason": "Jupyter MCP Server CVE-2026-137189 recirculated; logged N/A since Nov 30."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2127631379563241536",
+   "reason": "React2Keys secret-theft campaign recirculated; logged at 15:21Z and 23:25Z Nov 30."
+  }
+ ],
+ "repos_for_gh_testing": [
+  "https://github.com/MisakiTaro0414/floodgates",
+  "https://github.com/OpenMOSS/OpenETA",
+  "https://github.com/BerriAI/lens",
+  "https://huggingface.co/vcruz305/LingSante-3.1-Flash-REXL3-SAGE-1.51bpw"
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@METR_Evals",
+   "@victormustar"
+  ],
+  "note": "No browser in this run, so no follows. @METR_Evals and @victormustar (active, 3+ qualifying posts, no doubt flag of 2 or more) carry over as candidates for the Central day Dec 1 (0 of 3 used). Week Nov 30 to Dec 6 at 3 of 15."
+ },
+ "skipped": "Clipstral embedding post by Sagar_Vaze (already kept Nov 30 as the Mistral release); TensorFold standalone Vulkan engine merge and Myelin mode teaser (follow-ups to Nov 29 vulkan_tf item; Myelin still announced, not shipped); Hermes agent on DGX Station demo (vendor demo from Nov 30); SpatialToM (no paper or code link); MedGuardBench (kept Nov 26); Nemotron image model trending (kept earlier); Codex global reset, Grok Build CLI unification posts, Hy4 usage stats, SparkLLM download counts (business or follow-ups); Cerebras and NVIDIA partnership (business); goose agent-loop refactor note, KohakuTerrarium AGY creature, Superwhisper Pods for AirPods on Linux (minor or not AI); Kongkong, ModelScope DevCon, vLLM Bangkok meetup, NeurIPS events (events); Dario essay reactions, Opus 5.5 rants, singularity musings and geopolitics threads (opinion or politics).",
+ "errors": []
+}
