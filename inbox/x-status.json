@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-30T23:36:00Z",
+  "updated_at": "2026-12-01T03:40:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 91,
+  "calls_used_today": 14,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-11-30T23:25:00Z",
+    "ran_at": "2026-12-01T03:21:00Z",
     "items": 19,
-    "queries": 18,
-    "deep_reads": 7,
+    "queries": 10,
+    "deep_reads": 3,
     "rechecks": 8,
-    "flagged": 11,
-    "saved_in": 2,
-    "saved_kept": 2,
+    "flagged": 7,
+    "saved_in": 5,
+    "saved_kept": 1,
     "videos": 0,
     "security_forwarded": 0,
-    "list_posts_read": 92,
+    "list_posts_read": 82,
     "list_pages": 1,
     "bus_posts": 1,
     "bus_pending": 0
@@ -100,7 +100,8 @@
     "Sweep 03:25Z Nov 30: search_posts_all appears to ignore min_likes in queries (discovery returned 0-like posts), so discovery stays noisy; the tool also caps max_results at 25, so roster OR batches were split into 6 queries to stay under 25 results each. No bus items this window.",
     "Sweep 11:24Z Nov 30: full-archive search returns a next_token even when the window is exhausted (second pages for all 3 roster batches came back empty), costing 3 reads; a page with result_count well under 25 and oldest post near since could be treated as complete. The prompt still routes security leads to Bouncer via security_forwarded while the 2026-11-23 layout sends verified stack items to the Mini bus; the two rules could be reconciled in the prompt.",
     "Sweep 15:21Z Nov 30: write_to_file results land on the /cursor/stores FUSE mount, which intermittently returns \"Resource temporarily unavailable\" to shell cp for up to a few minutes; reading through Read works, so retry loops were needed. All four roster OR batches came back under 25 results with the oldest post near since, so second pages were skipped (saves about 4 reads per sweep). Owner saves were read from the bookmark archive only, so no bookmark X read was spent.",
-    "Sweep 23:25Z: the prompt's Fleet stack section still says to forward security leads to Bouncer via security_forwarded; in practice (owner routing since 2026-11-23) verified stack-touching items go straight to the Mini event bus, so this run used bus_posted and left security_forwarded empty. Suggest updating that section. Also consider adding Docker Sandboxes (sbx) as its own stack.json component or match term, since two sbx CVEs (CVE-2026-126139, CVE-2026-136998) landed in a week and fleet presence is unknown."
+    "Sweep 23:25Z: the prompt's Fleet stack section still says to forward security leads to Bouncer via security_forwarded; in practice (owner routing since 2026-11-23) verified stack-touching items go straight to the Mini event bus, so this run used bus_posted and left security_forwarded empty. Suggest updating that section. Also consider adding Docker Sandboxes (sbx) as its own stack.json component or match term, since two sbx CVEs (CVE-2026-126139, CVE-2026-136998) landed in a week and fleet presence is unknown.",
+    "Sweep 03:21Z Dec 1: Vite CVE-2026-140097 (critical dev-server RCE, fixed 7.3.8) surfaced in Japanese CVE roundups; Vite is not in stack.json, yet a read-only check found four vulnerable copies under ~/masterportfolio on the Mini. Suggest adding Vite (and other dev servers reachable over Tailscale) to stack.json. Also, newly written MCP result files under /cursor/stores stayed unreadable to shell cp for over 5 minutes this run; Read with byte ranges worked."
   ],
   "errors": [],
   "follows_today": 3,
@@ -124,7 +125,7 @@
     "updated_at": "2026-11-23T19:57:00Z"
   },
   "horizon_triggered": [],
-  "calls_day": "2026-11-30",
+  "calls_day": "2026-12-01",
   "roster_review_calls": 0,
   "follows_note": "2026-11-20 11:20Z sweep: no browser available, follows skipped (follow_mode browser).",
   "roster_review": {
@@ -141,6 +142,6 @@
     "sunday_drafts": false,
     "notes": "Run from the box; Monday so no drafts. Owner saves (30d): 2+ kept saves only for @0xCodez, @treg_ai, @aibuilderclub_, same three as 2026-11-29, not added for the same reasons. No X calls made. No source leads added. Pruned sweep files dated before 2026-11-16."
   },
-  "follows_skipped": "2026-11-30T23:25Z sweep: no browser, and the Central-day limit is used (3 of 3), so no follows; candidates @METR_Evals and @victormustar (backup @SakanaAILabs) handed to the parent. Week Nov 30 to Dec 6 at 3 of 15.",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-11-30: 13 at 03:25Z, 17 at 11:24Z, 17 at 15:21Z, 23 at 19:21Z, 21 at 23:25Z (1 list page, 4 roster OR searches plus 3 empty second pages, 2 security discovery pages, 1 targeted discovery, 1 horizon, 1 bookmarks, 1 get_posts_by_ids for originals plus 8 rechecks, 7 deep reads) = 91 of 450. X header showed 926 of 1000 shared reads left (resets 2026-12-01T00:00Z)."
+  "follows_skipped": "2026-12-01T03:21Z sweep: no browser, and the Central-day limit for Nov 30 is used (3 of 3), so no follows; @METR_Evals and @victormustar remain candidates for Dec 1. Week Nov 30 to Dec 6 at 3 of 15.",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-01 (X reset at 00:00Z): 14 at 03:21Z (1 list page, 4 roster OR searches, 1 security discovery, 1 capability discovery, 1 horizon, 1 get_posts_by_ids for originals plus 8 rechecks, 3 reply searches and 2 quote reads for deep reads; owner saves from the archive) = 14 of 450. Central day Nov 30 total: 17 + 17 + 23 + 21 + 14 = 92. X header showed 987 of 1000 shared reads left (resets 2026-12-02T00:00Z)."
 }

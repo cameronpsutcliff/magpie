@@ -1,0 +1,719 @@
+{
+  "ran_at": "2026-12-01T03:21:00Z",
+  "bot": "magpie-scout",
+  "prompt": "v6.1",
+  "since": "2026-11-30T23:25:00Z",
+  "queries": 10,
+  "calls": 14,
+  "items": [
+    {
+      "title": "Google rewrites the Antigravity terms: other harnesses may call the unmodified AGY harness, and violations only suspend AGY access",
+      "url": "https://x.com/_mohansolo/status/2127598572006744189",
+      "handle": "@_mohansolo",
+      "group": "devtools",
+      "origin": "sweep",
+      "summary": "The updated Antigravity Terms of Service explicitly allow running the unmodified AGY harness as a tool or subagent from another harness, through ACP, or as a headless CLI. Reusing AGY OAuth tokens outside the official runtime, using the harness as a raw model proxy, and sharing entitlements stay prohibited. A violation now suspends only Antigravity access, with an appeal path, and no longer touches the wider Google account.",
+      "kind": "other",
+      "evidence": "artifact",
+      "links": [
+        "https://antigravity.google/terms"
+      ],
+      "vendor": "Google",
+      "posted_at": "2026-12-01T03:00:00Z",
+      "metrics": {
+        "likes": 1191,
+        "reposts": 123,
+        "quotes": 99,
+        "replies": 272,
+        "views": 34583
+      },
+      "confirmed_by": [],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Repliers whose AGY access was already banned say their appeals have gone unanswered, so whether the new appeal path works is untested.",
+        "source": "https://x.com/m0xu_lab/status/2127606442186493990"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Most replies and quotes welcome being able to run Neon through pi, opencode or T3 Code; many ask for a usage reset, and a few say past bans are still unresolved.",
+        "tried": false,
+        "replies_read": 20
+      }
+    },
+    {
+      "title": "Gemini 4 Carbon and Argon API prices double from December 1: $4 input and $20 output per million tokens",
+      "url": "https://x.com/plotarmordev/status/2127559940802007214",
+      "handle": "@plotarmordev",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "Google's Gemini API pricing page now lists Gemini 4 Carbon and Gemini 4 Argon at $4.00 input and $20.00 output per million tokens (thinking tokens included) starting December 1, 2026, up from $2/$10, and context caching goes from $0.10 to $0.20. Neither model has a free tier.",
+      "kind": "other",
+      "evidence": "artifact",
+      "links": [
+        "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
+        "https://aistudio.google.com/docs/pricing#gemini-4-argon"
+      ],
+      "vendor": "Google",
+      "posted_at": "2026-12-01T00:26:00Z",
+      "metrics": {
+        "likes": 23,
+        "reposts": 2,
+        "quotes": 0,
+        "replies": 9,
+        "views": 2066
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "OpenAI preprint builds a Euclidean-geometry framework for the asymptotic spectrum of tensors, applied to bounds for matrix and integer multiplication",
+      "url": "https://x.com/jdlichtman/status/2127576567090188736",
+      "handle": "@jdlichtman",
+      "group": "research",
+      "origin": "discovery",
+      "summary": "An 80-plus page preprint in OpenAI's public math repo, dated November 24, develops a geometric theory of how tensors give rise to latent structure, and follow-up papers use it for bounds on matrix multiplication, integer multiplication and finite Fourier transforms. Mathematicians quoting it argue it is AI theory-building rather than a single solved problem; independent checking has not been reported yet.",
+      "kind": "paper",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"
+      ],
+      "vendor": "OpenAI",
+      "posted_at": "2026-12-01T01:32:36Z",
+      "metrics": {
+        "likes": 863,
+        "reposts": 92,
+        "quotes": 26,
+        "replies": 37,
+        "views": 56342
+      },
+      "confirmed_by": [
+        "@teortaxesTex",
+        "@Thom_Wolf",
+        "@boazbaraktcs"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Repliers ask who has verified the 80 pages and the matrix-multiplication bounds; the 'consensus' framing is commentary, not review.",
+        "source": "https://x.com/AIFlow_ML/status/2127603896788914684"
+      },
+      "reception": {
+        "sentiment": "mixed",
+        "summary": "Quote posts from researchers such as Boaz Barak call it a 'proof from the second book'; replies are mostly excitement plus questions about verification and whether the math is truly new; nobody reports checking it.",
+        "tried": false,
+        "replies_read": 20
+      }
+    },
+    {
+      "title": "vLLM v0.34.0 ships GPU-native suffix decoding in Model Runner V2: no draft model, 1.19 to 1.33x the throughput of Arctic Inference at high concurrency",
+      "url": "https://x.com/vllm_project/status/2127556982983049541",
+      "handle": "@vllm_project",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "vLLM's new suffix-decoding speculator runs entirely on the GPU inside Model Runner V2, works with async scheduling and no longer needs the Arctic Inference package. The blog reports 1.19 to 1.33x higher throughput than the Arctic Inference version at 128 to 256 concurrent requests on L4 GPUs, with adaptive verification.",
+      "kind": "feature",
+      "evidence": "measured",
+      "links": [
+        "https://vllm.ai/blog/2026-11-30-suffix-decoding-mrv2"
+      ],
+      "vendor": "vLLM",
+      "posted_at": "2026-12-01T00:14:00Z",
+      "metrics": {
+        "likes": 45,
+        "reposts": 11,
+        "quotes": 0,
+        "replies": 5,
+        "views": 3707
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Baidu posts Unlimited-SVG, an MIT 3.34B (0.5B active) MoE that turns images into editable SVG",
+      "url": "https://x.com/aitrackerbot/status/2127586476217033116",
+      "handle": "@aitrackerbot",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Baidu's Unlimited-SVG weights are on Hugging Face under MIT: a small MoE built on DeepSeek-OCR's encoder that packs a 2048x2048 image into 1,024 vision tokens and emits structured SVG for diagrams, CAD, charts and photos, with Transformers and vLLM support. The GitHub repo was still a 404 and the model uses custom code.",
+      "kind": "model",
+      "evidence": "artifact",
+      "links": [
+        "https://huggingface.co/baidu/Unlimited-SVG"
+      ],
+      "vendor": "Baidu",
+      "posted_at": "2026-12-01T02:11:59Z",
+      "metrics": {
+        "likes": 51,
+        "reposts": 8,
+        "quotes": 0,
+        "replies": 4,
+        "views": 1636
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Reported by an aggregator; no official Baidu post or working code repo yet, and the model card needs trust_remote_code.",
+        "source": null
+      }
+    },
+    {
+      "title": "Kandinsky Lab releases KVAE-3.0: MIT VAE tokenizers with latent alignment for images, video and stereo audio",
+      "url": "https://x.com/kandinskylab_ai/status/2127460394537021551",
+      "handle": "@kandinskylab_ai",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "KVAE-3.0 is a family of autoencoders whose latents are aligned to make diffusion generation easier, covering images, video and stereo audio, with code and weights under MIT and a paper.",
+      "kind": "model",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/kandinskylab/kvae",
+        "https://huggingface.co/papers/2611.36545"
+      ],
+      "vendor": "Kandinsky Lab",
+      "posted_at": "2026-11-30T17:50:59Z",
+      "metrics": {
+        "likes": 160,
+        "reposts": 21,
+        "quotes": 2,
+        "replies": 4,
+        "views": 7737
+      },
+      "confirmed_by": [
+        "@teortaxesTex"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Transluce proposes introspective oversight: training LLMs to explain their own behavior, trained on Tinker",
+      "url": "https://x.com/TransluceAI/status/2127488146858521059",
+      "handle": "@TransluceAI",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Transluce trains models to report on their own misbehavior and says the method beats other oversight approaches on held-out evaluations, as monitorability of capable models declines. The work ran on Thinking Machines' Tinker training API.",
+      "kind": "technique",
+      "evidence": "claim",
+      "links": [
+        "https://transluce.org"
+      ],
+      "vendor": "Transluce",
+      "posted_at": "2026-11-30T19:41:15Z",
+      "metrics": {
+        "likes": 194,
+        "reposts": 28,
+        "quotes": 8,
+        "replies": 7,
+        "views": 15564
+      },
+      "confirmed_by": [
+        "@tinkerapi"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "The opening post gives no numbers or report link; results sit in the thread and report.",
+        "source": null
+      }
+    },
+    {
+      "title": "Pixel Code Policy: a coding agent turns 50 robot demonstrations into plain Python visuomotor programs that run in under 19 ms on a CPU",
+      "url": "https://x.com/jiang_hanxiao/status/2127440223667945863",
+      "handle": "@jiang_hanxiao",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Instead of a neural policy, a coding agent writes a small interpretable program from demonstrations, without predefined perception models or motion primitives. It solves real-world manipulation tasks, retries failed grasps and is evaluated on all 50 RoboTwin simulation tasks, with code and videos on the project page.",
+      "kind": "paper",
+      "evidence": "measured",
+      "links": [
+        "https://jianghanxiao.github.io/pixel-code-policy/"
+      ],
+      "vendor": "Columbia University",
+      "posted_at": "2026-11-30T16:30:00Z",
+      "metrics": {
+        "likes": 118,
+        "reposts": 22,
+        "quotes": 5,
+        "replies": 4,
+        "views": 13416
+      },
+      "confirmed_by": [
+        "@GChongkai"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "StepFun's mobius-disjointness repo: a 150-file Lean 4 formalization written by an internal Step 5 inside the pi agent",
+      "url": "https://x.com/aitrackerbot/status/2127578139895157125",
+      "handle": "@aitrackerbot",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "A new stepfun-ai repository formalizes an unpublished Mobius disjointness theorem on the Heisenberg nilmanifold in Lean 4. Its README says the proofs were written by an internal Step 5 running in the pi coding agent and checked with Lean comparator, with seven literature results taken as hypotheses.",
+      "kind": "repo",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/stepfun-ai/mobius-disjointness"
+      ],
+      "vendor": "StepFun",
+      "posted_at": "2026-12-01T01:38:51Z",
+      "metrics": {
+        "likes": 17,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 3,
+        "views": 1143
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Unannounced repo with no license, surfaced by an aggregator; StepFun has not described it.",
+        "source": null
+      }
+    },
+    {
+      "title": "Artificial Analysis scores StepFun Step 5 at 40, 11 points over the preview and 3 behind Qwen4 Max, at $2.53 per task",
+      "url": "https://x.com/ArtificialAnlys/status/2127585270392598919",
+      "handle": "@ArtificialAnlys",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Independent evals put the 600B-total, 27B-active Step 5 at 40 on the Intelligence Index, with Terminal-Bench-Science rising from 2% to 23% and HLE-Diamond from 24% to 44% over Step 5 Preview, and 36% lower cost per task at unchanged token prices. Weights are not released.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://artificialanalysis.ai/models/step-5"
+      ],
+      "vendor": "StepFun",
+      "posted_at": "2026-12-01T02:07:11Z",
+      "metrics": {
+        "likes": 113,
+        "reposts": 6,
+        "quotes": 9,
+        "replies": 21,
+        "views": 11556
+      },
+      "confirmed_by": [
+        "@wei_wang"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "KT launches Mi:dm K 3.0 Pro, a 120B (12B active) Mamba-attention-MoE reasoning model with 262K context",
+      "url": "https://x.com/ArtificialAnlys/status/2127580845708054808",
+      "handle": "@ArtificialAnlys",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Korea Telecom's proprietary hybrid model scores 11 on the Artificial Analysis Intelligence Index and leads Korean models on SaaS automation partial credit (20% on AutomationBench-AA), though strict full passes stay at 2%.",
+      "kind": "model",
+      "evidence": "measured",
+      "links": [
+        "https://artificialanalysis.ai"
+      ],
+      "vendor": "KT",
+      "posted_at": "2026-12-01T01:49:36Z",
+      "metrics": {
+        "likes": 86,
+        "reposts": 10,
+        "quotes": 6,
+        "replies": 11,
+        "views": 10896
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Veris launches the VAmoS Index for voice agents, scoring task reliability, turn-taking and call cost in one number",
+      "url": "https://x.com/_josh_meyer_/status/2127484774512259566",
+      "handle": "@_josh_meyer_",
+      "group": "applied",
+      "origin": "sweep",
+      "summary": "A new leaderboard combines three voice-agent benchmarks into one index of how reliably agents finish work, how they handle turns with callers and what each call costs, starting with banking, utility billing and debt collection.",
+      "kind": "eval",
+      "evidence": "artifact",
+      "links": [
+        "https://veris.ai/leaderboard/vamos-index"
+      ],
+      "vendor": "Veris AI",
+      "posted_at": "2026-11-30T19:27:00Z",
+      "metrics": {
+        "likes": 26,
+        "reposts": 9,
+        "quotes": 3,
+        "replies": 2,
+        "views": 2615
+      },
+      "confirmed_by": [
+        "@juberti"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Halogen vs tuned llama.cpp on a 128 GB Ryzen AI Max+ 395: 1.6 to 2.4x decode and 3.3x prefill on Qwen3.8-Flash-Next at equal accuracy",
+      "url": "https://x.com/wei_wang/status/2127602589877342642",
+      "handle": "@wei_wang",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A Level1Techs measurement swaps a months-tuned llama.cpp (Vulkan plus MTP) for the closed halogen-flash-server on the same Strix Halo box: plain decode 38.3 to 60.6 tok/s, JSON 49.0 to 93.1, 8K prefill 675 to 2,221, extraction F1 unchanged at 0.608. The cost is closed kernels, a separate ~110 GB weight format and one engine taking the whole machine.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://forum.level1techs.com/t/halogen-vs-a-tuned-llama-cpp-on-ryzen-ai-max-395-128gb-measured-engine-swap-1-6-2-4x-decode-3-3x-prefill-same-accuracy/261323"
+      ],
+      "vendor": "Halogen",
+      "posted_at": "2026-12-01T03:16:01Z",
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "views": 8
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Each test ran once and the author treats differences under 5% as noise; the engine is closed source.",
+        "source": null
+      }
+    },
+    {
+      "title": "OpenZeka: four DGX Sparks cabled in a switchless ring match a 200G switch for tensor-parallel 4 inference",
+      "url": "https://x.com/wei_wang/status/2127555030718845168",
+      "handle": "@wei_wang",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "OpenZeka's NVIDIA forum measurements and whitepaper show four Sparks wired port 0 to port 1 in a ring, using the stock NCCL 2.30.7, running TP=4 as fast as through a switch: DeepSeek-V4.1-Flash on vLLM 15.78 s vs 15.94 s to first token at 32K, GLM-5.3-Flash on SGLang 29.71 s vs 28.51 s, decode within 8%. Follows the MiaAI ring recipe kept at 11:24Z.",
+      "kind": "technique",
+      "evidence": "measured",
+      "links": [
+        "https://forums.developer.nvidia.com/t/390579",
+        "https://whitepapers.openzeka.com/papers/dgx-spark-switchless-ring-tensor-parallel/"
+      ],
+      "vendor": "OpenZeka",
+      "posted_at": "2026-12-01T00:07:00Z",
+      "metrics": {
+        "likes": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "views": 0
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Sakana API Platform opens to enterprises: Fugu and Namazu through one OpenAI-compatible API with workspace and budget controls",
+      "url": "https://x.com/SakanaAILabs/status/2127584963998711869",
+      "handle": "@SakanaAILabs",
+      "group": "labs",
+      "origin": "sweep",
+      "summary": "Sakana AI's models are now available to businesses through an OpenAI-compatible API with organization, workspace, key, usage and budget management; Hitachi and Fuji Soft are early users.",
+      "kind": "feature",
+      "evidence": "artifact",
+      "links": [
+        "https://sakana.ai/api-platform/"
+      ],
+      "vendor": "Sakana AI",
+      "posted_at": "2026-12-01T02:05:58Z",
+      "metrics": {
+        "likes": 56,
+        "reposts": 11,
+        "quotes": 6,
+        "replies": 2,
+        "views": 7952
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Liquid AI's d1.3-ultra decision model is now on OpenRouter",
+      "url": "https://x.com/liquidai/status/2127559635133448194",
+      "handle": "@liquidai",
+      "group": "labs",
+      "origin": "sweep",
+      "summary": "Liquid's omnimodal decision model, released last week, can now be called through OpenRouter alongside other providers.",
+      "kind": "feature",
+      "evidence": "artifact",
+      "links": [
+        "https://openrouter.ai/liquid/d1.3-ultra"
+      ],
+      "vendor": "Liquid AI",
+      "posted_at": "2026-12-01T00:25:19Z",
+      "metrics": {
+        "likes": 247,
+        "reposts": 15,
+        "quotes": 1,
+        "replies": 29,
+        "views": 962076
+      },
+      "confirmed_by": [],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Replies are short congratulations and plans to test it, plus questions about OpenRouter versus direct pricing; no one reports results.",
+        "tried": false,
+        "replies_read": 20
+      }
+    },
+    {
+      "title": "Agent Arena Index: Inkling 2 Small enters at 1,117 points, putting Thinking Machines third among open-weight labs",
+      "url": "https://x.com/arena/status/2127521039370612744",
+      "handle": "@arena",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Arena's new agent ranking places Thinking Machines behind Tencent's Hy4 and Moonshot's Kimi K3.1 Pro among open-weight model labs and first among US labs.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://arena.ai"
+      ],
+      "vendor": "Arena",
+      "posted_at": "2026-11-30T21:51:00Z",
+      "metrics": {
+        "likes": 136,
+        "reposts": 13,
+        "quotes": 6,
+        "replies": 12,
+        "views": 24249
+      },
+      "confirmed_by": [
+        "@MiaAI_lab",
+        "@soumithchintala"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "RoboHome generates whole-home simulation scenes and robot training data from real floor plans, with open code",
+      "url": "https://x.com/RoboPartyLab/status/2127569179784126738",
+      "handle": "@RoboPartyLab",
+      "group": "research",
+      "origin": "discovery",
+      "summary": "RoboHome converts real floor plans into interactive whole-home simulation scenes for long-horizon humanoid loco-manipulation data, with paper and code released and a housework benchmark announced next.",
+      "kind": "dataset",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/Roboparty/RoboHome",
+        "https://arxiv.org/abs/2611.37700",
+        "https://roboparty.github.io/RoboHome/"
+      ],
+      "vendor": "RoboParty",
+      "posted_at": "2026-12-01T01:03:15Z",
+      "metrics": {
+        "likes": 14,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 2,
+        "views": 357
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "RightNow Duplex open-sources a full-duplex reasoning speech model (save of an item kept at 15:21Z)",
+      "url": "https://x.com/runinfrai/status/2127345101328523568",
+      "handle": "@runinfrai",
+      "group": "opensource",
+      "origin": "saved",
+      "summary": "A reasoning speech model that listens while you talk, thinks, then answers aloud: 96 of 100 correct on its test when it thinks first versus 65 answering directly, with the first sound about 1.0 s after the speaker stops.",
+      "kind": "model",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "RightNow Lab",
+      "posted_at": "2026-11-30T10:12:50Z",
+      "metrics": {
+        "likes": 383,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "views": 0
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Self-reported test of 100 questions; deep-read at 15:21Z.",
+        "source": null
+      }
+    }
+  ],
+  "saved_in": 5,
+  "saved_kept": 1,
+  "saved_rejected": [
+    {
+      "url": "https://x.com/sab8a/status/2127469969466376661",
+      "reason": "Avatar model teaser that says it releases tomorrow; no model, demo access or numbers yet."
+    },
+    {
+      "url": "https://x.com/Akashi203/status/2127345467545833860",
+      "reason": "Duplicate quote of the RightNow Duplex announcement kept above."
+    },
+    {
+      "url": "https://x.com/ibedevesh/status/2127240310887792973",
+      "reason": "Reply promoting a site-section inspiration library; no new capability."
+    },
+    {
+      "url": "https://x.com/DeRonin_/status/2127126970995470772",
+      "reason": "Personal frontend-taste workflow tip with no tool, artifact or result."
+    }
+  ],
+  "saved_note": "Archive (AI bookmark sync, last run 2026-12-01T03:26Z) added 6 records since 23:25Z: emilkowalski (already kept at 23:25Z), sab8a, runinfrai, ibedevesh, DeRonin_ and the discarded Akashi203 duplicate. Read from the archive only, so no bookmark X read was spent. No note sent to any agent.",
+  "list_posts_read": 82,
+  "list_pages": 1,
+  "list_covered_since": true,
+  "list_note": "One page of 82 posts reached back to 2026-11-30T21:09Z, so every list member is covered since 23:25Z.",
+  "fallback_note": "4 OR queries for the 195 curated non-list accounts (s2n 3+): 5, 17, 22 and 8 results, all under 25, so no second pages.",
+  "discovery_note": "Two discovery searches: security (CVE/GHSA/malicious terms against stack components and agent tooling) and a capability search for posts linking GitHub, Hugging Face or arXiv (RoboHome kept; the rest were listicles or self-promotion).",
+  "deep_reads": 3,
+  "deep_read_note": "Antigravity terms (20 replies, 10 quotes), OpenAI tensor preprint (20 replies, 9 quotes), Liquid d1.3-ultra (20 replies). No Community Notes via API.",
+  "rechecks": 8,
+  "recheck_notes": "Re-checked 8 items from the last 24 hours in the same get_posts_by_ids call as the originals (metrics only): Anthropic lattice papers 24,659 likes (3,565 at 23:25Z); Dario Amodei pacing essay 14,890; Claude Projects 5,750; Claude Security GitHub Action 5,354; OpenAI people-in-control 4,064; Codex Cloud browser 1,729; Embo Cortex 911; METR randomized uplift 229. Doubt levels unchanged.",
+  "horizon_checks": 1,
+  "videos": 0,
+  "video_note": "Pixel Code Policy has a 135 s clip, but the item was neither deep-read nor saved, so it was not analyzed. No worth_watching records.",
+  "security_forwarded": [],
+  "bus_posted": [
+    {
+      "title": "Upgrade Vite to 7.3.8+ in four masterportfolio projects (CVE-2026-140097 dev-server RCE)",
+      "kind": "cve",
+      "result": "HTTP 201, ok, immediate runner triggered",
+      "posted_at": "2026-12-01T03:32:02Z",
+      "verified_by": [
+        "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+      ],
+      "fleet_check": "Read-only check on the Mini: Dashboard-Tools-Suite 7.3.1, Ballistics-Lab 7.3.1, cameronsutcliffdotcom 7.3.7, ai-builder-starter 7.3.5 vulnerable; data-broker-eraser/web 6.4.6 fixed."
+    }
+  ],
+  "bus_note": "Vite is not in stack.json, but the Mini's masterportfolio projects carry vulnerable versions and dev servers may be reached over Tailscale; exploit needs the dev server exposed with --host/server.host. Antigravity terms change was kept as an item, not posted (a relaxation, not a break).",
+  "security_na": [
+    {
+      "url": "https://x.com/CVEnew/status/2127584527010709695",
+      "reason": "claude-code-templates (davila7) CVE-2026-139894 in its API proxy; community CLI not in stack.json and no GHSA yet."
+    },
+    {
+      "url": "https://x.com/dailycve/status/2127582187063029903",
+      "reason": "codebase-memory-mcp CVE-2026-114494/114495/114496 (GHSA-8xwq-xv2x-853r, fixed 0.9.0); MCP server not run in the fleet per stack.json and the November MCP config sweep."
+    },
+    {
+      "url": "https://x.com/dailycve/status/2127583596407865666",
+      "reason": "@zereight/mcp-gitlab allowlist bypass CVE-2026-137187 (GHSA-5xhm-p3jx-2fmc, fixed 2.3.7); no GitLab MCP in the fleet."
+    },
+    {
+      "url": "https://x.com/SiuHarry202601/status/2127551367795589214",
+      "reason": "pluggedin-app CVE-2026-137186 STDIO MCP arg injection; not used in the fleet."
+    },
+    {
+      "url": "https://x.com/CrippleAI/status/2127603017444942141",
+      "reason": "Jupyter MCP Server CVE-2026-137189 recirculated; logged N/A at 19:21Z and 23:25Z."
+    },
+    {
+      "url": "https://x.com/sec_feed_jp/status/2127598817805787326",
+      "reason": "cross-spawn CVE-2026-137199 recirculated; logged N/A at 23:25Z (Windows batch-file spawning only)."
+    },
+    {
+      "url": "https://x.com/PatchRadarDev/status/2127555117356286194",
+      "reason": "isomorphic-git CVE-2026-77355 NTFS alias bypass, Windows-only path handling; no direct fleet use known."
+    },
+    {
+      "url": "https://x.com/JeffLiford/status/2127569724296822967",
+      "reason": "npm 'eicar' malware advisory GHSA-xf27-jwrq-f4x7; test-file package, not in any fleet lockfile known."
+    },
+    {
+      "url": "https://x.com/superdoccimo/status/2127591058913812927",
+      "reason": "PyTables auto-unpickle on opening .h5 files; PyTables not in stack.json."
+    },
+    {
+      "url": "https://x.com/ueo0j/status/2127576794567942146",
+      "reason": "Roundup mentioning Rejetto HFS KEV and OpenAI Agent Builder shutdown; neither is in the fleet."
+    }
+  ],
+  "repos_for_gh_testing": [
+    "https://huggingface.co/baidu/Unlimited-SVG",
+    "https://github.com/kandinskylab/kvae"
+  ],
+  "follows": {
+    "done": [],
+    "candidates": [],
+    "note": "No browser, and the Central-day limit for Nov 30 is used (3 of 3: @yb2698, @sudoingX, @allen_ai). Earlier candidates @METR_Evals and @victormustar carry to Dec 1. Week Nov 30 to Dec 6 at 3 of 15."
+  },
+  "skipped": "TensorFold Myelin mode (announced for tomorrow's release, not shipped); PrismML Ternary Bonsai 2.5 27B macOS triage demo (model from Nov 24, demo only); SparkLLM community threads incl. llama.cpp DSpark PR 31372 (open since Oct 29); hf State of Open Source fall 2026 robotics chart (no report link captured); Hermes cron.model tip (config tip); AA-3D Showcase (not a benchmark); eliebakouch reproduction of Proximal perplexity (follow-up to 23:25Z item); Step 5 Chinese capacity math by wei_wang (commentary); sudoingX local-agent tier chart and Neon praise (opinion); Anthropic lattice FAQ and commentary (follow-ups to kept item); Dario pacing-essay reactions, China and ADL threads, Mustafa Suleyman PM statement, Tang Feihu move (opinion, politics or people news); Nous discount, Command Code recap, re:Invent booths, Kiro VR, PyTorchCon CFP (promotion or events); Omarchy 4.6.0 RC2 and shutdown screen, Theo Orion thread (not AI); MiniCPM fan replies, Gemini 4 event RSVP.",
+  "errors": []
+}
