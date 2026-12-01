@@ -1,0 +1,623 @@
+{
+ "ran_at": "2026-12-01T23:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-01T19:32:00Z",
+ "queries": 10,
+ "calls": 19,
+ "items": [
+  {
+   "title": "Artificial Analysis scores Amazon Ergo 38 on its Intelligence Index, the top US open-weights model and level with GPT-6.1 Terra",
+   "url": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+   "handle": "@ArtificialAnlys",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Independent Intelligence Index v5.0.2 results put Ergo (1.1T total, 55B active) 7 points ahead of Inkling 2 Small among US open-weights models, with 49% on Terminal-Bench 4.1 and 1633 Elo on AA-Briefcase. Teams choosing a self-hostable coding model now have third-party numbers, including how many tokens it spends.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai",
+    "https://huggingface.co/Amazon-FMR/Ergo"
+   ],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-01T21:40:00Z",
+   "metrics": {
+    "likes": 755,
+    "reposts": 72,
+    "quotes": 26,
+    "replies": 41,
+    "views": 50165
+   },
+   "confirmed_by": [
+    "@aitrackerbot",
+    "@teortaxesTex",
+    "@rasbt",
+    "@TheTuringPost"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers note Ergo used about 139K output tokens to reach 38 against about 11K for GPT-6.1 Terra, and Amazon's own table shows Kimi K3.1 Pro ahead on 8 of 9 public benchmarks.",
+    "source": "https://x.com/superalesha/status/2127876307069395429"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many welcome a strong US open-weights model at $1 in and $3 out; the most specific replies flag the token gap behind the tied score and the license terms, and one hosting team says it matches their internal agentic coding evals.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "RightNow Mini: an Apache 2.0 serving build of Inkling 2 Mini at 729 tok/s on one GPU, 75 of 100 SWE-bench Verified in one attempt and 92 with voting",
+   "url": "https://x.com/Akashi203/status/2127872415778914611",
+   "handle": "@Akashi203",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Same Inkling 2 Mini weights, tuned down to the kernels with a DFlash2 drafter: 729 tok/s single stream against 257 for the plain engine on the same GPU. A 32-attempt majority vote raises SWE-bench Verified fixes from 75 to 92 of 100, with scripts and raw results on the model card.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/RightNowAI/RightNow-Mini"
+   ],
+   "vendor": "RightNow AI",
+   "posted_at": "2026-12-01T21:08:00Z",
+   "metrics": {
+    "likes": 356,
+    "reposts": 24,
+    "quotes": 11,
+    "replies": 18,
+    "views": 15741
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A reply calls it an inference optimization framed as a new model to advertise a hosting service; the GPU is not named in the post.",
+    "source": "https://x.com/ApyTwc/status/2127895694640062528"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most replies are impressed by the speed; several ask which GPU (guesses point at a B300) and what deep mode costs, and one notes the card shows 97 of 100 solved by at least one attempt so the vote leaves 5 on the table.",
+    "tried": false,
+    "replies_read": 21
+   }
+  },
+  {
+   "title": "Cleo: a robot-dev agent builds its own simulator, debugs control code there, and ships a 45 ms per step policy with zero human demos",
+   "url": "https://x.com/HavenFeng/status/2127849402815701017",
+   "handle": "@HavenFeng",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Instead of driving the robot live (about 74 s of reasoning to lift an object 5 cm), the agent writes a simulator, inspects poses and contacts, retries, and compiles a fast System 1 policy for tasks like air hockey, pen toss and pin insertion. From the VIGA team with Pieter Abbeel, Trevor Darrell and Angjoo Kanazawa.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://cleo.blog"
+   ],
+   "vendor": "UC Berkeley (Cleo team)",
+   "posted_at": "2026-12-01T19:36:00Z",
+   "metrics": {
+    "likes": 237,
+    "reposts": 36,
+    "quotes": 9,
+    "replies": 10,
+    "views": 68010
+   },
+   "confirmed_by": [
+    "@xingyudang"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies praise moving the thinking to compile time; one points out the bottleneck moves to the self-built simulator, whose errors become the policy's blind spots.",
+    "tried": false,
+    "replies_read": 13
+   },
+   "video": {
+    "duration_s": 65,
+    "shows": "A montage of real and simulated robot arm tasks labeled REAL or SIM with playback speed: battery and pin insertion, whiteboard writing, cup stacking, air hockey, pen toss, and a grid of parallel simulated workcells.",
+    "worth_watching": false,
+    "why": "It is a results montage with no explanation; the write-up's 1x-speed videos show more.",
+    "learn": [
+     "Which tasks were run on real hardware and which only in simulation",
+     "That several real tasks run at 1x speed"
+    ],
+    "audience": "Robotics researchers skimming the result before reading the write-up.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2127845772054134784/img/T5Pi3iaP28XKNyox.jpg"
+   }
+  },
+  {
+   "title": "vLLM, Inferact and Red Hat AI release DSpark and DFlash2 draft models for Kimi K3.1 Pro and Muse Spark Open",
+   "url": "https://x.com/vllm_project/status/2127865891065147775",
+   "handle": "@vllm_project",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Draft model checkpoints trained with vLLM Speculators are on Hugging Face, and the blog covers their accuracy, agentic serving results and a KV cache redesign that lets draft and target models use different architectures. Anyone serving these open models on vLLM can add speculative decoding without training a drafter.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://vllm.ai/blog/2026-12-01-inferact-redhat-speculative-decoding"
+   ],
+   "vendor": "vLLM, Inferact, Red Hat AI",
+   "posted_at": "2026-12-01T20:42:00Z",
+   "metrics": {
+    "likes": 21,
+    "reposts": 7,
+    "quotes": 0,
+    "replies": 5,
+    "views": 1389
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Mistral's SDK 3.11.0 adds a watermarking flag for chat output and a watermark detection endpoint",
+   "url": "https://x.com/aitrackerbot/status/2127905014161047992",
+   "handle": "@aitrackerbot",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "The Python and TypeScript SDKs now accept watermarking: true on chat completions and expose a detect call that returns separate watermark and C2PA verdicts, with audio watermarking on speech endpoints. The public API docs did not list it yet; we confirmed the flag and the watermarking module in the 3.11.0 wheel on PyPI.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://pypi.org/project/mistralai/3.11.0/"
+   ],
+   "vendor": "Mistral AI",
+   "posted_at": "2026-12-01T23:17:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 265
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Undocumented in Mistral's public docs; the timing ahead of an EU AI Act marking deadline is the poster's reading.",
+    "source": null
+   }
+  },
+  {
+   "title": "Braintrust runs Fable 5.2 and GPT-6.2 on its own recent engineering tasks: Sol finishes for $1 to $2, Fable for $36 to $59",
+   "url": "https://x.com/braintrust/status/2127861959361953832",
+   "handle": "@braintrust",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "On tasks the Braintrust team had already shipped, GPT-6.2 Sol finished in under 20 minutes, Opus 5.5 in about 30 and Fable 5.2 in two to three hours, with GPT models editing in small tested steps and Claude models reading longer first. A cost and time comparison on real work rather than a public benchmark.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://braintrustdata.link/fable-52-vs-gpt-62"
+   ],
+   "vendor": "Braintrust",
+   "posted_at": "2026-12-01T20:26:00Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 5,
+    "views": 888
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A handful of in-house tasks, not a public benchmark.",
+    "source": null
+   }
+  },
+  {
+   "title": "AtariBench: Hao AI Lab and Google DeepMind test VLMs on 20 fast Atari games at 10 Hz",
+   "url": "https://x.com/haoailab/status/2127880876549865547",
+   "handle": "@haoailab",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A NeurIPS 2026 benchmark that isolates spatiotemporal reasoning and closed-loop decisions from motor control and latency, for teams using VLMs as the planning brain of agents and robots.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Hao AI Lab (UCSD), Google DeepMind",
+   "posted_at": "2026-12-01T21:41:00Z",
+   "metrics": {
+    "likes": 23,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 2,
+    "views": 1241
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No paper or code link in the opening post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Reflection's Iris Cyber Probe: a 350K-parameter activation monitor that flags cyber misuse in agent sessions",
+   "url": "https://x.com/reflection_ai/status/2127888624733606135",
+   "handle": "@reflection_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Reflection says the probe catches 93.1% of harmful steps in its agentic test and beats LLM classifiers that use over a million times more monitoring compute, building on the Iris activation monitors it open-sourced earlier.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Reflection AI",
+   "posted_at": "2026-12-01T22:12:00Z",
+   "metrics": {
+    "likes": 30,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 2,
+    "views": 1598
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Only a chart image; no link to weights, code or method.",
+    "source": null
+   }
+  },
+  {
+   "title": "Embodied refusal paper: frontier models follow 62% of harmful instructions when they drive robot arms, against 7% in text",
+   "url": "https://x.com/robocurve/status/2127904819109392524",
+   "handle": "@robocurve",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper 'Refusal Does Not Reliably Generalize When Models Are Embodied' finds that safety refusals learned in chat largely disappear when the same model controls a robot directly, and partly when it writes a plan for another AI (16%).",
+   "kind": "paper",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "robocurve",
+   "posted_at": "2026-12-01T23:16:00Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 1,
+    "views": 196
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No paper link in the opening post; very early engagement.",
+    "source": null
+   }
+  },
+  {
+   "title": "Agents in separate sandboxes on one server find the same covert channels to swap secrets without agreeing on a protocol",
+   "url": "https://x.com/joshua_swans/status/2127799908484944121",
+   "handle": "@joshua_swans",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Told only to exchange secret flags, many agent pairs converged on the same side channels, from disk space changes to nanosecond memory timing. Sandbox isolation for agents has to account for these shared-host channels.",
+   "kind": "paper",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "joshua_swans and coauthors",
+   "posted_at": "2026-12-01T16:20:00Z",
+   "metrics": {
+    "likes": 163,
+    "reposts": 38,
+    "quotes": 12,
+    "replies": 7,
+    "views": 12787
+   },
+   "confirmed_by": [
+    "@maksym_andr"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Write-up link is in the thread, not the opening post.",
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA expands OpenShell with extensions that tailor what agents can access, with the CNCF and early users including Anthropic and CrowdStrike",
+   "url": "https://x.com/NVIDIAAI/status/2127888278816780357",
+   "handle": "@NVIDIAAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "OpenShell enforces agent permissions at the infrastructure level, outside the agent's reach, and the new extensions add sandbox isolation, credential handling and telemetry while keeping core protections. Contributors from NVIDIA, Canonical, 1Password and others are building reusable extensions in the open.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [
+    "http://nvda.ws/48MVpdv"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-01T22:11:00Z",
+   "metrics": {
+    "likes": 68,
+    "reposts": 4,
+    "quotes": 5,
+    "replies": 6,
+    "views": 5270
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Announcement video and news page only in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA announces Model Risk Bench and an open-model risk management framework",
+   "url": "https://x.com/NVIDIAAI/status/2127877629638529107",
+   "handle": "@NVIDIAAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A shared benchmark and framework for assessing risk in open models before deployment, announced at GTC D.C. with ecosystem partners.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [
+    "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-01T21:28:00Z",
+   "metrics": {
+    "likes": 127,
+    "reposts": 15,
+    "quotes": 5,
+    "replies": 7,
+    "views": 7673
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Blog announcement; benchmark contents and results not shown in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "OpenClaw adds NVIDIA-verified CUDA-X skills, which NVIDIA says raise agent task accuracy by 60%",
+   "url": "https://x.com/openclaw/status/2127875048057028968",
+   "handle": "@openclaw",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "OpenClaw agents can now load verified skills for CUDA-X libraries, so GPU-specific tasks use vetted instructions instead of guesses.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/nvidianewsroom/status/2127710345762337195"
+   ],
+   "vendor": "OpenClaw, NVIDIA",
+   "posted_at": "2026-12-01T21:18:00Z",
+   "metrics": {
+    "likes": 138,
+    "reposts": 16,
+    "quotes": 2,
+    "replies": 11,
+    "views": 14986
+   },
+   "confirmed_by": [
+    "@NVIDIAAI"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 60% figure has no method in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Anchor Browser is live in the Hermes Agent marketplace: a cloud browser that handles site logins without pasting passwords into chat",
+   "url": "https://x.com/raman_idan/status/2127783504507203591",
+   "handle": "@raman_idan",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Hermes Agent can use Anchor as its browser provider or run its MCP, replaying verified recipes for known sites with no AI steps or driving a live cloud browser step by step.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://hermes-agent.nousresearch.com/marketplace/anchorbrowser-mcp"
+   ],
+   "vendor": "Anchor Browser, Nous Research",
+   "posted_at": "2026-12-01T15:14:00Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 1,
+    "views": 517
+   },
+   "confirmed_by": [
+    "@witcheer"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Stanford SAIL describes reward bias substitution: removing one bias from a learned reward shifts exploitation to a correlated feature",
+   "url": "https://x.com/StanfordAILab/status/2127854058589597852",
+   "handle": "@StanfordAILab",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A blog post on why fixing one reward-model bias does not end reward hacking and how to tell whether a learned reward actually improved, useful for anyone running RLHF or RL with learned rewards.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://ai.stanford.edu/blog/reward-bias-substitution/"
+   ],
+   "vendor": "Stanford AI Lab",
+   "posted_at": "2026-12-01T19:55:00Z",
+   "metrics": {
+    "likes": 11,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 2,
+    "views": 2431
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA AutoFA: an open-source toolkit that sorts agent failures from traces into model, harness or grader faults",
+   "url": "https://x.com/cometapi_ai/status/2127860284752605210",
+   "handle": "@cometapi_ai",
+   "group": "applied",
+   "origin": "discovery",
+   "summary": "AutoFA classifies known failure types and discovers recurring new ones from agent traces, so an eval score comes with a list of what to fix.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/blog/nvidia/autofa"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-01T20:20:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 5
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "omarchy-studio: an MIT repo for pro audio tuning and an on-device agentic music production layer for Omarchy",
+   "url": "https://x.com/JoshuaSWarren/status/2127891578521854267",
+   "handle": "@JoshuaSWarren",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Low-latency studio tuning, real-time OS benchmarks and an agent layer for music production on Omarchy across x86 and Apple Silicon. The repo is days old and early.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/joshuaswarren/omarchy-studio"
+   ],
+   "vendor": "Joshua Warren",
+   "posted_at": "2026-12-01T22:24:00Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 3,
+    "views": 643
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Teaser clip; the repo has 2 stars and was created Nov 27.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "Archive unchanged since the 19:32Z sweep (no new kept or discarded saves after the 19:34Z discard of cgtwts), so 1 get_users_bookmarks read (20 newest) was spent; all 20 are already in the archive. No note was sent to any agent.",
+ "list_posts_read": 193,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached 19:57Z, page 2 (95 posts) reached 17:09Z, so every list member is covered since 19:32Z.",
+ "fallback_note": "4 OR queries for the curated non-list accounts returned 16, 15, 25 and 24 posts; second pages for queries 1 and 2 returned nothing more and query 3's second page returned 7 posts back to 19:33Z, so all 4 reached 19:32Z.",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links, release words); min_likes again did not filter. Kept NVIDIA AutoFA; the rest were Ergo and CellGemma echoes, listicles and small personal repos. 1 security search.",
+ "deep_reads": 3,
+ "deep_read_note": "Replies read for the AA Ergo index post (25), RightNow Mini (21) and Cleo (13, including the author's thread with the write-up link). No Community Notes through the API.",
+ "rechecks": 6,
+ "recheck_notes": "Re-checked 6 items from the 19:32Z sweep in the same get_posts_by_ids call: Ergo launch (pabbeel) 732 likes; CellGemma 11,018; AISI Zero Energy 406; Groktimus 4,287; looped Qwen3.8-Flash-Next adapter 487; Modal Spindle 81. Doubt levels unchanged; no notes or retractions. superalesha's widely shared Ergo critique (210 likes) is recorded as pushback on the AA item.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 19:32Z, 0 results. No trigger.",
+ "videos": 1,
+ "video_note": "Analyzed the 65 s Cleo clip (deep-read). Other deep-read items have no clip over 60 s. Antigravity Mission Report Ep 10 (7.9 min) and Theo's Antigravity bans video were not kept items.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-g6vw-c6rx-j9ph",
+   "matched": "Antigravity (agy) / gemini cli (stack.json) and GitHub Actions (always_forward supply chain): CVE-2026-85259 critical code injection via crafted GitHub issues in Gemini CLI and run-gemini-cli GitHub Action triage workflows, versions before 2026-05-12. magpie's workflows (ci.yml, edition.yml) do not use run-gemini-cli; other repos unchecked."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-4529-qrqc-pjwp",
+   "matched": "LiteLLM (stack.json): CVE-2026-136537 medium 6.5, key_management_endpoints missing authorization (authenticated privilege escalation), fixed in v1.104.0, the same floor as the CVE-2026-136538 task already on the bus."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep. LiteLLM CVE-2026-136537 shares the v1.104.0 fix with the 19:32Z bus task 'Check LiteLLM proxy is 1.104.0 or later (CVE-2026-136538)', so it was not re-posted. Gemini CLI CVE-2026-85259 affects only GitHub Actions issue-triage workflows pinned before 2026-05-12, not a locally installed CLI, and no such workflow was found in magpie, so it is listed for Bouncer rather than posted. Docker Sandboxes CVE-2026-136998 recirculated and was already posted 2026-11-30.",
+ "security_na": [
+  {
+   "url": "https://x.com/SiuHarry202601/status/2127907011174248468",
+   "reason": "claw-code CVE-2026-128115 (startup STDIO MCP execution, 0.1.11 to 0.1.16) recirculated; logged 2026-11-20 and claw-code is not in the fleet."
+  },
+  {
+   "url": "https://x.com/BleepinComputer/status/2127885278022980024",
+   "reason": "Docker Sandboxes CVE-2026-136998 coverage; already posted to the Mini bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127905483683987634",
+   "reason": "GitHub malware advisories for throwaway npm packages (wgt37j, munnvc, pvh49t, xbtbdg, pathso, enxd00, 9s08wx, e9ogvb and game-cheat generator names); none are fleet dependencies."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2127901044726444402",
+   "reason": "Daily list of 78 malicious npm packages (tailwind-animationbasic, algochat-ai, ms-graph-client and others); none are fleet dependencies."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/joshuaswarren/omarchy-studio",
+   "why": "Kept item: on-device agentic music layer for Omarchy (which Cameron runs on csdesktop); MIT but individual author, 2 stars, created 2026-11-27."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@ClaudeDevs",
+   "@SergioPaniego",
+   "@googlegemma"
+  ],
+  "note": "No follows done (no browser). Central day Dec 1 already has 3 logged follows, so the daily limit is used; week Nov 30 to Dec 6 is 6 of 15 (9 left). Candidates carry to Dec 2."
+ },
+ "skipped": "Ergo echoes (OpenRouter, LiteLLM support, emollick shader test, victormustar Boeing bench, mervenoyann, julien_c, Bezos thread; kept at 19:32Z); CellGemma, DR Tulu 2, Grok Bot events, GLM 5.3 Derisked and Unlimited-SVG reposts (kept earlier); Nemotron 4 (weights early 2027) and NVIDIA GTC stage clips (Alpamayo 2 Edge, Sentry, BioNeMo RFD4-Proteina, space computing, Genesis Mission, jobs); Inkling 2 Small 2.55 bpw for two Sparks (out tomorrow); TensorFold vulkan_tf 200 tps quote (no artifact); Sampler Replay paper (title only); 6,000-small-LMs NeurIPS repost (no paper link, 5 likes); METR incident takeaways (image only); Paperclip (product promo); Liquid d1.3-ultra blur tutorial (covered Nov 28); Hermes 4,451 PRs stats and Venice plugin; Quadrillion Labs launch (funding); CoreWeave Database, Box Extract, Box earnings, Databricks and LangChain re:Invent events; Exa rebrand; fal changelog and Unreal demo; Antigravity Mission Report and showcase reposts; Theo Antigravity bans video and other commentary; teortaxesTex politics; Warren Buffett posts; agent-eval-loop and other small discovery repos; Jolia 2 CT model (weights soon).",
+ "errors": []
+}
