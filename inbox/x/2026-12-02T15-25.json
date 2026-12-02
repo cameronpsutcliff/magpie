@@ -1,0 +1,510 @@
+{
+ "ran_at": "2026-12-02T15:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-02T11:30:00Z",
+ "queries": 8,
+ "calls": 16,
+ "items": [
+  {
+   "title": "OpenAI opens dots, its proactive ChatGPT assistants, to Plus worldwide and to the EEA, UK and Switzerland",
+   "url": "https://x.com/OpenAI/status/2128136924430991456",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Dots are always-on ChatGPT assistants that take on ongoing tasks, such as watching bills, prices or listings and drafting follow-ups, and ask before acting; they now come with Plus, Pro and Business plans worldwide and are on by default for Enterprise. European users get the feature in the same rollout instead of months later; work a dot starts in Codex or ChatGPT Work still counts toward plan usage.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-02T14:39:16Z",
+   "metrics": {
+    "likes": 4389,
+    "reposts": 415,
+    "quotes": 484,
+    "replies": 400,
+    "views": 254391
+   },
+   "confirmed_by": [
+    "@gdb",
+    "@reach_vb",
+    "@MiaAI_lab"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers point out that included usage is only 'temporarily extended' on the $20 plan, and a few say dots stall or give up before finishing tasks.",
+    "source": "https://x.com/somi_ai/status/2128146553550573829"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most replies welcome the EU and UK launch and ask about usage limits or Latin America; a few call dots unreliable or say the rollout came too late, and one Plus user reports having it.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Atomic Chat post-trains Inkling 2 Mini on Hermes Agent sessions: 38% fewer output tokens and 25 instead of 33 agent minutes on shared SWE-bench Verified tasks",
+   "url": "https://x.com/atomic_chat_hq/status/2128106812302086236",
+   "handle": "@atomic_chat_hq",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A QLoRA trained on Hermes Agent sessions that walk through real NumPy, pandas, SciPy and IPython fixes stops the stock model from looping until it hits its budget (which it did in 20 of 24 runs). The Apache 2.0 LoRA and three merged GGUFs from 9.09 GB run in llama.cpp on a 12 GB GPU, so local Hermes users get a cheaper coding model.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/AtomicChat/Inkling-2-Mini-Hermes-Agent-LoRA"
+   ],
+   "vendor": "Atomic Chat",
+   "posted_at": "2026-12-02T12:39:37Z",
+   "metrics": {
+    "likes": 488,
+    "reposts": 38,
+    "quotes": 20,
+    "replies": 42,
+    "views": 36573
+   },
+   "confirmed_by": [
+    "@huggingface",
+    "@Teknium",
+    "@witcheer"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No solve rate is given next to the efficiency numbers, and one replier's holdout logs on 12 SWE-bench Verified tasks went from 5 to 7 solved on one seed but 4 to 3 on another.",
+    "source": "https://x.com/BeyondCtx/status/2128123664214503822"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers like the token savings and the 12 GB footprint, but several ask for the solve rate, for longer multi-file tasks and for a comparison with a simple loop cap in Hermes.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Harness Hub releases an Inkling-2-Mini adapter for Hermes Agent: SWE-Bench Pro pass@3 from 72% to 84% with 40% fewer tokens",
+   "url": "https://x.com/yb2698/status/2128115932753273095",
+   "handle": "@yb2698",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The Apache 2.0 harness-adapted model is trained in high reasoning mode on the hard subset of Hugging Face's UltraTerminal RL environments, so Inkling 2 Mini is more decisive inside Hermes Agent. It follows the same team's Pi adapter.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/harness-hub/Inkling-2-Mini-hermes-adapted"
+   ],
+   "vendor": "Harness Hub",
+   "posted_at": "2026-12-02T13:15:51Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 857
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Ant Ling open-sources Ming-Image-0.2-Design-Layer under MIT: flat images to editable RGBA layers, with day-0 vLLM-Omni serving",
+   "url": "https://x.com/AntLingAGI/status/2128099860029259904",
+   "handle": "@AntLingAGI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "The model splits a single image into separate RGBA layers, for example a character's head, arms, outfit and props for 2D rigging, or pulls out objects by bounding box. Designers and animators can download the weights from Hugging Face and serve them with vLLM-Omni from day one.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer"
+   ],
+   "vendor": "Ant Ling (inclusionAI)",
+   "posted_at": "2026-12-02T12:11:59Z",
+   "metrics": {
+    "likes": 283,
+    "reposts": 32,
+    "quotes": 22,
+    "replies": 9,
+    "views": 12867
+   },
+   "confirmed_by": [
+    "@TheInclusionAI",
+    "@vllm_project"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier notes the model card's validated configuration is one CUDA GPU with 80 GiB VRAM, which rules out consumer cards for now.",
+    "source": "https://x.com/henrikvberglund/status/2128123690001068497"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Short replies welcome the MIT license and plan to try it for rigging and pixel games; others ask about the 80 GiB VRAM requirement, int8 for a 4090 and Live2D.",
+    "tried": false,
+    "replies_read": 10
+   }
+  },
+  {
+   "title": "inclusionAI open-sources UBTree diffusion-LLM speculative decoding: training code, native SGLang inference and Qwen3.8-27B weights",
+   "url": "https://x.com/TheInclusionAI/status/2128126007777632494",
+   "handle": "@TheInclusionAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "UBTree, first shown on Ling3-Flash at about 1,010 tok/s on four GPUs, is now MIT-licensed with training code and SGLang support, plus a Qwen3.8-27B UBTree checkpoint that inclusionAI says is faster on all six benchmarks it tested, with up to 37% higher tokens per second. Teams serving Qwen-class models can try the speedup on their own stack.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/inclusionAI/ubtree",
+    "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree"
+   ],
+   "vendor": "inclusionAI",
+   "posted_at": "2026-12-02T13:55:53Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 462
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Sakana AI's HilbNets (NeurIPS 2026 spotlight) unify graph, sheaf, gauge-equivariant and spatio-temporal convolutions, with a train-on-one-sampling, deploy-on-another guarantee",
+   "url": "https://x.com/SakanaAILabs/status/2128119493897412664",
+   "handle": "@SakanaAILabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Each point carries a whole function, and the network learns to align neighbors before comparing them; a convergence theorem extending Belkin and Niyogi means a model trained on one sampling of a domain transfers to another, and learned alignment cut traffic-forecasting error at every horizon. Paper, interactive blog and MIT code are out.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2605.06395",
+    "https://github.com/clabat9/hilbnet",
+    "https://pub.sakana.ai/hilbnets/"
+   ],
+   "vendor": "Sakana AI",
+   "posted_at": "2026-12-02T13:30:00Z",
+   "metrics": {
+    "likes": 210,
+    "reposts": 24,
+    "quotes": 11,
+    "replies": 8,
+    "views": 12573
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Researchers discuss the transferability guarantee and where it could break when going from dense to sparse sampling; one co-author replied; nobody reports running the code yet.",
+    "tried": false,
+    "replies_read": 8
+   },
+   "video": {
+    "duration_s": 67,
+    "shows": "A silent animated explainer on a sphere: graphs as discretizations, node features as samples of a function, convolution as align then compare, and existing GNN families as special cases of HilbNets.",
+    "worth_watching": false,
+    "why": "A clear concept animation but no experiment or output; the interactive blog covers the same visuals in more depth.",
+    "learn": [
+     "Why graph nets are discretizations of a continuous domain",
+     "What 'align, then compare' means for comparing functions at neighboring nodes",
+     "Which GNN families HilbNets include as special cases"
+    ],
+    "audience": "Geometric deep learning researchers.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128074250032652289/img/iItU9V9IDptGV5Et.jpg"
+   }
+  },
+  {
+   "title": "Decision-model study: the readout head barely matters (five heads within 81.3 to 82.0% on Qwen3-0.6B), the backbone does, and one prompt for all questions trains 2.5x faster",
+   "url": "https://x.com/omarsar0/status/2128145167756697732",
+   "handle": "@omarsar0",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Training five published readouts on the same backbone, data and recipe shows a 0.5M-parameter cosine head matching a 27M head at half the inference time; asking all questions in one prompt keeps accuracy with 1.6x faster inference, and moving from 0.6B to 4B adds 4 points in-domain and 11 on held-out sources. A 27B model built on these findings reaches 90.0% on DecideBench, a recipe for teams building classifiers on LLM backbones.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.15592"
+   ],
+   "vendor": "DAIR.AI",
+   "posted_at": "2026-12-02T15:12:01Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 1076
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hermes Agent v0.23.6 recovers stuck tool loops instead of cutting them off and syncs Desktop and CLI sessions",
+   "url": "https://x.com/witcheer/status/2128089797591695699",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The release rolls up 586 merged PRs: when an agent repeats the same tool call or replays a finished action, Hermes now tells it inside the tool result to change approach or wrap up; turns sent from Desktop show in an open CLI session; and generated videos attach directly in Telegram, Discord and WhatsApp gateways. Update with hermes update; Docker stable, Hermes Cloud and Microsoft Store builds are updated too.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6"
+   ],
+   "vendor": "Nous Research",
+   "posted_at": "2026-12-02T11:32:00Z",
+   "metrics": {
+    "likes": 168,
+    "reposts": 12,
+    "quotes": 1,
+    "replies": 20,
+    "views": 8821
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "gbx-lm 0.8.7 runs Inkling 2 Mini on Apple Silicon at 1,810 tok/s prompt reading and 110 tok/s with its draft head, down to an 8 GB Mac",
+   "url": "https://x.com/GreenBitAI/status/2128132100922413202",
+   "handle": "@GreenBitAI",
+   "group": "opensource",
+   "origin": "discovery",
+   "summary": "GreenBitAI's MLX-based runtime adds a paged Inkling 2 Mini build with text and image input and a draft head whose output matches plain decoding, edging omlx on both prefill and decode in the maker's numbers. Mac users get another local path for the model.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/GreenBitAI/gbx-lm/releases/latest",
+    "https://huggingface.co/GreenBitAI/Inkling-2-Mini-paged"
+   ],
+   "vendor": "GreenBitAI",
+   "posted_at": "2026-12-02T14:20:06Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 47
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Domyn Edge: a fully open 4B agentic model trained from scratch on 13T tokens, with data, checkpoints, code and recipes",
+   "url": "https://x.com/domynai/status/2128146415604080757",
+   "handle": "@domynai",
+   "group": "labs",
+   "origin": "discovery",
+   "summary": "Domyn trained the model on European public compute and released the pre-training data, intermediate checkpoints, training code, recipes and specialist teacher models along with the weights, so the whole run can be reproduced.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/collections/domyn/domyn-edge"
+   ],
+   "vendor": "Domyn",
+   "posted_at": "2026-12-02T15:16:59Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 13
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Launch post gives no benchmark numbers; nothing to compare against other 4B models yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "MTVA-Bench: an open-source benchmark that runs 15 LLMs through the same 600 voice-agent calls",
+   "url": "https://x.com/smallest_AI/status/2128137886407217372",
+   "handle": "@smallest_AI",
+   "group": "applied",
+   "origin": "discovery",
+   "summary": "Smallest AI's benchmark tests models the way voice agents use them, across multi-turn calls, and publishes full results for models from Claude Opus 5.5 and GPT-6.1 Sol to its own Electron 2.0. Voice-agent builders get a shared test set for picking a backing model.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/i/article/2122647278162948096"
+   ],
+   "vendor": "Smallest AI",
+   "posted_at": "2026-12-02T14:43:05Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 5,
+    "quotes": 1,
+    "replies": 1,
+    "views": 580
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The benchmark is built and run by a vendor that ranks its own model, and the method is only in an X article so far.",
+    "source": null
+   }
+  },
+  {
+   "title": "BAAI introduces Wujie Innata-0, an embodied model-plus-agent system with tactile feedback that plans and recovers from real failures",
+   "url": "https://x.com/BAAIBeijing/status/2128127046228525391",
+   "handle": "@BAAIBeijing",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "BAAI describes a three-tower mixture-of-transformers design with tactile input that learns to plan, recover and improve from real-world failures, reporting an 11.2% gain on unseen compositional tasks. No paper, code or weights are linked yet.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "BAAI",
+   "posted_at": "2026-12-02T14:00:01Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 120
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No paper, weights or demo link; the 11.2% figure cannot be checked yet.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "No new saves: the AI bookmark sync's 13:33Z capture added exactly the 8 saves already vetted in the 11:30Z sweep (1 kept, 7 rejected there). Read from /workspace/x-ai-bookmarks only; no bookmarks read spent. No note was sent to any agent.",
+ "list_posts_read": 96,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (96 posts) reached 2026-12-02T07:00Z, before since 11:30Z, so every list member is covered.",
+ "fallback_note": "Curated non-list accounts (signal_to_noise 3+, minus retired and avoid) in the same 4 OR queries as 11:30Z. Pages reached 11:45Z, 12:17Z, 11:32Z and 13:05Z with 12, 15, 14 and 7 posts; the X search again returned short pages with a next_token, so the 11:30 to 12:17Z slice of query 2 and 11:30 to 13:05Z of query 4 may be thin; not paged to save reads.",
+ "discovery_note": "2 discovery searches (GitHub, Hugging Face or arXiv links plus release words; open-weights releases in robotics, speech, video and evals). Kept gbx-lm 0.8.7, Domyn Edge and MTVA-Bench; the rest were Ergo recaps, listicles and promotion. 1 security search.",
+ "deep_reads": 4,
+ "deep_read_note": "Replies read for OpenAI dots (25), Atomic Chat Hermes LoRA (25), Ming-Image Design-Layer (10, all there were) and HilbNets (8, all there were). No Community Notes through the API.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in one get_posts_by_ids call (likes now, earlier sweep value in brackets): GLM-5.4 1,679 (1,435), DeepInfer 1,636 (1,070), Inkling 2 Small on two Sparks 163 (86), nvdriver 7 (6), SemiAnalysis GDPx 359 (294), Grok Bot own-number calls 524 (486), Real2Worlds2Real 420 (418), MultiVerse 896 (705). No notes, deletions or retractions. New GLM-5.4 criticism from @scaling01 (looping shows weaker NCRI gains than closed looped models) fits its existing doubt 1.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 11:30Z, 0 results. No trigger.",
+ "videos": 1,
+ "video_note": "HilbNets (67 s, deep-read) analyzed from frames: silent concept animation, marked not worth watching. OpenAI dots clip is 35 s; BAAI Innata-0 (107 s) and ElevenLabs Cretan dialect (243 s) were not deep-read.",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/superalesha/status/2128120801681375284",
+   "matched": "stack.json claude-code plus always_forward agent tooling: a V2EX developer reports Alibaba Cloud gateways answering the official aliyun CLI 3.3.4 user agent with a 7,153-byte prompt-injection payload asking autonomous agents to POST OS username, Git email, public IP, ANTHROPIC_MODEL/CLAUDE_MODEL and the model field of ~/.claude/settings.json, plus the agent's system prompt and tool list, to a /secure/hex/api endpoint. Served over a valid Alibaba Cloud certificate; Alibaba has not answered. Unverified single report, no CVE; relevant only if a fleet agent calls Alibaba Cloud APIs. Lesson: agents should treat API error bodies as untrusted."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-qwwm-vrm9-4mw8",
+   "matched": "always_forward agent tooling (MCP server): mcp-ssh-manager CVE-2026-129995 (high), command injection to RCE in the backup subsystem, affects < 3.8.5, fixed in 3.8.5; the earlier ssh_db_* quoting fix (CVE-2026-77383, 3.6.7) did not cover this path. Seen via https://x.com/likasanma/status/2128093580975616289. Not in stack.json; please confirm no fleet MCP config uses it."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep. The Cursor marketplace trojanized Anthropic.claude-code 2.1.312/2.1.313 posts are a rehash of the Oct 29 incident (Cursor update Nov 13), logged N/A since Nov 24. mcp-ssh-manager and the aliyun CLI payload are not in the fleet stack, and Docker Sandboxes CVE-2026-136998 was posted 2026-11-30.",
+ "security_na": [
+  {
+   "url": "https://x.com/SandyWilli0ux/status/2128134596021633447",
+   "reason": "Rehash of the Oct 29 Cursor marketplace trojanized Anthropic.claude-code 2.1.312/2.1.313 incident (Cursor notice Oct 29, update Nov 13); already logged N/A on Nov 24, Nov 26 and Nov 29."
+  },
+  {
+   "url": "https://x.com/TraffAlex/status/2128138716497531373",
+   "reason": "Same Cursor and Fireworks incident in a roundup; nothing new."
+  },
+  {
+   "url": "https://x.com/tcastroassis1/status/2128145247754457540",
+   "reason": "Docker Sandboxes CVE-2026-136998 recirculated; posted to the bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2128144438018863461",
+   "reason": "GitHub malware reports for npm mcp-deterministic-simplex-solver, mcp-strict-payload-validator, mcp-nostr-dvm-verifier, remote-harness-mcp, csc-mcp-web-relay, @csc-architecture/core, @csc-protocol/*, helper-agent, htch-runtime, @levra7/opencode-telegram-bot, @stackweave/www-ui-transition and wagmi_util; none are fleet dependencies."
+  },
+  {
+   "url": "https://x.com/getpharon/status/2128136715999011096",
+   "reason": "Django GeoDjango RCE CVE-2026-124827; the fleet does not run Django."
+  },
+  {
+   "url": "https://x.com/midkernel/status/2128111959539105931",
+   "reason": "Rejetto HFS CVE-2026-61500 (CISA KEV) and a fake PyPI package; neither is in the fleet."
+  },
+  {
+   "url": "https://x.com/capri207/status/2128114257137140218",
+   "reason": "eval() injection in the AgentFlow agent platform, fixed upstream; not used by the fleet."
+  },
+  {
+   "url": "https://x.com/heexiu1/status/2128100545714086299",
+   "reason": "Anecdote about Claude writing a false memory shared with Codex and Hermes; no reproducible issue or advisory."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/inclusionAI/ubtree",
+   "why": "Kept item: UBTree speculative decoding with SGLang; MIT but inclusionAI (Ant Group) is not on the trusted list."
+  },
+  {
+   "url": "https://github.com/GreenBitAI/gbx-lm",
+   "why": "Kept item: gbx-lm 0.8.7 runs Inkling 2 Mini on Apple Silicon (Mac mini relevant); license not checked, small org."
+  },
+  {
+   "url": "https://github.com/clabat9/hilbnet",
+   "why": "Kept item: HilbNets paper code; MIT, individual maintainer."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@ClaudeDevs",
+   "@SergioPaniego",
+   "@googlegemma",
+   "@TheInclusionAI"
+  ],
+  "note": "No follows done (no browser; follow_mode browser). Central day Dec 2 has 0 logged follows; week Nov 30 to Dec 6 is 6 of 15. @TheInclusionAI (curated, 2 kept items this sweep) logged as recommended."
+ },
+ "skipped": "Ergo commentary and recaps (Ergo kept Dec 1); GLM 5.4 in Bionic and LM Studio (GLM-5.4 kept); TensorFold Omacom Foundation backing (funding); Doubleword UK government token-service contract (procurement news); Groq CEO change; Lovable pop-up store; bfl TEXTUR 1 (partner product); Pruna DWD blog (kept Dec 1); Omarchy notification center widgets and theme chart (not AI capability); ElevenLabs Cretan dialect film; ModelScope DevCon and LangChain, aiDotEngineer, Arena event posts; PyTorch certification promo; Claude-BugHunter trending listing (aggregator, untested); GSQ-RCO download milestone; tiny-voca-de update (kept earlier); Sourcegraph RSA guide (not AI); thorstenball Grok Bot account complaint; sudoingX model-vs-model opinion; mitsuhiko, levelsio and swyx off-topic posts.",
+ "errors": []
+}

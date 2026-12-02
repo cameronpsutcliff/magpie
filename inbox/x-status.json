@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-02T11:31:00Z",
+  "updated_at": "2026-12-02T15:27:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 35,
+  "calls_used_today": 51,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-02T11:30:00Z",
-    "items": 17,
-    "queries": 7,
-    "deep_reads": 6,
+    "ran_at": "2026-12-02T15:25:00Z",
+    "items": 12,
+    "queries": 8,
+    "deep_reads": 4,
     "rechecks": 8,
-    "flagged": 10,
-    "saved_in": 8,
-    "saved_kept": 1,
-    "videos": 0,
-    "security_forwarded": 1,
+    "flagged": 6,
+    "saved_in": 0,
+    "saved_kept": 0,
+    "videos": 1,
+    "security_forwarded": 2,
     "list_posts_read": 96,
     "list_pages": 1,
     "bus_posts": 0,
@@ -109,7 +109,8 @@
     "Sweep 23:25Z: search_posts_all ignores min_likes in practice (discovery returned 0-like posts again); suggest dropping min_likes from the discovery recipe or ranking by relevancy and filtering locally.",
     "Sweep 03:15Z Dec 2: the 23:25Z AA Ergo item cites superalesha 2127876307069395429 as its pushback source; that post is now deleted and its author retracted it, so the sweep file's recheck_notes carry the correction. Suggest the prompt say whether an older sweep item may be patched when its doubt source disappears, or only noted in the next sweep. search_posts_all again returned fewer than 25 posts on some pages while still giving a next_token.",
     "2026-12-02 roster review: no X reads spent; owner_saves candidates 0xCodez, treg_ai, aibuilderclub_, 0xCodila (2 saves each) not added, need author screen via X read next run. Promoted 8 trials to active.",
-    "Owner saves: at 05:30 CT the 20 newest bookmarks held 8 saves the AI bookmark sync had not captured yet (it runs 7:41 AM to 11:41 PM CT), so the 05:00 sweep sees overnight saves before the archive does. Suggest letting the sweep append captures to the archive, or running one sync before the 05:00 sweep."
+    "Owner saves: at 05:30 CT the 20 newest bookmarks held 8 saves the AI bookmark sync had not captured yet (it runs 7:41 AM to 11:41 PM CT), so the 05:00 sweep sees overnight saves before the archive does. Suggest letting the sweep append captures to the archive, or running one sync before the 05:00 sweep.",
+    "Sweep 15:25Z Dec 2: search_posts_all again returned short pages (7 to 15 posts) with a next_token on every roster OR query, so coverage of the oldest slice of a 4-hour window is uncertain without a second page. The Cursor/Fireworks claude-code 2.1.312/2.1.313 incident keeps recirculating as if new; suggest stack.json or threats.json carry a 'handled' note so sweeps can log it N/A without re-verifying."
   ],
   "errors": [],
   "follows_today": 0,
@@ -159,6 +160,6 @@
     "sunday_drafts": false,
     "notes": "Run from the box; Tuesday so no drafts. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (declined earlier) and @0xCodila (engagement-bait hype posts, not added); others already on roster. Promoted 5 trials with 2+ sweep items in the kept files. Retired @ElorianAI (verified with 1 get_users_posts read) and removed from the List. No candidates searched. No source leads added. Pruned sweep files dated before 2026-11-17."
   },
-  "follows_skipped": "2026-12-02T11:30Z sweep: no follows done (no browser; owner follows in the browser). Central day Dec 2 has 0 logged follows; week Nov 30 to Dec 6: 6 of 15. Candidates: @ClaudeDevs, @SergioPaniego, @googlegemma (alt @Zai_org).",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-02 (X reset at 00:00Z): 18 through the 03:15Z sweep plus 17 at the 11:30Z sweep (1 list page, 1 bookmarks, 4 roster OR searches, 1 get_posts_by_ids for originals plus 8 rechecks, 1 security, 1 discovery, 1 horizon, 6 reply searches for deep reads). X header showed 976 of 1000 shared reads left mid-sweep (resets 2026-12-03T00:00Z)."
+  "follows_skipped": "2026-12-02T15:25Z sweep: no follows done (no browser). Central day Dec 2 has 0 logged follows; week Nov 30 to Dec 6: 6 of 15. Candidates: @ClaudeDevs, @SergioPaniego, @googlegemma, @TheInclusionAI.",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-02 (X reset at 00:00Z): 18 through 03:15Z, 17 at 11:30Z, 16 at 15:25Z (1 list page, 4 roster OR searches, 1 get_posts_by_ids for originals, 1 for 8 rechecks, 1 horizon, 1 security, 2 discovery, 4 reply searches for deep reads, 1 post lookup for video variants). X header showed 955 of 1000 shared reads left (resets 2026-12-03T00:00Z)."
 }
