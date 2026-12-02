@@ -1,0 +1,499 @@
+{
+ "ran_at": "2026-12-02T03:15:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-01T23:25:00Z",
+ "queries": 7,
+ "calls": 18,
+ "items": [
+  {
+   "title": "OpenAI announces GPT-6.2 Cyber, a security-tuned model with more efficient token use, coming to Bedrock for eligible customers",
+   "url": "https://x.com/OpenAI/status/2127923202923860274",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "OpenAI's newest cyber model targets red teaming and vulnerability work with stronger cyber-task performance and fewer tokens per task. Access is gated: eligible customers through OpenAI's Daybreak programs now, Amazon Bedrock soon, with $50K AWS credits per eligible essential-services customer.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [
+    "https://openai.com/index/openai-aws-reinvent-2026/"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-02T00:30:01Z",
+   "metrics": {
+    "likes": 2346,
+    "reposts": 228,
+    "quotes": 148,
+    "replies": 301,
+    "views": 277671
+   },
+   "confirmed_by": [
+    "@gdb",
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No benchmark numbers in the announcement, and the OpenAI page says GPT-6.2 Cyber is only 'coming soon' to Bedrock; repliers report verification and Daybreak applications going unanswered.",
+    "source": "https://x.com/DTDonaldD/status/2127958953162084674"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers welcome credits for under-resourced defenders but ask what 'more efficient token use' means in practice and complain that access and ID verification are hard to get; nobody reports using it yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Claude Code makes 400K auto-compact the default on most 1M-context models",
+   "url": "https://x.com/lydiahallie/status/2127937350835806672",
+   "handle": "@lydiahallie",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Long Claude Code sessions on 1M models now compact at about 400K tokens by default to cut usage; users who want the full window can run /autocompact 1m or change it in /config, which now shows an auto-compact window row.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-02T01:26:14Z",
+   "metrics": {
+    "likes": 993,
+    "reposts": 25,
+    "quotes": 33,
+    "replies": 115,
+    "views": 64611
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many say they already ran near 400K and one team says history past 200K was about 14% of its bill; others see it as a quiet cost cut and worry summaries drop exact error text and key decisions.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "ane-native: an open-source C and C++ library that runs inference on the Apple Neural Engine without Core ML",
+   "url": "https://x.com/paoloanzn/status/2127807913230209418",
+   "handle": "@paoloanzn",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Developers can build graphs in C or C++ (or supply MIL) and run them on the ANE directly, reusing compiled sessions; the repo ships matmul, ReLU and MobileNetV2 benchmarks. It targets small, energy-efficient models rather than LLMs.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/paoloanzn/ane-native"
+   ],
+   "vendor": "paoloanzn (independent)",
+   "posted_at": "2026-12-01T16:51:53Z",
+   "metrics": {
+    "likes": 844,
+    "reposts": 69,
+    "quotes": 13,
+    "replies": 28,
+    "views": 27199
+   },
+   "confirmed_by": [
+    "@JoshuaSWarren"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "It relies on undocumented ANE interfaces, which repliers note Apple's developer terms forbid for App Store apps; the repo has no license yet.",
+    "source": "https://x.com/grok/status/2127930344074518668"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Builders are already extending it (a speech-transcription PR, related ANE compilers); questions focus on iOS, memory savings and terms of service, and the author says it is for small models, not LLMs.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "A 132 MB loop adapter on DeepSeek-V4.1-Flash adds 9.1% on LiveCodeBench with 27% fewer think tokens",
+   "url": "https://x.com/jasontitus/status/2127879844629500070",
+   "handle": "@jasontitus",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Looping a block of middle layers of frozen DeepSeek-V4.1-Flash through a small trained adapter raises LiveCodeBench (23.1% on the hardest set) while shortening reasoning, and a 1-command kit installs it for Apple Silicon (sushi STQ packs) and vLLM on multi-GPU or merged DGX Sparks.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/jasontitus/dsv41-loop-eval"
+   ],
+   "vendor": "Jason Titus (independent)",
+   "posted_at": "2026-12-01T21:37:43Z",
+   "metrics": {
+    "likes": 660,
+    "reposts": 51,
+    "quotes": 15,
+    "replies": 33,
+    "views": 34906
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask whether the gains hold beyond LiveCodeBench and whether the 1.75-bit jump from 25% to 100% solved is recovery from quantization loss rather than added skill.",
+    "source": "https://x.com/T_Wrex_Baby/status/2127938781739172290"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Local-model users want it in Spark recipes; skeptics ask for full-precision baselines and wall-clock timing, and the author is adding longer runs.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Vidoc's own open-weights security model plus four researchers found 60+ high and critical issues, including access to OpenAI's Codex build system",
+   "url": "https://x.com/kannthu/status/2127786067067887694",
+   "handle": "@kannthu",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "A security model fine-tuned on hacker corrections did most of the recon and triage across about 15M lines of code and 45,000 hosts in three weeks (28.9B tokens read), showing that offensive security research can run on a specialized open model rather than a gated frontier cyber model.",
+   "kind": "demo",
+   "evidence": "claim",
+   "links": [
+    "https://blog.vidocsecurity.com/blog/you-dont-need-trusted-access-for-frontier-ai-security-research"
+   ],
+   "vendor": "Vidoc Security Lab",
+   "posted_at": "2026-12-01T15:25:05Z",
+   "metrics": {
+    "likes": 396,
+    "reposts": 56,
+    "quotes": 12,
+    "replies": 28,
+    "views": 46966
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The base model is not named and finding details are withheld until fixes ship; repliers ask how much of the work was human.",
+    "source": "https://x.com/savantchat/status/2127824044330254498"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly impressed reactions; specific questions ask which base model it uses, how many leads were dead ends and how many findings were critical.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Codex adds an SVG and 3D Design plugin for editable illustrations, interactive graphics and 3D models",
+   "url": "https://x.com/OpenAIDevs/status/2127908766104621540",
+   "handle": "@OpenAIDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Codex users can prompt for editable SVG scenes, interactive graphics and 3D models and then revise them conversationally, so non-designers can produce icons, diagrams and printable models.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-01T23:32:39Z",
+   "metrics": {
+    "likes": 953,
+    "reposts": 55,
+    "quotes": 27,
+    "replies": 62,
+    "views": 62491
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Builders like that SVG output is text they can edit and ask whether layers and meshes come out clean; a few reject it as replacing creative work.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 295,
+    "shows": "Craig Dennis narrates prompt-driven edits in Codex: moving elements in an SVG pirate-ship scene, restyling a character, an interactive cockpit explorer, and a 3D-printed keychain from a generated model.",
+    "worth_watching": true,
+    "why": "It shows real prompt-to-edit loops and outputs, not just a sizzle reel, though much of it is talking head.",
+    "learn": [
+     "The plugin edits existing SVG scenes by instruction instead of regenerating them",
+     "It can build interactive HTML graphics and export 3D models for printing"
+    ],
+    "audience": "Developers and designers who need diagrams, icons or simple 3D assets without design tools",
+    "thumbnail": "https://pbs.twimg.com/media/HYfZ4GeacAAji7u.jpg"
+   }
+  },
+  {
+   "title": "Four DGX Sparks without a switch run 560B LingSante 3.1 Flash with expert parallelism at 33 tok/s single stream and 1M context",
+   "url": "https://x.com/wei_wang/status/2127917417099559091",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A patched NCCL lets a switchless four-Spark ring run TP=4 plus EP=4, where the stock image only allowed pure tensor parallelism; a forum write-up and recipe give the setup and numbers.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://forums.developer.nvidia.com/t/lingsante-3-1-flash-560b-moe-vendor-mxfp4-on-4x-gb10-in-a-switchless-ring-33-tok-s-single-stream-at-1m-context-tp-4-ep-4-mtp-recipe/390758",
+    "https://github.com/DoctorMasterNewb/LingSante-3.1-flash_DGX_Spark_TP4"
+   ],
+   "vendor": "NVIDIA developer forum community",
+   "posted_at": "2026-12-02T00:07:01Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 511
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Full Kimi K3.1 Pro (1.56 TB) on four 512 GB M5 Ultra Mac Studios over Thunderbolt 5 RDMA with TensorFold, about 38.7 tok/s single stream",
+   "url": "https://x.com/Kurcide/status/2127768442174321150",
+   "handle": "@Kurcide",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Four Mac Studios with TensorFold, DSpark drafts and BF16 plus MXFP4 weights under TP=4, EP=4 reach a 38.7 tok/s median over 10 tasks and 102.5 tok/s across 8 streams, ahead of a 16-Spark run of the same model reported at about 25 tok/s.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Kurcide (independent), TensorFold",
+   "posted_at": "2026-12-01T14:15:03Z",
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "quotes": 4,
+    "replies": 3,
+    "views": 2933
+   },
+   "confirmed_by": [
+    "@wei_wang",
+    "@ashxhart"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Numbers are in an image and a second-hand summary; no repo or reproducible recipe linked.",
+    "source": null
+   }
+  },
+  {
+   "title": "Block verification for FR-Spec drafts in SGLang lifts sampled Qwen3.8 Flash-Next decode 7% to 19% on one RTX PRO 6000",
+   "url": "https://x.com/wei_wang/status/2127946861478654381",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Stock SGLang rejection sampling refuses FR-Spec's compressed 98K draft vocabulary against the 248K target, pushing temperature above 0 to target-only decoding; an exact block-verification kernel fixes that, raising sampled chat to about 244 to 254 tok/s and 8-stream creative work 17.8%, with greedy speed unchanged.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/Lesilva/qwen38-flashnext-nvfp4-kv/blob/main/docs/results.md"
+   ],
+   "vendor": "Lesilva (Pennyroyal patches)",
+   "posted_at": "2026-12-02T02:04:01Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 99
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Artificial Analysis: LingX-Live-1 speech-to-speech model scores 98.8% on Full Duplex Bench, second place, and 80.7% on tau-Voice 2.0",
+   "url": "https://x.com/ArtificialAnlys/status/2127949306137387072",
+   "handle": "@ArtificialAnlys",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Independent evals put LingX-Live-1 within 0.1 points of StepAudio 3 Realtime on conversational dynamics and level with GPT-Live-1 on agentic customer-service calls, adding a new contender for full-duplex voice agents.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai"
+   ],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-02T02:13:44Z",
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 9,
+    "views": 5061
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Sampler Replay paper: train the inference sampler, not the trainer, in RLVR",
+   "url": "https://x.com/mnoukhov/status/2127879971565666335",
+   "handle": "@mnoukhov",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper changes the forward pass so the policy gradient is computed for the sampler that will serve inference, replacing fixes such as score centering or router replay for off-policy mismatch in asynchronous RL, and reports beating score centering.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2611.41862"
+   ],
+   "vendor": "Michael Noukhovitch et al.",
+   "posted_at": "2026-12-01T21:38:13Z",
+   "metrics": {
+    "likes": 171,
+    "reposts": 22,
+    "quotes": 3,
+    "replies": 5,
+    "views": 14654
+   },
+   "confirmed_by": [
+    "@natolambert"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "1 get_users_bookmarks read (20 newest): all 20 already in /workspace/x-ai-bookmarks (seen_ids); the 7:26 PM CT bookmark sync also found nothing new. No note was sent to any agent.",
+ "list_posts_read": 99,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (99 posts) reached 2026-12-01T22:12Z, before since 23:25Z, so every list member is covered.",
+ "fallback_note": "195 curated non-list accounts (signal_to_noise 3+, minus retired and avoid) in 4 OR queries; queries 1 and 2 reached 23:25Z and 23:28Z on page 1, queries 3 and 4 needed a second page (8 and 0 more posts) to reach 23:30Z and since.",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links plus release words, relevancy): mostly small personal repos and promo; IBM CUGA/VAKRA already kept 15:30Z. Originals reached through roster quotes (ane-native, DeepSeek loop adapter, Sampler Replay, Vidoc, Kimi on M5 Ultra) were kept instead. 1 security search.",
+ "deep_reads": 6,
+ "deep_read_note": "Replies read (25 each) for GPT-6.2 Cyber, Claude Code 400K auto-compact, ane-native, DeepSeek loop adapter, Vidoc and the Codex SVG and 3D plugin. No Community Notes through the API.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the same get_posts_by_ids call: AA Ergo index 1,306 likes (from 755); Ergo launch (pabbeel) 822; RightNow Mini 593; Cleo 317; OpenClaw CUDA-X 209; covert-channels 274; NVIDIA Model Risk Bench 171; Groktimus 5,001. No notes or retractions on any. Correction for the 23:25Z AA Ergo item: its pushback source (superalesha 2127876307069395429) is now deleted (404) and the author posted at 23:51Z that he jumped the gun and got technical takes wrong; the token-spend gap and Kimi K3.1 Pro leading Amazon's own table are still raised by others (plotarmordev 2127939232685609067), so doubt stays 1.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 23:25Z, 0 results. No trigger.",
+ "videos": 1,
+ "video_note": "Analyzed the 295 s Codex SVG and 3D clip (deep-read) from sampled frames. ane-native's clip is 23 s (under 60 s); other deep-read items have no video.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-mpg7-vg3p-wc3m",
+   "matched": "Node.js / npm (stack.json) and supply chain: CVE-2026-140238 node-tar PAX newline injection, tar < 8.0.0, fixed 8.0.0; npm CLI latest still pins tar ^7.5.22. Posted to the Mini bus."
+  },
+  {
+   "url": "https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-rmj9-628v-jcc7",
+   "matched": "always_forward agent tooling (MCP server): CVE-2026-141591 mcp-fetch-server 1.1.0 before 1.2.0 SSRF bypass via IPv4-mapped IPv6, trailing-dot and *.localhost (NVD published 2026-12-02 02:17Z). Fleet use unknown; please check for zcaceres fetch-mcp / mcp-fetch-server in MCP configs."
+  },
+  {
+   "url": "https://blog.vidocsecurity.com/blog/you-dont-need-trusted-access-for-frontier-ai-security-research",
+   "matched": "Codex (stack.json): Vidoc reports critical/high issues across OpenAI products including Codex CLI/Security, details withheld pending fixes; no advisory or CVE yet, so not posted to the bus."
+  }
+ ],
+ "bus_posted": [
+  {
+   "title": "Track npm release that bundles tar 8.x (CVE-2026-140238)",
+   "kind": "cve",
+   "ok": true,
+   "ts": "2026-12-01 21:22:36 CT"
+  }
+ ],
+ "bus_note": "1 bus POST from the Mini (ok, immediate runner triggered). mcp-fetch-server not posted because nothing shows we run it; Vidoc's Codex findings have no advisory yet.",
+ "security_na": [
+  {
+   "url": "https://x.com/madhugogineni97/status/2127957676495671507",
+   "reason": "Microsoft agent-framework PyPI 1.26.1/1.26.2 stealer recirculated; already posted to the bus 2026-11-23."
+  },
+  {
+   "url": "https://x.com/aviatrixtrc/status/2127916425096429789",
+   "reason": "Docker Sandboxes CVE-2026-136998 recirculated; already posted to the bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/ToolsWatch/status/2127922695446888737",
+   "reason": "Gemini CLI GitHub Actions triage CVE-2026-85259 recirculated; forwarded at 23:25Z."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127917511215575328",
+   "reason": "Malicious npm @go-gost/mcp-linux-arm64 0.1.0 (GHSA-8gcm-7x3j-vrx2); throwaway package, not a fleet dependency."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2127929467016294754",
+   "reason": "Malicious PyPI frint, skytext, slogsec, funcdesc and executor-engine advisories; none are fleet dependencies."
+  },
+  {
+   "url": "https://x.com/Daily_CyberSec/status/2127944764221780163",
+   "reason": "Coolify CVE-2026-48739 and CVE-2026-59737; Coolify is not in the fleet."
+  },
+  {
+   "url": "https://x.com/PatchRadarDev/status/2127919782980718855",
+   "reason": "websocket-driver CVE-2026-140001 memory-exhaustion DoS (< 0.8.1); a transitive library bug, not a known direct fleet dependency."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/paoloanzn/ane-native",
+   "why": "Kept item: C/C++ Apple Neural Engine inference (Mac fleet); individual author, no license, created 2026-12-01, uses undocumented ANE interfaces."
+  },
+  {
+   "url": "https://github.com/jasontitus/dsv41-loop-eval",
+   "why": "Kept item: DeepSeek-V4.1 loop adapter kit for Macs and merged DGX Sparks; no license, created 2026-12-01, installs via curl | bash."
+  },
+  {
+   "url": "https://github.com/DoctorMasterNewb/LingSante-3.1-flash_DGX_Spark_TP4",
+   "why": "Kept item: four-Spark TP4+EP4 recipe with a patched NCCL (Spark relevant); 0 stars, no license, created 2026-12-01."
+  },
+  {
+   "url": "https://github.com/Lesilva/qwen38-flashnext-nvfp4-kv",
+   "why": "Kept item: SGLang FR-Spec block-verify patches; Apache-2.0 (not MIT), individual author."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@ClaudeDevs",
+   "@SergioPaniego",
+   "@googlegemma"
+  ],
+  "note": "No follows done (no browser). Central day Dec 1 already has 3 logged follows; week Nov 30 to Dec 6 is 6 of 15. Candidates carry to Dec 2 Central."
+ },
+ "skipped": "Ergo echoes (Kiro 400 tok/s, Command Code, Arena, vLLM blog and recipes, latent.space, amasad, natolambert, rapidmlx, plotarmordev); Motubrain 2.0 vLLM-Omni day-0 (Motubrain kept 19:32Z); SGLang multi-LoRA with Mind Lab (no link); Hermes /restart from chat (no link, small); Sakana AI mobile app (consumer app); OpenAIDevs City Farmers robot story; Step 5 AA quote (kept Dec 1); tiny-voca-de follow-up (kept earlier); Datasette CSV import video; Omarchy 4.6 RC changes; Pirate Face torrent lists; Gemini Neon praise; Antigravity account-ban commentary; Buffett posts; teortaxesTex politics; NeurIPS and PyTorch Day events; Jensen return (business); discovery small repos and crypto contracts.",
+ "errors": []
+}
