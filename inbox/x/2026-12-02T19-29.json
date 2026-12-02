@@ -1,0 +1,1032 @@
+{
+ "ran_at": "2026-12-02T19:29:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-02T15:25:00Z",
+ "queries": 7,
+ "calls": 22,
+ "items": [
+  {
+   "title": "Google releases Gemini 4 Live and Gemini 4 Live Translate: 0.39 s time to first audio and 79.6% on Tau Voice 2.0",
+   "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+   "handle": "@GoogleDeepMind",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Two new native-audio models for real-time voice agents: Gemini 4 Live is over 3x faster to first audio than 3.8 Live with an optional high thinking level, and Live Translate handles spoken translation across 70+ languages with roughly half the initial wait. Artificial Analysis independently puts it #4 on its Speech to Speech Index; in the API it is gemini-4-live on bidiGenerateContent with a 131K input limit.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-02T17:14:46Z",
+   "metrics": {
+    "likes": 2369,
+    "reposts": 166,
+    "quotes": 84,
+    "replies": 122,
+    "views": 79385
+   },
+   "confirmed_by": [
+    "@sundarpichai",
+    "@GoogleAI",
+    "@GoogleAIStudio",
+    "@OfficialLoganK",
+    "@_philschmid",
+    "@ArtificialAnlys",
+    "@aitrackerbot"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers single out live translation and optional thinking mid-call; some ask how the model signals that it is thinking, and Grok's reply frames it as an upgrade of the existing stack rather than a redesign. Nobody reports a measured test yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "SubQ Savant: a subquadratic sparse-attention model with a 4M-token context, 92.6% RULER at 4M and $0.10/$0.50 per million tokens",
+   "url": "https://x.com/alex_whedon/status/2128158992551587996",
+   "handle": "@alex_whedon",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Subquadratic's first API model replaces dense attention with its Subquadratic Sparse Attention (SSA), claiming 20x lower cost than Sonnet, 386 output tok/s, under 45 s to first token at 4M tokens, 92.6% on RULER at 4M and 66.4% on DeepSWE. Developers can try it through the subq.ai API; weights and the SSA method are not public.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://subq.ai"
+   ],
+   "vendor": "Subquadratic",
+   "posted_at": "2026-12-02T16:06:57Z",
+   "metrics": {
+    "likes": 3694,
+    "reposts": 326,
+    "quotes": 237,
+    "replies": 346,
+    "views": 328607
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "All numbers are the vendor's own; repliers note SSA is closed and that subquadratic attention already ships in open models such as Gated DeltaNet in Qwen3-Next, so the novelty is unproven.",
+    "source": "https://x.com/d4d25a/status/2128204688738893869"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Lots of excitement about 4M context and price, plus questions about caching, benchmarks against 1M context with auto-compaction, and whether SSA will be published; the author answered architecture questions. A few say they started using it but report no results.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 115,
+    "shows": "Founder talk-to-camera with latency-versus-price and cost-versus-context charts, then customer logos.",
+    "worth_watching": false,
+    "why": "A launch pitch; the charts are the same claims as the post with no live use.",
+    "learn": [
+     "Pricing pitch: no long-context premium",
+     "Cost curve of SSA versus dense attention as context grows"
+    ],
+    "audience": "Only teams comparing long-context API pricing.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128153082211033088/img/FHt8oZyv0TSXM34X.jpg"
+   }
+  },
+  {
+   "title": "Claude Managed Agents now run on Amazon Bedrock in public preview, with bash and file tools executing in the customer's own AWS account",
+   "url": "https://x.com/ClaudeDevs/status/2128168040353407364",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Teams on AWS can build Claude Managed Agents that run under their existing IAM policies and audit logs, with the built-in bash and file-editing tools executing inside their own account. One replier citing the docs counts 14 supported regions including Tokyo.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-02T16:42:54Z",
+   "metrics": {
+    "likes": 1320,
+    "reposts": 75,
+    "quotes": 33,
+    "replies": 95,
+    "views": 108491
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers see running tools inside your own account and audit logs as the enterprise unlock; skeptics joke about AccessDenied errors and runaway loops billing your own EC2 budget. No hands-on reports yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "OpenAI models can now run inside customers' own data centers through AWS AI Factories and Amazon Bedrock",
+   "url": "https://x.com/OpenAI/status/2128193948124619259",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "AWS builds and operates dedicated infrastructure on the customer's premises so OpenAI model inference stays inside their security perimeter, reached through the same Bedrock APIs as in AWS Regions. This opens OpenAI models to regulated teams that cannot send data to a public API.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-02T18:25:51Z",
+   "metrics": {
+    "likes": 1331,
+    "reposts": 74,
+    "quotes": 30,
+    "replies": 128,
+    "views": 126940
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No pricing, model list or availability dates; repliers ask whether on-prem customers get new models the same day as the API.",
+    "source": "https://x.com/kianopeters/status/2128203132328870294"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most repliers call it the unlock for banks and hospitals; others mock a 'your own data center' that AWS builds, runs and bills, and a security veteran notes prompt injection risk does not change on-prem.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Bare-metal LLM inference from a 528 KB UEFI file: Qwen3.6-35B-A3B on an RTX 3090 with no OS, up to 46% faster decode than llama.cpp CUDA",
+   "url": "https://x.com/superalesha/status/2128183560922444243",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A single pure-assembly UEFI binary boots NVIDIA's GSP firmware, loads a 20.5 GB GGUF and serves an OpenAI-compatible API and web chat over its own TCP stack, with no Linux, CUDA or libc. On the same 3090 the author measures 222 to 225 tok/s decode versus about 154 for llama.cpp CUDA (+44 to 46%) and +9 to 10% on prompt processing, 3-run averages.",
+   "kind": "demo",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Alexey Fateev",
+   "posted_at": "2026-12-02T17:44:35Z",
+   "metrics": {
+    "likes": 1086,
+    "reposts": 97,
+    "quotes": 33,
+    "replies": 110,
+    "views": 31805
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-author benchmark; the MIT repo and porting guide are linked only in the thread and were not resolved here, and the author confirms each GPU family needs hand-written SASS.",
+    "source": "https://x.com/superalesha/status/2128203551574802666"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly amazement; questions about RTX 3060 support (author says smaller models should work), where the decode gain comes from, and the maintenance cost of per-architecture SASS. Nobody reports reproducing it yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Fish Audio ships S3 Pro TTS and Transcribe Stream 2 real-time STT; S3 Pro is #1 on Artificial Analysis pronunciation robustness at 95.8%",
+   "url": "https://x.com/FishAudio/status/2128174502060409062",
+   "handle": "@FishAudio",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "S3 Pro is a controllable text-to-speech model for 90+ languages and Transcribe Stream 2 is a streaming speech-to-text model aimed at names, emails and numbers on noisy calls. Artificial Analysis measures S3 Pro #1 on Pronunciation Robustness, top four in its TTS arenas, and 158 characters per second at $15 per million characters.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "http://s.fish.audio/pft5d2"
+   ],
+   "vendor": "Fish Audio",
+   "posted_at": "2026-12-02T17:08:35Z",
+   "metrics": {
+    "likes": 826,
+    "reposts": 166,
+    "quotes": 203,
+    "replies": 184,
+    "views": 383924
+   },
+   "confirmed_by": [
+    "@ArtificialAnlys"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies are mostly brand responses and generic praise; one user says the promised free month of S3 Pro does not appear after signing up, and another asks for prosody stability numbers under tight latency budgets. Fish Audio points to pronunciation dictionaries in the API.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Devin gets a dedicated GPU so it can build, playtest and ship games in Unity, Unreal and Godot",
+   "url": "https://x.com/cognition/status/2128179682491486613",
+   "handle": "@cognition",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Devin sessions can now attach a dedicated GPU (the launch clip shows an NVIDIA T4 16 GB option) so the agent can run and playtest graphical builds rather than only write code. Aimed at game developers, with credits offered to indie studios.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Cognition",
+   "posted_at": "2026-12-02T17:29:10Z",
+   "metrics": {
+    "likes": 551,
+    "reposts": 41,
+    "quotes": 49,
+    "replies": 45,
+    "views": 44130
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers are most interested in the agent playtesting its own builds and ask how it detects visual or physics glitches; one reports the launch page was broken, another asks about cost versus Claude Code.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 138,
+    "shows": "Mostly team interviews with short clips of agent-built games and a brief look at the Dedicated GPU session setting.",
+    "worth_watching": false,
+    "why": "Little working output; the only concrete detail is the GPU picker.",
+    "learn": [
+     "Dedicated GPU is a per-session setting in Devin",
+     "Example output: small 3D games built and played by the agent"
+    ],
+    "audience": "Game developers deciding whether to try it.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128179363313065984/img/yPH74eF7uRiyCS3q.jpg"
+   }
+  },
+  {
+   "title": "Philo releases Gleam 1.0 and Halo 1.0, real-time interactive video character models",
+   "url": "https://x.com/Philo_AGI/status/2128142148721885292",
+   "handle": "@Philo_AGI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Philo's lightweight (Gleam) and full-capability (Halo) models generate a video character in real time that remembers the interaction, can be interrupted and responds through voice, expression and action.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Philo",
+   "posted_at": "2026-12-02T15:00:01Z",
+   "metrics": {
+    "likes": 421,
+    "reposts": 303,
+    "quotes": 50,
+    "replies": 38,
+    "views": 90063
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No benchmarks, latency numbers or public access link in the post, and the replies are dominated by generic praise accounts.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Generic enthusiasm with a few substantive questions about interruption handling and long-run coherence; no one reports trying it.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Exa Search now returns Jev decisions for free, for web-grounded fact checks and classifications",
+   "url": "https://x.com/ExaAILabs/status/2128180432873357440",
+   "handle": "@ExaAILabs",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Any Exa Search call can now return a Decision from the Jev runtime model at no extra cost, so agents can fact-check or classify against live web results in one call.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Exa",
+   "posted_at": "2026-12-02T17:32:09Z",
+   "metrics": {
+    "likes": 206,
+    "reposts": 21,
+    "quotes": 10,
+    "replies": 4,
+    "views": 12716
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Only four replies, all supportive; Exa linked docs and the dashboard.",
+    "tried": false,
+    "replies_read": 5
+   }
+  },
+  {
+   "title": "Google shows Gemma 4 running fully on-device in Flutter apps with LiteRT-LM, including tool calling",
+   "url": "https://x.com/googlegemma/status/2128170716516556897",
+   "handle": "@googlegemma",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A walkthrough of the flutter LiteRT-LM package running Gemma 4 locally on mobile and desktop with image and audio input and tool calling, from sorting photos to live game commentary, with no network or API cost.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Google",
+   "posted_at": "2026-12-02T16:53:32Z",
+   "metrics": {
+    "likes": 273,
+    "reposts": 11,
+    "quotes": 2,
+    "replies": 14,
+    "views": 11818
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most replies ask when Gemma 5 ships; a few praise on-device tool calling for privacy and ask about model size on laptops.",
+    "tried": false,
+    "replies_read": 15
+   },
+   "video": {
+    "duration_s": 601,
+    "shows": "A ten-minute developer tutorial: Gemma 4 model sizes, the flutter_litert_lm package, createChat settings with image and audio support, and demos of photo sorting, a PDF and video pipeline and a talking Reachy Mini.",
+    "worth_watching": true,
+    "why": "Real code and working on-device demos rather than a sizzle reel.",
+    "learn": [
+     "How to load a Gemma 4 model with LiteRT-LM in Flutter",
+     "Enabling image and audio input in a chat session",
+     "Tool calling on device"
+    ],
+    "audience": "Mobile and desktop developers who want offline LLM features.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128170141842305024/img/gXidY5zRkH6yohrw.jpg"
+   }
+  },
+  {
+   "title": "Ai2 releases MolmoWeb 2 visual web agents with open weights (4B, 9B, 27B) and training data",
+   "url": "https://x.com/allen_ai/status/2128163475713106245",
+   "handle": "@allen_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A family of visual web agents trained with reinforcement learning on live websites that handle long browsing tasks out of the box. Weights, training data and code are released under Apache 2.0; a third-party summary reports the 27B at 94.2 on WebVoyager and 75.3 on Online-Mind2Web.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/allenai/molmoweb"
+   ],
+   "vendor": "Ai2",
+   "posted_at": "2026-12-02T16:24:46Z",
+   "metrics": {
+    "likes": 144,
+    "reposts": 20,
+    "quotes": 13,
+    "replies": 13,
+    "views": 6952
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Apple publishes dStreamer on Hugging Face: speculative decoding without a separate draft model",
+   "url": "https://x.com/victormustar/status/2128195703360934099",
+   "handle": "@victormustar",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A small adapter reads the main model's KV cache and drafts a batch of tokens in one shot for the base model to verify, so output should match the base model while running faster. Released for Qwen3-4B with vLLM and Apple silicon support.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/apple/dStreamer"
+   ],
+   "vendor": "Apple",
+   "posted_at": "2026-12-02T18:32:50Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 6,
+    "views": 1627
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Flint 1.1, a ~40B MoE (~2.5B active) for local agents, improves tool calling and lands on Ollama",
+   "url": "https://x.com/josh_tobin_/status/2128178572154265604",
+   "handle": "@josh_tobin_",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Recursive's local-agent model gets more reliable tool calls (+10% on Terminal Bench 2.1, +22% on filtered MCP Atlas per the team), better behavior across harnesses and lower-loss quantization, and can be pulled from Ollama.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Recursive",
+   "posted_at": "2026-12-02T17:24:45Z",
+   "metrics": {
+    "likes": 99,
+    "reposts": 22,
+    "quotes": 14,
+    "replies": 11,
+    "views": 11944
+   },
+   "confirmed_by": [
+    "@ollama"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Gains are the team's own relative numbers with no absolute scores in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Liquid AI releases AudioFC v1.0, a benchmark for function calling directly from speech",
+   "url": "https://x.com/liquidai/status/2128187513508597762",
+   "handle": "@liquidai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "1,000 English spoken scenarios test whether a model maps a voice request to the right tool and arguments, or asks a follow-up. Across nine models under 11B, LFM3-Audio-2B scores 58.1%, second to Gemma 4 E4B, and 55% on sequential dependent calls where most others score 4% or less.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Liquid AI",
+   "posted_at": "2026-12-02T18:00:17Z",
+   "metrics": {
+    "likes": 118,
+    "reposts": 22,
+    "quotes": 3,
+    "replies": 8,
+    "views": 4772
+   },
+   "confirmed_by": [
+    "@helloiamleonie"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Microsoft's Freehand paper: a minimal harness beats Codex, Claude Code and Gemini CLI on their own frontier models at 49% lower cost",
+   "url": "https://x.com/dair_ai/status/2128148440840544678",
+   "handle": "@dair_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Freehand gives the model only a shell, its own memory and a cost meter and lets it choose its workflow, timeouts and context. With frontier models it beats each vendor's own harness in all 11 settings by 5.1 points on average at 49% lower cost; with weaker models the first-party harnesses win.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.02442"
+   ],
+   "vendor": "Microsoft",
+   "posted_at": "2026-12-02T15:25:02Z",
+   "metrics": {
+    "likes": 188,
+    "reposts": 26,
+    "quotes": 9,
+    "replies": 28,
+    "views": 16558
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Amazon's Ergo now runs in llama.cpp, with official GGUF weights",
+   "url": "https://x.com/ngxson/status/2128174576647499930",
+   "handle": "@ngxson",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "llama.cpp gained support for the 1.1T-parameter Ergo MoE and ggml-org published GGUF conversions, so it can be run with the standard local stack.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/ggml-org/Ergo-GGUF"
+   ],
+   "vendor": "ggml-org",
+   "posted_at": "2026-12-02T17:08:53Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 1,
+    "views": 503
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold publishes a TFQ Balanced quant of Ergo at 426.4 GiB that it says beats MXFP4",
+   "url": "https://x.com/ashxhart/status/2128151961505522072",
+   "handle": "@ashxhart",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A trellis-codebook quantization of Amazon's Ergo, converted on AMD MI300X, sized at 426.4 GiB for multi-device home rigs; the author reports better quality than MXFP4 at similar size.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/TensorFold/Ergo-TFQ-Balanced"
+   ],
+   "vendor": "TensorFold",
+   "posted_at": "2026-12-02T15:39:01Z",
+   "metrics": {
+    "likes": 109,
+    "reposts": 10,
+    "quotes": 8,
+    "replies": 16,
+    "views": 5443
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The quality claim has no numbers in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Gradium's new real-time TTS model ranks #3 in US English and #2 in Brazilian Portuguese and Mexican Spanish on Voice Arena",
+   "url": "https://x.com/voicearena_ai/status/2128162825449492667",
+   "handle": "@voicearena_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Blind head-to-head votes by native speakers (2,707 in total) put Gradium's new voice-agent TTS at 1051 Elo in US English, 1039 in Brazilian Portuguese, 1055 in Mexican Spanish and 991 in French, at least 40 Elo above its previous model on every board.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://voicearena.com/tts-leaderboard"
+   ],
+   "vendor": "Gradium",
+   "posted_at": "2026-12-02T16:22:11Z",
+   "metrics": {
+    "likes": 52,
+    "reposts": 42,
+    "quotes": 1,
+    "replies": 2,
+    "views": 25591
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OpenAI Developers plugin for ChatGPT and Codex adds a skill that migrates existing LLM apps to the Responses API",
+   "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+   "handle": "@OpenAIDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The plugin's new built-in skill lets Codex or ChatGPT port an existing LLM app's calls to OpenAI's Responses API.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-02T19:04:23Z",
+   "metrics": {
+    "likes": 118,
+    "reposts": 7,
+    "quotes": 4,
+    "replies": 23,
+    "views": 10929
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Zed v1.31: the Zed Agent uses the remote environment's global skills over SSH, WSL and dev containers",
+   "url": "https://x.com/zeddotdev/status/2128163544923267129",
+   "handle": "@zeddotdev",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "When a project is opened remotely, the agent now loads skills from that environment's ~/.agents/skills rather than the local machine's.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Zed",
+   "posted_at": "2026-12-02T16:25:03Z",
+   "metrics": {
+    "likes": 203,
+    "reposts": 7,
+    "quotes": 1,
+    "replies": 6,
+    "views": 9922
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Replit Tunnels (early preview) connects Replit apps and agent connectors to private networks without inbound access",
+   "url": "https://x.com/Replit/status/2128187662532043255",
+   "handle": "@Replit",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Replit projects and connectors can reach private APIs and databases behind a firewall through an outbound tunnel.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Replit",
+   "posted_at": "2026-12-02T18:00:53Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 5,
+    "views": 1865
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Gemini Tasks, background agent tasks in the Gemini app, expands free to 190 countries",
+   "url": "https://x.com/GeminiApp/status/2128202754875441383",
+   "handle": "@GeminiApp",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Hundreds of millions more users can have Gemini carry out tasks in the background under their direction at no charge.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://support.google.com/gemini/answer/17094507"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-02T19:00:51Z",
+   "metrics": {
+    "likes": 290,
+    "reposts": 25,
+    "quotes": 8,
+    "replies": 34,
+    "views": 14235
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Tutorial: GRPO with TRL and OpenEnv takes Qwen3-1.7B from 0 to 22 of 30 Sudoku puzzles",
+   "url": "https://x.com/SergioPaniego/status/2128149440208810144",
+   "handle": "@SergioPaniego",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A step-by-step recipe: the base model solves none, supervised copying of solver games gets 10, and reward-based practice gets 22, all with open tooling.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://openenv.github.io/OpenEnv/main/tutorials/sudoku-grpo"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-02T15:29:00Z",
+   "metrics": {
+    "likes": 29,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 1,
+    "views": 927
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "GPU LLM picker: 43 llama.cpp model files measured on an RTX 5090, filtered by VRAM budget",
+   "url": "https://x.com/witcheer/status/2128152963881279718",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Pick 8 to 32 GB and the Hugging Face Space lists the GGUF files that fit with measured score and speed, for example Gemma 4 31B Q4_0 at 24 GB and Qwen3.8-27B IQ3_XXS at 16 GB. Lower tiers are budgeted from measured VRAM peaks at 16K context, with error bars shown.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/spaces/witcheer/gpu-llm-picker"
+   ],
+   "vendor": "witcheer",
+   "posted_at": "2026-12-02T15:43:00Z",
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 11,
+    "views": 1752
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Arize fine-tunes a small open model on a month of its agent traces and reports Sonnet-level results at 1/30 the cost",
+   "url": "https://x.com/tofuadmiral/status/2128173899632316789",
+   "handle": "@tofuadmiral",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "About 25 minutes and $31 of training on Baseten turned Alyx agent traces into a small model the team says matches Sonnet on its tasks; a writeup and CLI are published.",
+   "kind": "technique",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/i/article/2128164198010011648"
+   ],
+   "vendor": "Arize AI",
+   "posted_at": "2026-12-02T17:06:11Z",
+   "metrics": {
+    "likes": 22,
+    "reposts": 4,
+    "quotes": 7,
+    "replies": 5,
+    "views": 1512
+   },
+   "confirmed_by": [
+    "@arizeai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Evaluated only on the team's own traces and tasks.",
+    "source": null
+   }
+  },
+  {
+   "title": "OpenClaw v2026.12.1 adds Sign in with Google so Gemini models run on an AI Ultra plan",
+   "url": "https://x.com/aitrackerbot/status/2128177080298860757",
+   "handle": "@aitrackerbot",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Per bundled docs in the release, OpenClaw users can authenticate with a Google account and use Gemini 4 Carbon, Neon, Hydrogen and Gemini 3.5 Flash Lite on their AI Ultra subscription within daily limits.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "OpenClaw",
+   "posted_at": "2026-12-02T17:18:50Z",
+   "metrics": {
+    "likes": 99,
+    "reposts": 10,
+    "quotes": 4,
+    "replies": 11,
+    "views": 9342
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Reported by a tracker account from bundled docs; the public docs page was still hidden.",
+    "source": null
+   }
+  },
+  {
+   "title": "Arga Labs launches Pantheon, infrastructure for continuously training self-improving agents",
+   "url": "https://x.com/PhillipLii/status/2128172541168742607",
+   "handle": "@PhillipLii",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Pantheon bundles simulation environments, on-demand tasks with verifiers and graders, and dedicated compute for continuously training agents.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Arga Labs",
+   "posted_at": "2026-12-02T17:00:48Z",
+   "metrics": {
+    "likes": 181,
+    "reposts": 32,
+    "quotes": 53,
+    "replies": 78,
+    "views": 37294
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No results, pricing or public access details in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "VS Code adds agentic security reviews that catch hidden secrets, plus PDF preview",
+   "url": "https://x.com/code/status/2128200970840531285",
+   "handle": "@code",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The latest VS Code release can run an agent-driven security review to flag secrets in code, alongside editor speedups.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://aka.ms/VSCode/149"
+   ],
+   "vendor": "Microsoft",
+   "posted_at": "2026-12-02T18:53:46Z",
+   "metrics": {
+    "likes": 23,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 4,
+    "views": 3550
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "No new saves since the 15:25Z sweep: the 11:27 AM CT bookmark sync found nothing new (new_candidates empty; newest captures are the 13:33Z batch already vetted at 11:30Z). Read from /workspace/x-ai-bookmarks only; no bookmarks read spent. No note was sent to any agent.",
+ "list_posts_read": 186,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (90 posts) reached 16:18Z; page 2 (96 posts) reached 15:25Z, so every list member is covered.",
+ "fallback_note": "Curated non-list accounts in the same 4 OR queries as 11:30Z and 15:25Z. Query 1 reached 15:26Z and query 2 15:25Z on page 1; query 3 reached 15:40Z (15:25 to 15:40Z slice not paged); query 4 needed a second page (3 more posts) and reached 16:05Z, so its 15:25 to 16:05Z slice may be thin. The search again returns short pages (20 to 25 posts) with a next_token.",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links plus release words, relevancy): mostly listicles, promotion and Ergo recaps; microsoft/apm surfaced but is a 2025 repo, not new. Originals reached through roster quotes (SubQ Savant, Philo, Pantheon, Flint 1.1, Arize traces, Freehand) were kept instead. 1 security search.",
+ "deep_reads": 10,
+ "deep_read_note": "Replies read (25 unless fewer existed) for Gemini 4 Live, SubQ Savant, Claude Managed Agents on Bedrock, OpenAI on AWS AI Factories, the UEFI inference engine (plus 1 author-thread search that did not surface the repo link), Fish Audio S3 Pro, Devin GPU, Philo, Exa Jev (5) and Gemma on Flutter (15). No Community Notes through the API.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the same get_posts_by_ids call (likes now, earlier sweep value in brackets): OpenAI dots 11,572 (4,389), Atomic Chat Hermes LoRA 758 (488), Ming-Image Design-Layer 673 (283), HilbNets 660 (210), Domyn Edge 3 (0), MTVA-Bench 24 (12), BAAI Innata-0 3 (1), GLM-5.4 API 1,860 (1,435). No notes, deletions or retractions.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 15:25Z, 0 results. No trigger.",
+ "videos": 3,
+ "video_note": "Analyzed from sampled frames: Devin GPU (138 s, not worth watching), SubQ Savant (115 s, not worth watching), Gemma 4 on Flutter (601 s tutorial, worth watching). Fish Audio (166 s) skipped at the 3-video cap; MolmoWeb 2 (140 s) not deep-read.",
+ "security_forwarded": [
+  {
+   "url": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+   "matched": "Chromium in agent browsers (Playwright, Hermes browser.executable_path; stale-Chromium floor tracked with Bouncer) and Chrome on the Macs: Chrome 158.0.8127.107/.108 fixes 229 security bugs including 21 Critical; no in-the-wild exploitation reported. Seen via https://x.com/KrzJablonski/status/2128197408551305351. Posted to the Mini bus."
+  },
+  {
+   "url": "https://github.com/docker/mcp-gateway/security/advisories/GHSA-g879-4j4f-6vj7",
+   "matched": "Docker (stack.json) plus always_forward agent tooling: Docker MCP Gateway CVE-2026-76092 (critical, unauthenticated access to proxied tools in container mode, >=0.25.0) and CVE-2026-76099 (GHSA-mqq5-qh4g-2g8g, critical, config-driven bind mount via dynamic tools, >=0.9.3), both fixed in 0.43.1. The repo advisories date from July 2026; the CVE records were published 2026-12-02 and are circulating now. Only relevant if any machine runs docker mcp gateway or Docker Desktop MCP Toolkit older than 0.43.1. Seen via https://x.com/JeffLiford/status/2128169173670928388. Not posted to the bus (fix is months old, fleet use unknown)."
+  }
+ ],
+ "bus_posted": [
+  {
+   "title": "Update Chrome and Chromium to 158.0.8127.107 or later",
+   "kind": "cve",
+   "ok": true,
+   "ts": "2026-12-02 13:28:19 CT"
+  }
+ ],
+ "bus_note": "1 bus POST from the Mini (ok, immediate runner triggered). Docker MCP Gateway CVEs not posted: fixed since July in 0.43.1 and nothing shows the fleet runs the gateway. node-tar CVE-2026-140234/140235/140236 share the 8.0.0 fix already posted for CVE-2026-140238 at 03:15Z.",
+ "security_na": [
+  {
+   "url": "https://x.com/PatchRadarDev/status/2128189336898191492",
+   "reason": "node-tar CVE-2026-140234, 140235 and 140236; same tar 8.0.0 fix as CVE-2026-140238, already posted to the bus 2026-12-02 03:15Z."
+  },
+  {
+   "url": "https://x.com/IntCyberDigest/status/2128158500580651171",
+   "reason": "Typosquatted fake Microsoft npm packages flagged as malware on Dec 1 that ran an infostealer when a project opened in Claude Code; throwaway names, not fleet dependencies (package names not given in the post)."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2128152483117629877",
+   "reason": "GitHub malware reports for npm csc-l402-mcp, mcp-crypto-timestamp-notary, mcp-domain-preflight-guard, mcp-ogc-geospatial-oracle, c2pa-verified-feed-mcp, mcp-telecom-resource-schema and @h1stealthy/gh046-npm-transfer-9421a2; none are fleet dependencies."
+  },
+  {
+   "url": "https://x.com/agentprime_io/status/2128199373376918005",
+   "reason": "ckan-mcp-server CVE-2026-76812 SSRF (before 0.4.110); not run on the fleet."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2128199724058726507",
+   "reason": "Joinly MCP joinly-settings header RCE (0.3.2 to 0.5.3); not run on the fleet."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2128157541465244139",
+   "reason": "PyPI funcdesc stealer and Django GeoDjango RCE recirculated; logged earlier today, neither in the fleet."
+  },
+  {
+   "url": "https://x.com/fagamericano/status/2128161301637800375",
+   "reason": "mcp-fetch-server CVE-2026-141591 recirculated; forwarded at 03:15Z."
+  },
+  {
+   "url": "https://x.com/HMajithiya77671/status/2128154742245425450",
+   "reason": "Roundup: oh-aicoding-tool npm malware (not a fleet dependency) and Docker Sandboxes CVE-2026-136998 (posted 2026-11-30)."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/allenai/molmoweb",
+   "why": "Kept item: MolmoWeb 2 open visual web agents (4B/9B/27B); Ai2 is reputable but the license is Apache-2.0, not MIT."
+  },
+  {
+   "url": "https://huggingface.co/apple/dStreamer",
+   "why": "Kept item: draft-free speculative decoding adapter for Qwen3-4B with vLLM and Apple silicon support; Mac mini relevant; license 'other'."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@ClaudeDevs",
+   "@SergioPaniego",
+   "@googlegemma"
+  ],
+  "note": "No follows done (no browser; follow_mode browser). Central day Dec 2 has 0 follows; week Nov 30 to Dec 6 is 6 of 15. All three are active or curated first-hand accounts with kept items again this sweep; logged as recommended in x-follows.json."
+ },
+ "skipped": "Anthropic Invariant Subspace counterexample (alphaXiv page lists no authors and no Anthropic post was seen; attribution unverified); Anthropic Claude wellbeing survey (social research, not a capability); kitlangton 'infinite intelligence in your pocket' clip (no text or links; product unclear); Omarchy 4.6 RC3 and NVIDIA listing Omarchy for RTX Spark laptops (covered earlier, not AI capability); Inkling 2 Small on two Sparks GPQA quote (kept 11:30Z); Kimi K3.1 Pro on four M5 Ultras quote (kept 03:15Z); StepFun Step 5 on M5 Ultra (work in progress, no result); GLM-5.4 Arena and Databricks and Mistral availability (GLM-5.4 kept earlier); Strata 50K stars and Olares listing (milestones); ratchet 0.1.4 (minor release); LangSmith agent record and Braintrust Patterns (minor product updates); Snowflake ML on Ray (marketing); SemiAnalysis Intel Fab 38 (not AI); Sakana Chat mobile app (consumer app); Teaflask (promotion); Gemini 4 Live reposts and AA thread (merged into the Gemini item); NeurIPS, re:Invent, GTC DC and meetup event posts; DiscoLoop seed round and Jesse fund (funding); HamelHusain, scaling01, natolambert and Unreal Engine commentary; mitsuhiko and levelsio off-topic posts; discovery listicles and self-promotion."
+}
