@@ -1,0 +1,640 @@
+{
+ "ran_at": "2026-12-02T23:19:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-02T19:29:00Z",
+ "queries": 12,
+ "calls": 19,
+ "items": [
+  {
+   "title": "SGLang Paged Experts runs MoE models larger than the GPU: DeepSeek-V4-Flash (167 GB) at 13 tok/s on a 16 GB RTX 5070 Ti",
+   "url": "https://x.com/lmsysorg/status/2128232226332745953",
+   "handle": "@lmsysorg",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "SGLang can now keep only some of a MoE model's experts in VRAM and page the rest from host RAM or NVMe on demand, so 80B to 167 GB MoE checkpoints run on 8 to 16 GB consumer GPUs (Qwen3-Next-80B-A3B NVFP4 at 116 tok/s on 16 GB). Merged into SGLang main behind one flag, --enable-paged-experts; the blog documents hardware and method.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+    "https://github.com/sgl-project/sglang"
+   ],
+   "vendor": "LMSYS / SGLang (with bitside and RadixArk)",
+   "posted_at": "2026-12-02T20:57:58Z",
+   "metrics": {
+    "likes": 80,
+    "reposts": 5,
+    "quotes": 7,
+    "replies": 11,
+    "views": 5221
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Xbox CLI enters public preview with JSON output and an agent skill, alongside retail consoles working as devkits",
+   "url": "https://x.com/scottvanvliet/status/2128218314711400860",
+   "handle": "@scottvanvliet",
+   "group": "devtools",
+   "origin": "discovery",
+   "summary": "Microsoft's open-source Xbox CLI (MIT) lets developers and coding agents run playtests, Xbox services config as code, PlayFab ops and multiplayer server builds from a terminal on Windows, macOS and Linux; every command can return JSON and `xbox --skill` hands an agent a version-matched guide. Part of a wider Xbox developer update that also makes retail consoles usable as devkits.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/xbox/cli",
+    "https://go.xbox/cli",
+    "http://docs.xbox.com",
+    "https://x.com/asha_shar/status/2128202307942908195"
+   ],
+   "vendor": "Microsoft Xbox",
+   "posted_at": "2026-12-02T20:02:41Z",
+   "metrics": {
+    "likes": 1570,
+    "reposts": 177,
+    "quotes": 39,
+    "replies": 53,
+    "views": 101716
+   },
+   "confirmed_by": [
+    "@theo",
+    "@jerryjliu0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Developers welcome retail-console devkits and JSON plus skill output for agents; one replier reports wiring a local LLM agent workflow from an Xbox Series X; a few ask about structured errors and gamerscore policy.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Agent Management Science: reorganizing a GPT-6.1 Sol agent swarm lifts its frontier-math solve rate from 35% to 78%",
+   "url": "https://x.com/shi_weiyan/status/2128217977581355515",
+   "handle": "@shi_weiyan",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "A Stanford and Northeastern team applies management-science ideas (separate exploration, joint proving, independent judging, backtracking) to multi-agent systems and reports more than doubling solve rate on hard ArXivMath problems, up to +13 points on ProgramLab, and that 78% of optimizer edits from GEPA-style loops were spurious. They ship a builder that packages workflows into short process prompts.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://agent-sciences.org/blog/ams",
+    "https://agent-sciences.org/builder",
+    "https://agent-sciences.org/"
+   ],
+   "vendor": "Agent Sciences (Stanford, Northeastern)",
+   "posted_at": "2026-12-02T20:01:20Z",
+   "metrics": {
+    "likes": 718,
+    "reposts": 98,
+    "quotes": 24,
+    "replies": 54,
+    "views": 33510
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier asks for the comparison at a fixed token budget, since swarms also improve with more retries.",
+    "source": "https://x.com/genoneai/status/2128261195132252291"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly enthusiastic; practitioners say the groupthink and independent-judge findings match their own multi-agent runs, with one request for a fixed-budget control and one dismissive comment on the title.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Agent memory as SQL over raw event logs reaches state of the art on the major memory benchmarks",
+   "url": "https://x.com/arjunkmrm/status/2128150195246661867",
+   "handle": "@arjunkmrm",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "An essay with results argues the bitter lesson applies to agent memory: an agent querying its own uncompressed event log with SQL beats engineered memory stores on the main memory benchmarks and improves as models get stronger, while 'dreaming' consolidation adds little. It proposes memory as derived views over an immutable log.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+   ],
+   "vendor": "Hatchery",
+   "posted_at": "2026-12-02T15:32:00Z",
+   "metrics": {
+    "likes": 1827,
+    "reposts": 105,
+    "quotes": 87,
+    "replies": 102,
+    "views": 132536
+   },
+   "confirmed_by": [
+    "@sh_reya"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier notes Mastra's recently published 83.3 on BEAM100k, above the SQL score, was left out of the comparison.",
+    "source": "https://x.com/philippepage/status/2128260169754923150"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Builders say simple SQLite or search over logs works well for them; questions on log growth, deletion requests, access control and compaction; one benchmark omission raised.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Speechify's Simba Duet generates two-speaker conversations as separate, sample-aligned audio channels in one pass",
+   "url": "https://x.com/simonvcos/status/2128213379819123089",
+   "handle": "@simonvcos",
+   "group": "applied",
+   "origin": "discovery",
+   "summary": "Simba Duet takes a script and two voice prompts and produces both speakers' tracks together, including backchannels, overlaps and interruptions, to make training data for full-duplex speech models. Speechify reports blind listeners preferred it about as often as real recordings; access is early-access by DM only, with no weights, paper or API yet.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/simonvcos/status/2128213379819123089"
+   ],
+   "vendor": "Speechify",
+   "posted_at": "2026-12-02T19:43:04Z",
+   "metrics": {
+    "likes": 198,
+    "reposts": 113,
+    "quotes": 26,
+    "replies": 14,
+    "views": 63828
+   },
+   "confirmed_by": [
+    "@SpeechifyAI"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No weights, paper or public access; the blind-test claim cannot be checked, and a replier asks whether a duplex model trained on scripted turns just learns the script writer's rhythm.",
+    "source": "https://x.com/javibuildz/status/2128255302411915621"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Enthusiastic reactions and early-access requests; one substantive question about whether backchannels are generated or only scripted; nobody reports trying it.",
+    "tried": false,
+    "replies_read": 13
+   }
+  },
+  {
+   "title": "Firecrawl Local adds a Rust crawl: 100 pages in 550 ms with 9x less peak memory than self-hosted Firecrawl",
+   "url": "https://x.com/firecrawl/status/2128169597937266930",
+   "handle": "@firecrawl",
+   "group": "devtools",
+   "origin": "saved",
+   "summary": "Agents using Firecrawl's MCP server or SDKs can now crawl whole sites locally with the open-source Rust binary, no cloud fees. Staff replies clarify the 550 ms figure was against docs served on the same machine, the crawler identifies itself and honors robots.txt, and blocked pages and search fall back to Firecrawl Cloud unless FIRECRAWL_CLOUD=off.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/firecrawl/firecrawl"
+   ],
+   "vendor": "Firecrawl",
+   "posted_at": "2026-12-02T16:49:06Z",
+   "metrics": {
+    "likes": 1326,
+    "reposts": 64,
+    "quotes": 41,
+    "replies": 48,
+    "views": 113185
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The headline speed was measured against a local docs server, not real sites, and default cloud fallback means it is not fully local unless disabled; license is AGPL-3.0.",
+    "source": "https://x.com/OgnjenAdzic/status/2128236709502415206"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Interest in free local crawling; questions about proxies, bans and rate limits answered by staff (no proxy, your IP, cloud fallback for blocked pages); one notes the AGPL license.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "TorchCodec 1.0: PyTorch's media layer now decodes and encodes video, audio and images with GPU decoding",
+   "url": "https://x.com/PyTorch/status/2128211236206895317",
+   "handle": "@PyTorch",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "TorchCodec, already used by Hugging Face libraries, vLLM and SGLang to load media, reaches 1.0 with encoding, GPU decoding for video and JPEG, and low-level APIs for custom multi-process pipelines, demuxer-free packet decoding and raw YUV access.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+    "https://github.com/meta-pytorch/torchcodec/releases/tag/v1.0.0"
+   ],
+   "vendor": "Meta / PyTorch",
+   "posted_at": "2026-12-02T19:34:33Z",
+   "metrics": {
+    "likes": 69,
+    "reposts": 3,
+    "quotes": 2,
+    "replies": 4,
+    "views": 5352
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Meta's MobileLLM-R2 paper: a recipe for small on-device agentic models built from pre-training up",
+   "url": "https://x.com/_akhaliq/status/2128233841693503762",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Meta researchers report that small models' agentic ability is set mostly in pre-training and mid-training, and describe influence-based data-mixture selection to train on-device models that reason and act within tight memory budgets.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/papers/2611.39870"
+   ],
+   "vendor": "Meta",
+   "posted_at": "2026-12-02T21:04:23Z",
+   "metrics": {
+    "likes": 30,
+    "reposts": 6,
+    "quotes": 1,
+    "replies": 10,
+    "views": 4565
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "WeGen2: a pixel-space MoE model for unified image generation and editing, with weights on Hugging Face",
+   "url": "https://x.com/_akhaliq/status/2128218717779902605",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "WeGen2 models images natively in pixel space rather than a latent space for both creation and editing; the paper and safetensors weights are public.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/papers/2612.01618",
+    "https://huggingface.co/GrayShine/WeGen2"
+   ],
+   "vendor": "WeGen2 authors (GrayShine)",
+   "posted_at": "2026-12-02T20:04:17Z",
+   "metrics": {
+    "likes": 28,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 5,
+    "views": 5109
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "SGLang on TPU7x more than doubles in a month and beats GB300 NVL72 by up to 2x perf per dollar on an 816B MoE",
+   "url": "https://x.com/SemiAnalysis_/status/2128244627207532616",
+   "handle": "@SemiAnalysis_",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "SemiAnalysis measured SGLang-TorchTPU, open-sourced six weeks ago by RadixArk and Google, at over 2x its earlier TPU7x throughput and up to 2x better performance per dollar than GB300 NVL72 for agentic inference on Meta's Muse Spark 816B.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/SemiAnalysis_/status/2128244627207532616"
+   ],
+   "vendor": "SemiAnalysis (SGLang, RadixArk, Google)",
+   "posted_at": "2026-12-02T21:47:14Z",
+   "metrics": {
+    "likes": 106,
+    "reposts": 11,
+    "quotes": 2,
+    "replies": 19,
+    "views": 14509
+   },
+   "confirmed_by": [
+    "@sgl_project"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Arena maps the jagged frontier over 14,600 Agent Arena tasks: pitch decks rejected 4x as often as software pipelines",
+   "url": "https://x.com/arena/status/2128244069579231723",
+   "handle": "@arena",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "From real user feedback on 14,600 agent tasks, Arena finds users reject 6% of software-delivery pipelines but 23% of pitch decks, with security audits landing better than spreadsheet work, showing agent quality is uneven across task types.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/arena/status/2128244069579231723"
+   ],
+   "vendor": "Arena",
+   "posted_at": "2026-12-02T21:45:01Z",
+   "metrics": {
+    "likes": 43,
+    "reposts": 3,
+    "quotes": 2,
+    "replies": 14,
+    "views": 5482
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ARC Prize corrects ARC-AGI-3 costs for GPT-6.2 Astra and Sol, up to 216% higher on the provider-adapter harness",
+   "url": "https://x.com/arcprize/status/2128212064355406009",
+   "handle": "@arcprize",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A billing bug understated ARC-AGI-3 total costs for two OpenAI models; corrected max-reasoning costs rise 21% to 22% on the standard harness and about 206% to 216% on the provider-adapter harness. ARC-AGI-1 and 2 are unaffected and the results pages are updated.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://arcprize.org/results/openai-gpt-6-2-astra",
+    "https://arcprize.org/results/openai-gpt-6-2-sol"
+   ],
+   "vendor": "ARC Prize Foundation",
+   "posted_at": "2026-12-02T19:37:51Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 598
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Amp adds an HTTP API to create and drive orbs, so Amp threads can be spawned from Slack bots, CI and internal apps",
+   "url": "https://x.com/beyang/status/2128231067740168527",
+   "handle": "@beyang",
+   "group": "devtools",
+   "origin": "discovery",
+   "summary": "Sourcegraph's Amp coding agent can now be started and steered programmatically over HTTP, available to all users, letting teams add one-click 'do this in Amp' actions to their own tools.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://ampcode.com"
+   ],
+   "vendor": "Amp (Sourcegraph)",
+   "posted_at": "2026-12-02T20:53:21Z",
+   "metrics": {
+    "likes": 85,
+    "reposts": 10,
+    "quotes": 2,
+    "replies": 9,
+    "views": 5673
+   },
+   "confirmed_by": [
+    "@sqs"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Harbor adds Record and Replay to show how an agent's workspace changed over a run",
+   "url": "https://x.com/harborframework/status/2128249474699190712",
+   "handle": "@harborframework",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Adding --record to a harbor run captures the trial so it can be replayed step by step in harbor view, useful for debugging agent evals.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://docs.harborframework.com/jobs/record-and-replay"
+   ],
+   "vendor": "Harbor",
+   "posted_at": "2026-12-02T22:06:30Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 237
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Databricks Marketplace now distributes agent skills as governed Unity Catalog assets",
+   "url": "https://x.com/databricks/status/2128195015163642236",
+   "handle": "@databricks",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Providers can publish domain skills (agent instructions) to Databricks Marketplace; teams install them into Unity Catalog and use them from Genie Code or their own coding agents with permissions applied.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/databricks/status/2128195015163642236"
+   ],
+   "vendor": "Databricks",
+   "posted_at": "2026-12-02T18:30:06Z",
+   "metrics": {
+    "likes": 59,
+    "reposts": 6,
+    "quotes": 2,
+    "replies": 3,
+    "views": 4846
+   },
+   "confirmed_by": [
+    "@NVIDIAAI"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "LiteLLM Lens adds Token Flow to attribute coding-agent token spend by task, agent, model and cost",
+   "url": "https://x.com/mokhalil01/status/2128222464555786347",
+   "handle": "@mokhalil01",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "LiteLLM's open-source tracing product now breaks down token usage across coding agents so teams can see which tasks and models drive spend.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/mokhalil01/status/2128222464555786347"
+   ],
+   "vendor": "LiteLLM (BerriAI)",
+   "posted_at": "2026-12-02T20:19:10Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 1,
+    "views": 424
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 2,
+ "saved_kept": 1,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/benln/status/2128134475250827449",
+   "reason": "Product usage tip pointing at Grok Bot guides; no new capability."
+  }
+ ],
+ "saved_note": "2 new saves since the 19:29Z sweep, both captured at 1:34 PM CT by the AI bookmark sync (firecrawl kept and deep-read, benln rejected). Read from /workspace/x-ai-bookmarks only; no bookmarks read spent. No note was sent to any agent.",
+ "list_posts_read": 93,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (93 posts) reached 18:17Z, past since 19:29Z, so every list member is covered.",
+ "fallback_note": "Curated non-list accounts in 5 OR queries. Query 2 reached 19:36Z on page 1; second pages for queries 1, 3 and 5 returned 0 posts (window covered); query 4 needed a second page (12 posts) and reached 19:30Z.",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links plus release words, relevancy) returned 4 posts, all spam or promotion. Off-roster originals reached through roster quotes (Xbox CLI, Agent Management Science, agent memory SQL, Simba Duet, Amp HTTP API) were kept instead. 1 security search.",
+ "deep_reads": 5,
+ "deep_read_note": "Replies read for Xbox CLI (25), Agent Management Science (25), agent memory SQL (25), Simba Duet (13) and the Firecrawl save (25). No Community Notes through the API.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the same get_posts_by_ids call (likes now, 19:29Z value in brackets): SubQ Savant 6,055 (3,694), OpenAI on AWS AI Factories 2,493 (1,331), UEFI inference engine 2,845 (1,086), Philo 447 (421), Flint 1.1 149 (99), TensorFold Ergo TFQ 165 (109), Arize traces 76 (22), Pantheon 234 (181). No notes, deletions or retractions.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 19:29Z, 0 results; block.xyz/dessa returned only script content to curl. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read or saved kept item has a clip over 60 s: Simba Duet 49 s, Firecrawl 25 s, Xbox update 15 s; the others have no video.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-hq8p-44jw-2jhm",
+   "matched": "LiteLLM (stack.json, Spark and Mini): CVE-2026-136539 (ZDI-26-1084), high 7.2, authenticated (admin) code injection RCE via pass_through_endpoints module import; NVD lists 1.83.14-stable.patch.3 as affected. Fix PR BerriAI/litellm#27801 merged 2026-05-14 and is an ancestor of v1.104.0 (checked with the GitHub compare API), so the 2026-12-01 bus task 'Check LiteLLM proxy is 1.104.0 or later (CVE-2026-136538)' already covers it; not re-posted. Seen via https://x.com/VibeIncidents/status/2128262999777398858."
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133304",
+   "matched": "Docker (stack.json): Docker Desktop before 4.101.0, medium, a malicious container on an overlapping user-defined bridge network can impersonate host.docker.internal and capture host-service traffic. stack.json lists Docker Engine on the Spark and cspie, not Docker Desktop; Mac Docker Desktop presence unknown. Not posted to the bus. Seen via https://x.com/vulnipulse/status/2128216381405720862."
+  },
+  {
+   "url": "https://x.com/chicoxyzzy/status/2128268934050644382",
+   "matched": "Homebrew (stack.json, Mini and Air): OpenSSL 4.1.1 security release now in Homebrew (16 CVEs, worst rated Moderate); routine brew upgrade. Not posted to the bus (moderate only)."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep. LiteLLM CVE-2026-136539 is fixed below the v1.104.0 floor already on the bus since 2026-12-01; Docker Desktop CVE-2026-133304 and Homebrew OpenSSL 4.1.1 are medium or moderate with unknown fleet exposure. Docker Sandboxes CVE-2026-138001 shares the 0.55.0 fix of CVE-2026-136998 posted 2026-11-30, and node-tar CVE-2026-140230 shares the 8.0.0 fix posted 2026-12-02 03:15Z.",
+ "security_na": [
+  {
+   "url": "https://x.com/PatchRadarDev/status/2128268947002638835",
+   "reason": "node-tar CVE-2026-140230 (GHSA-xm6h-2993-3ch9); same tar 8.0.0 fix already posted to the bus 2026-12-02 03:15Z."
+  },
+  {
+   "url": "https://x.com/vulnipulse/status/2128235256121876503",
+   "reason": "Docker Sandboxes CVE-2026-138001 (medium); same 0.55.0 fix as CVE-2026-136998, posted 2026-11-30."
+  },
+  {
+   "url": "https://x.com/iamnrdas/status/2128254195681706014",
+   "reason": "Docker MCP Gateway CVE-2026-76092 recirculated; forwarded at 19:29Z."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2128235384538640738",
+   "reason": "GitHub malware reports for npm npm-bs58.js, node-bs58.js, base64-x58, bs58-60, ethers-wallet-latest, base128-x58 and base60-58x; crypto typosquats, not fleet dependencies."
+  },
+  {
+   "url": "https://x.com/f1tym1/status/2128233798349242649",
+   "reason": "python-semver ReDoS; semver is not a listed fleet dependency."
+  },
+  {
+   "url": "https://x.com/fixAIssue/status/2128235940254564687",
+   "reason": "Malicious PyPI package magique; not a fleet dependency."
+  },
+  {
+   "url": "https://x.com/_pksharma/status/2128244342095540455",
+   "reason": "Island DevGating sandbox-evading PyPI packages (names not given); not fleet dependencies."
+  },
+  {
+   "url": "https://x.com/keysquidx/status/2128210091367149989",
+   "reason": "React2Keys Next.js credential campaign recirculated; logged 2026-11-30, Next.js is not in stack.json."
+  },
+  {
+   "url": "https://x.com/glitchmode8o9v/status/2128254467011215764",
+   "reason": "Generic warning about fake GitHub AI-skill repos with a promoted check script; no specific package."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/firecrawl/firecrawl",
+   "why": "Kept save: Firecrawl Local Rust crawl for agents via MCP and SDKs; license AGPL-3.0, not MIT."
+  },
+  {
+   "url": "https://huggingface.co/GrayShine/WeGen2",
+   "why": "Kept item: pixel-space MoE image generation and editing weights; no license tag on the model card."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@wei_wang",
+   "@SemiAnalysis_"
+  ],
+  "note": "No follows done (no browser; follow_mode browser). Central day Dec 2 has 0 follows; week Nov 30 to Dec 6 is 6 of 15. Both are active or curated first-hand accounts with 3+ kept items in 30 days and no doubt flag of level 2 or higher; logged as recommended in x-follows.json."
+ },
+ "skipped": "Gemini 4 Live article repost, Gemini Tasks 184 countries, Dots to Plus and EU, OpenAI on AWS on-prem (gdb), Claude Code 2.1.334 auto-compact, Amazon Ergo on DGX Stations, Vals Index and Game Dev Arena rankings, Recursive Flint GGUFs, Inkling 2 Small on Sparks, Fish S3 Pro in Hermes (all covered earlier today or in prior sweeps); Fireworks ultra-fast DeepSeek V4.1 Flash GA (preview covered 2026-11-24); NVIDIA OpenShell clip (covered 2026-12-01); OpenAI Salesforce plugin and Grok Bot small-business connectors (partnership and marketing); Modal Cyber Defense Program and Sakana Startup Program (credit programs); Inworld 1T tokens a day, OpenRouter and AntSeed token milestones, Strata 50K stars (milestones); Epoch humanoid build counts (industry stats, not a capability); Warp software factory writeup (no new capability or numbers); omarchy-spaces Rex hook, Omarchy Studio, Fortnite on Omarchy, tiny-maps GTA map (not AI capability); Antigravity Mustache Protocol, agy usage in T3 Code (promotion, minor); re:Invent booth, hackathon, podcast, webinar and event posts; RSI deployment debate, Neon versus Claude, Grok architecture joke, rasbt, natolambert, teortaxesTex and mitchellh commentary; teortaxesTex non-AI political quotes; MiaAI_lab subscription list and Sero Spark giveaway; discovery spam."
+}
