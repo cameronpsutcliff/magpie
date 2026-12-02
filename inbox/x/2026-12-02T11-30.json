@@ -1,0 +1,677 @@
+{
+ "ran_at": "2026-12-02T11:30:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-02T03:15:00Z",
+ "queries": 7,
+ "calls": 17,
+ "items": [
+  {
+   "title": "Z.ai ships the GLM-5.4 API, its first flagship on a Loop Transformer that runs 28 layers of a 750B base twice, at GLM-5.3 prices",
+   "url": "https://x.com/Zai_org/status/2127978422441767192",
+   "handle": "@Zai_org",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "GLM-5.4 reuses its core layers in a second pass instead of adding parameters, with 1M context and text, image and video input, and is live on Z.ai and on OpenRouter, Modal, Baseten, Snowflake Cortex, Prime Inference and Command Code on day one. Developers on GLM-5.3 can switch at the same per-token price.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://z.ai/model-api",
+    "https://www.orcarouter.ai/models/z-ai/glm-5.4",
+    "https://chat.z.ai/"
+   ],
+   "vendor": "Z.ai",
+   "posted_at": "2026-12-02T04:09:26Z",
+   "metrics": {
+    "likes": 1435,
+    "reposts": 95,
+    "quotes": 114,
+    "replies": 114,
+    "views": 146771
+   },
+   "confirmed_by": [
+    "@OpenRouter",
+    "@modal",
+    "@baseten",
+    "@Snowflake",
+    "@PrimeIntellect",
+    "@CommandCodeAI",
+    "@ollama",
+    "@MiaAI_lab"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No benchmarks were published with the launch and no weights are on Hugging Face yet, and several repliers say the looped model burns plan quota far faster than GLM-5.3, so the flat per-token price may not mean a flat price per task.",
+    "source": "https://x.com/monkystoky/status/2128050577204748562"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most replies ask for benchmarks or what changed; some welcome the flat price, others report quota exhausted quickly and token hunger, and one says it is stronger than DeepSeek V4.1 and GLM-5.3 but not Gemini 4 Neon.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "DeepSeek's DeepInfer update open-sources its production Huawei Ascend 950DT serving path and publishes live V4.1-Flash serving numbers",
+   "url": "https://x.com/superalesha/status/2128014135489179982",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The Apache 2.0 DeepInfer update (259 files) adds DeepSeek's Ascend 950DT NPU stack and an upgraded NVIDIA SM100 decode path, with repo-reported live figures such as 277 ms P50 time to first token and about 7,400 tok/s decode per Ascend card on V4.1-Flash. Teams serving DeepSeek models on Chinese NPUs get a production reference stack.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/deepseek-ai/DeepInfer",
+    "https://github.com/deepseek-ai/DeepInfer/commit/70081482"
+   ],
+   "vendor": "DeepSeek",
+   "posted_at": "2026-12-02T06:31:21Z",
+   "metrics": {
+    "likes": 1070,
+    "reposts": 93,
+    "quotes": 18,
+    "replies": 70,
+    "views": 54778
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The revenue and per-card figures come from DeepSeek's own repo docs as relayed by an enthusiastic poster; repliers ask where the per-GPU-hour numbers come from and estimate B200 still delivers about 3x the throughput per megawatt.",
+    "source": "https://x.com/eddyinthebush/status/2128074370132427115"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies cheer DeepSeek's openness, but the substantive ones question the source of the revenue numbers and compare power efficiency against B200; no one reports running the Ascend path.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Xiaomi Robotics releases U1, an Apache 2.0 34B model family that generates and edits consistent multi-view robot camera scenes",
+   "url": "https://x.com/ModelScope2022/status/2128071685891088580",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "U1 generates head and both wrist camera views from robot state or edits one scene across all three views; Xiaomi reports that training its XR-1 policy on U1-edited demos lifted average success from 11.1% to 82.2% on five bimanual tasks under unseen visual conditions, and U1-ScanAR cuts one 512x512 image from 57 s to 4.4 s on an H20. Weights plus training, inference and serving code are released.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.ai/collections/XiaomiRobotics/Xiaomi-Robotics-U1"
+   ],
+   "vendor": "Xiaomi Robotics",
+   "posted_at": "2026-12-02T10:20:02Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 568
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold 1.3.8 brings Inkling 2 Mini EXL3 to Metal at about 226 tok/s on an M5 Ultra and 2.2x faster Inkling prompt processing on DGX Spark",
+   "url": "https://x.com/ashxhart/status/2128052662851494316",
+   "handle": "@ashxhart",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The release (119 contributor PRs) runs the TFQ 1.5 to 5.0 bit trellis format natively on Metal and CUDA, serves SenseNova-Loop-9B and Hunyuan-4 Flash across two or four GB10s, and adds per-request LoRAs for MOSS-Image. Upgrade notes: multi-host groups now need the same rank secret on every rank (TF_RANK_SECRET_FILE or --rank-secret), and the Inkling fast profile can differ across Macs unless TF_INK_FAST_PROFILE=0.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "http://tensorfold.dev"
+   ],
+   "vendor": "TensorFold",
+   "posted_at": "2026-12-02T09:04:26Z",
+   "metrics": {
+    "likes": 42,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 8,
+    "views": 1362
+   },
+   "confirmed_by": [
+    "@plotarmordev"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Recipe: Inkling 2 Small on two DGX Sparks in 2.55 bpw EXL3 with 512K context, 41 tok/s single stream and 83 tok/s across four",
+   "url": "https://x.com/MiaAI_lab/status/2128054833785544750",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Two published EXL3 quants (one plain, one gated DERISKED build with cyber calibration) run Thinking Machines' Inkling 2 Small on a pair of Sparks through TensorFold, with prefill around 2,400 to 2,500 tok/s up to 64K and about 2,000 at 256K. Spark owners get a ready two-box setup for the model.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://mia-ai.net/models/Inkling-2-Small-DGX-Sparks",
+    "https://huggingface.co/Mia-AiLab/Inkling-2-Small-EXL3-2.55bpw",
+    "https://huggingface.co/Mia-AiLab/Inkling-2-Small-DERISKED-Cyber-2.55bpw"
+   ],
+   "vendor": "Mia AI Lab",
+   "posted_at": "2026-12-02T09:13:04Z",
+   "metrics": {
+    "likes": 86,
+    "reposts": 5,
+    "quotes": 4,
+    "replies": 26,
+    "views": 5294
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers want 4-bit runs of the same tasks before trusting 2.55 bpw quality, and one says the KV cache for 1M context needs about 32 GB against well under 1 GB for DeepSeek V4.1.",
+    "source": "https://x.com/0xscraper/status/2128062445000233383"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly people downloading or trying it and asking about gated access; the doubts are about low-bit quality and KV-cache memory.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Tencent's HyFF force fields take first overall and fastest molecular dynamics on Matbench Discovery, with code and weights",
+   "url": "https://x.com/TencentHunyuan/status/2128076858965229696",
+   "handle": "@TencentHunyuan",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Built with Tencent's Hyra 2.0 agent system, Mat-Pro-V1.5 leads the materials-discovery leaderboard with molecular dynamics over 13x faster than the next four models, and Mat-Flash-V1.5 finishes the MD benchmark in 40 minutes on one GPU. Materials researchers can download and run both.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff",
+    "https://matbench-discovery.materialsproject.org"
+   ],
+   "vendor": "Tencent Hunyuan",
+   "posted_at": "2026-12-02T10:40:35Z",
+   "metrics": {
+    "likes": 50,
+    "reposts": 4,
+    "quotes": 5,
+    "replies": 2,
+    "views": 2426
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Strata 0.2.24 adds native Hy4-Flash GGUF, FP8 KV cache and faster Radeon R9700 inference to the local AI app",
+   "url": "https://x.com/coldniko/status/2128032781364088902",
+   "handle": "@coldniko",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The local-inference app now loads Tencent's AngelSlim Hy4-Flash 220B GGUF (Q4_K_M with MTP, about 165 GB, or a 25% expert-pruned build), adds FP8 KV cache, speeds up AMD R9700 and reworks its agent harness for browser and computer use.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Niko1221/Strata/releases/tag/v0.2.24"
+   ],
+   "vendor": "Strata",
+   "posted_at": "2026-12-02T07:45:26Z",
+   "metrics": {
+    "likes": 218,
+    "reposts": 28,
+    "quotes": 6,
+    "replies": 24,
+    "views": 13618
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Users thank the author and share speedups (one reports +35% on two RTX 3060s); others note Hy4-Flash GGUF is NVIDIA-only in this release, needs about 128 GB free RAM, and one reports the app ignoring the chosen model on a 10 GB card.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "nvdriver: an MIT clean-room Rust Linux kernel driver for NVIDIA GPUs that runs stock CUDA and llama.cpp without the closed driver's P2P and RDMA locks",
+   "url": "https://x.com/plotarmordev/status/2128063876000551072",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "QuixiAI's driver aims to replace NVIDIA's proprietary kernel module under unmodified CUDA, PyTorch, NCCL and llama.cpp userspace, enabling PCIe P2P, resizable BAR and GPUDirect RDMA on consumer cards and raising V100 HBM2 clocks for about 26% more memory bandwidth.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/QuixiAI/nvdriver"
+   ],
+   "vendor": "QuixiAI",
+   "posted_at": "2026-12-02T09:49:00Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 3,
+    "views": 488
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Only verified on physical V100s so far; newer RTX and Blackwell cards are untested, and it overclocks memory and removes vendor limits.",
+    "source": "https://x.com/plotarmordev/status/2128063876000551072"
+   }
+  },
+  {
+   "title": "SemiAnalysis GDPx: GPT-6.2 Astra leads ML research engineering tasks at 33.2%, 8.3 points ahead of GPT-6 Astra; Kimi K3.1 Pro is the best open model at 11.5%",
+   "url": "https://x.com/SemiAnalysis_/status/2127996986179633645",
+   "handle": "@SemiAnalysis_",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "The new GDPx RSI domain asks models to train, evaluate and improve models end to end; even the leader completes about a third.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "SemiAnalysis",
+   "posted_at": "2026-12-02T05:23:12Z",
+   "metrics": {
+    "likes": 294,
+    "reposts": 16,
+    "quotes": 6,
+    "replies": 21,
+    "views": 26502
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers point out that Astra's score costs about $146 per task against about $21 for Gemini 4 Neon at roughly 20%, so the ranking flips on cost.",
+    "source": "https://x.com/astierun/status/2128053234719703137"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Interest in models doing ML research, but the strongest replies focus on the cost per task gap and on why Neon ranks third here while others call it best for ML.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Legato 2 turns scanned sheet music into editable digital scores, with weights, code and evaluation tools (NeurIPS 2026)",
+   "url": "https://x.com/GuangYangNLP/status/2128005482208165988",
+   "handle": "@GuangYangNLP",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "An optical music recognition model that transcribes scores one system at a time into editable notation, released with model weights and evaluation tooling.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2607.05769"
+   ],
+   "vendor": "Legato team",
+   "posted_at": "2026-12-02T05:56:58Z",
+   "metrics": {
+    "likes": 25,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 2,
+    "views": 677
+   },
+   "confirmed_by": [
+    "@vanstriendaniel"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Grok Bot can now place phone calls from the user's own verified number, with callbacks ringing their phone (US only)",
+   "url": "https://x.com/alexmichael/status/2127839245255790786",
+   "handle": "@alexmichael",
+   "group": "devtools",
+   "origin": "saved",
+   "summary": "After a one-time verification that lasts 30 days, calls the agent makes show the user's own caller ID, so businesses pick up and callbacks go straight to the user. Builds on the Grok Bot 1.4 events release.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Grok Bot",
+   "posted_at": "2026-12-01T18:56:24Z",
+   "metrics": {
+    "likes": 486,
+    "reposts": 21,
+    "quotes": 3,
+    "replies": 27,
+    "views": 38737
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No docs or changelog link in the post; only a 30 s demo clip, and it is US-only.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are mostly users asking the bot to set it up and asking about international rollout; one says it called 15 stores to find a turkey.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Hermes Agent can now use Amazon's Ergo open model through Nous Portal and OpenRouter",
+   "url": "https://x.com/Teknium/status/2128031370916347910",
+   "handle": "@Teknium",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Hermes users can pick the 1.1T-parameter Ergo as their agent model through two provider options without self-hosting.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Nous Research",
+   "posted_at": "2026-12-02T07:39:50Z",
+   "metrics": {
+    "likes": 220,
+    "reposts": 15,
+    "quotes": 5,
+    "replies": 32,
+    "views": 11463
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "transformers now turns on SDPA, kernels and max-autotune compilation by default, so baseline decode speed comparisons need the new release",
+   "url": "https://x.com/ariG23498/status/2128018090407739677",
+   "handle": "@ariG23498",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "With the kernels package now a default dependency, the latest transformers release enables the fast attention, kernel and compile settings out of the box (static cache still opt-in) after an upgrade with uv pip install -U transformers.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-02T06:47:04Z",
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 784
+   },
+   "confirmed_by": [
+    "@mervenoyann"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "DominoPlanner paper makes physical dynamics programmable in video generation",
+   "url": "https://x.com/_akhaliq/status/2128038475824087484",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A method for specifying chains of physical cause and effect that a video generator then follows, shown in a 2-minute demo reel.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/papers/2612.02403"
+   ],
+   "vendor": "DominoPlanner authors",
+   "posted_at": "2026-12-02T08:08:04Z",
+   "metrics": {
+    "likes": 29,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 5,
+    "views": 5124
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "LeanWAM paper trains world action models more cheaply with leaner imagination rollouts",
+   "url": "https://x.com/_akhaliq/status/2128039595715825672",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A training recipe that cuts the cost of the imagined future frames world action models learn from, aimed at robot policy training.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/papers/2612.02077"
+   ],
+   "vendor": "LeanWAM authors",
+   "posted_at": "2026-12-02T08:12:31Z",
+   "metrics": {
+    "likes": 23,
+    "reposts": 7,
+    "quotes": 1,
+    "replies": 8,
+    "views": 5067
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Real2Worlds2Real (UC Berkeley and NVIDIA): an agentic framework that turns one RGB image into varied sim worlds and real-robot policies",
+   "url": "https://x.com/jiakai_chen3/status/2127644936057065676",
+   "handle": "@jiakai_chen3",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Instead of a fixed real-to-sim pipeline that breaks when geometry, physics or tasks change, an agent keeps generating and repairing simulated worlds from a single photo and trains manipulation policies that transfer back to a real robot.",
+   "kind": "technique",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "UC Berkeley and NVIDIA",
+   "posted_at": "2026-12-01T06:04:17Z",
+   "metrics": {
+    "likes": 418,
+    "reposts": 39,
+    "quotes": 6,
+    "replies": 15,
+    "views": 26746
+   },
+   "confirmed_by": [
+    "@yining_hong"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The first post carries no paper or code link; results are in a thread and video.",
+    "source": null
+   }
+  },
+  {
+   "title": "Google DeepMind's MultiVerse benchmark tests agents on real-world delegation across 35 simulated services and 800+ tools",
+   "url": "https://x.com/soheeyang_/status/2127447570523820439",
+   "handle": "@soheeyang_",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A self-contained sandbox simulates Gmail, Slack, WhatsApp, Instagram, Spotify and more, with single- and multi-turn tasks and optional behavioral steering, to measure how trustworthy tool-using agents are when handed real errands.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-11-30T17:00:01Z",
+   "metrics": {
+    "likes": 705,
+    "reposts": 67,
+    "quotes": 9,
+    "replies": 33,
+    "views": 347869
+   },
+   "confirmed_by": [
+    "@GoogleDeepMind"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The opening post has no paper or repo link.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 8,
+ "saved_kept": 1,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/bot/status/2127825509849743636",
+   "reason": "Grok Bot event-triggered routines; already kept in the 2026-12-01T19:32Z sweep."
+  },
+  {
+   "url": "https://x.com/ericzakariasson/status/2127826563123278297",
+   "reason": "Grok Bot 1.4.0 events rollout; same release kept 2026-12-01T19:32Z."
+  },
+  {
+   "url": "https://x.com/alexmichael/status/2127827183754170630",
+   "reason": "Promotes the author's own News bot for Grok Bot updates; no new capability."
+  },
+  {
+   "url": "https://x.com/texhnogatsby/status/2127709086351548570",
+   "reason": "Recap of the Antigravity terms rewrite kept 2026-12-01T03:21Z; no first-hand result."
+  },
+  {
+   "url": "https://x.com/thepirateface/status/2127837975480545610",
+   "reason": "Torrent seeding stats for Inkling 2 Mini with political framing; no new capability (Inkling 2 Mini covered earlier)."
+  },
+  {
+   "url": "https://x.com/shivanipod/status/2127825056449388811",
+   "reason": "Product signup giveaway ($1M) for the Fo assistant; promotion."
+  },
+  {
+   "url": "https://x.com/cgtwts/status/2127869259804184929",
+   "reason": "Meme quote of the Fo giveaway; no capability."
+  }
+ ],
+ "saved_note": "1 get_users_bookmarks read (20 newest): 8 saves not yet in /workspace/x-ai-bookmarks (the AI bookmark sync last ran 2026-12-01 23:30 CT and will capture them on its next run); 1 kept, 7 rejected. Archive left to the sync routine. No note was sent to any agent.",
+ "list_posts_read": 96,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (96 posts) reached 2026-12-02T01:44Z, before since 03:15Z, so every list member is covered.",
+ "fallback_note": "195 curated non-list accounts (signal_to_noise 3+, minus retired and avoid) in 4 OR queries; each page 1 reached since (oldest 03:28Z to 04:48Z with few posts in the window), no second pages needed.",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links plus release words, relevancy) returned only crypto, SEO and promo posts; second discovery search skipped. Originals reached through roster quotes and reposts (MultiVerse, Real2Worlds2Real, Legato 2, DeepInfer) were kept instead. 1 security search.",
+ "deep_reads": 6,
+ "deep_read_note": "Replies read (25 each) for GLM-5.4, DeepInfer, Strata 0.2.24, Grok Bot own-number calls (save), SemiAnalysis GDPx and Inkling 2 Small on two Sparks. No Community Notes through the API.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in one get_posts_by_ids call: GPT-6.2 Cyber 3,898 likes (from 2,346), Claude Code 400K auto-compact 2,368 (993), ane-native 1,284 (844), DeepSeek loop adapter 1,153 (660), Vidoc 583 (396), Codex SVG and 3D plugin 1,643 (953), AA Ergo index 1,733 (755), RightNow Mini 942 (356). No notes, deletions or retractions. New pushback on GPT-6.2 Cyber (plotarmordev 2128077026536120685: no benchmarks, pricing or public date, Bedrock-gated) matches its existing doubt 1.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 03:15Z, 0 results. No trigger.",
+ "videos": 0,
+ "video_note": "No clip qualified: the only deep-read or saved items with video are the Grok Bot calls clip (30 s) and the SemiAnalysis GDPx clip (9 s), both under 60 s. Xiaomi U1 (163 s) and Real2Worlds2Real (159 s) were not deep-read.",
+ "security_forwarded": [
+  {
+   "url": "https://aws.amazon.com/security/security-bulletins/2026-206-aws/",
+   "matched": "always_forward agent tooling (MCP consent) and npm supply chain: AWS bulletin 2026-206 (Dec 1), five CVEs in Language Servers for AWS / npm @aws/lsp-codewhisperer, the runtime behind Amazon Q Developer IDE plugins. CVE-2026-137931 (CVSS 3.1 7.8) MCP consent fingerprint misses env vars and headers, 1.65.0 to before 1.78.0 (npm 0.0.113 to before 0.0.127); CVE-2026-137932 consent reuse across workspaces, before 1.71.0; CVE-2026-137933 code-review tool shell injection and CVE-2026-137934 symlink read bypass, before 1.81.0; CVE-2026-137935 symlink write outside workspace, 1.69.0 to before 1.74.0. Fix: 1.81.0 and restart the IDE. Amazon Q or Kiro is not in stack.json, so not posted to the bus; please confirm none of the fleet IDEs has the Amazon Q plugin."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep. The only new verified advisory (AWS Language Servers 2026-206) is for Amazon Q Developer, which nothing shows the fleet running. Gemini CLI CVE-2026-85259, mcp-fetch-server CVE-2026-141591 and Docker Sandboxes CVE-2026-136998 were recirculated and handled in earlier sweeps.",
+ "security_na": [
+  {
+   "url": "https://x.com/Nileshblog/status/2128014994428088721",
+   "reason": "Gemini CLI GitHub Actions triage CVE-2026-85259 recirculated; forwarded 2026-12-01T23:25Z."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2128048168877072384",
+   "reason": "mcp-fetch-server CVE-2026-141591 recirculated; forwarded 2026-12-02T03:15Z."
+  },
+  {
+   "url": "https://x.com/mrzhiji/status/2127975707863384498",
+   "reason": "Docker Sandboxes CVE-2026-136998 recirculated; posted to the bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2128022205896303047",
+   "reason": "Malicious PyPI typosquat reuquests (GHSA-qx7r-x94p-frxw); the fleet installs requests, not the typo name."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2128067012802891794",
+   "reason": "GitHub malware reports for npm confusion-pkg, corsair-nav, iter-9-smee, @onyxim/math, crassula, winscanupdate and several baileys forks; none are fleet dependencies."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2128074707190620666",
+   "reason": "PyPI funcdesc Shai-Hulud release recirculated; logged 2026-12-02T03:15Z, not a fleet dependency."
+  }
+ ],
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "why": "Kept item: Rust replacement for NVIDIA's Linux kernel driver (Spark and csdesktop relevant); MIT but unverified org, kernel module that overclocks and removes vendor limits, only V100-verified."
+  },
+  {
+   "url": "https://github.com/Niko1221/Strata",
+   "why": "Kept item: Strata 0.2.24 local inference app; individual maintainer, license not checked."
+  },
+  {
+   "url": "https://github.com/deepseek-ai/DeepInfer",
+   "why": "Kept item: DeepSeek production serving engine update; Apache-2.0 (not MIT)."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@ClaudeDevs",
+   "@SergioPaniego",
+   "@googlegemma"
+  ],
+  "note": "No follows done (no browser; follow_mode browser). Central day Dec 2 has 0 logged follows; week Nov 30 to Dec 6 is 6 of 15. Candidates carried from 03:15Z; @Zai_org (GLM-5.4) is a further option."
+ },
+ "skipped": "GMOE (kept 2026-11-30); Unlimited-SVG echoes (kept Dec 1); Motubrain 2.0 repost (kept); Ming-Image LoRA support (small update); Fish Audio s3-pro and transcribe-2-pro (no detail); Lichen Journal (small app); Codex usage reset and quota posts; Qwen4-27B rumor; Ergo opinions and tea-garden bench clips; addyosmani ambition essay (opinion); HF State of Open Source video (report kept Dec 1); Kimi K3.1 Pro on M5 Ultra recap (kept 03:15Z); Ollama Hacksgiving winners; Omarchy sunshine service; levelsio, teortaxesTex and scaling01 commentary; Box earnings; Anthropic seat suspension complaint; Buffett posts; discovery crypto and SEO posts.",
+ "errors": []
+}
