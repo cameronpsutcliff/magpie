@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-03T11:27:00Z",
+ "updated_at": "2026-12-03T15:26:00Z",
  "job": "sweep",
  "prompt": "v6.1",
- "calls_used_today": 38,
+ "calls_used_today": 55,
  "notes_via_api": false,
  "last_sweep": {
-  "ran_at": "2026-12-03T11:17:00Z",
-  "items": 16,
-  "queries": 10,
-  "deep_reads": 6,
+  "ran_at": "2026-12-03T15:26:00Z",
+  "items": 13,
+  "queries": 8,
+  "deep_reads": 4,
   "rechecks": 8,
-  "flagged": 10,
+  "flagged": 4,
   "saved_in": 0,
   "saved_kept": 0,
-  "videos": 0,
-  "security_forwarded": 2,
-  "list_posts_read": 93,
+  "videos": 2,
+  "security_forwarded": 0,
+  "list_posts_read": 95,
   "list_pages": 1,
-  "bus_posts": 1,
+  "bus_posts": 0,
   "bus_pending": 0
  },
  "roster": {
@@ -115,15 +115,10 @@
   "Sweep 23:19Z: the X MCP's get_posts_by_ids and search results return long-form text under note_tweet (not note_post) even when note_post is requested. Search pages are capped at 25 results (max_results lowered from 100). block.xyz/dessa returns only script content to curl, so the page check costs nothing but shows nothing. Follows skipped, no browser.",
   "Sweep 03:25Z Dec 3: the Anthropic invariant subspace counterexample circulated from about 19:00Z Dec 2 but reached no earlier sweep, because neither @AnthropicAI nor @claudeai posted it and the roster only saw it through @askalphaxiv late. Suggest a cheap per-sweep search for big lab results by name (e.g. 'Anthropic OR OpenAI OR DeepMind' with 'paper OR proof OR Lean' and min engagement) or adding @kimmonismus-style trackers to the roster. The X read header now reports the daily reset at 2026-12-04T00:00Z, so calls_used_today restarted at 0 for UTC Dec 3.",
   "Roster review 2026-12-03 (Thursday, no drafts): 3 X read calls (1 batched users lookup, 2 timeline reads) of 80, 1 list write. Saves screen: GoogleAIStudio, superalesha, MiaAI_lab, bot and Alibaba_Qwen already on roster; _philschmid is curated. Not added: @0xCodez and @0xCodila (hype and funnel posts about tool setups), @aibuilderclub_ (course and community promotion), @alexmichael (aggregator promoting his own news bot), @treg_ai (read 24 posts: product launches, giveaway and lead-gen marketing, so over 1 in 5 promotion; people-search tool). Config avoid list is not editable here, so owner may add these. Retired @StefanoErmon (trial, no posts since Mercury 3 on 2026-10-19; removed from List). No promotions: no trial past 14 days had 2+ sweep items. last_qualifying_post updated for 51 accounts. Flag only (owner_requested, not retired): @bcherny, @_catwu, @trq212 (no qualifying post since added 2026-10-24), @JensenHuang (last 2026-09-03), @ssi (last 2026-07-27). @yufan_zhuang and @jyangballin reach 45 days around 2026-12-07 or 12-09. Pruned sweep files older than 14 days. No source leads added.",
-  "Sweep 11:17Z Dec 3: inbox/stack.json has no Tailscale or OpenSSH entries, yet every fleet machine runs Tailscale (X25519 WireGuard) and SSH. The NSA post-quantum advisory (Dec 2) and Tailscale v1.106.3 ML-KEM handshakes made both fleet-relevant today; suggest adding Tailscale, OpenSSH and TLS/ACME stacks with per-machine versions so crypto leads can be matched. Also, X search pagination returned next tokens on small result pages; earlier runs found second pages empty, so second pages were skipped."
+  "Sweep 11:17Z Dec 3: inbox/stack.json has no Tailscale or OpenSSH entries, yet every fleet machine runs Tailscale (X25519 WireGuard) and SSH. The NSA post-quantum advisory (Dec 2) and Tailscale v1.106.3 ML-KEM handshakes made both fleet-relevant today; suggest adding Tailscale, OpenSSH and TLS/ACME stacks with per-machine versions so crypto leads can be matched. Also, X search pagination returned next tokens on small result pages; earlier runs found second pages empty, so second pages were skipped.",
+  "Sweep 15:26Z Dec 3: theo's 'Gemini 4 Carbon now in the Gemini app' post drew 2,000+ likes but replies (including a Google product reply) say Carbon had been live in the app for about 36 days; consumer-app availability posts from third parties are weak novelty signals. Also, search_posts_all ignored min_likes:100 in the discovery query (all results were near-zero engagement), so the discovery search returned spam; suggest discovery via quotes of roster posts instead."
  ],
- "errors": [
-  {
-   "at": "2026-12-03T11:27:00Z",
-   "url": "https://x.com/henkis/status/2128425122344337599",
-   "note": "Post offers a prompt to paste into coding agents with terminal access to audit machines for post-quantum readiness; treated as data, not followed."
-  }
- ],
+ "errors": [],
  "follows_today": 0,
  "last_roster_review": {
   "date": "2026-12-01",
@@ -171,6 +166,6 @@
   "sunday_drafts": false,
   "notes": "Run from the box; Tuesday so no drafts. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (declined earlier) and @0xCodila (engagement-bait hype posts, not added); others already on roster. Promoted 5 trials with 2+ sweep items in the kept files. Retired @ElorianAI (verified with 1 get_users_posts read) and removed from the List. No candidates searched. No source leads added. Pruned sweep files dated before 2026-11-17."
  },
- "follows_skipped": "2026-12-03T11:17Z sweep: no follows done (no browser). Central day Dec 3 has 0 follows; week Nov 30 to Dec 6: 6 of 15. Recommended and logged: @plotarmordev, @OpenAIDevs.",
- "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-03 (X resets at 2026-12-04T00:00Z): 18 at 03:25Z sweep, 3 roster review, 17 at 11:17Z sweep (1 list page, 4 roster OR searches, 1 bookmarks page, 1 horizon, 1 discovery, 1 security, 1 get_posts_by_ids for originals plus 8 rechecks, 6 reply searches for deep reads) = 38 of 450. X header showed 966 of 1000 shared reads left at 11:23Z."
+ "follows_skipped": "2026-12-03T15:26Z sweep: no follows done (no browser). Central day Dec 3 has 0 follows; week Nov 30 to Dec 6: 6 of 15. Recommended and logged: @SakanaAILabs.",
+ "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-03 (X resets at 2026-12-04T00:00Z): 18 at 03:25Z sweep, 3 roster review, 17 at 11:17Z sweep, 17 at 15:26Z sweep (1 list page, 5 roster OR searches incl. 1 window re-run, 1 bookmarks page, 1 get_posts_by_ids hydrate, 1 horizon, 1 discovery, 1 security, 4 reply searches for deep reads, 1 get_posts_by_ids for 8 rechecks) = 55 of 450. X header showed 953 of 1000 shared reads left at 15:21Z."
 }

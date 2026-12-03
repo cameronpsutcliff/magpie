@@ -1,0 +1,568 @@
+{
+ "ran_at": "2026-12-03T15:26:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-03T11:17:00Z",
+ "queries": 8,
+ "calls": 17,
+ "items": [
+  {
+   "title": "MiniMax M4: a 2.74T-parameter MoE (66B active, 1M context) with an API now and open weights promised",
+   "url": "https://x.com/MiniMax_AI/status/2128508504067436763",
+   "handle": "@MiniMax_AI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "MiniMax announced M4, a natively multimodal MoE with 2.74T total and 66B active parameters and a 1M-token context, served over its API at about 100 tokens per second for $0.8 per million input and $3.1 per million output tokens. Its technical report describes sparse attention plus KV-cache offload to SSD to ease HBM limits across non-Nvidia accelerators; the GitHub repo says weights will be released soon. Vals puts it at #1 among open-weight models on the Vals Index.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/MiniMax-AI/MiniMax-M4",
+    "https://platform.minimax.io/docs/pricing/overview",
+    "https://code.minimax.io/about"
+   ],
+   "vendor": "MiniMax",
+   "posted_at": "2026-12-03T15:15:47Z",
+   "metrics": {
+    "likes": 98,
+    "reposts": 19,
+    "quotes": 8,
+    "replies": 14,
+    "views": 1825
+   },
+   "confirmed_by": [
+    "@ValsAI",
+    "@scaling01",
+    "@teortaxesTex",
+    "@aitrackerbot"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Weights are not downloadable yet (repo says 'We will release the weights soon'), so 'open-weight' rankings rest on API access for now.",
+    "source": "https://github.com/MiniMax-AI/MiniMax-M4"
+   }
+  },
+  {
+   "title": "OpenBMB launches MiniCPM5-15B-A2.5B, an Apache-2.0 MoE for on-device agents with day-0 vLLM, SGLang and GGUF support",
+   "url": "https://x.com/OpenBMB/status/2128481966773452987",
+   "handle": "@OpenBMB",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "OpenBMB formally released MiniCPM5-15B-A2.5B (15B total, 2.5B active), aimed at agents on phones and laptops: it reports up to 52 tok/s on an iPhone 18 Pro Max and about 30 tok/s in roughly 3 GB of memory, and Artificial Analysis scores it 11 on its Intelligence Index, the highest for open models under 4B active. vLLM and SGLang support it on day one, and community GGUF quants run it on 8 GB laptops.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+    "https://recipes.vllm.ai/openbmb/MiniCPM5-15B-A2.5B",
+    "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF",
+    "https://huggingface.co/AtomicChat/MiniCPM5-15B-A2.5B"
+   ],
+   "vendor": "OpenBMB (Tsinghua NLP and ModelBest)",
+   "posted_at": "2026-12-03T13:30:20Z",
+   "metrics": {
+    "likes": 491,
+    "reposts": 84,
+    "quotes": 59,
+    "replies": 56,
+    "views": 29394
+   },
+   "confirmed_by": [
+    "@ArtificialAnlys",
+    "@vllm_project",
+    "@sgl_project",
+    "@victormustar",
+    "@atomic_chat_hq",
+    "@aitrackerbot"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier flags the AA-HLE-Diamond score of 8.0 as an outlier next to near-zero scores for similar models, and others ask how a 15B model fits in 3 GB (expert prefetch from storage) and at what quality cost.",
+    "source": "https://x.com/ukrroot/status/2128501909485215885"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly enthusiastic; people plan to run it on 8 GB GPUs and phones, while a few ask for tool-call reliability over long agent loops and explain that sparse activation saves compute, not weight storage.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 69,
+    "shows": "A stylized product sizzle: a local agent UI fans one request out to seven subagents that write deliverable files, then a radar chart of benchmark categories.",
+    "worth_watching": false,
+    "why": "Animated UI montage with no real-time output or measured run, so the model card says more.",
+    "learn": [
+     "It targets multi-subagent local workflows that read files and call tools",
+     "OpenBMB claims IMO and CMO gold-medal-level math"
+    ],
+    "audience": "Skip; read the model card instead.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128481923223953408/img/PihEO_X4CdTKbYok.jpg"
+   }
+  },
+  {
+   "title": "Mistral's Crashtral predicts a full-vehicle frontal crash in seconds instead of up to 24 hours; paper out, weights in January",
+   "url": "https://x.com/MistralAI/status/2128490064321679480",
+   "handle": "@MistralAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Crashtral is a 1.5B-parameter physics foundation model pretrained on 40K+ crash simulations across 8 vehicle designs; Mistral reports millimeter-scale accuracy on unseen crashes, scaling laws for crash simulation, and 18x less data to adapt to a finer mesh. The paper is on arXiv now and open weights are promised on Hugging Face in January; Mistral positions it alongside, not instead of, simulation and physical tests.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.04257"
+   ],
+   "vendor": "Mistral AI",
+   "posted_at": "2026-12-03T14:02:31Z",
+   "metrics": {
+    "likes": 787,
+    "reposts": 111,
+    "quotes": 55,
+    "replies": 60,
+    "views": 28586
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Several repliers question how well a model trained on only 8 vehicle designs holds up on very different structures such as EV battery-pack floors, and note tail errors at high-deformation contacts matter more than average accuracy.",
+    "source": "https://x.com/AIUtilityDesk/status/2128509426805928283"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Engineers welcome the speedup and the January open weights for running in-house; the main questions are out-of-distribution geometry and pricing per run, and one points to a fold-angle metric that catches buckling errors.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 73,
+    "shows": "A brand film: crash-test footage, team interviews and a few frames of predicted versus simulated deformation.",
+    "worth_watching": false,
+    "why": "Mostly interviews and b-roll; the paper carries the results.",
+    "learn": [
+     "The model predicts structural deformation and stress in a frontal impact",
+     "It is part of Mistral's Forged family with Timestral and Clipstral"
+    ],
+    "audience": "Skip unless curious about the team; read the paper.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128478204654505984/img/Ec6i15c31o5ZYW9q.jpg"
+   }
+  },
+  {
+   "title": "Claude comes to Apple Watch for voice conversations on all plans",
+   "url": "https://x.com/claudeai/status/2128507514912407674",
+   "handle": "@claudeai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Anthropic's Claude iPhone app now ships an Apple Watch companion: users can start a voice conversation from the wrist or continue a recent one, on every plan, after updating the iPhone app.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-03T15:11:51Z",
+   "metrics": {
+    "likes": 1188,
+    "reposts": 103,
+    "quotes": 59,
+    "replies": 95,
+    "views": 49718
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly upbeat or joking (Siri comparisons); several ask for Wear OS and Galaxy Watch support and for handing long answers back to the phone; no one reports a hands-on result yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Sakana uses LLM-driven evolution to find least-squares solvers up to 2x faster than the best baseline on real data",
+   "url": "https://x.com/SakanaAILabs/status/2128481883524837709",
+   "handle": "@SakanaAILabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Sakana's AutoDiscoLS searches for the fastest least-squares algorithm for a given family of problems at a target accuracy: ShinkaEvolve has LLMs rewrite solver code, and candidates that pass an accuracy check are timed with noise-robust evaluation. Found algorithms match or beat strong baselines on all tasks tried, up to 2x faster on a million-row particle-physics regression, with larger gains over SciPy and PyTorch defaults; code is Apache-2.0.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2611.40024",
+    "https://github.com/SakanaAI/AutoDiscoLS",
+    "https://pub.sakana.ai/auto-disco-ls/"
+   ],
+   "vendor": "Sakana AI",
+   "posted_at": "2026-12-03T13:30:00Z",
+   "metrics": {
+    "likes": 100,
+    "reposts": 20,
+    "quotes": 5,
+    "replies": 5,
+    "views": 7719
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "RoboColosseum-25K: 25,000+ real-robot evaluation runs across 4 embodiments and 13 policies released under Apache 2.0",
+   "url": "https://x.com/RoboColosseum/status/2128489880095518729",
+   "handle": "@RoboColosseum",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "RoboColosseum open-sourced 276 GB of evaluation rollouts (about 800 hours on Franka, bimanual YAM, SO-101 and Unitree G1, 190+ scenes, 8,800+ prompts) in LeRobot format, each synced frame by frame with video, joint states and policy commands. 93% of runs did not fully complete the task; academic labs can apply for 10,000 free eval hours.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/RoboColosseum/RoboColosseum-25K",
+    "https://arxiv.org/abs/2611.02497",
+    "https://robocolosseum.ai/leaderboard"
+   ],
+   "vendor": "RoboColosseum",
+   "posted_at": "2026-12-03T14:01:47Z",
+   "metrics": {
+    "likes": 37,
+    "reposts": 9,
+    "quotes": 7,
+    "replies": 6,
+    "views": 3013
+   },
+   "confirmed_by": [
+    "@LeRobotHF"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face runs long-horizon agent benchmarks end to end on the Hub; Google's Physical-Engineering's Last Exam scored for 6 open models",
+   "url": "https://x.com/NielsRogge/status/2128499658137670011",
+   "handle": "@NielsRogge",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Benchmarks published in Harbor format can now run entirely on Hugging Face: HF Jobs sandboxes for each task, Inference Providers for the model, live trace streaming to a private dataset, and scores posted to the benchmark's Hub leaderboard. On PLE's 29 containerized engineering tasks a full run cost about $7 to $220, and the harness mattered as much as the model (Inkling models best with Codex, most others much better with the minimal Terminus-2).",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "https://github.com/NielsRogge/harbor-hf-jobs",
+    "https://huggingface.co/datasets/google/physical-engineerings-last-exam"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-03T14:40:38Z",
+   "metrics": {
+    "likes": 21,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 3,
+    "views": 734
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "BAAI open-sources HumanCOIN, a 12,500-hour egocentric manipulation dataset with synced gaze, EMG and EEG",
+   "url": "https://x.com/BAAIBeijing/status/2128496980238163976",
+   "handle": "@BAAIBeijing",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "BAAI, Tsinghua, PKU and about 30 partners released HumanCOIN, 1.35B frames of in-the-wild human manipulation across 38 scenes that put eye gaze, forearm EMG and EEG on one timeline with video, to model observation, intent and action for embodied AI.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/HumanCOIN"
+   ],
+   "vendor": "BAAI",
+   "posted_at": "2026-12-03T14:30:00Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 94
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Inkling-2-Mini harness adapter for Codex lifts SWE-Bench Pro hard pass@3 from 66% to 74% with 42% fewer reasoning tokens",
+   "url": "https://x.com/yb2698/status/2128496903767916652",
+   "handle": "@yb2698",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "An adapter trained on the hard subset of UltraTerminal RL environments makes Thinking Machines' Inkling-2-Mini more decisive inside OpenAI's Codex harness; the author reports pass@3 on SWE-Bench Pro hard rising from 66% to 74% while using 42% fewer reasoning tokens. Weights are on Hugging Face.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/harness-hub/Inkling-2-Mini-codex-adapted"
+   ],
+   "vendor": "harness-hub",
+   "posted_at": "2026-12-03T14:29:42Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 6,
+    "quotes": 2,
+    "replies": 4,
+    "views": 1253
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Databricks: letting coding agents 'try again' after a wrong answer reshuffles leaderboards",
+   "url": "https://x.com/databricks/status/2128504704996966552",
+   "handle": "@databricks",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Databricks research re-ran coding benchmarks with a simple multi-turn protocol that tells an agent to try again after a wrong answer: GPT-6 configurations solved 55% to 67% more SWE-bench-Live tasks, all six agents gained 8% to 23% on Databricks Bench v2 by the fifth attempt, and model rankings changed.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard"
+   ],
+   "vendor": "Databricks",
+   "posted_at": "2026-12-03T15:00:42Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 2,
+    "views": 623
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Ant Ling, Aptura and Renmin University open-source SpreadsheetBench 2 Verified: 247 expert-reviewed financial spreadsheet agent tasks",
+   "url": "https://x.com/AntLingAGI/status/2128489439378981299",
+   "handle": "@AntLingAGI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A verified second version of SpreadsheetBench with 247 expert-reviewed tasks for evaluating agents on financial spreadsheet workflows, with cleaned data and grading.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Ant Ling / Aptura / Renmin University",
+   "posted_at": "2026-12-03T14:00:02Z",
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "quotes": 7,
+    "replies": 2,
+    "views": 1199
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post carries only an image; no dataset or repo link was reached in this sweep.",
+    "source": null
+   }
+  },
+  {
+   "title": "oMLX 0.8.5 release candidate adds an experimental Transformers engine on PyTorch MPS for models with no MLX port",
+   "url": "https://x.com/jundotkim/status/2128472111513784533",
+   "handle": "@jundotkim",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "The oMLX Apple Silicon inference server can now load any architecture Hugging Face Transformers supports, running it on PyTorch MPS beside MLX models, so new models work on day zero before an MLX port; the release also speeds up Qwen3.6, Qwen3.8, DeepSeek V4.1, GLM-5.3 and Inkling 2 and cuts long-prompt memory. rc1 was superseded by an rc2 hotfix.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/jundot/omlx/releases/tag/v0.8.5rc1",
+    "https://github.com/jundot/omlx/releases/tag/v0.8.5rc2"
+   ],
+   "vendor": "oMLX",
+   "posted_at": "2026-12-03T12:51:11Z",
+   "metrics": {
+    "likes": 129,
+    "reposts": 9,
+    "quotes": 3,
+    "replies": 14,
+    "views": 7744
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "FITQ trellis quantization format decodes a 3-bit weight in 0.97 instructions versus 5.26 for EXL3",
+   "url": "https://x.com/wei_wang/status/2128477609289798000",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Morrowmake open-sourced FITQ (Fewest-Instruction Trellis Quantization), a 3-bit trellis format with a C99 and Python reference decoder; a community write-up measures 0.97 instructions per weight decode against 5.26 for EXL3 and shares Qwen3.8 Flash-Next recipes on two 170HX cards and an RTX PRO 6000 with an NVFP4 KV patch.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/Morrowmake/fitq",
+    "https://x.com/Morrowmake/status/2127978869974270335",
+    "https://github.com/Morrowmake/Qwen3.8-Flash-Next-2x170HX-TensorFold",
+    "https://github.com/Lesilva/qwen38-flashnext-nvfp4-kv"
+   ],
+   "vendor": "Morrowmake",
+   "posted_at": "2026-12-03T13:13:01Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 199
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "1 get_users_bookmarks read (newest 20): all 20 already in /workspace/x-ai-bookmarks seen_ids; the archive (last sync 7:33 AM CT) also shows no new kept saves since the 11:17Z sweep. No note sent to any agent.",
+ "list_posts_read": 95,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "1 list page of 95 posts reached back to 10:52Z, before since (11:17Z), so every list member is covered.",
+ "fallback_note": "4 OR searches over 204 curated off-list handles since 11:17Z returned 7, 6, 25 and 15 posts; the 25-post group (research/builders, dominated by teortaxesTex) was re-run for the uncovered 11:17Z to 13:24Z window (5 posts).",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links plus release words, relevancy) returned 25 posts, all small personal repos, crypto tools or listicles; second discovery search skipped. MiniMax M4 and Crashtral came through curated searches.",
+ "deep_reads": 4,
+ "deep_read_note": "Reply searches for MiniCPM5 launch, Crashtral, Claude on Apple Watch and theo's Gemini 4 Carbon in the Gemini app post. The Carbon post was dropped: replies say Carbon had been live in the app for weeks before anyone noticed, so it is not new. Community Notes not available via API (notes_via_api false) and no browser, so notes unchecked.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in one get_posts_by_ids call (likes now, earlier value in brackets): NSA PQ statement via OpenAI 13,537 (10,857), MisalignmentBench 2,417 (1,925), agent memory as SQL 4,034 (1,827), Mistral output marking 384 (232), Hermes desktop beta 566 (477), QwenLinux 484 (457), Platonic Reasoning 358 (209), Agent Management Science 2,660 (718). All still up; no notes, deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 11:17Z, 0 results. No trigger.",
+ "videos": 2,
+ "video_note": "Downloaded and frame-sampled the two deep-read clips over 60 s (MiniCPM5 69 s, Crashtral 73 s); both are sizzle or brand films, marked not worth watching. Claude Apple Watch clip is 7.5 s.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/CisoMarketplace/status/2128504227785826362",
+   "reason": "Docker Sandboxes CVE-2026-136998 (fixed 0.55.0) recirculated; already posted to the bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/CCBalert/status/2128500530813051363",
+   "reason": "Docker MCP Gateway CVE-2026-76092/76099 recirculated; already forwarded 2026-12-02 19:29Z."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2128509296325304764",
+   "reason": "node-tar CVE-2026-140238 recirculated; bus task to track the npm release bundling tar 8.x already posted 2026-12-02."
+  },
+  {
+   "url": "https://x.com/zoomeyebot/status/2128470626658857342",
+   "reason": "cross-spawn CVE-2026-137199 recirculated; Windows batch-file spawning only, logged N/A earlier."
+  },
+  {
+   "url": "https://x.com/omniline_app/status/2128489946054877300",
+   "reason": "websocket-driver CVE-2026-140004/140016/140000: server-side DoS in old WebSocket draft handling; no fleet service exposes it."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2128474825089814735",
+   "reason": "GitHub malware reports for PyPI ghraphy and update-packages: obscure packages with no fleet use."
+  },
+  {
+   "url": "https://x.com/w0rmsign/status/2128498083843506248",
+   "reason": "npm let1x4 and jlsdsjds malware: obscure packages, already logged."
+  },
+  {
+   "url": "https://x.com/ptdbugs/status/2128490027579486337",
+   "reason": "vm2 require.root symlink bypass CVE-2026-43998: vm2 not used on the fleet."
+  },
+  {
+   "url": "https://x.com/getpharon/status/2128502557785849969",
+   "reason": "JetBrains TeamCity On-Premises CVE-2026-136858: TeamCity not run on the fleet."
+  },
+  {
+   "url": "https://x.com/plyra/status/2128494187964162481",
+   "reason": "Q-Dir/DesktopOK trojanized installers recirculated; forwarded at 11:17Z."
+  },
+  {
+   "url": "https://x.com/Rykertrace/status/2128489444680274107",
+   "reason": "mcp-remote CVE-2025-6514 (fixed 0.1.16) is a 2025 advisory recirculated as commentary."
+  },
+  {
+   "url": "https://x.com/justelite/status/2128448781586756069",
+   "reason": "Anthropic red-team write-up (Caliptra ROM, a macOS root helper CVE-2026-43783, Rust compiler bugs): research summary, no fleet component named."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No new verified high-signal lead touching the stack this sweep; every security lead was a recirculation of something already posted or forwarded, or not run on the fleet. No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/Morrowmake/fitq",
+   "why": "FITQ trellis quantization format and reference decoder (kept item); individual owner, Apache-2.0 not MIT."
+  },
+  {
+   "url": "https://github.com/NielsRogge/harbor-hf-jobs",
+   "why": "HF Jobs sandbox backend for Harbor agent evals (kept item); individual owner, no license file."
+  },
+  {
+   "url": "https://github.com/jundot/omlx",
+   "why": "oMLX 0.8.5 rc adds a Transformers-on-MPS engine (kept item); individual owner, Apache-2.0 not MIT."
+  },
+  {
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "why": "MiniMax M4 tech report repo (kept item); no license yet, weights not released."
+  },
+  {
+   "url": "https://github.com/SakanaAI/AutoDiscoLS",
+   "why": "Sakana least-squares algorithm discovery code (kept item); Apache-2.0 not MIT."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [
+   "@SakanaAILabs"
+  ],
+  "note": "No browser available; follow_mode browser. @SakanaAILabs (curated, 6 kept items in 30 days incl. this sweep, no doubt flag 2+) logged as recommended in x-follows.json. Other qualifying accounts (@OpenBMB, @RoboColosseum, @NielsRogge, @claudeai) are already in x-follows.json."
+ },
+ "skipped": "Gemini 4 Carbon in the Gemini app (replies say it was live for weeks); GLM 5.4 in OpenCode Go (GLM 5.4 covered); Flint 1.1 abliterated weights by OrcaCyber and OrcaRouter (abliteration, base Flint 1.1 covered Dec 2); PaddleOCR-VL-1.8 vLLM day-0 and vLLM Semantic Router v0.5 (covered 11:17Z); TensorFold 1.3.8 rank-secret note (covered in earlier sweeps); Inkling 2 Small EXL3 quant and EXL3 conversion speedup tease (minor, exl3-fast-quant covered); Meta RAM self-improving memory via akshay_pachaar (quoted post is months old, blog date unverified); SemiAnalysis TPUv7 SGLang GLM5.3 Flash (no numbers or link in post); LangSmith agent types (no detail); Lovable November recap; specbench (covered Nov 30); hermes-pulse catalog listing (covered Dec 1); Claude-BugHunter trending skill bundle (aggregator post, untrusted repo); plotarmordev agent-notes week (small personal sample); Qwen4-27B and MiniMax teaser rumors; Cloudflare PQ deadline moved to 2027 and post-quantum commentary from levelsio, superalesha, julien_c, rasbt, DanielMiessler and snyksec (not AI capability; Tailscale PQ item covered 11:17Z); ModelScope DevCon, NVIDIA GTC DC stream, Mojo talk, Snowflake award; Omarchy hardware video decode PR (not AI); discovery spam."
+}
