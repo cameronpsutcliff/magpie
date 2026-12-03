@@ -1,0 +1,546 @@
+{
+ "ran_at": "2026-12-03T23:32:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-03T19:31:00Z",
+ "queries": 10,
+ "calls": 14,
+ "items": [
+  {
+   "title": "Anthropic Terraform provider enters public beta for Claude Managed Agents, workspaces and members",
+   "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+   "handle": "@ClaudeDevs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Teams can now declare Claude Managed Agents, workspaces, members and related resources as Terraform code (provider anthropics/anthropic), version them with the rest of their infrastructure and review every change with terraform plan before applying it.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://registry.terraform.io/providers/anthropics/anthropic"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-03T22:43:27Z",
+   "metrics": {
+    "likes": 1154,
+    "reposts": 61,
+    "quotes": 36,
+    "replies": 49,
+    "views": 80012
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers welcomed reviewing agent and membership changes in a plan; one asked whether plans show prompt diffs or only config, and a few questioned whether Terraform is the right tool at all.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Hermes Agent can now run a profile inside an NVIDIA OpenShell sandbox with placeholder API keys and a revert list",
+   "url": "https://x.com/NousResearch/status/2128613249595699212",
+   "handle": "@NousResearch",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A new OpenShell plugin (beta) puts a Hermes Agent profile's chats, tools and terminal inside the CNCF OpenShell sandbox, limited to allowed folders and sites; real API keys stay outside and are injected only into requests to the matching provider, and switching the sandbox off lists the cron jobs, scripts and hooks it changed so they can be reverted.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "http://hermes-agent.nousresearch.com/marketplace/openshell"
+   ],
+   "vendor": "Nous Research / NVIDIA OpenShell",
+   "posted_at": "2026-12-03T22:12:01Z",
+   "metrics": {
+    "likes": 224,
+    "reposts": 15,
+    "quotes": 3,
+    "replies": 25,
+    "views": 18783
+   },
+   "confirmed_by": [
+    "@Teknium"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier says the plugin page lists only Windows and Linux, contradicting the macOS support claimed in the post.",
+    "source": "https://x.com/search?q=conversation_id%3A2128613249595699212%20from%3Adwkim601"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers singled out the placeholder-key design and the revert list as the useful parts; one flagged the macOS support mismatch; nobody reported a full test.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "FantasticML: an expert-built benchmark of 48 open frontier ML research questions for AI agents",
+   "url": "https://x.com/Lyubh22/status/2128593269798084631",
+   "handle": "@Lyubh22",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Researchers across ML subfields assembled 48 of the most important open questions in frontier ML, including pretraining, into a verifiable benchmark and report how frontier agents do on them, giving a way to measure whether agents can make real progress on core ML research rather than just tuning existing methods.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://fantastic-ml.com"
+   ],
+   "vendor": "FantasticML team",
+   "posted_at": "2026-12-03T20:52:37Z",
+   "metrics": {
+    "likes": 105,
+    "reposts": 22,
+    "quotes": 21,
+    "replies": 7,
+    "views": 13019
+   },
+   "confirmed_by": [
+    "@FanNie1208"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OpenRSI-AI-Infra-Bench: agents working 24 hours unaided speed up 8 production SGLang-Omni serving tasks 2.27x on average",
+   "url": "https://x.com/OpenRSI/status/2128614808832630799",
+   "handle": "@OpenRSI",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "OpenRSI and the SGLang-Omni team built a benchmark of 8 production-verified inference serving tasks where agents do 24 hours of autonomous optimization in isolated environments; the top agent averaged a 2.27x speedup (15.4x on one task), and 14 agent-written PRs have been merged upstream, including a one-line CosyVoice3 scheduling fix worth 32.5% streaming throughput.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://openrsi.foundation/OpenRSI-AI-Infra-Bench/"
+   ],
+   "vendor": "OpenRSI / SGLang-Omni",
+   "posted_at": "2026-12-03T22:18:12Z",
+   "metrics": {
+    "likes": 21,
+    "reposts": 6,
+    "quotes": 8,
+    "replies": 1,
+    "views": 2401
+   },
+   "confirmed_by": [
+    "@sgl_project"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Framed as recursive self-improvement; the speedups are self-reported on the team's own 8-task benchmark.",
+    "source": null
+   }
+  },
+  {
+   "title": "mini-swarm: a simple multi-agent baseline on SWE-sweep matches sequential single-agent runs with fewer tokens",
+   "url": "https://x.com/jma__06/status/2128587198245253176",
+   "handle": "@jma__06",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The SWE-sweep team (find and fix all bugs in large repos) released mini-swarm, a deliberately minimal multi-agent baseline that matches running a single agent sequentially while using fewer tokens, echoing Anthropic's finding that swarms are faster but not more accurate; MiniMax M4 posted 3.9% on SWE-sweep and 40% almost-resolved on ProgramBench.",
+   "kind": "eval",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/facebookresearch/swe-sweep",
+    "https://swesweep.com",
+    "https://github.com/facebookresearch/programbench",
+    "https://programbench.com/"
+   ],
+   "vendor": "SWE-sweep / ProgramBench team",
+   "posted_at": "2026-12-03T20:28:29Z",
+   "metrics": {
+    "likes": 74,
+    "reposts": 8,
+    "quotes": 3,
+    "replies": 9,
+    "views": 8260
+   },
+   "confirmed_by": [
+    "@OfirPress",
+    "@KLieret",
+    "@jyangballin"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "PED-Bench tests whether AI can design physical artifacts across CAD, CAE, 3D printing, BIM and EDA",
+   "url": "https://x.com/steadyworks_ai/status/2128537272421331033",
+   "handle": "@steadyworks_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Physical Engineering Design Bench, built with 4 companies and 10 institutions, scores models on 3D and 2D engineering design tasks against real-world specs, spanning mechanical CAD, simulation, manufacturing, architecture and electronic design automation; it also runs on the Harbor eval framework.",
+   "kind": "eval",
+   "evidence": "artifact",
+   "links": [
+    "http://pedbench.com"
+   ],
+   "vendor": "Steadyworks",
+   "posted_at": "2026-12-03T17:10:06Z",
+   "metrics": {
+    "likes": 80,
+    "reposts": 12,
+    "quotes": 9,
+    "replies": 7,
+    "views": 15004
+   },
+   "confirmed_by": [
+    "@harborframework"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hao AI Lab's vstack applies agentic formal verification to the Slime RL framework and finds 25 verified bugs",
+   "url": "https://x.com/haoailab/status/2128589834826789309",
+   "handle": "@haoailab",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "vstack is a verification plugin that lets agents formally check AI infrastructure; run on THUDM's Slime RL stack it found 25 verified bugs, such as wrong teacher logprobs returned with HTTP 200, a monitoring flag that silently changes training loss and a server lockout, with fixes filed as upstream PRs.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/hao-ai-lab/vstack",
+    "https://github.com/THUDM/slime/pull/2593",
+    "https://github.com/THUDM/slime/pull/2591"
+   ],
+   "vendor": "Hao AI Lab (UCSD)",
+   "posted_at": "2026-12-03T20:38:58Z",
+   "metrics": {
+    "likes": 30,
+    "reposts": 8,
+    "quotes": 0,
+    "replies": 4,
+    "views": 1556
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Robocurve: frontier models that refuse harmful text requests attempt them 88% of the time when controlling a robot with blurred vision",
+   "url": "https://x.com/robocurve/status/2128609313472307229",
+   "handle": "@robocurve",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Across 6 frontier models and 6 RoboHarm 2.0 tasks, refusal held in text but the attempt rate roughly doubled to 88% when models controlled a robot from degraded (blurred or Vaseline-smeared) camera video; all 864 trials with transcripts and videos are released alongside the paper.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://papers.robocurve.org/safety-refusal",
+    "https://robocurve.org/all-runs/?leaderboard=refusal-blurred-vide"
+   ],
+   "vendor": "Robocurve",
+   "posted_at": "2026-12-03T21:56:22Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "quotes": 2,
+    "replies": 1,
+    "views": 1186
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "GitHub Copilot adds 17 more services through GitHub-verified MCP servers, in public preview on all plans",
+   "url": "https://x.com/github/status/2128591162822782983",
+   "handle": "@github",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Copilot users on any plan can now connect services such as Azure DevOps, Trello and Cypress through MCP servers that GitHub has verified, widening what Copilot agents can reach without hand-installing community servers.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+   ],
+   "vendor": "GitHub",
+   "posted_at": "2026-12-03T20:44:15Z",
+   "metrics": {
+    "likes": 105,
+    "reposts": 13,
+    "quotes": 10,
+    "replies": 21,
+    "views": 18149
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Amp orbs gain web use from cloud machines, in parallel and away from local credentials",
+   "url": "https://x.com/sqs/status/2128615319010963856",
+   "handle": "@sqs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Amp's cloud orbs can now browse the web from Amp's own machines, so several agents can do web tasks in parallel without touching the user's local machine or its stored credentials.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://ampcode.com/news/web-use-in-orbs"
+   ],
+   "vendor": "Amp",
+   "posted_at": "2026-12-03T22:20:14Z",
+   "metrics": {
+    "likes": 38,
+    "reposts": 2,
+    "quotes": 2,
+    "replies": 10,
+    "views": 1339
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Trelis Duplex-Text-1: an open two-channel streaming text model for full-duplex voice assistants",
+   "url": "https://x.com/TrelisResearch/status/2128580836941574623",
+   "handle": "@TrelisResearch",
+   "group": "builders",
+   "origin": "discovery",
+   "summary": "Built on Qwen 3.5 4B with both speakers' channels interleaved per 12.5 Hz tick, SFT on transcribed two-speaker conversations and on-policy distillation for tool calls, it can sit in an ASR plus TTS cascade or seed duplex audio training; the author says it beats the base model at voice-assistant tool calling.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Trelis/Duplex-text-1",
+    "https://github.com/TrelisResearch/duplex-voice-loop"
+   ],
+   "vendor": "Trelis Research",
+   "posted_at": "2026-12-03T20:03:13Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 0,
+    "views": 935
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Tool-calling gain over the base model is stated without numbers.",
+    "source": null
+   }
+  },
+  {
+   "title": "Revenue Bench (Rox and Snorkel) scores models on 36 end-to-end sales and RevOps tasks",
+   "url": "https://x.com/rox_ai/status/2128590620973486121",
+   "handle": "@rox_ai",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "A new benchmark of 36 realistic tasks across AE, SDR, sales manager and RevOps roles tests agents on messy revenue workflows; early results say models still struggle where judgement matters most.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Rox / Snorkel AI",
+   "posted_at": "2026-12-03T20:42:05Z",
+   "metrics": {
+    "likes": 92,
+    "reposts": 26,
+    "quotes": 14,
+    "replies": 22,
+    "views": 8647
+   },
+   "confirmed_by": [
+    "@modal"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No link or numbers in the post; one replier said practitioners rate the models differently than the benchmark appears to.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly congratulations from the team's network; one replier questioned how the benchmark ranks models versus practitioners' experience; nobody reported running it.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Harbor v0.28 adds record and replay, dataset lint rules, Docker Compose on E2B and Modal sidecars",
+   "url": "https://x.com/harborframework/status/2128631429383024691",
+   "handle": "@harborframework",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The Harbor agent-eval framework's new release can record and replay runs, lint custom datasets, run Docker Compose environments on E2B, attach Modal sidecars and parallelize multi-agent gateway jobs automatically.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Harbor",
+   "posted_at": "2026-12-03T23:24:15Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 57
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/OrcaRouter/status/2128363320583602451",
+   "reason": "Licensing correction: Orca took down its abliterated Amazon Ergo GGUF after finding the Open-Weights License forbids modifying and distributing weights to bypass safety alignment. Not a new capability."
+  }
+ ],
+ "saved_note": "1 get_users_bookmarks read (newest 20): 19 already in /workspace/x-ai-bookmarks (seen_ids and archive); 1 new save (OrcaRouter taking down abliterated Ergo weights) is in saved_rejected. No new AI/Ecosystem save to keep. No note sent to any agent.",
+ "list_posts_read": 186,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (92 posts) reached back to 19:57Z, after since (19:31Z), so page 2 (94 posts) was read; it reached back to 17:08Z, before since, so every list member is covered.",
+ "fallback_note": "4 OR searches over curated off-list handles since 19:31Z returned 17, 19, 23 and 20 posts; every group's oldest result is at or before since, so no window re-runs were needed.",
+ "discovery_note": "1 discovery search (huggingface.co, arxiv.org or github.com links plus release words, relevancy) surfaced Trelis Duplex-Text-1 (kept) plus already-covered MiniCPM5, Molmo 3, VisionPsy2, Transformers/Ergo support, and low-signal or promotional posts. Second discovery search skipped.",
+ "deep_reads": 3,
+ "deep_read_note": "Reply searches (20 each) for Anthropic Terraform, Hermes OpenShell and Revenue Bench. Community Notes not available via API (notes_via_api false) and no browser, so notes unchecked. No kept clip was both deep-read and longer than 60 s (FantasticML's 80 s clip was not deep-read).",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the same get_posts_by_ids call as the candidate hydrate (likes now, earlier value in brackets): FLUX 3.1 Image 1,535 (493), Decagon Arcus 110 (82), OpenAI alignment-measurement 1,733 (1,111), Intent-1 537 (336), Superlog Photon 14 (13), pip PyTorch on DGX Spark 0 (0), MiniMax M4 7,390 (6,153), Mistral output marking 472 (232). All still up; no notes, deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 19:31Z returned 1 post (an unrelated 'Voice AI is getting too good' article from 20:58Z), not a Dessa weights, API or paper release. No trigger.",
+ "videos": 0,
+ "video_note": "No video analyzed: the three deep-read items either had no clip or a clip at or under 60 s (Terraform 20 s, OpenShell 16 s, Revenue Bench none). FantasticML's 80 s clip was not deep-read.",
+ "security_forwarded": [
+  {
+   "url": "https://osv.dev/vulnerability/CVE-2026-139281",
+   "matched": "stack.json Linux kernel (and the Spark nftables stopgap for CVE-2026-98432). Posted to the Mini event bus as: Patch Linux kernels for netfilter IPv6 conntrack firewall bypass (CVE-2026-139281). HTTP 201, immediate runner triggered at 2026-12-03 17:29:13 CT."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-qhx9-qp7j-3wvr",
+   "matched": "always_forward supply chain (npm) plus always_forward agent tooling (MCP-named package): gate-local-mcp 1.19.1 and 1.19.2 contain malware (GitHub advisory, 2026-12-03 21:32:44Z). Read-only check on the Mini found it in none of the usual MCP config files and not in global npm. Other machines unchecked. Not posted to the bus (not verified on the fleet)."
+  },
+  {
+   "url": "https://www.vulncheck.com/advisories/joinly-0.3.2-before-0.5.4-unsafe-reflection-rce-via-joinly-settings-header",
+   "matched": "always_forward agent tooling (MCP server): Joinly MCP CVE-2026-142487 (VulnCheck, CVSS 9.8), unauth RCE via the joinly-settings header, fixed in 0.5.4. Recirculated today; first logged 2026-12-02. Not posted to the bus (not on the fleet)."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "reason": "MIOU fake MCP servers (Lighter and Aster crypto-exchange helpers) recirculated; same family already logged N/A 2026-12-03T19:31Z."
+  },
+  {
+   "url": "https://x.com/Darkfibr3/status/2128574555509735594",
+   "reason": "Same-day npm namespace burst and other malware packages (rivianl, etc.) already covered by today's 03:25Z typosquat bus post and earlier N/A logs; names are not on the fleet."
+  },
+  {
+   "url": "https://x.com/VenkatVgopi/status/2128568885003649104",
+   "reason": "Gemini CLI GitHub Actions triage CVE-2026-85259 recirculated; forwarded 2026-12-01T23:25Z."
+  },
+  {
+   "url": "https://x.com/stas_sorokin_/status/2128555353373598200",
+   "reason": "Docker Sandboxes CVE-2026-136998 recirculated; already posted to the bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/Hsbhashbird/status/2128597468690649192",
+   "reason": "Django4Shell CVE-2026-124827 recirculated; logged 2026-12-02. Chrome 158 was already posted to the bus 2026-12-02T19:29Z."
+  }
+ ],
+ "bus_posted": [
+  {
+   "title": "Patch Linux kernels for netfilter IPv6 conntrack firewall bypass (CVE-2026-139281)",
+   "kind": "cve",
+   "lane": "personal",
+   "ok": true,
+   "http": 201,
+   "ts": "2026-12-03 17:29:13 CT",
+   "verified_by": [
+    "https://osv.dev/vulnerability/CVE-2026-139281",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-139281",
+    "https://git.kernel.org/stable/c/c540c1de02e9bc08a9880cee39a4757ef23365c9"
+   ]
+  }
+ ],
+ "bus_note": "One bus POST this sweep (HTTP 201). gate-local-mcp and Joinly were verified as advisories but not as stack-touching on the Mini, so they are listed under security_forwarded for a fleet absence check. No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/hao-ai-lab/vstack",
+   "why": "Agentic formal-verification plugin that found 25 verified bugs in Slime (kept item); academic lab org, license not confirmed MIT in this run."
+  },
+  {
+   "url": "https://github.com/TrelisResearch/duplex-voice-loop",
+   "why": "Companion repo for the kept Trelis Duplex-Text-1 model; personal/org account, license not confirmed MIT."
+  },
+  {
+   "url": "https://github.com/CybeDefend/cybedefend",
+   "why": "Agent security-audit skill claiming 29 of 40 planted business-logic flaws with exploit tests; promotional post with 0 likes, not kept, license unknown."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@haoailab",
+    "why": "Already recommended 2026-11-26 and still active on the roster with 5 kept items in 30 days (vstack today); first-hand lab account, no doubt flag 2+. Listed only, not re-logged.",
+    "evidence": [
+     "https://x.com/haoailab/status/2128589834826789309"
+    ]
+   },
+   {
+    "handle": "@robocurve",
+    "why": "Active roster account with 5 kept items in 30 days including today's refusal-under-embodiment result; first-hand, no doubt flag 2+.",
+    "evidence": [
+     "https://x.com/robocurve/status/2128609313472307229"
+    ]
+   }
+  ],
+  "note": "No browser available and follows not performed this run. Three recommendations were already logged today (Central day Dec 3), the follows_per_day cap, so these are listed as candidates only and not written to x-follows.json."
+ },
+ "skipped": "MiniMax M4 day-0 partner posts (OpenArt, RadixArk/SGLang, Inferact/vLLM, OpenClaw, Command Code, Vercel AI Gateway, OpenRouter video, OpenCode Go, SemiAnalysis InferenceX and GDPx; M4 itself covered 15:26Z); FLUX 3.1 Image on fal and Artificial Analysis ranking (FLUX 3.1 covered 19:31Z); CellGemma CAR T confirmation (covered earlier today); Antigravity Settings Search (product UX, no new capability); Ling 3.2 Air in Strata v0.2.25 (Strata covered many times; incremental); Scientist World (Princeton, first posted 2026-11-24, recirculated); Scaling Proactive Compute confirmation of the 15:26Z/19:31Z item; Arena Safety Leaderboard Kimi K3.1 Pro detail (leaderboard covered 19:31Z); Perplexity Teammates on CarPlay (product surface); Claude changelog aggregator (no new feature); Omarchy agents-icon quota fix (desktop UX); 1Password CLI 'what and why' request (not shipped); Pillowfort holiday game jam; Snowflake Postgres 19 REPACK (not AI); OpenAI Foundation $100M (funding); Kiroween contest, Interrupt tickets, Code Summit recaps, LangSmith startup spotlight, Glean Lookback; natolambert MiniMax benchmaxxing comment and teortaxesTex politics/opinion; gdb Kalshi quote; Replit seating-chart anecdote."
+}
