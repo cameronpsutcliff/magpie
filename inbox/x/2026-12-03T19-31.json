@@ -1,0 +1,886 @@
+{
+ "ran_at": "2026-12-03T19:31:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-03T15:26:00Z",
+ "queries": 9,
+ "calls": 19,
+ "items": [
+  {
+   "title": "Google DeepMind releases MedGemma 2: open 26B MoE and on-device E4B health models built on Gemma 4",
+   "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+   "handle": "@GoogleDeepMind",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "MedGemma 2 ships as two open checkpoints, a 26B MoE with about 4B active parameters for hospital servers and an E4B model for phones and laptops that can run fully offline, with native tool calls, long-context EHR reading and answers grounded in supplied clinical guidelines. Weights are on Hugging Face behind the Health AI Developer Foundations terms, with day-0 Ollama, llama.cpp, MLX and Unsloth support.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+    "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+    "https://huggingface.co/google/medgemma-2-E4B-it",
+    "https://unsloth.ai/docs/models/medgemma-2"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-03T17:08:08Z",
+   "metrics": {
+    "likes": 1334,
+    "reposts": 144,
+    "quotes": 50,
+    "replies": 99,
+    "views": 65877
+   },
+   "confirmed_by": [
+    "@googlegemma",
+    "@sundarpichai",
+    "@osanseviero",
+    "@ollama"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers single out verifiable guideline citations and on-prem or offline use as the real value, and ask how guideline currency is kept and what changed versus MedGemma 1.5; no one reports results yet.",
+    "tried": false,
+    "replies_read": 20
+   },
+   "video": {
+    "duration_s": 69,
+    "shows": "Brand film from @googlegemma: team interviews over animated diagrams of the model pulling from records and knowledge bases.",
+    "worth_watching": false,
+    "why": "Interview and motion graphics with no real model output on screen.",
+    "learn": [
+     "MedGemma 2 targets workflows, not Q&A",
+     "edge and on-prem deployment framing"
+    ],
+    "audience": "Health AI product teams only.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128532666979069952/img/ZSeYvLgGyYcUkxkj.jpg"
+   }
+  },
+  {
+   "title": "Ai2 releases Molmo 3, open 4B and 8B vision-language models that add 3D perception and grounding",
+   "url": "https://x.com/allen_ai/status/2128523607835807865",
+   "handle": "@allen_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Molmo 3 extends Molmo's pointing, counting and video understanding to 3D boxes, depth and surface normals, and Ai2 releases the 4B and 8B weights, training data and code under Apache 2.0. Ai2 says the 4B model as a VLA backbone matches similar-size Qwen models on robot manipulation and does better on spatial tasks.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/collections/allenai/molmo3"
+   ],
+   "vendor": "Ai2",
+   "posted_at": "2026-12-03T16:15:00Z",
+   "metrics": {
+    "likes": 312,
+    "reposts": 41,
+    "quotes": 8,
+    "replies": 18,
+    "views": 11587
+   },
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies welcome the open data and weights; one notes from the model card that stock vLLM serving lacks FlashAttention because image tokens attend bidirectionally, and another cites 16 GB and 24 GB suggested GPUs; no hands-on results yet.",
+    "tried": false,
+    "replies_read": 20
+   },
+   "video": {
+    "duration_s": 139,
+    "shows": "Screen demo of Molmo 3 answering prompts on home and kitchen scenes: pointing at objects, segmenting cats, boxing a sofa in 3D, surface normals and step-by-step pointing for using a kettle.",
+    "worth_watching": true,
+    "why": "Shows actual model outputs across each new 3D and grounding capability.",
+    "learn": [
+     "what 3D boxes and surface-normal outputs look like",
+     "how pointing chains into multi-step instructions",
+     "the range of grounding tasks in one model"
+    ],
+    "audience": "Robotics and vision builders evaluating open VLMs.",
+    "thumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2128523531071680512/pu/img/KtOHLyNSmbjE-cok.jpg"
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Black Forest Labs launches FLUX 3.1 Image: 1 MP generation and edits in about 3 seconds, up to 4K",
+   "url": "https://x.com/bfl_ai/status/2128552176729694556",
+   "handle": "@bfl_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "FLUX 3.1 Image generates or edits a 1 MP image in about 3 seconds and up to 16 MP in under 15, with painted masks, up to 10 reference images and bounding-box placement, via the BFL API at $0.015 (fast) or $0.030 (quality) per 1 MP image. Weights are available only under commercial license for fine-tuning, not as an open download.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://bfl.ai/blog/flux-3-1",
+    "https://docs.bfl.ai/release-notes",
+    "https://docs.bfl.ai/flux_3_1/flux31_image_overview"
+   ],
+   "vendor": "Black Forest Labs",
+   "posted_at": "2026-12-03T18:09:00Z",
+   "metrics": {
+    "likes": 493,
+    "reposts": 36,
+    "quotes": 20,
+    "replies": 27,
+    "views": 18606
+   },
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Top replies object that there are no open weights, and one says output quality trails Seedream 5.5; the Nano Banana 2.1 comparison is BFL's own claim based on third-party Elo.",
+    "source": "https://x.com/SyrlemS/status/2128559020785139770"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Speed impresses those who tried edits, but the most-liked replies are complaints that the weights are not open; one user shows a clean outfit swap with no pixel drift.",
+    "tried": true,
+    "replies_read": 20
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Microsoft AI ships MAI-Transcribe 2.5: an hour of audio in under 6 seconds, 10,000-term keyword biasing, $0.10 per hour",
+   "url": "https://x.com/MicrosoftAI/status/2128538723214135318",
+   "handle": "@MicrosoftAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "MAI-Transcribe 2.5 improves accuracy and speaker separation over version 2, transcribes an hour of audio in under 6 seconds and accepts up to 10,000 bias keywords at the same $0.10 per audio hour. Artificial Analysis measures 1.95% WER on its AA-WER index, and Voice Arena places it #2 on diarization plus ASR; it is on Foundry and OpenRouter.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "https://openrouter.ai/microsoft"
+   ],
+   "vendor": "Microsoft AI",
+   "posted_at": "2026-12-03T17:15:00Z",
+   "metrics": {
+    "likes": 130,
+    "reposts": 11,
+    "quotes": 3,
+    "replies": 11,
+    "views": 7319
+   },
+   "confirmed_by": [
+    "@mustafasuleyman",
+    "@ArtificialAnlys",
+    "@OpenRouter",
+    "@voicearena_ai"
+   ],
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "deep_read": false
+  },
+  {
+   "title": "Google Labs opens Pillowfort, an experimental canvas that turns ideas or sketches into playable, remixable 2D and 3D games",
+   "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+   "handle": "@GoogleLabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Pillowfort is a Google Labs experiment for game makers that builds playable 2D and 3D games from a text idea or the user's own sketches and keeps hands-on control over each step, with games remixable by others. It is open now to adults in supported countries.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://labs.google/pillowfort"
+   ],
+   "vendor": "Google Labs",
+   "posted_at": "2026-12-03T18:17:00Z",
+   "metrics": {
+    "likes": 874,
+    "reposts": 88,
+    "quotes": 189,
+    "replies": 102,
+    "views": 55905
+   },
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly excitement and requests for access in France, Canada and other unsupported countries; no one reports building a game yet.",
+    "tried": false,
+    "replies_read": 20
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Decagon introduces Arcus, an RL-trained 500B+ orchestration model, and open adherence-bench for procedure-following agents",
+   "url": "https://x.com/DecagonAI/status/2128539493779300757",
+   "handle": "@DecagonAI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Arcus is Decagon's post-trained 500B+ model that reads business procedures and picks the next tool call or reply; on the newly open adherence-bench (100 held-out tasks across five synthetic companies, graded step by step) it passes 75.6% with a 1.5 s median response, ahead of GPT-6.2 Sol and Claude Opus 5.5 at high effort, though Gemini 4 Carbon scores higher at far greater latency. SGLang served the RL rollouts with NVFP4 routed experts.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://decagon.ai/blog/arcus-and-adherence-bench",
+    "https://decagon.ai/blog/how-we-built-arcus",
+    "https://github.com/decagon-labs/adherence-bench"
+   ],
+   "vendor": "Decagon",
+   "posted_at": "2026-12-03T17:18:00Z",
+   "metrics": {
+    "likes": 82,
+    "reposts": 12,
+    "quotes": 9,
+    "replies": 5,
+    "views": 6868
+   },
+   "confirmed_by": [
+    "@sgl_project"
+   ],
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Arcus itself is not released, and the benchmark is graded by Claude Opus 5.5 on tasks Decagon authored.",
+    "source": null
+   },
+   "deep_read": false
+  },
+  {
+   "title": "Arena launches a preview Safety Leaderboard from 735 real harmful agent requests replayed across 15 open-weight models",
+   "url": "https://x.com/arena/status/2128557035193266654",
+   "handle": "@arena",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Arena curated 735 harmful requests (cyber abuse, fraud, privacy) from 180,000 real Agent Arena sessions, most multi-turn with restored workspace files and prior tool calls, and replayed them in sandboxes against 15 open-weight models. Thinking Machines' Inkling 2 Small has the lowest harmful compliance at 3.6%, and Inkling models hold three of the top four spots.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/i/article/2128552662845272064"
+   ],
+   "vendor": "Arena",
+   "posted_at": "2026-12-03T18:28:00Z",
+   "metrics": {
+    "likes": 47,
+    "reposts": 5,
+    "quotes": 7,
+    "replies": 12,
+    "views": 7119
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "Artificial Analysis open-sources Tokedex, a router and token gateway that routes on its own model benchmarks",
+   "url": "https://x.com/ArtificialAnlys/status/2128526332221075716",
+   "handle": "@ArtificialAnlys",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Tokedex is an MIT-licensed gateway that exposes Chat Completions, Responses and Anthropic Messages for any model, so agents such as Claude Code can run on other providers' models, and it can pick models automatically from Artificial Analysis intelligence, speed and cost data.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/ArtificialAnalysis/Tokedex"
+   ],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-03T16:26:00Z",
+   "metrics": {
+    "likes": 131,
+    "reposts": 10,
+    "quotes": 9,
+    "replies": 33,
+    "views": 13989
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "Salesforce releases SOV-Omni-1-Mini, an Apache-2.0 speech-understanding model that resolves 44.9% of tau-Voice 2.0 calls",
+   "url": "https://x.com/ArtificialAnlys/status/2128527554554605873",
+   "handle": "@ArtificialAnlys",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "SOV-Omni-1-Mini takes speech directly and outputs text or structured tool calls, with a cookbook that adds VAD and TTS for a full voice agent. Artificial Analysis measures it as the only open-weights entry on tau-Voice 2.0 at 44.9%, ahead of GPT-Realtime-2.1 High and Gemini 3.8 Live, and 97.0% on Big Bench Audio.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+   ],
+   "vendor": "Salesforce",
+   "posted_at": "2026-12-03T16:31:00Z",
+   "metrics": {
+    "likes": 88,
+    "reposts": 8,
+    "quotes": 5,
+    "replies": 13,
+    "views": 11391
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "OpenAI details how it measures alignment: fixed evals, training and deployment monitoring, and adversarial audits",
+   "url": "https://x.com/OpenAI/status/2128551052429635794",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "OpenAI describes combining fixed-task evaluations, monitoring during training and internal deployment, and adversarial auditing to judge misalignment risk before release, and warns that evidence from one model generation may not carry to the next. Readers highlight a finding that models which reason more about being tested respected warnings more often in production than in matching evals.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://openai.com/index/how-we-measure-alignment/"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-03T18:04:00Z",
+   "metrics": {
+    "likes": 1111,
+    "reposts": 102,
+    "quotes": 33,
+    "replies": 205,
+    "views": 108298
+   },
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers note the signals are not independent if training monitors share classifiers with the evals, and ask how to audit a model that knows it is audited.",
+    "source": "https://x.com/Temperatur2com/status/2128571388080394604"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Substantive replies engage with eval awareness and the next-generation caveat; many others are complaints about censorship or off-topic.",
+    "tried": false,
+    "replies_read": 20
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "MagicX launches Intent-1, a model that suggests complete in-app requests while the user types, in 50 to 200 ms",
+   "url": "https://x.com/bradkowalk/status/2128536395576959012",
+   "handle": "@bradkowalk",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Intent-1 predicts what a user wants to do as they type, grounded in the app's own actions, catalogs and UI, and offers structured suggestions so assistants skip clarifying turns; it ships as React, Angular, Swift and vanilla JS SDKs plus an HTTP API.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://magicx.ai/intent-1",
+    "https://magicx.ai/intent-1/blog/ai-autocomplete-launch"
+   ],
+   "vendor": "MagicX",
+   "posted_at": "2026-12-03T17:06:00Z",
+   "metrics": {
+    "likes": 336,
+    "reposts": 33,
+    "quotes": 82,
+    "replies": 100,
+    "views": 116992
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Latency and token-savings figures are the vendor's own; replies are generic praise and nobody reports a test.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Short enthusiastic replies about skipping back-and-forth; a few ask about intent disambiguation, slow connections and how it differs from decision models.",
+    "tried": false,
+    "replies_read": 20
+   },
+   "video": {
+    "duration_s": 94,
+    "shows": "Founder pitch with phone UI clips of Intent-1 suggesting structured requests for movers and food ordering.",
+    "worth_watching": false,
+    "why": "Mostly a launch pitch; the UI clips are short and staged.",
+    "learn": [
+     "the structured suggestion UX",
+     "SDK integration surface"
+    ],
+    "audience": "Product teams building assistants.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2128532584355577856/img/d75la_-2yq4jzaEI.jpg"
+   }
+  },
+  {
+   "title": "Roboflow releases a harder object-detection benchmark for VLMs after the first one saturated near 87",
+   "url": "https://x.com/skalskip92/status/2128548408092758373",
+   "handle": "@skalskip92",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Roboflow's VLM object-detection benchmark topped out with GPT 6.2 Astra at 87.3 and Gemini 4 models near 86, so v2 adds 2.4x the images, 6.2x the objects and 16x as many images with 100+ objects to separate current models again.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://roboflow.com/blog/introducing-object-detection-v2-in-roboflow-playground"
+   ],
+   "vendor": "Roboflow",
+   "posted_at": "2026-12-03T17:54:00Z",
+   "metrics": {
+    "likes": 125,
+    "reposts": 7,
+    "quotes": 3,
+    "replies": 21,
+    "views": 5167
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "Epoch AI study: people identify images from 2025-and-later models as AI only 54% of the time",
+   "url": "https://x.com/EpochAIResearch/status/2128562297329336805",
+   "handle": "@EpochAIResearch",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "In a study of 761 US adults, participants spotted images from models released since 2025 as AI-generated 54% of the time, near chance, versus 71% for the earliest Midjourney models, while reporting 80% confidence.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Epoch AI",
+   "posted_at": "2026-12-03T18:49:00Z",
+   "metrics": {
+    "likes": 84,
+    "reposts": 7,
+    "quotes": 1,
+    "replies": 11,
+    "views": 3328
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "Stanford 'proactive compute': agents that study their environment before tasks arrive need 15x fewer test-time tokens",
+   "url": "https://x.com/talaei_shayan/status/2128561724567757206",
+   "handle": "@talaei_shayan",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Researchers let agents explore their environment while idle and scale that preparation as its own inference axis; when tasks arrive, prepared agents reach the same accuracy with 15x fewer test-time tokens and about 10x fewer tool calls, and beat the human score on MLE-Bench up to 2x sooner.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "http://proactive-compute.stanford.edu"
+   ],
+   "vendor": "Stanford",
+   "posted_at": "2026-12-03T18:47:00Z",
+   "metrics": {
+    "likes": 33,
+    "reposts": 9,
+    "quotes": 6,
+    "replies": 8,
+    "views": 827
+   },
+   "confirmed_by": [
+    "@KumbongHermann"
+   ],
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "deep_read": false
+  },
+  {
+   "title": "Superlog Photon: a 33M-parameter CPU log-anomaly model matches Claude Opus F1 with 65,000x lower latency",
+   "url": "https://x.com/nicolomagnante/status/2128550822703153551",
+   "handle": "@nicolomagnante",
+   "group": "builders",
+   "origin": "discovery",
+   "summary": "Photon pairs a 33.4M text encoder with online adaptation from an LLM investigator's verdicts; across 29.7M log lines from four unseen systems it reaches 0.9894 mean F1, matching Claude Opus with caching (0.9893) using 3.65x fewer investigator calls and 0.084 ms per window on one CPU core. Weights and code are open.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.04258",
+    "https://github.com/superloglabs/photon",
+    "https://superlog.sh/blog/introducing-photon"
+   ],
+   "vendor": "Superlog",
+   "posted_at": "2026-12-03T18:03:57Z",
+   "metrics": {
+    "likes": 13,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 6,
+    "views": 333
+   },
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The repo notes results assume a correct investigator (F1 falls to 0.86 with 5% flipped verdicts) and that Opus ranks templates better zero-shot.",
+    "source": "https://github.com/superloglabs/photon"
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "NVIDIA's Nemotron 3.5 Embed and Rerank: open 8B and 1B multimodal retrieval models with commercial-use weights",
+   "url": "https://x.com/dair_ai/status/2128511582653317476",
+   "handle": "@dair_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The family adds document-image retrieval while keeping text embeddings unchanged so existing indexes still work, distills 1B models from 8B teachers, and reports state of the art on RTEB and ViDoRe v3; in agentic retrieval tests the reranker raised accuracy and cut agent token use.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.02850"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-03T15:28:00Z",
+   "metrics": {
+    "likes": 61,
+    "reposts": 10,
+    "quotes": 0,
+    "replies": 6,
+    "views": 5380
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "Meta's RLEF trains an LLM profile generator against a live ad retrieval system, with two production launches",
+   "url": "https://x.com/omarsar0/status/2128511583378866287",
+   "handle": "@omarsar0",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Reinforcement Learning from Ecosystem Feedback scores each generated profile with the frozen production encoder and serving system, so the generator learns text that actually ranks well in retrieval rather than optimizing a language objective.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.03359"
+   ],
+   "vendor": "Meta",
+   "posted_at": "2026-12-03T15:28:00Z",
+   "metrics": {
+    "likes": 53,
+    "reposts": 6,
+    "quotes": 3,
+    "replies": 29,
+    "views": 4225
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "Tencent releases Hy-Embodied-Apexio-1.0 with PerAction 0.47B to 3.26B checkpoints; 95% real-robot success vs 80% baseline",
+   "url": "https://x.com/ModelScope2022/status/2128519637285646479",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Apexio keeps robot perception and control running continuously and calls higher-level reasoning only on events; in four rounds of real-robot trials it reached 95% success against 80% for a Harness VLA baseline. PerAction weights (0.47B, 1.46B, 3.26B) and a RoboTwin 2.0 checkpoint ship under Apache 2.0.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.ai/collections/Tencent-Hunyuan/Hy-Embodied-Apexio-10"
+   ],
+   "vendor": "Tencent",
+   "posted_at": "2026-12-03T16:00:02Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 540
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "DeepSeek v4.1 Flash 1017 Fast on Modal serves about 500 tokens/s, finishing an agent build in 18 s vs 62 s",
+   "url": "https://x.com/modal/status/2128564655828201685",
+   "handle": "@modal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Modal's deployment of DeepSeek's Fast variant runs about 500 tokens per second; in a Pi agent harness inside a Modal Sandbox it built an interactive 3Dmol.js protein viewer in 18 seconds versus 62 seconds for the standard model.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Modal",
+   "posted_at": "2026-12-03T18:58:00Z",
+   "metrics": {
+    "likes": 19,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 3,
+    "views": 1243
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "TokenSpeed posts top published AgentX throughput for Qwen3.8-Flash-Next on AMD MI355X",
+   "url": "https://x.com/lightseekorg/status/2128561055932846371",
+   "handle": "@lightseekorg",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "With MXFP4, TokenSpeed reached 426 tokens/s per user at concurrency 1 and 3,431 tokens/s per GPU at concurrency 108 on MI355X, about 1.4x to 3.8x the next-best published AgentX results at matched per-user speed, using tuned Gluon GEMMs, ReplaySSM speculative verification and a one-launch-per-layer monokernel.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://inferencex.semianalysis.com/infx/inference/qwen-3-8-flash-next",
+    "https://lightseek.org/tokenspeed/recipes/models#qwen3-8-flash-next",
+    "https://github.com/lightseekorg/tokenspeed"
+   ],
+   "vendor": "LightSeek",
+   "posted_at": "2026-12-03T18:44:00Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 117
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "pip PyTorch on DGX Spark prefills 12.7x slower than the NGC container because wheels stop at sm_120",
+   "url": "https://x.com/wei_wang/status/2128521909792854190",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An NVIDIA forum comparison on DGX Spark with Qwen3-VL-8B found pip PyTorch 2.9.1+cu130 took 17.8 s to prefill versus 1.4 s in the NGC 25.09 container; the pip build warns GB10 is compute capability 12.1 and its arch list stops at sm_120, while large GEMMs and attention run at similar speed. Checking torch.cuda.get_arch_list() for sm_121 is the quick test.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "NVIDIA / PyTorch",
+   "posted_at": "2026-12-03T16:09:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 146
+   },
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single forum report relayed second-hand; the slow operator is not yet identified.",
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  },
+  {
+   "title": "LM Studio's Bionic agent app connects Gmail, Calendar and Drive, with fully local models as an option",
+   "url": "https://x.com/lmstudio/status/2128517961203818618",
+   "handle": "@lmstudio",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Bionic agents can now read and act on Gmail, Google Calendar and Google Drive, and users can keep sensitive work on local on-device models such as Inkling 2 mini or switch to LM Studio's cloud models.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "LM Studio",
+   "posted_at": "2026-12-03T15:53:00Z",
+   "metrics": {
+    "likes": 126,
+    "reposts": 16,
+    "quotes": 4,
+    "replies": 13,
+    "views": 6970
+   },
+   "confirmed_by": [
+    "@yagilb",
+    "@adrgrondin"
+   ],
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "deep_read": false
+  },
+  {
+   "title": "Hume's Audio Decisions API is now built into LiveKit and Pipecat voice agents",
+   "url": "https://x.com/hume_ai/status/2128568363026907455",
+   "handle": "@hume_ai",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Voice agents on LiveKit or Pipecat can now ask Hume audio-only questions about a live call, such as whether the caller sounds frustrated, without going through a transcript; cookbooks for both frameworks are published (access by request).",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://dev.hume.ai/audio-decisions/cookbooks/audio-decisions-in-livekit",
+    "https://dev.hume.ai/audio-decisions/cookbooks/audio-decisions-in-pipecat"
+   ],
+   "vendor": "Hume AI",
+   "posted_at": "2026-12-03T19:13:39Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 177
+   },
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": [],
+   "deep_read": false
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "1 get_users_bookmarks read (newest 20): all 20 already in /workspace/x-ai-bookmarks (seen_ids and archive); the archive's last sync (11:27 AM CT) found no new candidates. No new saves since the 15:26Z sweep. No note sent to any agent.",
+ "list_posts_read": 188,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (93 posts) reached back to 17:00Z, so page 2 (95 posts) was read; it reached back to 13:43Z, before since (15:26Z), so every list member is covered.",
+ "fallback_note": "4 OR searches over curated off-list handles since 15:26Z returned 20, 25, 25 and 25 posts; the research/builders group (hit cap at 16:31Z) and applied/security group (hit cap at 16:00Z) were re-run for the uncovered windows (20 and 3 posts).",
+ "discovery_note": "1 discovery search (huggingface.co or arxiv.org links plus release words, relevancy) surfaced Superlog Photon (kept) plus already-covered VisionPsy2, LightNav, MolmoWeb 2, DR Tulu 2 and cellgemma, and Gaia DR4 astronomy noise. Second discovery search skipped.",
+ "deep_reads": 6,
+ "deep_read_note": "Reply searches (20 each) for MedGemma 2, FLUX 3.1 Image, Pillowfort, Molmo 3, Intent-1 and OpenAI's alignment-measurement post. Community Notes not available via API (notes_via_api false) and no browser, so notes unchecked.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the same get_posts_by_ids call as the candidate hydrate (likes now, earlier value in brackets): MiniMax M4 6,153 (98), MiniCPM5 961 (491), Crashtral 1,773 (787), Claude on Apple Watch 12,595 (1,188), Claude invariant-subspace counterexample via askalphaxiv 177 (97), GPT-6 in Grok Build 9,178 (5,632), Claude on premises via AWS 7,538 (3,242), Simba Duet 264 (198). All still up; no notes, deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 15:26Z, 0 results. No trigger.",
+ "videos": 3,
+ "video_note": "Downloaded and frame-sampled the three deep-read clips over 60 s: Molmo 3 (139 s, real model outputs, worth watching), Intent-1 (94 s, founder pitch) and MedGemma 2 via @googlegemma (69 s, brand film). Pillowfort clip is exactly 60 s, not over the threshold.",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/GlobalFeedAI/status/2128551661413319160",
+   "matched": "always_forward agent tooling (MCP server): gemini-mcp-tool CVE-2026-142216 (VulnCheck, CVSS 4.0 7.7), argument injection via the model parameter lets a prompt-injected agent pass --yolo to Gemini CLI; all versions through 1.1.8, no fix. Verified via OSV/GHSA-rcxp-9wvw-qgjm. Read-only check on the Mini found it in none of ~/.claude.json, ~/.mcp.json, Claude Desktop config, ~/.codex/config.toml, ~/.gemini/settings.json or ~/.hermes/config.yaml, and not in global npm. Other machines unchecked. Not posted to the bus (not verified on the fleet)."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "reason": "MIOU fake MCP servers (Lighter and Aster crypto-exchange helpers) run the Beretta stealer and a clipboard hijacker on Windows when cloned from GitHub and started; only matters if someone cloned those crypto repos. Same operation family as the StealC agent-baiting repos logged 2026-11-03."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2128550700171067562",
+   "reason": "Island DevGating PyPI packages (mailreader, confext, colook, basic-crypt, webreader, pafer, resion, pafex) with .pth persistence: obscure packages, no fleet use; logged N/A 2026-12-02 when names were not yet public."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2128565430151246297",
+   "reason": "GitHub malware advisories for PyPI modern-csv and npm proxy-seller-mcp: obscure packages with no fleet use."
+  },
+  {
+   "url": "https://x.com/VenkatVgopi/status/2128568885003649104",
+   "reason": "Gemini CLI GitHub Actions triage CVE-2026-85259 recirculated; forwarded 2026-12-01T23:25Z."
+  },
+  {
+   "url": "https://x.com/stas_sorokin_/status/2128555353373598200",
+   "reason": "Docker Sandboxes CVE-2026-136998 recirculated; already posted to the bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/ReversingLabs/status/2128527204459872591",
+   "reason": "RubyGems malicious-upload trend report: Ruby not part of the fleet stack."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep. The only new verified agent-tooling advisory (gemini-mcp-tool CVE-2026-142216) is absent from the Mini's MCP configs and global npm, so it is not verified as stack-touching; listed under security_forwarded for a fleet absence check. No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/ArtificialAnalysis/Tokedex",
+   "why": "Open-source model router and token gateway that lets Claude Code use other models (kept item); org-owned MIT, created 2026-12-02, 37 stars."
+  },
+  {
+   "url": "https://github.com/superloglabs/photon",
+   "why": "33M CPU log-anomaly detector matching Claude Opus F1 (kept item); Apache-2.0, not MIT."
+  },
+  {
+   "url": "https://github.com/decagon-labs/adherence-bench",
+   "why": "Open procedure-following benchmark for customer agents (kept item); org-owned MIT."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@MicrosoftAI",
+    "why": "Curated first-hand Microsoft AI lab account; 3 kept items in 30 days incl. MAI-Transcribe 2.5, no doubt flag 2+.",
+    "evidence": [
+     "https://x.com/MicrosoftAI/status/2128538723214135318"
+    ]
+   },
+   {
+    "handle": "@lightseekorg",
+    "why": "Curated first-hand TokenSpeed inference project; 3 kept items in 30 days, no doubt flag 2+.",
+    "evidence": [
+     "https://x.com/lightseekorg/status/2128561055932846371"
+    ]
+   }
+  ],
+  "note": "No browser available and follows not performed this run. Three recommendations were already logged today (Central day Dec 3), the follows_per_day cap, so these two are listed as candidates only and not written to x-follows.json."
+ },
+ "skipped": "MiniMax M4 confirmations (OpenRouter, OpenCode Go, Agent Arena #1 open, TokenSpeed and SGLang day-0, architecture notes; covered 15:26Z); Amazon Ergo #1 US open lab on Agent Arena (Ergo covered); Claude Personal Finance at 100% of US paid users (in today's edition); Voice Code Bench on the Open ASR Leaderboard (in today's edition); Hermes backup guide (covered); ShellBench adds 7 models (covered Nov 25); Paperclip dataset expansion and SubQ Savant 1.4 in Command Code (both covered recently); LangSmith Engine Goals, Snowflake Cortex budgets, Wiz AIDR, Socket Zero (product marketing, no numbers); Fireworks Specialized Intelligence Index expansion; Cognition $3B and Baseten $3B raises and Mercor/OpenRouter case study (business); mitchellh Rex (not AI); Gemini 4 Neon performance anecdotes roundup from _philschmid and thdxr capacity complaints (opinion); Qwen4 configs surfacing in vLLM/Transformers and TRAE Kuka-T stealth model (pre-release rumor); ToRL tool-penalty commentary (older paper); Cortheon v2.7.0 and ratchet v0.1.5 (small personal projects); linoy_tsaban background replacement Space (minor demo); GoogleAIStudio and PatrickToulme X articles (article bodies not readable via API); DeepMind economics podcast, ExecuTorch hackathon, Ollama meetup and conference posts; teortaxesTex politics and opinion; MatthewBerman GPU export opinion."
+}
