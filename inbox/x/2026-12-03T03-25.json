@@ -1,0 +1,414 @@
+{
+ "ran_at": "2026-12-03T03:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-02T23:19:00Z",
+ "queries": 16,
+ "calls": 18,
+ "items": [
+  {
+   "title": "Anthropic posts a Claude-written counterexample to the invariant subspace problem on Hilbert space, with a Lean 4 proof",
+   "url": "https://x.com/askalphaxiv/status/2128272112079269922",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "An internal Claude research model constructed a bounded operator on l2 with no nontrivial closed invariant subspace, a negative answer to a problem open since the 1930s, and wrote a 5-page paper plus a Lean 4 formalization that passes Lean's kernel and the independent nanoda kernel in Anthropic's CI. Anthropic researchers checked the argument; it is not yet peer reviewed, and the Lean route differs from the paper in places listed in DEVIATIONS.md.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces",
+    "https://hexagonmath.org/2612.00240v1",
+    "https://alphaxiv.org/abs/2610.17090"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-02T23:36:27Z",
+   "metrics": {
+    "likes": 97,
+    "reposts": 22,
+    "quotes": 5,
+    "replies": 7,
+    "views": 6913
+   },
+   "confirmed_by": [
+    "@argofowl",
+    "@theaidesk_",
+    "@VibeMathLab",
+    "@ZodiakStudio",
+    "@Torrezzzes"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Not refereed yet; repliers ask whether the Lean statement matches the open problem and where Enflo's 2023 preprint claiming the opposite answer breaks, and the README notes no machine checks that Statement.lean says what the paper says.",
+    "source": "https://x.com/petrusenko_max/status/2128281339225166075"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers are impressed but cautious: questions on whether the Lean statement is the real problem, on the conflict with Enflo's 2023 preprint, and remarks that the human survey did the bridging work; none report rechecking the proof themselves.",
+    "tried": false,
+    "replies_read": 10
+   }
+  },
+  {
+   "title": "OpenAI's GPT-6 models, including Astra and Sol 6.2, return to Grok Build (formerly Cursor)",
+   "url": "https://x.com/build/status/2128274521883054094",
+   "handle": "@build",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "After a new OpenAI and SpaceX agreement, the whole GPT-6 family is selectable again in Grok Build, so developers can run Astra or Sol inside the same editor and agent harness. Third-party models are not part of the subscription allowance and draw on paid credit.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/OpenAI/status/2128275305320399293"
+   ],
+   "vendor": "Grok Build / OpenAI",
+   "posted_at": "2026-12-02T23:46:02Z",
+   "metrics": {
+    "likes": 5632,
+    "reposts": 394,
+    "quotes": 368,
+    "replies": 475,
+    "views": 487212
+   },
+   "confirmed_by": [
+    "@OpenAI",
+    "@reach_vb",
+    "@poteto",
+    "@theo"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Non-Grok models (OpenAI, Claude, Gemini) are no longer included in Grok Build subscriptions and need paid credit, which Theo says makes it hard to recommend.",
+    "source": "https://x.com/theo/status/2128310795385840058"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Mostly celebration from users who wanted GPT-6 back, with recurring complaints that third-party models now cost extra credit outside Ultra and confusion about what the plans include; nobody reports a hands-on result yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Claude now runs on premises in customers' own data centers through AWS AI Factories",
+   "url": "https://x.com/claudeai/status/2128280613883162826",
+   "handle": "@claudeai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Claude Opus, Sonnet and Haiku can now be served through Amazon Bedrock inside an AWS AI Factory in the customer's data center, so prompts and outputs stay on site while AWS builds and operates the hardware. It is for regulated and sovereign workloads in approved geographies, through the Anthropic account team.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+    "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+    "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+   ],
+   "vendor": "Anthropic / AWS",
+   "posted_at": "2026-12-03T00:10:14Z",
+   "metrics": {
+    "likes": 3242,
+    "reposts": 287,
+    "quotes": 162,
+    "replies": 186,
+    "views": 291447
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers see it as unblocking banks, government and Gulf data-residency buyers, while noting AWS still runs the boxes and Anthropic keeps the weights, so it is privacy rather than independence; questions on whether on-prem models will lag cloud updates.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Paper traces greedy-eval noise in vLLM on Blackwell: GPU type, request order and compile cache each flip about 4% of graded answers",
+   "url": "https://x.com/wei_wang/status/2128327369265946864",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A preregistered study of Qwen3-4B on vLLM across GB300, RTX PRO 6000, GB10 and RTX 5080 finds temperature-zero scores look stable while 3.8% to 5.0% of individual answers flip when the GPU changes, and similar shares flip from request-order shuffles or a cleared compile cache. Batch-invariant mode made three of the four GPUs byte-identical, which matters for anyone comparing local eval runs across machines.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.01085"
+   ],
+   "vendor": "arXiv 2612.01085",
+   "posted_at": "2026-12-03T03:16:01Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 25
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Scarlet, the open-source AI video editor, now watches and hears footage up to 30 minutes and auto-cuts vertical shorts",
+   "url": "https://x.com/MatthewBerman/status/2128306630001594812",
+   "handle": "@MatthewBerman",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A large Scarlet update lets the editor analyze video and audio up to 30 minutes, mix different AI models per editing job, auto-switch multi-camera podcasts, cut to the beat and turn long videos into vertical clips, running on an existing Claude, ChatGPT or Gemini plan with Linux support.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Forward-Future/scarlet"
+   ],
+   "vendor": "Forward Future",
+   "posted_at": "2026-12-03T01:53:37Z",
+   "metrics": {
+    "likes": 108,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 15,
+    "views": 5407
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Devin now runs inside AWS Transform to take modernized legacy code to production",
+   "url": "https://x.com/cognition/status/2128278587392262504",
+   "handle": "@cognition",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "From an AWS Transform modernization job, engineers can start a Devin session that reads the transformation report, runs end-to-end tests and opens pull requests against the transformed branch, each showing up as a review task with diff, CI status and recordings.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://devin.ai/blog/devin-in-aws-transform"
+   ],
+   "vendor": "Cognition",
+   "posted_at": "2026-12-03T00:02:11Z",
+   "metrics": {
+    "likes": 114,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 9,
+    "views": 8326
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "LTX 2.5 Compositing on fal matches a tracked 3D render's lighting, shadows and reflections to live footage",
+   "url": "https://x.com/fal/status/2128274897793069136",
+   "handle": "@fal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Lightricks' LTX 2.5 Compositing takes a video with a placed and tracked 3D asset and relights it to match the plate, including color, shadows and reflections; it is available as an API on fal.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://fal.ai/models/lightricks/ltx-2.5/compositing"
+   ],
+   "vendor": "Lightricks",
+   "posted_at": "2026-12-02T23:47:31Z",
+   "metrics": {
+    "likes": 86,
+    "reposts": 8,
+    "quotes": 2,
+    "replies": 6,
+    "views": 4622
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Only a 40 s vendor clip; no numbers or independent output yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Robocurve scores PokeBot's free Poke-Aurora robot model at 61% on RoboDojo-RC Tier 1",
+   "url": "https://x.com/robocurve/status/2128279127690256611",
+   "handle": "@robocurve",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Robocurve ran 120 recorded trials of Poke-Aurora, a robot policy from Beijing startup PokeBot that is free through an API, and published every run with video on its leaderboard.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://robocurve.org/all-runs/?leaderboard=pokebot"
+   ],
+   "vendor": "Robocurve / PokeBot",
+   "posted_at": "2026-12-03T00:04:20Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "quotes": 3,
+    "replies": 2,
+    "views": 2657
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hermes Agent's insights command breaks down 30 days of token use, model spend and tool calls offline",
+   "url": "https://x.com/witcheer/status/2128308488535183838",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Running hermes insights (or /insights in chat) reads the local session database with no API calls and reports sessions, tokens, estimated spend per model, top tools and busiest hours, filterable by days or by source such as Telegram or CLI.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/NousResearch/hermes-agent"
+   ],
+   "vendor": "Nous Research",
+   "posted_at": "2026-12-03T02:01:00Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 4,
+    "views": 1140
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "No new saves since the 23:19Z sweep: the AI bookmark sync ran at 5:34 PM and 7:27 PM CT and found nothing new (new_candidates empty; last capture 1:34 PM CT). Read from /workspace/x-ai-bookmarks only; no bookmark reads spent. No note sent to any agent.",
+ "list_posts_read": 95,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (95 posts) reached 20:49Z, past since 23:19Z, so every list member is covered.",
+ "fallback_note": "195 curated non-list accounts in 4 OR queries (start_time 23:19Z). Each first page returned 7 to 19 posts with a next_token; all 4 second pages returned 0 posts, so the window is covered.",
+ "discovery_note": "1 discovery search (GitHub, Hugging Face or arXiv links plus release words) returned 3 posts, none kept. 1 targeted search on the invariant subspace result (25 posts) found it had circulated since 19:00Z without reaching an earlier sweep; kept now through @askalphaxiv.",
+ "deep_reads": 4,
+ "deep_read_note": "Replies read for Grok Build GPT-6 (25), Claude on-prem (25) and the invariant subspace post (10); Google's AlphaGenome thread read (4 posts) and dropped as a recap of a Nov 17 blog post. No Community Notes through the API.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the same get_posts_by_ids call (likes now, earlier value in brackets): Xbox CLI 2,228 (1,570), Agent Management Science 1,510 (718), agent memory SQL 2,815 (1,827), Simba Duet 221 (198), Firecrawl Rust crawl 1,739 (1,326), GLM-5.4 API 2,004 (1,435), DeepInfer Ascend 2,350 (1,070), Atomic Chat Inkling 2 Mini LoRA 1,033 (488). No notes, deletions or retractions.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 23:19Z, 0 results. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read or saved kept item has a clip over 60 s (Grok Build 12 s; others none).",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-6355-r8vw-9p69",
+   "matched": "Claude Code (stack.json) plus always_forward supply chain: typosquatted npm packages ms-graph-types 2.43.2 and microsoft-applicationinsights-common 3.4.2 (publisher micresoft) and siblings iceberg-javascript, supabase-javascript, auth-javascript (publisher superbase) ship an x86-64 ELF run by preinstall and by a project .claude/settings.json SessionStart hook. GitHub flagged them 2026-12-01 (OSV MAL-2026-3650/3651, SafeDep writeup). Posted to the bus as a fleet check task. Seen via https://x.com/omniline_app/status/2128271652588789770."
+  },
+  {
+   "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+   "matched": "Node.js (stack.json): pre-announced security releases for 26.x, 24.x and 22.x on or after Wednesday Dec 9, highest severity HIGH; no CVEs or fixed versions yet. Not posted to the bus until the releases ship. Seen via https://x.com/ramukana_non_it/status/2128326415938711929."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-rv7m-phxv-3xcr",
+   "matched": "always_forward supply chain: npm malware @querying/sneaky-win32-x64 (published 2026-12-03T02:45Z), an obscure Windows binary package; no fleet link known. Not posted. Seen via https://x.com/JeffLiford/status/2128329076846755975."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/johnmoore2026/status/2128326206408073500",
+   "reason": "CredSweeper GitHub Action GHSA-q5pw-pp6j-mvfc: not in stack.json and no fleet use known."
+  },
+  {
+   "url": "https://x.com/yuutanman/status/2128289541471748261",
+   "reason": "Mongoose CVE-2026-142596: ODM library not in stack.json."
+  },
+  {
+   "url": "https://x.com/Npj8448/status/2128319619987607681",
+   "reason": "HPE network CVEs and Perplexity Bedrock key roundup: no fleet component."
+  },
+  {
+   "url": "https://x.com/michabbb/status/2128298003173880231",
+   "reason": "ARTEX backdoored Docker Hub image is an October incident for a pentest tool the fleet does not use."
+  },
+  {
+   "url": "https://x.com/_TK_YM_/status/2128312856756335035",
+   "reason": "Docker MCP Gateway CVE-2026-76092 recirculated; forwarded at 19:29Z."
+  },
+  {
+   "url": "https://x.com/Dlife2026/status/2128289362219524540",
+   "reason": "Gemini CLI GitHub Actions CVE-2026-85259 recirculated; forwarded 2026-12-01T23:25Z."
+  },
+  {
+   "url": "https://x.com/NetSecIO/status/2128299704874086487",
+   "reason": "Docker Sandboxes CVE-2026-136998 recirculated; posted to the bus 2026-11-30."
+  },
+  {
+   "url": "https://x.com/PatchRadarDev/status/2128268947002638835",
+   "reason": "node-tar CVE-2026-140230 recirculated; covered by the 8.0.0 bus post of 2026-12-02 03:15Z."
+  },
+  {
+   "url": "https://x.com/BreachBeacon/status/2128277692500062354",
+   "reason": "websocket-driver CVE-2026-140004 recirculated; forwarded 2026-12-01T19:32Z."
+  },
+  {
+   "url": "https://x.com/chicoxyzzy/status/2128268934050644382",
+   "reason": "Homebrew OpenSSL 4.1.1 (moderate) already logged at 23:19Z."
+  },
+  {
+   "url": "https://x.com/SandyWilli0ux/status/2128285586935128209",
+   "reason": "Claude Code 2.1.312/2.1.313 Cursor marketplace incident recirculated; handled earlier."
+  }
+ ],
+ "bus_posted": [
+  "Check fleet for npm typosquats that plant Claude Code SessionStart hooks (micresoft/superbase)"
+ ],
+ "bus_note": "1 bus POST from the Mini at 9:31 PM CT (ok:true, kind task, lane personal). Node.js Dec 9 security release held until fixed versions ship.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/Forward-Future/scarlet",
+   "why": "Scarlet AI video editor (kept item); MIT but owner org is not verified."
+  },
+  {
+   "url": "https://github.com/anthropics/formal-math",
+   "why": "Invariant subspace paper and Lean proof (kept item); Anthropic org but Apache-2.0, and lake build runs Lean tactics with user rights."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "candidates": [
+   "@wei_wang",
+   "@SemiAnalysis_"
+  ],
+  "note": "No follows done (no browser; follow_mode browser). Central day Dec 2 has 0 follows; week Nov 30 to Dec 6 is 6 of 15. Candidates are the two already logged as recommended; nothing new added."
+ },
+ "skipped": "Anthropic-led joint statement on post-quantum migration (policy support, not an AI capability or constraint); AlphaGenome thread (recap of Nov 17 blog, AlphaGenome 2 launched last month); Inkling 2 Small on two Sparks, Ming-Image Design-Layer on Spark, Ergo AA scores, Agent Management Science and Paged Experts quotes (covered earlier); SemiAnalysis Claude Ultra and Google AI Ultra value analysis (pricing); NVIDIA Dory 2.0 vLLM rename (unreleased); Gamefeel bench Opus-Next (unreleased model); Offrail 27B uncensored (abliteration, no new capability); Replit sandbox engine part 2 (writeup without new numbers); Kiro credits, Fireworks Nexus limits, Snowflake Azure commitment, Box CNBC, LiteLLM town hall, PyTorch Day China, fal re:Invent, GTC and NeurIPS event posts; RSI deployment debate, teortaxesTex China and DeepSeek commentary, rasbt Lean quip, HamelHusain error bars, omarsar0 evals opinion; Omarchy shortcuts (not AI); discovery spam."
+}

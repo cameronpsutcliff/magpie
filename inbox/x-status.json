@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-02T23:30:00Z",
+  "updated_at": "2026-12-03T03:35:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 92,
+  "calls_used_today": 18,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-02T23:19:00Z",
-    "items": 16,
-    "queries": 12,
-    "deep_reads": 5,
+    "ran_at": "2026-12-03T03:25:00Z",
+    "items": 9,
+    "queries": 16,
+    "deep_reads": 4,
     "rechecks": 8,
-    "flagged": 5,
-    "saved_in": 2,
-    "saved_kept": 1,
+    "flagged": 3,
+    "saved_in": 0,
+    "saved_kept": 0,
     "videos": 0,
     "security_forwarded": 3,
-    "list_posts_read": 93,
+    "list_posts_read": 95,
     "list_pages": 1,
-    "bus_posts": 0,
+    "bus_posts": 1,
     "bus_pending": 0
   },
   "roster": {
@@ -112,7 +112,8 @@
     "Owner saves: at 05:30 CT the 20 newest bookmarks held 8 saves the AI bookmark sync had not captured yet (it runs 7:41 AM to 11:41 PM CT), so the 05:00 sweep sees overnight saves before the archive does. Suggest letting the sweep append captures to the archive, or running one sync before the 05:00 sweep.",
     "Sweep 15:25Z Dec 2: search_posts_all again returned short pages (7 to 15 posts) with a next_token on every roster OR query, so coverage of the oldest slice of a 4-hour window is uncertain without a second page. The Cursor/Fireworks claude-code 2.1.312/2.1.313 incident keeps recirculating as if new; suggest stack.json or threats.json carry a 'handled' note so sweeps can log it N/A without re-verifying.",
     "Sweep 19:29Z Dec 2: the Magpie roster List needed 2 pages (186 posts) to cover a 4-hour afternoon window, the first time this week; budget is fine but list volume is rising with 146 members. get_posts_by_ids returns long-post text under note_tweet, not note_post, even when note_post is requested. Reply search with sort_order relevancy returns mostly the newest low-engagement replies, so deep reads skew toward fresh generic replies; there is no top-replies sort.",
-    "Sweep 23:19Z: the X MCP's get_posts_by_ids and search results return long-form text under note_tweet (not note_post) even when note_post is requested. Search pages are capped at 25 results (max_results lowered from 100). block.xyz/dessa returns only script content to curl, so the page check costs nothing but shows nothing. Follows skipped, no browser."
+    "Sweep 23:19Z: the X MCP's get_posts_by_ids and search results return long-form text under note_tweet (not note_post) even when note_post is requested. Search pages are capped at 25 results (max_results lowered from 100). block.xyz/dessa returns only script content to curl, so the page check costs nothing but shows nothing. Follows skipped, no browser.",
+    "Sweep 03:25Z Dec 3: the Anthropic invariant subspace counterexample circulated from about 19:00Z Dec 2 but reached no earlier sweep, because neither @AnthropicAI nor @claudeai posted it and the roster only saw it through @askalphaxiv late. Suggest a cheap per-sweep search for big lab results by name (e.g. 'Anthropic OR OpenAI OR DeepMind' with 'paper OR proof OR Lean' and min engagement) or adding @kimmonismus-style trackers to the roster. The X read header now reports the daily reset at 2026-12-04T00:00Z, so calls_used_today restarted at 0 for UTC Dec 3."
   ],
   "errors": [],
   "follows_today": 0,
@@ -136,7 +137,7 @@
     "updated_at": "2026-12-01T10:30:00Z"
   },
   "horizon_triggered": [],
-  "calls_day": "2026-12-02",
+  "calls_day": "2026-12-03",
   "roster_review_calls": 1,
   "follows_note": "2026-11-20 11:20Z sweep: no browser available, follows skipped (follow_mode browser).",
   "roster_review": {
@@ -162,6 +163,6 @@
     "sunday_drafts": false,
     "notes": "Run from the box; Tuesday so no drafts. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (declined earlier) and @0xCodila (engagement-bait hype posts, not added); others already on roster. Promoted 5 trials with 2+ sweep items in the kept files. Retired @ElorianAI (verified with 1 get_users_posts read) and removed from the List. No candidates searched. No source leads added. Pruned sweep files dated before 2026-11-17."
   },
-  "follows_skipped": "2026-12-02T23:19Z sweep: no follows done (no browser). Central day Dec 2 has 0 follows; week Nov 30 to Dec 6: 6 of 15. Recommended (logged): @wei_wang, @SemiAnalysis_.",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-02 (X reset at 00:00Z): 18 through 03:15Z, 17 at 11:30Z, 16 at 15:25Z (1 list page, 4 roster OR searches, 1 get_posts_by_ids for originals, 1 for 8 rechecks, 1 horizon, 1 security, 2 discovery, 4 reply searches for deep reads, 1 post lookup for video variants). X header showed 955 of 1000 shared reads left (resets 2026-12-03T00:00Z); 22 at 19:29Z (2 list pages, 5 roster OR searches incl. 1 second page, 1 security, 1 horizon, 1 discovery, 1 get_posts_by_ids for originals plus 8 rechecks, 10 reply searches for deep reads, 1 author-thread search). X header showed 948 of 1000 shared reads left at 19:23Z.; 19 at 23:19Z (1 list page, 5 roster OR searches plus 4 second pages, 1 get_posts_by_ids for originals plus 8 rechecks, 1 security, 1 horizon, 1 discovery, 5 reply searches for deep reads). X header showed 923 of 1000 shared reads left at 23:25Z before the 5 reply searches."
+  "follows_skipped": "2026-12-03T03:25Z sweep: no follows done (no browser). Central day Dec 2 has 0 follows; week Nov 30 to Dec 6: 6 of 15. Recommended (already logged): @wei_wang, @SemiAnalysis_.",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-03 (X now reports the daily reset at 2026-12-04T00:00Z): 18 at 03:25Z (1 list page, 4 roster OR searches plus 4 empty second pages, 1 get_posts_by_ids for originals plus 8 rechecks, 3 reply searches and 1 author-thread search for deep reads, 1 horizon, 1 security, 1 discovery, 1 targeted invariant-subspace search). X header showed 986 of 1000 shared reads left at 03:29Z."
 }
