@@ -1,7 +1,783 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "threats": [
+  {
+   "id": "thr-2026-12-03-docker-mcp-gateway-unauthenticated-http-endpoints-in",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Docker MCP Gateway unauthenticated HTTP endpoints in container mode",
+   "headline": "Docker MCP Gateway skips bearer-token authentication in container mode, exposing HTTP MCP endpoints to unauthenticated callers.",
+   "summary": "In container mode, Docker MCP Gateway fails to install its bearer-token authentication middleware. As a result, the gateway serves HTTP MCP endpoints with no authentication. Unauthenticated callers can reach proxied MCP tools exposed by the gateway.",
+   "severity": "critical",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "Docker MCP Gateway",
+     "ecosystem": "Docker",
+     "versions": "0.25.0 to before 0.43.1"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Docker MCP Gateway",
+     "version": "0.43.1"
+    }
+   ],
+   "actions": [
+    "Update Docker MCP Gateway to 0.43.1 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running Docker MCP Gateway in container mode",
+    "Deployments exposing HTTP MCP endpoints"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-76092"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-76092",
+   "sources": [
+    {
+     "name": "NVD (CVE-2026-76092, GHSA-g879-4j4f-6vj7)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76092",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "OSV record",
+     "url": "https://api.osv.dev/v1/vulns/CVE-2026-76092",
+     "primary": true
+    },
+    {
+     "name": "docker/mcp-gateway v0.43.1 release",
+     "url": "https://github.com/docker/mcp-gateway/releases/tag/v0.43.1",
+     "primary": true
+    },
+    {
+     "name": "X post by @iamnrdas (provenance)",
+     "url": "https://x.com/i/status/2128254195681706014",
+     "primary": true
+    }
+   ],
+   "quote": "From version 0.25.0 to before version 0.43.1, when the gateway runs in container mode, the bearer-token authentication middleware is never installed, so the HTTP MCP endpoints are served with no authentication.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-76092",
+   "idents": [
+    "CVE-2026-76092",
+    "url:api.osv.dev/v1/vulns/CVE-2026-76092",
+    "url:github.com/docker/mcp-gateway/releases/tag/v0.43.1",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-76092",
+    "url:x.com/i/status/2128254195681706014"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-joinly-mcp-server-unauthenticated-remote-code-execution",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Joinly MCP server unauthenticated remote code execution",
+   "headline": "Unsafe reflection in Joinly MCP server lets unauthenticated network clients run arbitrary host commands.",
+   "summary": "Joinly's MCP server has an unsafe reflection vulnerability in how it processes the joinly-settings HTTP header. Unauthenticated network clients can pass dotted module and class paths with chosen arguments. The server imports and instantiates those classes, letting attackers execute commands on the host.",
+   "severity": "critical",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "Joinly",
+     "ecosystem": "Python",
+     "versions": "0.3.2 before 0.5.4"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Joinly",
+     "version": "0.5.4"
+    }
+   ],
+   "actions": [
+    "Update Joinly to 0.5.4 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running Joinly MCP servers",
+    "Hosts exposing Joinly over a network"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-142487"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-142487",
+   "sources": [
+    {
+     "name": "NVD (CVE-2026-142487)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142487",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "joinly v0.5.4 release",
+     "url": "https://github.com/joinly-ai/joinly/releases/tag/v0.5.4",
+     "primary": true
+    },
+    {
+     "name": "VulnCheck advisory",
+     "url": "https://www.vulncheck.com/advisories/joinly-0.3.2-before-0.5.4-unsafe-reflection-rce-via-joinly-settings-header",
+     "primary": true
+    },
+    {
+     "name": "X post by @cvedotnew (provenance)",
+     "url": "https://x.com/i/status/2128191789022769446",
+     "primary": true
+    }
+   ],
+   "quote": "Joinly 0.3.2 before 0.5.4 contains an unsafe reflection vulnerability in the MCP server that allows unauthenticated network clients to execute code via the joinly-settings HTTP header.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-142487",
+   "idents": [
+    "CVE-2026-142487",
+    "url:github.com/joinly-ai/joinly/releases/tag/v0.5.4",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-142487",
+    "url:vulncheck.com/advisories/joinly-0.3.2-before-0.5.4-unsafe-reflection-rce-via-joinly-settings-header",
+    "url:x.com/i/status/2128191789022769446"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-ckan-mcp-server-unauthenticated-ssrf-to-cloud",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "CKAN MCP Server unauthenticated SSRF to cloud metadata",
+   "headline": "Unauthenticated SSRF in CKAN MCP Server lets remote attackers read internal addresses and cloud metadata credentials.",
+   "summary": "On the shipped HTTP deployment of CKAN MCP Server, an unauthenticated remote attacker can force the server to request internal addresses and return the responses. By pointing the sparql_query tool at an endpoint that redirects to the cloud instance-metadata service, the server follows the redirect without re-validation. On IMDSv1, this exposes temporary IAM role credentials and enables lateral movement into the victim's cloud account.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "CKAN MCP Server",
+     "ecosystem": "MCP",
+     "versions": "before 0.4.110"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "CKAN MCP Server",
+     "version": "0.4.110"
+    }
+   ],
+   "actions": [
+    "Update CKAN MCP Server to 0.4.110 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Operators running CKAN MCP Server HTTP deployments",
+    "Cloud environments using IMDSv1"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-76812"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-76812",
+   "sources": [
+    {
+     "name": "NVD (CVE-2026-76812, GHSA-vmrr-v4xp-42cx)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76812",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "ondata/ckan-mcp-server GHSA",
+     "url": "https://github.com/ondata/ckan-mcp-server/security/advisories/GHSA-vmrr-v4xp-42cx",
+     "primary": true
+    },
+    {
+     "name": "X post by @agentprime_io (provenance)",
+     "url": "https://x.com/i/status/2128199373376918005",
+     "primary": true
+    }
+   ],
+   "quote": "Prior to version 0.4.110, on the project's shipped HTTP deployment, an unauthenticated remote attacker can make the server issue requests to internal-only addresses and read the responses.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-76812",
+   "idents": [
+    "CVE-2026-76812",
+    "GHSA-vmrr-v4xp-42cx",
+    "url:github.com/ondata/ckan-mcp-server/security/advisories/GHSA-vmrr-v4xp-42cx",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-76812",
+    "url:x.com/i/status/2128199373376918005"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-mcp-fetch-server-ssrf-protection-bypass-via",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "mcp-fetch-server SSRF protection bypass via IPv4-mapped IPv6",
+   "headline": "SSRF bypass in mcp-fetch-server lets attackers reach loopback services, internal hosts, and cloud metadata endpoints.",
+   "summary": "Attackers who control URLs passed to fetch tools can use hex-form IPv6 literals, trailing-dot localhost, or localhost subdomains to bypass the filter. This lets them reach loopback services, internal hosts, and cloud metadata endpoints.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "mcp-fetch-server",
+     "ecosystem": "MCP",
+     "versions": "1.1.0 before 1.2.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "mcp-fetch-server",
+     "version": "1.2.0"
+    }
+   ],
+   "actions": [
+    "Update mcp-fetch-server to 1.2.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Agents using mcp-fetch-server with untrusted URLs",
+    "Cloud or internal hosts running mcp-fetch-server"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-141591"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-141591",
+   "sources": [
+    {
+     "name": "NVD (CVE-2026-141591, GHSA-rmj9-628v-jcc7)",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141591",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "zcaceres/fetch-mcp GHSA",
+     "url": "https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-rmj9-628v-jcc7",
+     "primary": true
+    },
+    {
+     "name": "X post by @agentprime_io (provenance)",
+     "url": "https://x.com/i/status/2128228347389804691",
+     "primary": true
+    }
+   ],
+   "quote": "mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp that fails to block IPv4-mapped IPv6 addresses.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-141591",
+   "idents": [
+    "CVE-2026-141591",
+    "GHSA-rmj9-628v-jcc7",
+    "url:github.com/zcaceres/fetch-mcp/security/advisories/GHSA-rmj9-628v-jcc7",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-141591",
+    "url:x.com/i/status/2128228347389804691"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-browserbasehq-eve-arbitrary-file-write-via-prompt",
+   "kind": "threat",
+   "category": "model-or-agent-attack",
+   "title": "@browserbasehq/eve arbitrary file write via prompt injection",
+   "headline": "Prompt injection in @browserbasehq/eve overwrites host project files, leading to code execution via npm or git.",
+   "summary": "@browserbasehq/eve has an arbitrary file write vulnerability when replacing the run tool's artifacts list. Attackers who control browsed web content can use prompt injection to make the model overwrite files in the host working directory, including package.json, node_modules, or git hooks. This results in code execution when developers run npm or git.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "@browserbasehq/eve",
+     "ecosystem": "npm",
+     "versions": "0.2.0 before 0.2.3"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "@browserbasehq/eve",
+     "version": "0.2.3"
+    }
+   ],
+   "actions": [
+    "Update @browserbasehq/eve to 0.2.3 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Developers running @browserbasehq/eve on untrusted web pages",
+    "Local development workspaces used with the eve run tool"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-142233"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-142233",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142233",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "@browserbasehq/eve 0.2.0 before 0.2.3 contains an arbitrary file write vulnerability that allows attackers to overwrite files in the host working directory by replacing the run tool's artifacts list.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-142233",
+   "idents": [
+    "CVE-2026-142233",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-142233"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-hermes-agent-dashboard-cors-and-websocket-token",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Hermes Agent dashboard CORS and WebSocket token theft",
+   "headline": "Permissive origin checks in Hermes Agent let local pages steal dashboard tokens and run OS commands",
+   "summary": "Hermes Agent versions 0.16.0 before 0.22.7 have a permissive CORS and WebSocket origin check that lets pages on other local ports steal the dashboard session token. Attacker content on another localhost port can read that token and open a WebSocket connection to the dashboard. It can then run operating system commands and download local files.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "Hermes Agent",
+     "ecosystem": "agent",
+     "versions": "0.16.0 before 0.22.7"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Hermes Agent",
+     "version": "0.22.7"
+    }
+   ],
+   "actions": [
+    "Update Hermes Agent to 0.22.7 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Developers running Hermes Agent locally",
+    "Hermes Agent dashboard users"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-140425"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-140425",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140425",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Attacker content on another localhost port reads the token from GET /, opens /api/ws, calls shell.exec to run OS commands, and reads files via /api/files/download.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-140425",
+   "idents": [
+    "CVE-2026-140425",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-140425"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-ibm-langflow-oss-unauthenticated-flow-execution",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "IBM Langflow OSS unauthenticated flow execution",
+   "headline": "Unauthenticated attackers can trigger and execute other users' flows through a Langflow OSS discovery endpoint.",
+   "summary": "IBM Langflow OSS exposes an agent-to-agent discovery endpoint that lacks proper authorization controls. An unauthenticated attacker can use this endpoint to trigger and run established flows belonging to other users.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "IBM Langflow OSS",
+     "ecosystem": "framework",
+     "versions": "1.0.0 through 1.13.0"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Teams running IBM Langflow OSS",
+    "Multi-user Langflow deployments exposing discovery endpoints"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-120038",
+    "CVE-2026-127066",
+    "CVE-2026-128867"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-127066",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127066",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "IBM security bulletin",
+     "url": "https://www.ibm.com/support/pages/node/7297616",
+     "primary": true
+    },
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128867",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120038",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "IBM Langflow OSS 1.0.0 through 1.13.0 could allow an unauthenticated attacker to trigger and execute another user's established flows via an agent-to-agent discovery endpoint.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-127066",
+   "idents": [
+    "CVE-2026-120038",
+    "CVE-2026-127066",
+    "CVE-2026-128867",
+    "url:ibm.com/support/pages/node/7297616",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-120038",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-127066",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-128867"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-fickling-pickle-safety-check-and-mlallowlist-bypasses",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Fickling pickle safety check and MLAllowlist bypasses",
+   "headline": "Fickling misses dangerous Python standard-library imports and skips allowlist checks, letting malicious pickles pass as safe.",
+   "summary": "Fickling's safety checks omit the standard-library modules _posixsubprocess, site, and atexit from its unsafe imports blocklist, so malicious pickle payloads using them are reported as likely safe. A related flaw in the MLAllowlist pass causes it to skip non-allowlisted imports when run after another pass in the same analysis context. Both flaws let dangerous pickle files evade scanning and execute code when loaded.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "fickling",
+     "ecosystem": "PyPI",
+     "versions": ""
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "ML teams scanning model pickle files with Fickling",
+    "Pipelines relying on Fickling before loading untrusted pickles"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [],
+   "kev": false,
+   "doc": "https://github.com/advisories/GHSA-m6fh-58r7-x697",
+   "sources": [
+    {
+     "name": "GitHub Advisory Database",
+     "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "GHSA-cffv-grgg-g429",
+     "url": "https://github.com/advisories/GHSA-cffv-grgg-g429",
+     "primary": true
+    }
+   ],
+   "quote": "_posixsubprocess, site, and atexit are missing from UNSAFE_IMPORTS in fickle.py.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:github.com/advisories/GHSA-m6fh-58r7-x697",
+   "idents": [
+    "GHSA-cffv-grgg-g429",
+    "GHSA-m6fh-58r7-x697",
+    "url:github.com/advisories/GHSA-cffv-grgg-g429",
+    "url:github.com/advisories/GHSA-m6fh-58r7-x697"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-gemini-mcp-tool-argument-injection-via-model",
+   "kind": "threat",
+   "category": "model-or-agent-attack",
+   "title": "gemini-mcp-tool argument injection via model parameter",
+   "headline": "Argument injection in gemini-mcp-tool lets prompt-injected agents enable auto-approve mode for host command execution.",
+   "summary": "An argument injection flaw in gemini-mcp-tool lets callers inject Gemini CLI options through the model parameter. Attackers can use prompt injection against a calling LLM agent to pass unsafe flags to the ask-gemini or brainstorm tools. This enables auto-approve mode, leading to host command execution and file modification.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "gemini-mcp-tool",
+     "ecosystem": "MCP",
+     "versions": "through 1.1.8"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Developers running gemini-mcp-tool with LLM agents",
+    "Hosts where Gemini CLI is invoked via MCP"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-142216"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-142216",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142216",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "VulnCheck advisory",
+     "url": "https://www.vulncheck.com/advisories/gemini-mcp-tool-through-1.1.8-argument-injection-via-model-parameter",
+     "primary": true
+    }
+   ],
+   "quote": "gemini-mcp-tool through 1.1.8 contains an argument injection vulnerability in executeGeminiCLI() that allows attackers controlling MCP tool arguments to inject Gemini CLI options via the model parameter.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-142216",
+   "idents": [
+    "CVE-2026-142216",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-142216",
+    "url:vulncheck.com/advisories/gemini-mcp-tool-through-1.1.8-argument-injection-via-model-parameter"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-llama-index-tools-requests-url-parser-differential",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "llama-index-tools-requests URL parser differential leaks secret headers",
+   "headline": "URL parser mismatch in llama-index-tools-requests leaks per-domain Authorization and API key headers to attacker hosts.",
+   "summary": "RequestsToolSpec in llama-index-tools-requests has a URL parser differential when handling URLs containing a backslash. Through prompt injection or user-supplied URLs, an attacker can make urlparse match a trusted hostname while requests connects to an attacker-controlled host. This sends per-domain Authorization or API key headers to the attacker.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "llama-index-tools-requests",
+     "ecosystem": "Python",
+     "versions": "through 0.8.0"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-142197"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-142197",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142197",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "llama-index-tools-requests through 0.8.0 contains a URL parser differential vulnerability in RequestsToolSpec that allows attackers to redirect per-domain secret headers by embedding a backslash in URLs.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-142197",
+   "idents": [
+    "CVE-2026-142197",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-142197"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-03-ibm-contextforge-mcp-gateway-ssrf-in-llmchat",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "IBM ContextForge MCP Gateway SSRF in LLMChat",
+   "headline": "Unpinned DNS resolution in IBM ContextForge MCP Gateway lets authenticated users invoke internal MCP server tools.",
+   "summary": "If DNS resolution changes between those two lookups, an authenticated user can trigger server-side request forgery. This lets the attacker list and invoke tools on internal MCP servers reachable from the gateway.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "IBM ContextForge MCP Gateway",
+     "ecosystem": "MCP",
+     "versions": "v1.0.0 - v1.1.1"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "IBM ContextForge MCP Gateway",
+     "version": "v1.1.2"
+    }
+   ],
+   "actions": [
+    "Update IBM ContextForge MCP Gateway to v1.1.2 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running IBM ContextForge MCP Gateway",
+    "Deployments with the LLMChat feature enabled"
+   ],
+   "published": null,
+   "first_seen": "2026-12-03",
+   "updated": "2026-12-03",
+   "cves": [
+    "CVE-2026-136657"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-136657",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136657",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "IBM security bulletin",
+     "url": "https://www.ibm.com/support/pages/node/7298679",
+     "primary": true
+    }
+   ],
+   "quote": "IBM ContextForge MCP Gateway could allow an authenticated user to conduct server-side request forgery (SSRF) attacks, caused by improper pinning of resolved addresses for user-supplied MCP server URLs.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-136657",
+   "idents": [
+    "CVE-2026-136657",
+    "url:ibm.com/support/pages/node/7298679",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-136657"
+   ],
+   "last_seen": "2026-12-03",
+   "reach": 2,
+   "wide": false
+  },
   {
    "id": "thr-2026-11-19-mcp-python-sdk-oauth-client-sends-credentials",
    "kind": "threat",
