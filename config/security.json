@@ -2,44 +2,317 @@
  "note": "Watch lists for the threats lane (magpie/threats.py). Keyless, primary sources only. kev_watch: vendor or product words that put a CISA KEV entry in the AI or developer stack (whole words, any case). osv_packages: packages queried on OSV.dev. mozilla_ca: the Bugzilla component for CA incidents, kept to summaries that name a compromise, breach or mis-issuance.",
  "window_days": 4,
  "kev_watch": [
-  "Langflow", "Ollama", "NVIDIA", "Triton Inference Server", "Ray", "Anyscale", "MLflow", "Gradio", "Hugging Face",
-  "PyTorch", "TensorFlow", "Jupyter", "JupyterLab", "JupyterHub", "Kubeflow", "vLLM", "LangChain", "LlamaIndex", "LiteLLM",
-  "OpenAI", "Anthropic", "ComfyUI", "Open WebUI", "llama.cpp", "Flowise", "n8n", "Dify", "Apache Airflow", "Apache Spark",
-  "Databricks", "GitHub", "GitLab", "Gitea", "Gogs", "Git", "Jenkins", "TeamCity", "JetBrains", "Bitbucket", "Docker",
-  "Kubernetes", "containerd", "runc", "Node.js", "npm", "Python", "PyPI", "Golang", "Rust", "OpenSSL", "OpenSSH", "curl",
-  "libcurl", "Redis", "PostgreSQL", "Elasticsearch", "Kibana", "Grafana", "HashiCorp", "Terraform", "Vault", "JFrog",
-  "Artifactory", "Sonatype", "Nexus Repository", "SonarQube", "Visual Studio Code", "VS Code", "Xcode", "Homebrew"
+  "Langflow",
+  "Ollama",
+  "NVIDIA",
+  "Triton Inference Server",
+  "Ray",
+  "Anyscale",
+  "MLflow",
+  "Gradio",
+  "Hugging Face",
+  "PyTorch",
+  "TensorFlow",
+  "Jupyter",
+  "JupyterLab",
+  "JupyterHub",
+  "Kubeflow",
+  "vLLM",
+  "LangChain",
+  "LlamaIndex",
+  "LiteLLM",
+  "OpenAI",
+  "Anthropic",
+  "ComfyUI",
+  "Open WebUI",
+  "llama.cpp",
+  "Flowise",
+  "n8n",
+  "Dify",
+  "Apache Airflow",
+  "Apache Spark",
+  "Databricks",
+  "GitHub",
+  "GitLab",
+  "Gitea",
+  "Gogs",
+  "Git",
+  "Jenkins",
+  "TeamCity",
+  "JetBrains",
+  "Bitbucket",
+  "Docker",
+  "Kubernetes",
+  "containerd",
+  "runc",
+  "Node.js",
+  "npm",
+  "Python",
+  "PyPI",
+  "Golang",
+  "Rust",
+  "OpenSSL",
+  "OpenSSH",
+  "curl",
+  "libcurl",
+  "Redis",
+  "PostgreSQL",
+  "Elasticsearch",
+  "Kibana",
+  "Grafana",
+  "HashiCorp",
+  "Terraform",
+  "Vault",
+  "JFrog",
+  "Artifactory",
+  "Sonatype",
+  "Nexus Repository",
+  "SonarQube",
+  "Visual Studio Code",
+  "VS Code",
+  "Xcode",
+  "Homebrew",
+  "Qwen",
+  "Alibaba",
+  "DeepSeek",
+  "Cohere",
+  "MCP",
+  "Claude",
+  "Cursor",
+  "Windsurf",
+  "OpenCode",
+  "SGLang",
+  "OpenShell",
+  "Chroma",
+  "Qdrant",
+  "Pydantic",
+  "CrewAI",
+  "AutoGen",
+  "Playwright",
+  "OpenClaw"
  ],
  "osv_packages": [
-  {"ecosystem": "PyPI", "name": "torch"},
-  {"ecosystem": "PyPI", "name": "transformers"},
-  {"ecosystem": "PyPI", "name": "vllm"},
-  {"ecosystem": "PyPI", "name": "langchain"},
-  {"ecosystem": "PyPI", "name": "langchain-core"},
-  {"ecosystem": "PyPI", "name": "langchain-community"},
-  {"ecosystem": "PyPI", "name": "llama-index"},
-  {"ecosystem": "PyPI", "name": "litellm"},
-  {"ecosystem": "PyPI", "name": "openai"},
-  {"ecosystem": "PyPI", "name": "anthropic"},
-  {"ecosystem": "PyPI", "name": "mcp"},
-  {"ecosystem": "PyPI", "name": "gradio"},
-  {"ecosystem": "PyPI", "name": "comfyui"},
-  {"ecosystem": "PyPI", "name": "huggingface-hub"},
-  {"ecosystem": "PyPI", "name": "safetensors"},
-  {"ecosystem": "PyPI", "name": "certifi"},
-  {"ecosystem": "PyPI", "name": "urllib3"},
-  {"ecosystem": "PyPI", "name": "requests"},
-  {"ecosystem": "PyPI", "name": "uv"},
-  {"ecosystem": "PyPI", "name": "pip"},
-  {"ecosystem": "npm", "name": "@modelcontextprotocol/sdk"},
-  {"ecosystem": "npm", "name": "openai"},
-  {"ecosystem": "npm", "name": "@anthropic-ai/sdk"},
-  {"ecosystem": "npm", "name": "ai"},
-  {"ecosystem": "npm", "name": "langchain"},
-  {"ecosystem": "npm", "name": "@langchain/core"},
-  {"ecosystem": "Go", "name": "github.com/ollama/ollama"},
-  {"ecosystem": "crates.io", "name": "rustls-webpki"},
-  {"ecosystem": "crates.io", "name": "webpki-roots"}
+  {
+   "ecosystem": "PyPI",
+   "name": "torch"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "transformers"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "vllm"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "langchain"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "langchain-core"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "langchain-community"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "llama-index"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "litellm"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "openai"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "anthropic"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "mcp"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "gradio"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "comfyui"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "huggingface-hub"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "safetensors"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "certifi"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "urllib3"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "requests"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "uv"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "pip"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@modelcontextprotocol/sdk"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "openai"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@anthropic-ai/sdk"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "ai"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "langchain"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@langchain/core"
+  },
+  {
+   "ecosystem": "Go",
+   "name": "github.com/ollama/ollama"
+  },
+  {
+   "ecosystem": "crates.io",
+   "name": "rustls-webpki"
+  },
+  {
+   "ecosystem": "crates.io",
+   "name": "webpki-roots"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "sglang"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "fastmcp"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "open-webui"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "langflow"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "pydantic-ai"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "smolagents"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "crewai"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "chromadb"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "qdrant-client"
+  },
+  {
+   "ecosystem": "PyPI",
+   "name": "playwright"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "n8n"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "playwright"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "@langchain/community"
+  },
+  {
+   "ecosystem": "npm",
+   "name": "opencode-ai"
+  }
  ],
- "mozilla_ca": {"product": "CA Program", "component": "CA Certificate Compliance"}
+ "mozilla_ca": {
+  "product": "CA Program",
+  "component": "CA Certificate Compliance"
+ },
+ "research_feeds": [
+  {
+   "id": "embrace-the-red",
+   "name": "Embrace The Red",
+   "url": "https://embracethered.com/blog/index.xml",
+   "window_hours": 240,
+   "max_entries": 25
+  },
+  {
+   "id": "trail-of-bits",
+   "name": "Trail of Bits Blog",
+   "url": "https://blog.trailofbits.com/index.xml",
+   "window_hours": 240,
+   "max_entries": 25
+  },
+  {
+   "id": "simon-willison-sec",
+   "name": "Simon Willison (Security)",
+   "url": "https://simonwillison.net/tags/security.atom",
+   "window_hours": 240,
+   "max_entries": 25
+  },
+  {
+   "id": "wiz-blog",
+   "name": "Wiz Security Blog",
+   "url": "https://www.wiz.io/feed/rss.xml",
+   "window_hours": 240,
+   "max_entries": 25
+  },
+  {
+   "id": "cisa-advisories",
+   "name": "CISA Cybersecurity Advisories",
+   "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+   "window_hours": 240,
+   "max_entries": 40,
+   "official": true
+  },
+  {
+   "id": "ncsc-uk-threats",
+   "name": "UK NCSC Advisories",
+   "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+   "window_hours": 240,
+   "max_entries": 25,
+   "official": true
+  }
+ ]
 }

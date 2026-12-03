@@ -37,6 +37,7 @@ def jobs_for(reg: dict, cloud: bool) -> dict:
         "hf-daily-papers": web.hf_papers,
         "x-grok-bot": inbox.x_from_grok_bot,
         "federal-register": policy.federal_register,
+        "constraints-inbox": policy.constraints_inbox,
     }
     for f in reg.get("feeds", []):
         jobs[f["id"]] = (lambda src=f: feeds.collect_feed(src))

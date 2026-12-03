@@ -42,10 +42,15 @@ OPEN_DAYS = 7  # a constraint with no future date stays on the page this long af
 CONSTRAINT_WORDS = re.compile(
     r"\b(?:export controls?|entity list|ban(?:s|ned|ning)?|bill|regulations?|regulators?|executive orders?|"
     r"sanctions?|federal register|comment period|consultation|AI Act|restrict\w*|prohibit\w*|"
-    r"licen[cs]e requirements?|procurement|unavailable in|suspend\w*|moratorium|pause on|outlaw\w*)\b", re.I)
+    r"licen[cs]e requirements?|procurement|unavailable in|suspend\w*|moratorium|pause on|outlaw\w*|"
+    r"terms of service|rate limit\w*|sovereign\w*|data residency|deprecat\w*|compliance|guideline\w*|"
+    r"guardrail\w*|sandbox\w*)\b", re.I)
 PRIMARY_LINK = re.compile(
     r"https?://(?:[a-z0-9-]+\.)*(?:[a-z0-9-]+\.gov(?:\.[a-z]{2})?|gov\.uk|gov\.cn|europa\.eu|"
-    r"federalregister\.gov|congress\.gov|legislation\.gov\.uk|whitehouse\.gov|parliament\.uk)(?:/|$)", re.I)
+    r"federalregister\.gov|congress\.gov|legislation\.gov\.uk|whitehouse\.gov|parliament\.uk|"
+    r"nist\.gov|cisa\.gov|owasp\.org|ncsc\.gov\.uk|mas\.gov\.sg|iso\.org)(?:/|$)|"
+    r"https?://(?:www\.)?(?:openai\.com/policies|anthropic\.com/legal|ai\.google\.dev/gemini-api/terms|"
+    r"huggingface\.co/docs|docs\.github\.com)(?:/|$)", re.I)
 
 PROMPT = """You are the constraints editor for Magpie, a public daily brief on what became newly possible in AI.
 Your section is its mirror image: official actions that make AI harder, slower or costlier to train, publish,
@@ -575,7 +580,7 @@ def run_for(date: str | None = None) -> None:
         raise SystemExit(f"constraints can only be added to today's edition ({edition_date()}), not {day['date']}")
     reg = load_json(ROOT / "config/sources.json", {})
     items, errors = [], []
-    jobs = [policy.federal_register] + [lambda src=f: policy.policy_feed(src) for f in reg.get("policy_feeds", [])]
+    jobs = [policy.federal_register, policy.constraints_inbox] + [lambda src=f: policy.policy_feed(src) for f in reg.get("policy_feeds", [])]
     for job in jobs:
         try:
             items += [i.to_dict() for i in job()]

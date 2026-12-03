@@ -13,7 +13,7 @@ import re
 import urllib.parse
 
 from ..items import Item
-from ..util import edition_date, fetch, strip_html
+from ..util import ROOT, edition_date, fetch, load_json, strip_html, url_key
 from .feeds import collect_feed
 
 # Words that make a government document about AI, the chips it runs on, or access to models. Acronyms are
@@ -97,4 +97,39 @@ def policy_feed(src: dict) -> list[Item]:
                          "primary": bool(src.get("primary", True))})
         it.keys = [f"policy:{it.keys[0]}"] if it.keys else []
         out.append(it)
+    return out
+
+
+CONSTRAINTS_INBOX = ROOT / "inbox/constraints.json"
+
+
+def constraints_inbox(days: int = 14) -> list[Item]:
+    """Official policy, standards or vendor restriction notices added to inbox/constraints.json."""
+    data = load_json(CONSTRAINTS_INBOX, {})
+    cutoff = (dt.date.fromisoformat(edition_date()) - dt.timedelta(days=days)).isoformat()
+    out = []
+    for x in data.get("items", []):
+        url = str(x.get("url") or "")
+        if not url.startswith("https://") or (x.get("added") and str(x["added"]) < cutoff):
+            continue
+        out.append(Item(
+            source_id="constraints-inbox",
+            source_kind="policy",
+            source_name=x.get("issuer") or x.get("source") or url.split("/")[2],
+            url=url,
+            title=strip_html(x.get("title") or url, 300),
+            summary=strip_html(x.get("note") or "", 600),
+            published_at=f"{x['added']}T12:00:00+00:00" if x.get("added") else None,
+            author=x.get("by"),
+            trust=0.85,
+            keys=[f"policy:inbox:{url_key(url)}"],
+            extra={
+                "jurisdiction": x.get("jurisdiction") or "Global",
+                "issuer": x.get("issuer") or "Notice",
+                "primary": True,
+                "doc_type": x.get("instrument") or "guidance",
+                "effective_on": x.get("effective"),
+                "comments_close_on": x.get("comment_deadline"),
+            },
+        ))
     return out

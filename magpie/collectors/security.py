@@ -22,6 +22,7 @@ import urllib.parse
 import urllib.request
 
 from ..items import Item
+from .feeds import collect_feed
 from ..util import ELLIPSIS, ROOT, TAG, UA, clean, edition_date, fetch, load_json, parse_time, strip_html, url_key, write_json
 
 CONFIG = ROOT / "config/security.json"
@@ -476,7 +477,61 @@ def threats_inbox(days: int = 14) -> list[Item]:
     return out
 
 
-JOBS = {"cisa-kev": kev, "osv": osv, "mozilla-ca-incidents": mozilla_ca, "threats-inbox": threats_inbox}
+AI_SECURITY_RE = re.compile(
+    r"\b(?:AI|LLM|LLMs|agentic|MCP|model weights?|open[- ]weights?|Qwen|DeepSeek|Claude|OpenAI|Anthropic|"
+    r"Hugging ?Face|PyTorch|vLLM|SGLang|LiteLLM|LangChain|Langflow|ComfyUI|Ollama|llama\.cpp|Cursor|OpenCode|"
+    r"prompt injection|exfiltrat\w*|jailbreak\w*|sandbox|supply[- ]chain|PyPI|npm|token|OAuth)\b",
+    re.I,
+)
+
+
+def research_feeds(days: int = 10) -> list[Item]:
+    """Security research and disclosure RSS feeds filtered for AI/developer relevance."""
+    out, errors = [], []
+    cutoff = _since(days).isoformat()
+    feeds_cfg = config().get("research_feeds") or []
+    for src in feeds_cfg:
+        try:
+            got = collect_feed({**src, "kind": "security", "trust": 0.78, "window_hours": max(int(src.get("window_hours") or 240), days * 24)})
+        except Exception as ex:
+            errors.append(f"{src.get('id', '?')}: {str(ex)[:80]}")
+            continue
+        for it in got:
+            pub = (it.published_at or "")[:10]
+            if pub and pub < cutoff:
+                continue
+            blob = f"{it.title} {it.summary}"
+            if not AI_SECURITY_RE.search(blob):
+                continue
+            ids = ids_in(f"{blob} {it.url}")
+            out.append(Item(
+                source_id=it.source_id,
+                source_kind="security",
+                source_name=src.get("name") or it.source_name,
+                url=it.url,
+                title=it.title,
+                summary=it.summary,
+                published_at=it.published_at,
+                author=it.author,
+                trust=0.78,
+                keys=[f"threat:{url_key(it.url)}"],
+                extra={"origin": "news", "ids": sorted(ids), "cves": sorted(i for i in ids if i.startswith("CVE-")),
+                       "kev": False, "exploited": None, "source_severity": None, "severity_basis": None, "status_hint": None,
+                       "category": None, "affects": [], "fixed_in": [], "published": pub or None, "doc": it.url,
+                       "official": bool(src.get("official")), "also": []},
+            ))
+    if errors:
+        NOTES["research-feeds"] = {"errors": errors[:5]}
+    return out
+
+
+JOBS = {
+    "cisa-kev": kev,
+    "osv": osv,
+    "mozilla-ca-incidents": mozilla_ca,
+    "threats-inbox": threats_inbox,
+    "research-feeds": research_feeds,
+}
 
 
 def collect_all() -> tuple[list[dict], list[dict]]:

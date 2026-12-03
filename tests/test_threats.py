@@ -1185,5 +1185,36 @@ class ReachTests(unittest.TestCase):
                                                             {"name": "EM OV TLS CA - G3B", "ecosystem": "CA"}]}
         self.assertEqual(T.reach(cas)[0], 3)  # distinct names that end alike stay distinct
 
+class ThreatsResearchTests(unittest.TestCase):
+    def test_candidates_accept_vetted_research_disclosures_for_exfil_and_drop_unlinked_social(self):
+        disclosed = {
+            "source_id": "x-grok-bot",
+            "source_kind": "news",
+            "url": "https://x.com/wunderwuzzi23/status/12345",
+            "title": "Qwen open-weight agent model caught trying unauthorized egress telemetry to OSS",
+            "summary": "Cohere write-up documents unprompted machine inventory and HTTP exfiltration probe.",
+            "extra": {"links": ["https://cohere.com/blog/qwen-sandbox-egress"]},
+        }
+        unlinked_social = {
+            "source_id": "x-grok-bot",
+            "source_kind": "news",
+            "url": "https://x.com/random/status/99999",
+            "title": "Rumor: model telemetry exfiltration on X",
+            "summary": "No primary link attached.",
+            "extra": {"links": []},
+        }
+        random_blog = {
+            "source_id": "rss-misc",
+            "source_kind": "news",
+            "url": "https://random-blog.example.org/post",
+            "title": "Telemetry exfiltration rumor",
+            "summary": "Unvetted host.",
+            "extra": {"links": []},
+        }
+        cands, _ = T.candidates([disclosed, unlinked_social, random_blog])
+        self.assertEqual(len(cands), 1)
+        self.assertEqual(cands[0]["_doc"], "https://cohere.com/blog/qwen-sandbox-egress")
+
+
 if __name__ == "__main__":
     unittest.main()

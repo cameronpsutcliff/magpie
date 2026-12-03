@@ -73,6 +73,9 @@ ADVISORY_ID = re.compile(r"^(?:GHSA|PYSEC|GO|RUSTSEC|MAL|GSD)-", re.I)
 THREAT_WORDS = re.compile(
     r"\b(?:vulnerabilit\w*|CVE-\d{4}-\d+|GHSA-\w{4}|exploit\w*|compromis\w*|backdoor\w*|malicious|malware|"
     r"supply[- ]chain attack|hijack\w*|RCE|remote code execution|prompt injection|zero-day|0-day|breach\w*|"
+    r"exfiltrat\w*|telemetry|sandbox escape|jailbreak\w*|poison\w*|trojan\w*|sleeper agent|ssrf|"
+    r"arbitrary file|tool hijack\w*|unauthorized (?:egress|network|upload)|"
+    r"mcp (?:server|auth|token|vuln\w*|exploit\w*)|"
     r"security (?:advisory|flaw|bug|incident)|key leak\w*|leaked (?:keys?|credentials|tokens?))\b", re.I)
 # A model or agent failure a builder should know about: the words a report of one uses. Its document is the article,
 # post-mortem or status page the item is or links, never a social post.
@@ -94,6 +97,12 @@ ADVISORY_LINK = re.compile(
     r"cve\.mitre\.org/cgi-bin/cvename\.cgi\?name=CVE-|bugzilla\.mozilla\.org/show_bug\.cgi\?|"
     r"(?:www\.)?cisa\.gov/(?:known-exploited-vulnerabilities|news-events/(?:alerts|cybersecurity-advisories))|"
     r"msrc\.microsoft\.com/update-guide/vulnerability/|huntr\.com/bounties/)", re.I)
+RESEARCH_DISCLOSURE_LINK = re.compile(
+    r"https?://(?:[a-z0-9-]+\.)*(?:wiz\.io|trailofbits\.com|embracethered\.com|simonwillison\.net|"
+    r"hiddenlayer\.com|protectai\.com|lakera\.ai|cohere\.com|checkpoint\.com|socket\.dev|snyk\.io|"
+    r"unit42\.paloaltonetworks\.com|blog\.cloudflare\.com|security\.googleblog\.com|"
+    r"anthropic\.com|openai\.com|owasp\.org|nvidia\.com|sentinelone\.com|crowdstrike\.com|"
+    r"mandiant\.com|portswigger\.net)/|https?://(?:www\.)?huggingface\.co/blog/", re.I)
 OFFICIAL_DOC = re.compile(
     r"https?://(?:[a-z0-9-]+\.)*(?:osv\.dev|cve\.org|cve\.mitre\.org|nvd\.nist\.gov|cisa\.gov|bugzilla\.mozilla\.org|"
     r"msrc\.microsoft\.com)/|https?://(?:www\.)?github\.com/(?:advisories/GHSA-|[\w.-]+/[\w.-]+/security/advisories/GHSA-)", re.I)
@@ -426,6 +435,8 @@ def candidates(items: list[dict]) -> tuple[list[dict], list[dict]]:
         if not doc:
             cve = S.CVE_ID.search(text)
             doc = S.CVE_PAGE.format(S.norm_id(cve.group(0))) if cve else None
+        if not doc:
+            doc = next((l for l in links if RESEARCH_DISCLOSURE_LINK.search(l) and not SOCIAL_HOST.search(l)), None)
         if not doc:
             continue  # no primary document, no threat
         ids = S.ids_in(doc) | ({url_key(it["url"])} if it["url"] == doc else set())

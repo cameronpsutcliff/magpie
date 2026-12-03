@@ -449,5 +449,43 @@ class TrackerTests(unittest.TestCase):
         self.assertIn("DGX Spark lists for 10% more", hw["finding"])
 
 
+class ConstraintsExpansionTests(unittest.TestCase):
+    def test_primary_link_matches_standards_and_vendor_policies(self):
+        for url in (
+            "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+            "https://www.mas.gov.sg/regulation/guidelines/ai-risk-management",
+            "https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development",
+            "https://openai.com/policies/usage-policies/",
+        ):
+            self.assertRegex(url, K.PRIMARY_LINK)
+
+    def test_constraints_inbox_reads_valid_items_and_skips_stale_or_http(self):
+        import os
+        from magpie.collectors import policy as P
+        tmp = Path(tempfile.mkdtemp())
+        inbox_file = tmp / "constraints.json"
+        inbox_file.write_text(json.dumps({
+            "items": [
+                {"url": "https://www.nist.gov/ai-rmf-update", "added": "2099-01-05", "issuer": "NIST", "title": "NIST profile"},
+                {"url": "http://insecure.example/rule", "added": "2099-01-05", "issuer": "Bad"},
+                {"url": "https://www.ncsc.gov.uk/old-rule", "added": "2098-01-01", "issuer": "NCSC"},
+            ]
+        }))
+        old_inbox, old_date = P.CONSTRAINTS_INBOX, os.environ.get("MAGPIE_DATE")
+        P.CONSTRAINTS_INBOX = inbox_file
+        os.environ["MAGPIE_DATE"] = "2099-01-06"
+        try:
+            got = P.constraints_inbox(days=14)
+        finally:
+            P.CONSTRAINTS_INBOX = old_inbox
+            if old_date is None:
+                os.environ.pop("MAGPIE_DATE", None)
+            else:
+                os.environ["MAGPIE_DATE"] = old_date
+        self.assertEqual(len(got), 1)
+        self.assertEqual(got[0].url, "https://www.nist.gov/ai-rmf-update")
+        self.assertEqual(got[0].source_kind, "policy")
+
+
 if __name__ == "__main__":
     unittest.main()
