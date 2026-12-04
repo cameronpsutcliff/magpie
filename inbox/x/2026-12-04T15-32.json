@@ -1,0 +1,346 @@
+{
+ "ran_at": "2026-12-04T15:32:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-04T11:26:00Z",
+ "queries": 10,
+ "calls": 17,
+ "items": [
+  {
+   "title": "Hugging Face starts training per-harness adapters for Qwen4-35B-A3B (Pi, Hermes, OpenCode, OMP and more) with recipe, evals and data public",
+   "url": "https://x.com/yb2698/status/2128821591211679769",
+   "handle": "@yb2698",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The Hugging Face harness-adapter team is post-training Qwen4-35B-A3B separately for each coding harness so the same base model handles each tool-call format well; the training recipe, evals and datasets are already public and the run is in progress. The team also published prebuilt, CDN-hosted install bundles of Hermes Agent, OpenCode, pi, Oh My Pi and DeepSeek Harness for sandboxes that start by the hundred.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/harness-hub",
+    "https://huggingface.co/datasets/harness-hub/agent-bundles",
+    "https://huggingface.co/datasets/harness-hub/harness-adapters",
+    "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-04T11:59:53Z",
+   "metrics": {
+    "likes": 426,
+    "reposts": 45,
+    "quotes": 10,
+    "replies": 41,
+    "views": 22726
+   },
+   "confirmed_by": [
+    "@SergioPaniego"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The Qwen4 adapter checkpoints are not out yet (training ongoing), so only the recipe, data and earlier Inkling-2-Mini adapters can be checked today.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers mostly asked for more harnesses (Claude Code, Codex, Hermes) and whether the adapters are LoRAs one vLLM server could hot-swap; one said Qwen4 out of the box keeps fighting tool-call formatting in OpenCode, and one skeptic said needing different weights per harness points to a tooling-standards problem.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Open recipe RL-trains Qwen4-35B-A3B for defensive cyber work on the new MIT UltraCyber dataset of 7,417 tasks",
+   "url": "https://x.com/ben_burtenshaw/status/2128866928173466031",
+   "handle": "@ben_burtenshaw",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Hugging Face released UltraCyber v1.0 (MIT): 7,417 agent tasks for authorization decisions, package and repository patching and vulnerability triage, screened against five held-out benchmarks, plus a recipe that RL-trains Qwen4-35B-A3B on it as a local defensive agent in HF Jobs, with the model and evals to follow. Before RL the model passes 52.5% of development-set attempts but only 4% on a held-out CWE-bench sample, which is the baseline the run aims to move.",
+   "kind": "dataset",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/datasets/harness-hub/UltraCyber",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-04T15:00:02Z",
+   "metrics": {
+    "likes": 17,
+    "reposts": 6,
+    "quotes": 0,
+    "replies": 1,
+    "views": 571
+   },
+   "confirmed_by": [
+    "@SergioPaniego"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Only the pre-RL baseline is published; the trained model and its post-RL numbers are not out yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Microsoft releases Sico-GUI, MIT-licensed Android GUI agents from 0.8B to 9B that gain 16 to 29 points on AndroidWorld",
+   "url": "https://x.com/MiaAI_lab/status/2128813270886744471",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Microsoft's Sico project fine-tuned Qwen3.5 models over seven rounds of data and model co-evolution (the agent's own trajectories become the next round's training data) into screenshot-driven Android agents that tap, type and scroll to finish tasks. AndroidWorld success rises from 37.4% to 54.3% at 4B and from 45.4% to 61.5% at 9B; weights, paper and training harness are public under MIT, with 262K context.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/microsoft/Sico-GUI-4B",
+    "https://huggingface.co/microsoft/Sico-GUI-9B",
+    "https://github.com/microsoft/Sico",
+    "https://github.com/microsoft/Sico/blob/main/docs/papers/sico-gui.pdf"
+   ],
+   "vendor": "Microsoft",
+   "posted_at": "2026-12-04T11:26:49Z",
+   "metrics": {
+    "likes": 173,
+    "reposts": 8,
+    "quotes": 0,
+    "replies": 14,
+    "views": 10419
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post said the 4B and 9B weights were not uploaded yet, but all four sizes are now on the Hub; scores are Microsoft's own three-run means.",
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face adds Container Repos: Docker images on the Hub with chunk-level Xet dedup and CDN pulls",
+   "url": "https://x.com/julien_c/status/2128845651127480743",
+   "handle": "@julien_c",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "The Hub has a new repo type for container images. Layers are deduplicated at the chunk level by Xet, so a small change to a big CUDA or vLLM layer re-uploads only the changed part, and pulls come from the HF CDN; images work with hf jobs uv run --image. Daniel van Strien showed a coding agent building a PaddleOCR-VL image inside an HF Job with no local Docker and pushing it to a Container Repo, which cuts the roughly 6 GB of CUDA wheels each fresh GPU job would otherwise download.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/docs/hub/containers",
+    "https://huggingface.co/containers/davanstrien/paddleocr-vl-1.8"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-04T13:35:29Z",
+   "metrics": {
+    "likes": 98,
+    "reposts": 17,
+    "quotes": 3,
+    "replies": 15,
+    "views": 6848
+   },
+   "confirmed_by": [
+    "@vanstriendaniel"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "MiniMax details Forge V2.0, the agentic RL system that trained the 3T-parameter M4 across 10,000 accelerators",
+   "url": "https://x.com/victormustar/status/2128821950214533413",
+   "handle": "@victormustar",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "MiniMax's technical write-up covers how M4 was post-trained: predictive rollout scheduling and semi-async rollouts to cut the long tail, bitwise rollout and training alignment, 28 domain-expert RL runs consolidated by multi-teacher on-policy distillation, an FP4 recipe, and millions of sandboxes a day at 1M context. It also reports that counting both thinking and tool calls in the length penalty kept pass rates up with about 20% fewer output tokens.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/blog/MiniMaxAI/forge-v2"
+   ],
+   "vendor": "MiniMax",
+   "posted_at": "2026-12-04T12:01:19Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 4,
+    "views": 1363
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A vendor write-up; the system is not released, so the numbers cannot be reproduced outside MiniMax.",
+    "source": null
+   }
+  },
+  {
+   "title": "Zed Delta adds Agent Blame: hover a line to jump to the agent conversation that wrote it",
+   "url": "https://x.com/zeddotdev/status/2128869196050129160",
+   "handle": "@zeddotdev",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Zed's Delta now links each line of code to the agent conversation that produced it, so a reviewer can open that thread from the line and ask the agent why it made the change.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://zed.dev/blog/delta-public-beta"
+   ],
+   "vendor": "Zed",
+   "posted_at": "2026-12-04T15:09:03Z",
+   "metrics": {
+    "likes": 40,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 2,
+    "views": 1871
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Seven-second teaser clip; no changelog entry linked in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Physical Intelligence Index week 2: 30,000 blind real-robot evaluations, Dream-1 leads ahead of GPT-6.2 Astra and Fable 5.2",
+   "url": "https://x.com/RoboColosseum/status/2128863779312291984",
+   "handle": "@RoboColosseum",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "RoboColosseum's weekly index, built from blind head-to-head comparisons on DROID, SO-101 and YAM robots, passed 30,000 evaluations. Dream Labs' Dream-1 leads at 1,887 (876 comparisons, all on YAM), followed by GPT-6.2 Astra (1,847) and Fable 5.2 (1,818); Gemini 4 Neon enters at sixth and MolmoAct2 holds eighth with the most comparisons. Academic labs can apply for free eval hours.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://robocolosseum.ai/leaderboard"
+   ],
+   "vendor": "RoboColosseum",
+   "posted_at": "2026-12-04T14:47:32Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 1,
+    "views": 255
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The leader was rated on one robot only, while #2 and #3 ran on all three.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "list_posts_read": 98,
+ "list_pages": 1,
+ "security_forwarded": [
+  {
+   "url": "https://x.com/Nileshblog/status/2128830699561955436",
+   "matched": "stack.json Docker (match term runc) and containers: CVE-2026-119101 (GHSA-g2c3-j8g3-7gpw, high), a malicious image can make runc restore bind-mount a host directory read-write when containers are checkpointed and restored with CRIU; fixed in runc 1.3.7, 1.4.4, 1.5.3 and 1.6.0. Only matters if checkpoint/restore is used; the 2026-11-28 runc 1.6.0 bus item already covers the fix, so no new bus post."
+  },
+  {
+   "url": "https://x.com/PatchRadarDev/status/2128868777911554361",
+   "matched": "stack.json Node.js (match term npm) and supply chain: node-tar CVE-2026-140240 (GHSA-7c32-79xj-j3jp, high, published 2026-12-02), a small archive exhausts memory or CPU; affected < 8.0.2, fixed 8.0.2. Raises the floor on the tar 8.x tracking task posted 2026-12-02 from 8.0.0 to 8.0.2; DoS only, so no new bus post."
+  },
+  {
+   "url": "https://x.com/Jason4Barnes/status/2128862193504633166",
+   "matched": "always_forward agent tooling: per Pillar Security, a remote MCP server could run code on Windows/WSL through opencode during MCP OAuth sign-in; fixed in opencode 1.18.33 (2026-09-28) with no advisory or CVE, so scanners will not flag stale installs. Not verified against a primary source; check only for an old opencode on csdesktop or WSL."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/fourweekmba/status/2128841840954667503",
+   "reason": "SoftwareOK Q-Dir/DesktopOK update-channel compromise (Microsoft, 2026-12-02); already covered in the Dec 3 sweeps."
+  },
+  {
+   "url": "https://x.com/RakeshOnAI/status/2128859737147990075",
+   "reason": "Docker Sandboxes CVE-2026-136998 (fixed 0.55.0) recirculated; posted 2026-11-30."
+  },
+  {
+   "url": "https://x.com/gpvansat/status/2128870959041896546",
+   "reason": "npm csc-l402-mcp malware report recirculated; covered 2026-12-02 and in threats.json, not on the fleet."
+  },
+  {
+   "url": "https://x.com/pramod_kodag/status/2128842528929488979",
+   "reason": "gemini-mcp-tool CVE-2026-142216 recirculated; covered Dec 3 and in threats.json."
+  },
+  {
+   "url": "https://x.com/wellagore/status/2128839685862785481",
+   "reason": "EDB AIDB MCP CVE-2026-141488; EDB not in stack.json, already in threats.json."
+  },
+  {
+   "url": "https://x.com/VibeIncidents/status/2128866982191861952",
+   "reason": "Bagel MCP CVE-2026-138028; not on the fleet, covered earlier."
+  },
+  {
+   "url": "https://x.com/DicksonWuML/status/2128853327974969639",
+   "reason": "websocket-driver remote DoS recirculated; handled Dec 1 to 3, no fleet service exposes it."
+  },
+  {
+   "url": "https://x.com/4tifysecurity/status/2128832518375809410",
+   "reason": "React Router CVE-2026-139995 (GHSA-2rq8-3rm6-2w8f, fixed 7.18.5 and 8.5.1) is an SSR app library DoS; no known fleet service runs React Router SSR."
+  },
+  {
+   "url": "https://x.com/PatchRadarDev/status/2128838586321555724",
+   "reason": "DOMPurify CVE-2026-144292 (GHSA-hrxw-jjj6-2g2j, fixed 3.5.0) is a browser sanitizer bypass in web apps; not a known direct fleet dependency."
+  },
+  {
+   "url": "https://x.com/midkernel/status/2128836720955396427",
+   "reason": "Xen Orchestra KEV CVE-2026-133469 and Eclipse Theia; neither in stack.json (post is also a promo for an MCP connector)."
+  },
+  {
+   "url": "https://x.com/crypticcodexcce/status/2128853342256345411",
+   "reason": "Acronis cPanel/Plesk KEV CVE-2026-87887 recirculated; not in stack."
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "Archive /workspace/x-ai-bookmarks has no kept save captured after 11:26Z (newest kept record is 2026-12-03T23:34Z; the 07:32 CT sync wrote new_candidates.json as empty). No bookmarks call made this sweep (archive is the source). No note sent to any agent.",
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached 08:56Z, before since (11:26Z), so every list member is covered.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 11:26Z returned 3, 9, 14 and 11 posts. Groups 1, 2 and 4 stopped short of since, so the gaps were re-run with end_time (3 reads, 0 posts each). A first attempt at those re-runs used until_id with start_time and was rejected by the API (3 reads lost). Group 3's oldest result was 11:31Z.",
+ "discovery_note": "2 discovery searches (HF/arXiv/GitHub links plus release words, and model-release or benchmark phrasing, Qwen4 excluded, relevancy) returned listicles, unrelated tools and spam; nothing kept.",
+ "deep_reads": 1,
+ "deep_read_note": "Reply search (25) on the Qwen4 harness-adapters post. Community Notes are not available via the API (notes_via_api false) and there is no browser, so notes were not checked. Primary pages checked without X reads: HF API and cards (microsoft/Sico-GUI 0.8B to 9B MIT, harness-hub UltraCyber MIT and agent-bundles MIT), GitHub API (microsoft/Sico MIT), HF docs (Container Repos), HF blog (MiniMax Forge V2.0), GitHub advisories (runc, tar, react-router, dompurify).",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the hydrate get_posts_by_ids call (likes now, 11:26Z value in brackets): Strata Qwen4 3090 1,381 (900), Kindling Spark recipes 21 (16), Splash 184 (123), Qwen4 serving notes 19 (14), Tencent Hy4 math 246 (207), Kiln 469 (376), Alterra clinical EHR 835 (619), Artificial Analysis Codex reasoning 344 (230). All still up; no deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 11:26Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "The only deep-read item (harness adapters) had no video. The 55 s PixelRAG clip was not kept (a re-explainer of a June 2026 repo).",
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep: runc CVE-2026-119101 and tar 8.0.2 are covered by the existing 2026-11-28 runc 1.6.0 and 2026-12-02 tar 8.x items, and every other security lead was already covered or does not touch the fleet. No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://huggingface.co/datasets/harness-hub/agent-bundles",
+   "why": "Kept item: prebuilt Hermes, OpenCode, pi, Oh My Pi and DeepSeek Harness install tarballs (MIT dataset card) from the harness-hub org; they are prebuilt binaries, so vet before using any on the fleet."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [
+   "@robocurve",
+   "@ValsAI"
+  ],
+  "candidates": [
+   {
+    "handle": "@robocurve",
+    "why": "Active roster eval builder (real-robot benchmarks with published runs); 6 kept items in 30 days, no doubt flag of level 2+."
+   },
+   {
+    "handle": "@ValsAI",
+    "why": "Curated eval builder (signal_to_noise 5); 4 kept items in 30 days with measured, method-backed results, no doubt flag of level 2+."
+   }
+  ],
+  "note": "No browser available, so no follows performed (follow_mode browser). Logged 2 recommendations in x-follows.json, reaching 3 of 3 for Central day Dec 4 with @jundotkim. Follows this week (Mon Nov 30 to now): 6 of 15."
+ },
+ "skipped": "Qwen4 quant and speed posts (MiaAI_lab Spark FP8 teaser, ashxhart TFQ, rapidmlx sneak peek, coldniko unreleased engine), GLM 5.4 numbers, Ming-Image design demo and MiniCPM5 IMO test (all covered), PixelRAG re-explainer (June repo), omarsar0 and dair_ai paper threads with no primary link in the post, MOPD tutorial (no link), mervenoyann drafter looping (negative result, low engagement), MiniMax M4 demo clips, OpenRouter Ergo growth chart (business), Omarchy OOM scope fix (not AI), PyTorch certification sale, NeurIPS travel notes, HF bandwidth jokes, Senate/Washington commentary, discovery spam and listicles."
+}
