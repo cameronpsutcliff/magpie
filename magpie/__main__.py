@@ -120,6 +120,10 @@ def main() -> None:
     pr = sub.add_parser("radar", help="capture Thoughtworks Technology Radar and tag matching capabilities")
     pr.add_argument("--date", help="edition date to tag, default latest")
     pr.add_argument("--refresh", action="store_true", help="fetch the latest Radar from thoughtworks.com")
+    pb = sub.add_parser("breaking", help="update the intraday high-impact feed (breaking.json) only if changed")
+    pb.add_argument("--window-hours", type=int, default=24, help="rolling window in hours (default 24)")
+    pb.add_argument("--skip-network", action="store_true", help="only inspect local inbox/x files and existing edition")
+    pb.add_argument("--prune-only", action="store_true", help="only prune items already in the morning edition")
     pe = sub.add_parser("elements", help="rebuild the element pages from the editions since they started")
     pe.add_argument("--since", help="start the pages on this edition: the current start or one of the last 7 editions")
     bf = sub.add_parser("backfill", help="rebuild past editions from archives")
@@ -175,6 +179,10 @@ def main() -> None:
     if a.cmd == "radar":
         from .radar import run_for as radar_for
         radar_for(a.date, refresh=a.refresh)
+        return
+    if a.cmd == "breaking":
+        from .breaking import run as breaking_run
+        breaking_run(window_hours=a.window_hours, skip_network=a.skip_network, prune_only=a.prune_only)
         return
     if a.cmd == "elements":
         from .elements import run as elements_run

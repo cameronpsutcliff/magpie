@@ -138,6 +138,11 @@ def publish_day(day: dict, events: list[dict], top_events: list[dict], *, force:
     index = load_json(DATA / "index.json", {"schema": "magpie.index/1", "days": []})
     if date >= index.get("latest", ""):
         write_json(DATA / "latest.json", day, compact=True)
+        try:
+            from . import breaking
+            breaking.prune_for_edition(day, DATA)
+        except Exception as exc:
+            print(f"breaking prune skipped: {exc}", file=sys.stderr)
 
     # History: earliest sighting per capability, latest sighting, and the last day it led the page.
     history = load_json(STATE / "history.json", {"keys": {}})

@@ -1,0 +1,50 @@
+name: Intraday breaking feed
+
+# Lightweight intraday high-impact check. Updates data/v1/breaking.json only when
+# new critical/high security advisories, breaking API/caching changes, or binding
+# regulatory exclusions cross the bar. Never triggers a full daily edition rebuild.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "inbox/x/**"
+      - "inbox/threats.json"
+      - "inbox/constraints.json"
+  schedule:
+    - cron: "30 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: magpie-breaking
+  cancel-in-progress: false
+
+jobs:
+  breaking:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check intraday high-impact sources
+        run: python -m magpie breaking
+      - name: Publish breaking feed if changed
+        run: |
+          git config user.name "magpie-bot"
+          git config user.email "magpie-bot@users.noreply.github.com"
+          git add data/v1/breaking.json
+          if git diff --cached --quiet; then
+            echo "breaking.json unchanged"
+            exit 0
+          fi
+          git commit -m "breaking: intraday update"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X ours
+          done
+          exit 1

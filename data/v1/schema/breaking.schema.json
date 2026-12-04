@@ -1,0 +1,110 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://www.cameronsutcliff.com/magpie-data/schema/breaking.schema.json",
+ "title": "Magpie intraday breaking feed (magpie.breaking/1)",
+ "description": "Lightweight intraday high-impact feed of urgent security advisories, breaking API or caching changes, and binding regulatory actions.",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "generated_at",
+  "window_hours",
+  "items"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "schema_version": {
+   "const": "magpie.breaking/1"
+  },
+  "generated_at": {
+   "type": "string",
+   "format": "date-time"
+  },
+  "window_hours": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 168
+  },
+  "items": {
+   "type": "array",
+   "maxItems": 50,
+   "items": {
+    "$ref": "#/$defs/item"
+   }
+  }
+ },
+ "$defs": {
+  "item": {
+   "type": "object",
+   "required": [
+    "id",
+    "published_at",
+    "category",
+    "severity",
+    "title",
+    "summary",
+    "components",
+    "jurisdiction_scopes",
+    "affected_vendors_or_models",
+    "source_url"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 4
+    },
+    "published_at": {
+     "type": "string",
+     "format": "date-time"
+    },
+    "category": {
+     "enum": [
+      "security_cve",
+      "pricing_caching",
+      "api_contract",
+      "regulatory_exclusion"
+     ]
+    },
+    "severity": {
+     "enum": [
+      "critical",
+      "high"
+     ]
+    },
+    "title": {
+     "type": "string",
+     "minLength": 1
+    },
+    "summary": {
+     "type": "string",
+     "minLength": 1
+    },
+    "components": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "jurisdiction_scopes": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "affected_vendors_or_models": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "source_url": {
+     "type": "string",
+     "format": "uri"
+    }
+   }
+  }
+ }
+}
