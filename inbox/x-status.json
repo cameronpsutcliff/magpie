@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-04T10:35:00Z",
- "job": "roster",
+ "updated_at": "2026-12-04T11:26:00Z",
+ "job": "sweep",
  "prompt": "v6.1",
- "calls_used_today": 17,
+ "calls_used_today": 41,
  "notes_via_api": false,
  "last_sweep": {
-  "ran_at": "2026-12-04T03:21:00Z",
-  "items": 12,
-  "queries": 12,
-  "deep_reads": 4,
+  "ran_at": "2026-12-04T11:26:00Z",
+  "items": 16,
+  "queries": 11,
+  "deep_reads": 5,
   "rechecks": 8,
-  "flagged": 7,
-  "saved_in": 1,
+  "flagged": 11,
+  "saved_in": 0,
   "saved_kept": 0,
-  "videos": 1,
+  "videos": 0,
   "security_forwarded": 1,
-  "list_posts_read": 83,
-  "list_pages": 1,
+  "list_posts_read": 184,
+  "list_pages": 2,
   "bus_posts": 0,
   "bus_pending": 0
  },
@@ -119,7 +119,8 @@
   "Sweep 15:26Z Dec 3: theo's 'Gemini 4 Carbon now in the Gemini app' post drew 2,000+ likes but replies (including a Google product reply) say Carbon had been live in the app for about 36 days; consumer-app availability posts from third parties are weak novelty signals. Also, search_posts_all ignored min_likes:100 in the discovery query (all results were near-zero engagement), so the discovery search returned spam; suggest discovery via quotes of roster posts instead.",
   "Sweep 19:31Z Dec 3: the Magpie roster List produced 188 posts in about 6 hours today (two pages needed), so one page per sweep no longer reaches since on busy days; budget for 2 list pages. Also, the run instructions route verified stack-touching security leads to the Mini event bus while the prompt's Fleet stack section still says to forward to Bouncer via security_forwarded; suggest aligning the prompt with the bus routing.",
   "Sweep 03:21Z (Dec 4): search_posts_all with start_time and max_results 100 returned only 4 to 25 posts per OR query with a next_token even when the window was not exhausted, so window re-runs with end_time were needed (3 extra reads). Fleet-stack section still says forward to Bouncer; Bouncer is retired and the routine posts verified stack items to the Mini event bus instead, so the prompt text could be updated.",
-  "Roster review 2026-12-04: @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael each have 2 kept saves but fail the screen; owner may add them to avoid (config not editable here). The 14-day pruning keeps files from 2026-11-20."
+  "Roster review 2026-12-04: @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael each have 2 kept saves but fail the screen; owner may add them to avoid (config not editable here). The 14-day pruning keeps files from 2026-11-20.",
+  "Sweep 11:26Z (Dec 4): the roster List needed 2 pages (184 posts) to cover 8 hours on a busy Qwen4 day, so budget 2 list pages per sweep. Window re-runs with end_time returned 0 posts for all three groups, which suggests search_posts_all's next_token here does not mean more results; re-runs may be skippable when result_count is well under 25. The Fleet stack section still says forward to Bouncer while the run routes verified stack items to the Mini event bus."
  ],
  "errors": [],
  "follows_today": 0,
@@ -143,7 +144,7 @@
   "updated_at": "2026-12-01T10:30:00Z"
  },
  "horizon_triggered": [],
- "calls_day": "2026-12-03",
+ "calls_day": "2026-12-04",
  "roster_review_calls": 4,
  "follows_note": "2026-11-20 11:20Z sweep: no browser available, follows skipped (follow_mode browser).",
  "roster_review": {
@@ -163,6 +164,6 @@
   "sunday_drafts": false,
   "notes": "Run from the box; Friday so no drafts. Owner saves (30d) with 2+ kept saves and off roster: @0xCodez, @0xCodila (hype bait), @treg_ai (people-lookup product promo), @aibuilderclub_ (leak relay), @alexmichael (own-bot promo): all fail the screen, not added. Added @bertholomusai (2+ artifact posts) and @Machinedelusion (2 artifact posts), from sweep files, screened with 1 timeline read each. @javierbits had 2 measured posts but about 1 in 4 recent posts were bitcoin or meme, so skipped. No trial met promotion (14 days and 2+ sweep items since 2026-11-20). No doubt flags level 2+. No source leads added. Refreshed last_qualifying_post from sweep files. Pruned sweep files dated before 2026-11-20."
  },
- "follows_skipped": "2026-12-04T03:21Z sweep: no follows done (no browser). Central day Dec 3: 0 follows, 3 recommendations already logged; candidate @jundotkim listed in the sweep file only. Week Nov 30 to Dec 6: 6 of 15 follows.",
- "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-04 (X resets at 2026-12-05T00:00Z): 17 at 03:21Z sweep (1 list page, 4 roster OR searches plus 3 window re-runs, 1 bookmarks page, 1 horizon, 1 security, 1 discovery, 1 get_posts_by_ids for hydrate plus 8 rechecks, 4 reply searches) = 17 of 450. UTC day 2026-12-03 closed at 88 of 450."
+ "follows_skipped": "2026-12-04T11:26Z sweep: no follows done (no browser, follow_mode browser). Central day Dec 4: 0 follows, 1 recommendation (@jundotkim) logged. Week Nov 30 to Dec 6: 6 of 15 follows.",
+ "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-04 (X resets at 2026-12-05T00:00Z): 17 at the 03:21Z sweep, 4 in the 10:35Z roster review, 20 in the 11:26Z sweep (2 list pages, 4 roster OR searches plus 3 window re-runs, 1 security, 1 discovery, 1 horizon, 1 bookmarks page, 1 get_posts_by_ids hydrate with 8 rechecks, 5 reply searches) = 41 of 450. X showed 968 of 1000 shared reads left mid-sweep."
 }

@@ -1,0 +1,632 @@
+{
+ "ran_at": "2026-12-04T11:26:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-04T03:21:00Z",
+ "queries": 11,
+ "calls": 20,
+ "items": [
+  {
+   "title": "Strata runs Qwen4-35B-A3B at about 320 tok/s on one 24 GB RTX 3090 with 256K context, MTP and vision loaded",
+   "url": "https://x.com/superalesha/status/2128735068805812656",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A patched Strata build (v0.2.25 plus PR #7774, branch qwen4-opt) keeps all Qwen4 MoE experts in VRAM on a single RTX 3090 using Unsloth's UD-IQ4_XS GGUF with int8 KV cache, reaching 319.6 tok/s on code and 288.8 on prose with native MTP at 262K context, and about 2,500 to 3,000 tok/s prefill. The 20B n-gram table stays in system RAM and the vision tower runs on CPU, so a 2020-era 24 GB card can serve the new model with long context.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/alesha-pro/Strata",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+   ],
+   "vendor": "Strata (alesha-pro)",
+   "posted_at": "2026-12-04T06:16:05Z",
+   "metrics": {
+    "likes": 900,
+    "reposts": 41,
+    "quotes": 20,
+    "replies": 50,
+    "views": 34650
+   },
+   "confirmed_by": [
+    "@coldniko",
+    "@sudoingX"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-author numbers on a custom fork; one replier reports reproducing 310 tok/s, but nobody has posted an independent quality check of the IQ4_XS quant at full context.",
+    "source": "https://x.com/search?q=conversation_id%3A2128735068805812656"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers were enthusiastic; one said 310 tok/s reproduced, another reported about 38 tok/s on an 8 GB GTX 1080 with NVMe offload, and one shared Splash numbers on Apple silicon; a few asked for vision-tower VRAM swapping.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B on one DGX Spark: lossless BF16 recipes and a vLLM vs SGLang benchmark with DFlash2 speculative decoding",
+   "url": "https://x.com/bertholomusai/status/2128747690645479919",
+   "handle": "@bertholomusai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Kindling AI published MIT-licensed recipes that serve the official BF16 Qwen4-35B-A3B checkpoint with 1M context on its tessera engine: 43 tok/s single chat (90 total at 8 chats) on one DGX Spark and 146 tok/s on an RTX PRO 6000, with a 128K needle pass and vision on. A separate day-0 benchmark on one Spark in BF16 found SGLang with the DFlash2 draft fastest for single-user decode (48 median, 106.9 peak tok/s, versus about 27 for plain vLLM and 39 for vLLM with MTP).",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/kindlingai/recipes/tree/main/qwen4-35b-a3b/dgx-spark/1x/bf16-tessera",
+    "https://github.com/kindlingai/recipes/tree/main/qwen4-35b-a3b/rtx-pro-6000/1x/bf16-tessera",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2"
+   ],
+   "vendor": "Kindling AI",
+   "posted_at": "2026-12-04T07:06:14Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 4,
+    "views": 1209
+   },
+   "confirmed_by": [
+    "@ViC305"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Both sets of numbers are self-reported by small teams on day-0 builds; the benchmark post links no harness or raw logs.",
+    "source": null
+   }
+  },
+  {
+   "title": "Splash runs Qwen4-35B-A3B on Apple silicon day one, up to 232 tok/s on M5 Max and full 1M context on a 24 GB Mac mini",
+   "url": "https://x.com/inco_ai/status/2128743253319291340",
+   "handle": "@inco_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Inco's Splash app loads Qwen4-35B-A3B from any Unsloth or ggml-org GGUF or MLX 3 to 8-bit quant with vision and tool calls, reaching up to 232 tok/s on a 32-core M5 Max with RadixArk's DFlash2 draft and matching llama.cpp perplexity within 0.02%. QSA sparse attention plus KV offload to SSD lets the full 1M-token context run on a 24 GB Mac mini without swap.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "vendor": "Inco AI",
+   "posted_at": "2026-12-04T06:48:36Z",
+   "metrics": {
+    "likes": 123,
+    "reposts": 14,
+    "quotes": 5,
+    "replies": 11,
+    "views": 10717
+   },
+   "confirmed_by": [
+    "@CartwrightApp"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor benchmark; no download or docs link in the post itself.",
+    "source": null
+   }
+  },
+  {
+   "title": "Transformers.js author runs Qwen4-35B-A3B fully in the browser with custom WebGPU kernels, up to 100 tok/s on M4 Max",
+   "url": "https://x.com/xenovacom/status/2128717612825944424",
+   "handle": "@xenovacom",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Hugging Face's Joshua Lochner wrote custom WebGPU kernels so the new Qwen4 MoE runs entirely client-side in a browser tab, reporting up to 100 tok/s on an M4 Max, with a public demo to try.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "vendor": "Hugging Face (Transformers.js)",
+   "posted_at": "2026-12-04T05:06:43Z",
+   "metrics": {
+    "likes": 61,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 11,
+    "views": 2054
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Serving notes for Qwen4 on vLLM and SGLang: dedicated image tags, trust-remote-code, per-variant tokenizer and reasoning on by default",
+   "url": "https://x.com/alvarobartt/status/2128761235281719489",
+   "handle": "@alvarobartt",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Both engines need their dedicated qwen4 container tags (vllm/vllm-openai:qwen4, lmsysorg/sglang:qwen4) and --trust-remote-code because the tokenizer and chat encoding ship as external files; the tiktoken.model differs between the BF16 and FP8 checkpoints, and reasoning defaults to effort high with xhigh, high, low and off levels. Useful before standing the model up on a Spark or GPU box.",
+   "kind": "technique",
+   "evidence": "claim",
+   "links": [
+    "https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B",
+    "https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-04T08:00:03Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 3,
+    "views": 1428
+   },
+   "confirmed_by": [
+    "@SergioPaniego"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Practitioner notes without a link to the source of each point; check against the vLLM and SGLang Qwen4 recipes.",
+    "source": null
+   }
+  },
+  {
+   "title": "Tencent Hunyuan says Hy4 solved 52 open math problems, open-sources the HyProver agent swarm and releases all raw traces",
+   "url": "https://x.com/TencentHunyuan/status/2128698884457402507",
+   "handle": "@TencentHunyuan",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Tencent reports that its Hy4 model solved 52 problems from a 140-problem open-problem set, and 12 more with the HyProver agent swarm, including long-standing cases in convex geometry and PDEs. It released HyProver and all 416 raw chain-of-thought runs so others can check the solutions.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyprover",
+    "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/Results%20of%20benchmark%20HYM140"
+   ],
+   "vendor": "Tencent Hunyuan",
+   "posted_at": "2026-12-04T03:52:18Z",
+   "metrics": {
+    "likes": 207,
+    "reposts": 29,
+    "quotes": 12,
+    "replies": 20,
+    "views": 11205
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask how many solutions have independent human review or machine-checkable proofs; the problem set is Tencent's own and the repo carries no clear license.",
+    "source": "https://x.com/search?q=conversation_id%3A2128698884457402507"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly congratulations; several repliers praised releasing raw traces and asked for per-problem verification status, and a few Chinese-language replies were skeptical of a self-built leaderboard. Nobody reported checking a proof yet.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Gemini API adds mid-conversation system instructions: change instructions or add and remove tools at any turn while earlier turns stay cached",
+   "url": "https://x.com/_philschmid/status/2128766079128473762",
+   "handle": "@_philschmid",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A new system_input step lets developers steer an agent mid-session (for example plan then build), add tools on demand such as a newly connected MCP server, unlock tools after sign-in, or drop a tool during an outage, without breaking the cache for earlier turns. It is in preview on Gemini 4 Carbon, Neon and Hydrogen.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Google",
+   "posted_at": "2026-12-04T08:19:18Z",
+   "metrics": {
+    "likes": 99,
+    "reposts": 7,
+    "quotes": 4,
+    "replies": 26,
+    "views": 6267
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA's AnyFlow 2.0 paper distills video diffusion into few steps with distributional trajectory regression",
+   "url": "https://x.com/_akhaliq/status/2128752756387422376",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "AnyFlow 2.0 is a single-stage distillation method that applies trajectory and distribution supervision to the same on-policy student states, aiming to keep the teacher's diversity in few-step video generation, which earlier joint methods lost.",
+   "kind": "paper",
+   "evidence": "claim",
+   "links": [
+    "https://huggingface.co/papers/2612.05524"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-04T07:26:22Z",
+   "metrics": {
+    "likes": 97,
+    "reposts": 11,
+    "quotes": 0,
+    "replies": 18,
+    "views": 9419
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Paper only; no code or weights linked yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Kiln research model generates and locally edits artist-style low-poly meshes with clean topology",
+   "url": "https://x.com/Stefan_3D_AI/status/2128720807044255851",
+   "handle": "@Stefan_3D_AI",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Kiln generates artist-style triangle or quad meshes of up to 20,000 vertices, missing the face budget by 0.65% on average with no non-manifold edges on 250 test shapes, in about 15 s on an A800, and regenerates topology only in an edited region. Forty professional artists ranked it first in a blind comparison.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://dolphinqiao.github.io/kiln/"
+   ],
+   "vendor": "Kiln authors (Kaichun Qiao et al.)",
+   "posted_at": "2026-12-04T05:19:24Z",
+   "metrics": {
+    "likes": 376,
+    "reposts": 38,
+    "quotes": 0,
+    "replies": 6,
+    "views": 13564
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Paper only: the top replies point out there are no weights or code to try yet.",
+    "source": "https://x.com/search?q=conversation_id%3A2128720807044255851"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers liked local edits with stable topology but the most-liked reply notes there are no weights or code, and others asked where to try it.",
+    "tried": false,
+    "replies_read": 6
+   }
+  },
+  {
+   "title": "Alterra Labs post-trains Qwen3.8-27B from 35.7% to 92.4% on multi-year clinical EHR tasks, level with Opus 5.5 at under 2 cents a task",
+   "url": "https://x.com/alterralabsai/status/2128561205245886839",
+   "handle": "@alterralabsai",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Alterra Labs used SFT and RL on open Qwen3.8-27B to lift accuracy on long-horizon clinical EHR tasks from 35.7% to 92.4%, against 90.8% for Opus 5.5 and 12 to 24 points above five other frontier models, at under 2 cents a task, and described the training method in a thread. It shows a small open model specialized to one domain matching frontier accuracy.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Alterra Labs",
+   "posted_at": "2026-12-03T18:45:12Z",
+   "metrics": {
+    "likes": 619,
+    "reposts": 45,
+    "quotes": 10,
+    "replies": 24,
+    "views": 34699
+   },
+   "confirmed_by": [
+    "@ClementDelangue"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No weights, code or benchmark release; repliers note it is a single domain (anticoagulation) and ask how it generalizes.",
+    "source": "https://x.com/search?q=conversation_id%3A2128561205245886839"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers were impressed by the jump and the cost; several asked for weights or a GitHub link and how it holds up outside the trained EHR tasks, and one plans a small-scale replication.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Artificial Analysis: some models switch to terse 'caveman' reasoning only inside Codex and score lower there",
+   "url": "https://x.com/ArtificialAnlys/status/2128739624462012520",
+   "handle": "@ArtificialAnlys",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "In its Coding Agent Index harness comparisons, Artificial Analysis found GLM-5.3-Flash, GLM-5.3 and MiMo-V2.6 Pro and Flash reason in telegraphic fragments only when run in Codex, where they reason less and score lower than in other harnesses, although Codex's request does not ask for it. Harness choice can move a model's coding score.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-04T06:34:11Z",
+   "metrics": {
+    "likes": 230,
+    "reposts": 12,
+    "quotes": 15,
+    "replies": 47,
+    "views": 27306
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask whether reasoning effort defaults differ in Codex, which would explain the gap without any style effect.",
+    "source": "https://x.com/search?q=conversation_id%3A2128739624462012520"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers found it a useful warning about harness effects, cited Codex's large static prompt and tool prefix as a likely driver, and asked whether effort settings were matched; one reported seeing the same shift in their own runs.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Browser Use benchmark: open-weight Amazon Ergo ties Opus 5.5 at browser tasks for about a quarter of the cost",
+   "url": "https://x.com/browser_use/status/2128749745304932778",
+   "handle": "@browser_use",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "On Browser Use's agent benchmark, Amazon Ergo scored 76% at about 55 cents a task against 75% at $2.35 for Opus 5.5, with GPT-6.2 still ahead at 82%, making Ergo the strongest open-weight model it has tested for browser automation.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Browser Use",
+   "posted_at": "2026-12-04T07:14:24Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 10,
+    "views": 3110
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor's own benchmark; no task set or method link in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "LiteLLM returns the billed cost of Responses API calls in usage.cost",
+   "url": "https://x.com/LiteLLM/status/2128716599737913411",
+   "handle": "@LiteLLM",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Non-streaming /v1/responses requests through the LiteLLM proxy now carry the exact spend in usage.cost in the response body, matching the x-litellm-response-cost header and spend logs, so apps can track per-call cost without a second lookup.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/BerriAI/litellm/pull/55845"
+   ],
+   "vendor": "LiteLLM (BerriAI)",
+   "posted_at": "2026-12-04T05:02:41Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 469
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ggml v1.2.0 adds FP8 and NVFP4 scale-aware matmul APIs, an experimental HRX backend and wider CUDA, Vulkan and Metal work",
+   "url": "https://x.com/ggml_org/status/2128747766403002691",
+   "handle": "@ggml_org",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "The release adds ggml_mul_mat_ext and ggml_mul_mat_id_ext with per-tensor, channel or expert scales for FP8 and NVFP4, cleans up the FlashAttention sinks and bias API, adds an experimental HRX backend and RPC op discovery, and brings CUDA fusion, Vulkan FP8 matmul and Metal Neural Accelerator detection, the base for llama.cpp's next quant formats.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/ggml-org/ggml/releases/tag/v1.2.0"
+   ],
+   "vendor": "ggml",
+   "posted_at": "2026-12-04T07:06:32Z",
+   "metrics": {
+    "likes": 51,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 3,
+    "views": 1533
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "InternRobotics releases SageVLA-A2, a dual-arm VLA that follows new instructions without task-specific fine-tuning",
+   "url": "https://x.com/ModelScope2022/status/2128752940928434488",
+   "handle": "@ModelScope2022",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "SageVLA-A2 pairs a Qwen3.5-4B backbone with an 825M action expert that combines visual history, text reasoning and future-image prediction, so it can track progress and retry a failed grasp on ARX dual-arm robots from one base checkpoint. Five checkpoints (Base, wet-lab, bimanual and two sim-to-real) ship with code under CC BY-NC-SA 4.0.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.ai/collections/InternRobotics/SageVLA-A2"
+   ],
+   "vendor": "InternRobotics (Shanghai AI Lab)",
+   "posted_at": "2026-12-04T07:27:06Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 609
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face Hub now fully supports Lean, including rendering Lean files",
+   "url": "https://x.com/lvwerra/status/2128538561959862569",
+   "handle": "@lvwerra",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Lean proof files are now first-class on the Hugging Face Hub and render in the browser, making it easier to share and inspect formal proofs and the datasets behind recent AI math results.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-03T17:15:14Z",
+   "metrics": {
+    "likes": 178,
+    "reposts": 34,
+    "quotes": 3,
+    "replies": 6,
+    "views": 5851
+   },
+   "confirmed_by": [
+    "@LoubnaBenAllal1"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "Archive /workspace/x-ai-bookmarks has no kept save captured after 03:21Z (the only later record is the @americagov save, already rejected at 03:21Z). 1 get_users_bookmarks read (newest 20): all 20 already in seen_ids. No note sent to any agent.",
+ "list_posts_read": 184,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (95 posts) reached 05:30Z; page 2 (89 posts) reached 00:18Z, before since (03:21Z), so every list member is covered.",
+ "fallback_note": "4 OR searches over 204 curated off-list handles (minus @bot and @teortaxesTex) since 03:21Z returned 9, 14, 24 and 8 posts; groups 1, 2 and 4 stopped after since, so the gaps were re-run with end_time (3 reads, 0 posts each). Group 3's oldest result was 03:27Z.",
+ "discovery_note": "1 discovery search (huggingface.co, arxiv.org or github.com links plus release words, Qwen4 excluded, relevancy) returned listicles, spam and tiny repos; nothing kept. Second discovery search skipped.",
+ "deep_reads": 5,
+ "deep_read_note": "Reply searches (20 each) for Strata Qwen4 3090, Alterra clinical EHR, Kiln, Artificial Analysis Codex reasoning and Tencent HyMath. Community Notes not available via API (notes_via_api false) and no browser, so notes unchecked. Primary pages checked without X reads: GitHub API (Strata MIT, kindlingai/recipes MIT, Hyra-results NOASSERTION, ggml v1.2.0 notes, LiteLLM PR 55845 merged 2026-12-02T23:51Z), HF papers API (AnyFlow 2.0), Kiln project page.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the hydrate get_posts_by_ids call (likes now, earlier value in brackets): Qwen4-35B-A3B 17,401 (6,149), Antigravity Scientific Literature 1,651 (720), Flexion FUSE 548 (429), Zero-Cool-Mini 544 (329), FLUX 3.1 2,162 (493), OpenAI alignment 2,255 (1,111), Intent-1 841 (336), MiniMax M4 10,278 (98). All still up; no deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 03:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read item had a clip over 60 s (Strata 24 s, Kiln 43 s, Alterra 18 s). AnyFlow 2.0 (89 s) and Transformers.js (71 s) clips were not deep-read, so not analyzed.",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/Promirexy/status/2128708177331884505",
+   "matched": "always_forward agent tooling and supply chain: per Apiiro, fake Lighter and Aster trading MCP servers with botted GitHub stars drop a Windows stealer and clipboard hijacker when an agent connects. No such MCP server in stack.json; not posted to the bus. A reminder to vet unofficial MCP repos before connecting an agent."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/pbssubhash/status/2128745026385805727",
+   "reason": "Docker MCP Gateway CVE-2026-76092 (fixed v0.43.1) recirculated; already covered since 2026-12-02 and in threats.json."
+  },
+  {
+   "url": "https://x.com/sgegaed/status/2128812440867549278",
+   "reason": "gemini-mcp-tool CVE-2026-142216 recirculated; covered at 19:31Z Dec 3 and in threats.json."
+  },
+  {
+   "url": "https://x.com/pbssubhash/status/2128751643185607060",
+   "reason": "Browserbase Eve CVE-2026-142233 (fixed 0.2.3); Eve is not in stack.json and the lead is already in threats.json."
+  },
+  {
+   "url": "https://x.com/4tifysecurity/status/2128741165071474704",
+   "reason": "CVE-2026-115413 is the AWS API MCP Server OAuth audience bypass from the Oct 27 AWS bulletin (fixed 1.6.0), and the mcp-server-git GHSAs were fixed 2026-11-18 and covered Nov 27 and 29; no new fleet action."
+  },
+  {
+   "url": "https://x.com/KrzJablonski/status/2128762973711667661",
+   "reason": "Digest of Acronis cPanel plugin KEV CVE-2026-87887 (not in stack) and Linux Netfilter CVE-2026-139281 (covered at 23:32Z Dec 3)."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2128759912100430041",
+   "reason": "EDB AIDB MCP endpoint CVE-2026-141488; EDB not in stack.json, already in threats.json."
+  },
+  {
+   "url": "https://x.com/SiuHarry202601/status/2128801098618347812",
+   "reason": "SigNoz MCP CVE-2026-143959 and AgentCrew CVE-2026-144453; neither in stack.json, both in threats.json."
+  },
+  {
+   "url": "https://x.com/Afaq_iffi03/status/2128723503171977459",
+   "reason": "Langflow CVE-2026-128867; Langflow not in stack.json, already in threats.json."
+  },
+  {
+   "url": "https://x.com/disismohi/status/2128772900270276676",
+   "reason": "Filestash MCP OAuth open redirect CVE-2026-142275; Filestash not in stack.json."
+  },
+  {
+   "url": "https://x.com/Leewayicu/status/2128784973415280826",
+   "reason": "Leeway MCP 0.7.4 security release; a trading MCP server not on the fleet."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep: every security lead was either already covered or does not touch the fleet stack. No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/alesha-pro/Strata",
+   "why": "Kept item: custom CUDA inference engine running Qwen4 at about 320 tok/s on a 3090; MIT but single personal account with custom kernels and packing tools."
+  },
+  {
+   "url": "https://github.com/kindlingai/recipes",
+   "why": "Kept item: Qwen4 BF16 serving recipes for DGX Spark and RTX PRO 6000 on the tessera engine; MIT, small org created 2026-11-25."
+  },
+  {
+   "url": "https://github.com/Tencent-Hunyuan/Hyra-results",
+   "why": "Kept item: HyProver agent swarm and raw Hy4 math traces; license NOASSERTION, not clean MIT."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [
+   "@jundotkim"
+  ],
+  "candidates": [
+   {
+    "handle": "@jundotkim",
+    "why": "Active roster builder of oMLX with 3 kept items in 30 days, first-hand releases, no doubt flag of level 2+.",
+    "evidence": [
+     "https://x.com/jundotkim/status/2128682746923127137"
+    ]
+   }
+  ],
+  "note": "No browser available, so no follows performed (follow_mode browser). Logged @jundotkim as recommended in x-follows.json (Central day Dec 4: 1 of 3). @superalesha (12 kept items) is still trial, so not yet eligible."
+ },
+ "skipped": "Qwen4 reaction and quant posts (MiaAI_lab, sudoingX, witcheer Hermes voxel demo, loktar00, dhh, ashxhart TensorFold TFQ quants, Is36E transformers MPS 47 tok/s, ggerganov llama-server draft-mtp teaser, ben_burtenshaw architecture explainer, coldniko unreleased looped-transformer claims and benchmarks); OrcaRouter abliterated Qwen4 GGUF and MLX (abliteration, no new capability); MiniMax M4 on PostTrainBench and Boeing Bench (M4 covered); Replit post-quantum default and levelsio PQC jokes (not AI); SemiAnalysis Deepinfer (covered Dec 2 and 3); Nemotron 3.5 Super VL Indic (covered Nov 30); Crashtral workflow (covered); Bengio RL-safety theory paper (incentive model, no experiment); Antigravity macOS computer-use teardown (low engagement, no primary source); Hy3D ranking, Sakana miwo app and hiring posts, OpenAI ChatGPT hackathon and thsottiaux prize, HF Hub wrapped, Command Code Beam free tier, Spark-X2.6 hackathon, Notion setups thread, Latent Space funding recap, Amp spinout podcast; c_valenzuelab '2026 so far' image (no text to verify); Senate Nvidia hearing commentary; discovery spam and listicles."
+}
