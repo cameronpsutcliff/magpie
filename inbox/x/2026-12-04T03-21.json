@@ -1,0 +1,505 @@
+{
+ "ran_at": "2026-12-04T03:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-03T23:32:00Z",
+ "queries": 12,
+ "calls": 17,
+ "items": [
+  {
+   "title": "Alibaba releases Qwen4-35B-A3B: Apache-2.0 multimodal MoE with 3B active parameters, 1M context and day-0 local runtimes",
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "handle": "@Alibaba_Qwen",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "The first open Qwen4 model is a native image, video and text MoE (35B backbone, 3B active, plus a 20B n-gram embedding table and a 2B MTP head) with a 1M-token context, which Artificial Analysis scores 25 on its Intelligence Index, the highest under 150B parameters, at about $0.55 per task. Unsloth GGUFs run it in about 18 GB of RAM, SGLang reports 104 tok/s decode on DGX Spark and 512 tok/s on an RTX 5090, and vLLM, Transformers 5.26, llama.cpp, oMLX 0.8.5 and LM Studio support it on day 0.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://modelscope.cn/models/Qwen/Qwen4-35B-A3B",
+    "https://huggingface.co/blog/qwen4",
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "https://recipes.vllm.ai/Qwen/Qwen4-35B-A3B",
+    "https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B",
+    "https://github.com/jundot/omlx/releases/tag/v0.8.5",
+    "https://www.qwencloud.com/models/qwen4-35b-a3b"
+   ],
+   "vendor": "Alibaba Qwen",
+   "posted_at": "2026-12-04T02:06:17Z",
+   "metrics": {
+    "likes": 6149,
+    "reposts": 1191,
+    "quotes": 813,
+    "replies": 476,
+    "views": 269413
+   },
+   "confirmed_by": [
+    "@UnslothAI",
+    "@vllm_project",
+    "@sgl_project",
+    "@huggingface",
+    "@LysandreJik",
+    "@mervenoyann",
+    "@lmstudio",
+    "@jundotkim",
+    "@ModelScope2022",
+    "@lightseekorg",
+    "@arena",
+    "@ArtificialAnlys",
+    "@Teknium",
+    "@aitrackerbot"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier who read the shard headers notes the files hold about 57B parameters (113.7 GB repo, about 41 GB of it the n-gram table), so the 35B headline understates disk and host-RAM needs; Artificial Analysis also flags a small HLE-Diamond regression.",
+    "source": "https://x.com/search?q=conversation_id%3A2128672205282435077%20tensorquay"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers celebrated a 3B-active open model beating a dense 27B on DeepSWE and asked mostly about VRAM; one posted a quick M5 Ultra run, one pointed out the 57B on-disk size, and one noted memory bandwidth becomes the limit at full 1M context.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Google DeepMind adds verifiable table extraction and citation checking to the Antigravity Scientific Literature plugin",
+   "url": "https://x.com/antigravity/status/2128651542769115552",
+   "handle": "@antigravity",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Antigravity's Scientific Literature plugin can now turn PDFs, figures and Excel supplements into tables where every cell links back to its exact source, and it checks citations against available full texts. DeepMind evaluated curation across 1,036 papers without LLM auto-raters, and The Sainsbury Laboratory used it to grow a plant immune-receptor database by 85% (481 to 891 entries) in under a week.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-04T00:44:10Z",
+   "metrics": {
+    "likes": 720,
+    "reposts": 73,
+    "quotes": 10,
+    "replies": 33,
+    "views": 36182
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Researchers liked cell-level source links and the no-auto-rater evaluation and planned small spot-check trials; many other replies were unrelated complaints about Antigravity quotas, the removed Argon model and CLI bugs, and one asked for a cross-paper synthesis benchmark.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Flexion launches FUSE, an RL-in-simulation skill factory for humanoids, with Reflect v1.5 reaching 96% real-robot success",
+   "url": "https://x.com/FlexionAI/status/2128534739661255030",
+   "handle": "@FlexionAI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Flexion says its Unified Skill Engine trains robot skills with reinforcement learning purely in simulation, cutting time to a new skill from months to days, and its blog reports one sim-to-real correction loop lifting real-robot success from 85% to 96% and closing an out-of-distribution pose gap from 73 to 4 points. Skills ship in Reflect v1.5 across more than a dozen embodiments at customer sites.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning"
+   ],
+   "vendor": "Flexion",
+   "posted_at": "2026-12-03T17:00:02Z",
+   "metrics": {
+    "likes": 429,
+    "reposts": 62,
+    "quotes": 35,
+    "replies": 14,
+    "views": 50898
+   },
+   "confirmed_by": [
+    "@GChongkai"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Numbers come only from the company blog with no paper, code or third-party test, and one replier argued RL in simulation is not a new paradigm.",
+    "source": "https://x.com/search?q=conversation_id%3A2128534739661255030%20TrueAIHound"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most of the 14 replies praised the cost and transfer claims; one questioned the 'new paradigm' framing and others asked whether the numbers are plausible, with nobody reporting a test.",
+    "tried": false,
+    "replies_read": 14
+   },
+   "video": {
+    "duration_s": 105,
+    "shows": "A montage of humanoid robots doing warehouse, office and kitchen tasks, intercut with massively parallel simulation grids and a test-tube manipulation clip, ending on the flexion.ai card.",
+    "worth_watching": false,
+    "why": "A sizzle reel with no on-screen numbers, method or uncut task run; the blog carries the substance.",
+    "learn": [
+     "Flexion trains skills in large parallel simulation",
+     "the same skills appear on several humanoid embodiments"
+    ],
+    "audience": "Robotics practitioners curious about sim-to-real at scale; read the blog instead.",
+    "thumbnail": "https://pbs.twimg.com/media/HYoRXFqWgAETbHO.jpg"
+   }
+  },
+  {
+   "title": "Blackfrost releases Zero-Cool-Mini, an open cybersecurity fine-tune of Inkling-2-Mini tuned not to refuse defensive work",
+   "url": "https://x.com/Blackfrost_AI/status/2128608228909228147",
+   "handle": "@Blackfrost_AI",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Zero-Cool-Mini is an open-weight Inkling-2-Mini fine-tune for authorized security work such as YARA and Sigma rules, detection engineering and red-team tasks, with native tool use and 262K context; the author reports 10/10 with no refusals on a 10-task cyber set and 91.67% on a 12-task secure-coding set. Community EXL3 and GGUF quants fit it on 24 to 32 GB GPUs, and it runs on a DGX Spark.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Blackfrost-Research/Zero-Cool-Mini"
+   ],
+   "vendor": "Blackfrost Research",
+   "posted_at": "2026-12-03T21:52:04Z",
+   "metrics": {
+    "likes": 329,
+    "reposts": 37,
+    "quotes": 6,
+    "replies": 28,
+    "views": 10095
+   },
+   "confirmed_by": [
+    "@ViC305"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The benchmarks are the author's own very small suites (10 and 12 tasks) with no independent evaluation, and the launch post is framed as a promotional jab at frontier labs.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies were mostly movie references and hype; practical questions covered MLX builds, download size (about 20 GB) and running on a DGX Spark, with one builder comparing it to his own cyber model and nobody posting test results.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Artificial Analysis: Inkling 2 Mini matches Qwen3.8 27B on intelligence but runs agentic workloads 1.6x faster on DGX Spark in NVFP4",
+   "url": "https://x.com/ArtificialAnlys/status/2128681422991040986",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Artificial Analysis measured that Thinking Machines' Inkling 2 Mini MoE and dense Qwen3.8 27B tie on its Intelligence Index, but Inkling 2 Mini completes the same agentic workloads 1.6x faster on an NVIDIA DGX Spark at NVFP4 precision, a practical data point for choosing a local agent model on Spark-class hardware.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-04T02:42:54Z",
+   "metrics": {
+    "likes": 52,
+    "reposts": 0,
+    "quotes": 2,
+    "replies": 5,
+    "views": 6141
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Thread gives the ratio but no per-task timings or batch settings in the lead post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Artificial Analysis refreshes its AA-Video-Editing benchmark to v1.2 with 89 harder prompts; Wan 3.0 leads by 40 Elo",
+   "url": "https://x.com/ArtificialAnlys/status/2128653360329093465",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The video-editing-with-audio benchmark now adds 89 harder edit prompts and rests on more than 129,000 private human preference votes over 217 source clips, with only 5% of prompts public to limit contamination. Wan 3.0 leads by 40 Elo, while Gemini Omni Flash 1.2, Hyperflow H3 and Seedance 2.5 are statistically tied behind it, with Gemini Omni Flash 1.2 about half Wan's price at $6.26 per minute.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-04T00:51:24Z",
+   "metrics": {
+    "likes": 43,
+    "reposts": 4,
+    "quotes": 4,
+    "replies": 14,
+    "views": 7785
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Octen Search Premier debuts first on the Artificial Analysis Search Index at 86, with 94% on a hard BrowseComp subset",
+   "url": "https://x.com/ArtificialAnlys/status/2128667649391611940",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Run as the web_search tool for GPT-5.6 Luna in the Stirrup harness over 1,700 search tasks, Octen's new Premier endpoint scored 86 (first of 27 providers, 3 points above Parallel and Keenable) at about 0.58 s per search and $0.037 per task, with 94% on a 200-question hard BrowseComp subset and 90 F1 on DeepSearchQA.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Octen",
+   "posted_at": "2026-12-04T01:48:11Z",
+   "metrics": {
+    "likes": 44,
+    "reposts": 2,
+    "quotes": 3,
+    "replies": 16,
+    "views": 7443
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hermes Agent can mark an MCP server trust: untrusted so its tool calls need approval, with per-chat spend limits",
+   "url": "https://x.com/witcheer/status/2128672637719122195",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Setting trust: untrusted on a server under mcp_servers in the Hermes config (default is full) makes tool calls from that server pause for Allow Once, Session or Always approval, and tool_costs plus spend_limit cap per-chat spend on paid MCP servers, a safer default for third-party Gmail, GitHub or Linear servers.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp"
+   ],
+   "vendor": "Nous Research",
+   "posted_at": "2026-12-04T02:08:00Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 3,
+    "quotes": 2,
+    "replies": 5,
+    "views": 1549
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post says read-only tools (readOnlyHint) run without prompting, but the official Hermes MCP docs say every tool call on an untrusted server asks, including readOnlyHint tools, and that /yolo or approvals.mode off skips the prompt.",
+    "source": "https://hermes-agent.nousresearch.com/docs/user-guide/features/mcp"
+   }
+  },
+  {
+   "title": "ZJU's Orbit: open infrastructure to run, observe and evaluate agents across benchmark families, paired with HarnessGrad self-improvement",
+   "url": "https://x.com/zxlzr/status/2128681252702343210",
+   "handle": "@zxlzr",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Orbit (MIT) gives one place to run agent experiments across benchmark families via adapters, including Harbor-compatible task formats, schedule them over multiple machines, and inspect trajectories, logs and evaluation evidence; with HarnessGrad it supports experiments where agents iteratively improve their own working strategies.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/zjunlp/Orbit",
+    "https://github.com/zjunlp/HarnessGrad"
+   ],
+   "vendor": "Zhejiang University (ZJUNLP)",
+   "posted_at": "2026-12-04T02:42:14Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 106
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "The Grill, an open LLM-serving benchmark harness, now waits for GPU cool-down and aborts runs that overheat",
+   "url": "https://x.com/plotarmordev/status/2128678266475069597",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The Grill (Apache-2.0), which tells you whether a change made an LLM server faster, now reads nvidia-smi or any sensor command, waits for the GPU to cool before each run and stops runs that overheat, so thermal throttling cannot make a good change look slower; a new audit also reruns the baseline and refuses to name a winner if it drifted.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/plotarmordev/thegrill"
+   ],
+   "vendor": "plotarmordev",
+   "posted_at": "2026-12-04T02:30:22Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 238
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "BackgroundErase releases BEN3, an MIT-licensed background-removal model for images and video built on DINOv3",
+   "url": "https://x.com/Machinedelusion/status/2128657286319018027",
+   "handle": "@Machinedelusion",
+   "group": "opensource",
+   "origin": "discovery",
+   "summary": "BEN3 produces clean transparent cutouts from images and video using a DINOv3 encoder, with MIT-licensed weights on Hugging Face; the stronger full fusion model stays behind the company's API.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/PramaLLC/BEN3"
+   ],
+   "vendor": "BackgroundErase (PramaLLC)",
+   "posted_at": "2026-12-04T01:07:00Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 348
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Zo-1 paper: a 0.52M-parameter closed-form operator beats a foundation model on 86 of 92 single-cell perturbation comparisons",
+   "url": "https://x.com/AIbreakingnew/status/2128641039787327730",
+   "handle": "@AIbreakingnew",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Zo Labs reports that Zo-1, which relies on retrieval rather than a pretraining corpus and is fitted in closed form in about six seconds on a CPU, beat a released single-cell foundation model on 86 of 92 paired perturbation-prediction comparisons.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.04139"
+   ],
+   "vendor": "Zo Labs",
+   "posted_at": "2026-12-04T00:02:26Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 6
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Surfaced by an aggregator account; results are the authors' own and not yet independently reproduced.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/americagov/status/2128537758327054652",
+   "reason": "Not AI: a US government account greeting post with no AI content (Politics/Memes/Other)."
+  }
+ ],
+ "saved_note": "1 get_users_bookmarks read (newest 20): 19 already in /workspace/x-ai-bookmarks (seen_ids and archive); 1 new save (@americagov 'Hello, America') rejected as not AI. No note sent to any agent.",
+ "list_posts_read": 83,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (83 posts) reached back to 23:06Z, before since (23:32Z), so every list member is covered with one page.",
+ "fallback_note": "4 OR searches over curated off-list handles since 23:32Z returned 4, 13, 25 and 10 posts; for groups 2 to 4 the oldest result was after since, so the uncovered windows were re-run with end_time (3 more reads, 1, 2 and 1 posts), and all groups now reach since. Group 1's oldest result was 23:37Z (5 minutes after since); not re-run.",
+ "discovery_note": "1 discovery search (huggingface.co, arxiv.org or github.com links plus release words, Qwen4 excluded, relevancy) surfaced BEN3 and Zo-1 (kept) plus already-covered Molmo 3, MolmoWeb 2 and SOV-Omni-1-Mini and low-signal or promotional posts. Second discovery search skipped.",
+ "deep_reads": 4,
+ "deep_read_note": "Reply searches (20 each) for Qwen4-35B-A3B, Antigravity Scientific Literature, Flexion FUSE and Zero-Cool-Mini. Community Notes not available via API (notes_via_api false) and no browser, so notes unchecked. Primary pages checked without X reads: HF model API (Qwen4 created 2026-12-03T02:45Z, apache-2.0; BEN3 mit), GitHub API (Orbit MIT, thegrill Apache-2.0), arXiv 2612.04139, Flexion blog, Hermes MCP docs.",
+ "rechecks": 8,
+ "recheck_notes": "Re-checked in the candidate get_posts_by_ids call (likes now, earlier value in brackets): Anthropic Terraform provider 3,615 (1,154), Hermes OpenShell 412 (224), Revenue Bench 116 (92), Molmo 3 589 (312), MedGemma 2 2,250 (1,334), MiniCPM5 1,309 (491), Crashtral 2,511 (787), PQC joint statement 15,354 (10,857). All still up; no deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 23:32Z returned 0 posts. No trigger.",
+ "videos": 1,
+ "video_note": "Analyzed Flexion's 105 s FUSE clip (deep-read, over 60 s) from a frame contact sheet: a montage, not worth watching. Other deep-read items had no clip over 60 s.",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/DFIR_Radar/status/2128671478380196235",
+   "matched": "always_forward agent tooling: K7 Labs research on malicious SKILL.md agent-skill packages (hidden instructions, base64 links, bundled scripts that fetch shellcode or plant SSH backdoors; sample SHA256s published). No CVE or named package on the fleet; not posted to the bus. Useful as a reminder to vet third-party skills before install."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/JeffLiford/status/2128656231703175571",
+   "reason": "About 22 GitHub npm malware advisories (rjs-biginteger, logs-dump, vue-easy-player and others) published 23:11Z to 00:17Z; obscure packages not in stack.json, not agent tooling."
+  },
+  {
+   "url": "https://x.com/cognition/status/2128635493868814523",
+   "reason": "Cognition and Box post-quantum migration notes; PQC transition already handled in earlier sweeps, no new fleet action."
+  },
+  {
+   "url": "https://x.com/ainewssmoothie/status/2128678243012071479",
+   "reason": "Anecdote of Claude Code spotting a cryptominer on a user's Mac; no advisory or affected component."
+  },
+  {
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "reason": "Recirculation of Anthropic's logic-bug research (macOS CVE-2026-43783 already patched); covered at 15:26Z."
+  }
+ ],
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep: no new verified CVE, security issue or breaking change touching the fleet stack. No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/zjunlp/Orbit",
+   "why": "Agent experimentation and evaluation infrastructure (kept item); MIT license but academic org account, untested."
+  },
+  {
+   "url": "https://github.com/plotarmordev/thegrill",
+   "why": "LLM-serving benchmark harness that now handles GPU thermals (kept item); Apache-2.0, not MIT, personal account."
+  },
+  {
+   "url": "https://huggingface.co/Blackfrost-Research/Zero-Cool-Mini",
+   "why": "Zero-refusal cybersecurity fine-tune of Inkling-2-Mini (kept item); not a repo but untrusted weights from a small org; test only if the owner wants a local cyber model."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [],
+  "candidates": [
+   {
+    "handle": "@jundotkim",
+    "why": "Active roster builder of oMLX shipping measured Apple-silicon releases (0.8.5 with day-0 Qwen4 today); 3 earlier kept items plus today's confirmation, first-hand, no doubt flag 2+.",
+    "evidence": [
+     "https://x.com/jundotkim/status/2128682746923127137"
+    ]
+   }
+  ],
+  "note": "No browser available and follows not performed. Central day is still Dec 3 and three recommendations were already logged today (follows_per_day cap), so the candidate is listed here only and not written to x-follows.json."
+ },
+ "skipped": "Qwen4 day-0 partner and reaction posts merged into the Qwen4 item (vLLM, SGLang/RadixArk NVFP4 and DFlash2, Unsloth, Transformers 5.26, HF blog, LM Studio, Llama app, TokenSpeed, oMLX, Arena, Tenstorrent P150 quant, superalesha and ViC305 hype threads, teortaxesTex comparison); DeepSeek systemic-risk release policy (already skipped as company policy at 11:17Z); vLLM-Omni first anniversary; MiniCPM5 community benchmark quotes (covered); Agent Infra Index open-sourced (0 engagement, low signal); Datasette video (YouTube, not touched); AA personality twins (PersonalityBench covered); HamelHusain DeepSWE trace commentary; TheTuringPost world-model paper roundup; fal Cowbell music game demo; Omarchy 4.6 gaming (not AI); Gemini 4 SF event, Fireworks buildathon, GitHub Copilot livestream, PyTorchCon CFP, Amp credit giveaway, Built with Claude Japan winners; hiring posts (alphaXiv, Hark, Latent Space); Senate hearing and Nebius lawsuit posts (politics and business); teortaxesTex politics and opinion; Replit and Snowflake marketing."
+}
