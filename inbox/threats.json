@@ -247,6 +247,129 @@
     {"url": "https://github.com/advisories/GHSA-j5c4-vm7j-gjf2", "name": "GHSA-j5c4-vm7j-gjf2"},
     {"url": "https://github.com/advisories/GHSA-6j9r-p7q3-pvv7", "name": "GHSA-6j9r-p7q3-pvv7 (remote-harness-mcp)"}
    ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142226",
+   "source": "NVD",
+   "title": "DeepSeek Harness experimental inspector RCE via unauthenticated CDP WebSocket and DNS rebinding (CVE-2026-142226)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Through 0.2.3-alpha.3. A malicious web page or local process can reach the inspector's CDP endpoint and call Runtime.evaluate in the host Node.js process. Published to NVD 2026-12-02 via VulnCheck.",
+   "also": [
+    {"url": "https://www.vulncheck.com/advisories/deepseek-harness-experimental-inspector-through-0.2.3-alpha.3-rce-via-unauthenticated-cdp-websocket", "name": "VulnCheck advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144586",
+   "source": "NVD",
+   "title": "LangBot MCP stdio workspace staging symlink flaw lets sandboxed code clobber host files (CVE-2026-144586)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "LangBot through 4.11.9. Code inside the Box sandbox swaps path components for symlinks so host rmtree/copytree hit arbitrary host paths. Agent sandbox escape class.",
+   "also": [
+    {"url": "https://www.vulncheck.com/advisories/langbot-through-4.11.9-symlink-following-via-mcp-stdio-workspace-staging", "name": "VulnCheck advisory"},
+    {"url": "https://github.com/langbot-app/LangBot/pull/3284", "name": "LangBot fix PR"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144453",
+   "source": "NVD",
+   "title": "AgentCrew resolves malicious MCP tool schema $ref values, enabling SSRF and local credential file reads (CVE-2026-144453)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "AgentCrew before 0.25.1. A malicious MCP server returns inputSchema $ref pointers to local files or metadata endpoints that the client resolves via jsonref without user approval.",
+   "also": [
+    {"url": "https://github.com/saigontechnology/AgentCrew/releases/tag/v0.25.1", "name": "AgentCrew v0.25.1 release"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143959",
+   "source": "NVD",
+   "title": "SigNoz signoz-mcp-server forwards its SigNoz API key to attacker-chosen host via X-SigNoz-URL header (CVE-2026-143959)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Before 0.18.0, unauthenticated. Companion SSRF is CVE-2026-143958. MCP server credential exfiltration.",
+   "also": [
+    {"url": "https://github.com/SigNoz/signoz-mcp-server/security/advisories/GHSA-rhr9-6wcm-f9cj", "name": "SigNoz repo advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141488",
+   "source": "NVD",
+   "title": "EDB AIDB MCP endpoint accepts any password when pg_hba uses peer, trust or ident, allowing SQL as the admitted role (CVE-2026-141488)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "AIDB 7.7.0 through 7.8.0, fixed in 7.9.0. Rated critical in GHSA mirror.",
+   "also": [
+    {"url": "https://www.enterprisedb.com/docs/security/advisories/cve2026141488/", "name": "EDB security advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
+   "source": "NVD",
+   "title": "Microsoft Copilot server-side request forgery allows privilege elevation over a network (CVE-2026-118743)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Microsoft-issued CVE, minimal public detail. GHSA mirror rates it critical. NVD status Awaiting Analysis.",
+   "also": [
+    {"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743", "name": "MSRC update guide"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144452",
+   "source": "NVD",
+   "title": "greptimedb-mcp-server read-only mode bypass lets prompt-injected SQL stack writes and drops (CVE-2026-144452)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Before 0.6.2. Write statements hidden behind comment markers inside string literals pass security_gate; NVD description cites prompt injection as the delivery path.",
+   "also": [
+    {"url": "https://github.com/GreptimeTeam/greptimedb-mcp-server/releases/tag/v0.6.2", "name": "v0.6.2 release"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142134",
+   "source": "NVD",
+   "title": "AWS HealthOmics MCP Server workflow linting runs code from crafted workflow bundles (CVE-2026-142134)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "aws-healthomics-mcp-server before 0.1.10. Uncontrolled search path element.",
+   "also": [
+    {"url": "https://aws.amazon.com/security/security-bulletins/2026-208-aws/", "name": "AWS security bulletin"},
+    {"url": "https://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp", "name": "awslabs/mcp repo advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136957",
+   "source": "NVD",
+   "title": "Sonatype Nexus Repository 3 Hugging Face proxy with XET lets unauthenticated attackers poison cached model content (CVE-2026-136957)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Download token not bound to content address, so other clients may receive wrong content. XET support is off by default. Model supply-chain risk for orgs proxying Hugging Face.",
+   "also": [
+    {"url": "https://support.sonatype.com/hc/en-us/articles/57946781755283/", "name": "Sonatype advisory"}
+   ]
+  },
+  {
+   "url": "https://www.endorlabs.com/learn/aartex-ai-pentest-agent-prompt-injection-rce-ghsa-9fqx-7xv3-gj58",
+   "source": "Endor Labs",
+   "title": "ARTEX AI pentest agent: one sentence on a scanned site triggers prompt injection to RCE and cross-client credential theft (GHSA-9fqx-7xv3-gj58)",
+   "added": "2026-12-04",
+   "by": "grok-scout",
+   "official": false,
+   "note": "Reproduced PoC by Endor Labs, blog dated 2026-12-03; repo GHSA published 2026-12-01. ARTEX 0.7.0 and earlier, fixed in 0.7.1 with per-task sandboxing. Built-in prompt injection defense was on during the attack.",
+   "also": [
+    {"url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58", "name": "ARTEX repo advisory"},
+    {"url": "https://x.com/BursaMatus/status/2128778153338265635", "name": "X chatter"}
+   ]
   }
  ]
 }
