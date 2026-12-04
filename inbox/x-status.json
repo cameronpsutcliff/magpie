@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T03:21:00Z",
- "job": "sweep",
+ "updated_at": "2026-12-04T10:35:00Z",
+ "job": "roster",
  "prompt": "v6.1",
  "calls_used_today": 17,
  "notes_via_api": false,
@@ -22,7 +22,7 @@
  },
  "roster": {
   "active": 81,
-  "trial": 64,
+  "trial": 66,
   "retired": 9,
   "note": "accounts total incl curated entries in x-roster.json"
  },
@@ -118,16 +118,17 @@
   "Sweep 11:17Z Dec 3: inbox/stack.json has no Tailscale or OpenSSH entries, yet every fleet machine runs Tailscale (X25519 WireGuard) and SSH. The NSA post-quantum advisory (Dec 2) and Tailscale v1.106.3 ML-KEM handshakes made both fleet-relevant today; suggest adding Tailscale, OpenSSH and TLS/ACME stacks with per-machine versions so crypto leads can be matched. Also, X search pagination returned next tokens on small result pages; earlier runs found second pages empty, so second pages were skipped.",
   "Sweep 15:26Z Dec 3: theo's 'Gemini 4 Carbon now in the Gemini app' post drew 2,000+ likes but replies (including a Google product reply) say Carbon had been live in the app for about 36 days; consumer-app availability posts from third parties are weak novelty signals. Also, search_posts_all ignored min_likes:100 in the discovery query (all results were near-zero engagement), so the discovery search returned spam; suggest discovery via quotes of roster posts instead.",
   "Sweep 19:31Z Dec 3: the Magpie roster List produced 188 posts in about 6 hours today (two pages needed), so one page per sweep no longer reaches since on busy days; budget for 2 list pages. Also, the run instructions route verified stack-touching security leads to the Mini event bus while the prompt's Fleet stack section still says to forward to Bouncer via security_forwarded; suggest aligning the prompt with the bus routing.",
-  "Sweep 03:21Z (Dec 4): search_posts_all with start_time and max_results 100 returned only 4 to 25 posts per OR query with a next_token even when the window was not exhausted, so window re-runs with end_time were needed (3 extra reads). Fleet-stack section still says forward to Bouncer; Bouncer is retired and the routine posts verified stack items to the Mini event bus instead, so the prompt text could be updated."
+  "Sweep 03:21Z (Dec 4): search_posts_all with start_time and max_results 100 returned only 4 to 25 posts per OR query with a next_token even when the window was not exhausted, so window re-runs with end_time were needed (3 extra reads). Fleet-stack section still says forward to Bouncer; Bouncer is retired and the routine posts verified stack items to the Mini event bus instead, so the prompt text could be updated.",
+  "Roster review 2026-12-04: @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael each have 2 kept saves but fail the screen; owner may add them to avoid (config not editable here). The 14-day pruning keeps files from 2026-11-20."
  ],
  "errors": [],
  "follows_today": 0,
  "last_roster_review": {
-  "date": "2026-12-01",
-  "reads": 1,
-  "added": 0,
-  "promoted": 5,
-  "retired": 1
+  "date": "2026-12-04",
+  "reads": 4,
+  "added": 2,
+  "promoted": 0,
+  "retired": 0
  },
  "x_list": {
   "id": "2113850075931713585",
@@ -136,37 +137,31 @@
   "owner": "@CameronSutcliff",
   "owner_id": "1521986356721123328",
   "private": true,
-  "member_count": 146,
+  "member_count": 148,
   "members": "every trial/active entry in inbox/x-roster.json (x_user_id, on_list)",
   "created_at": "2026-10-24T04:35:00Z",
   "updated_at": "2026-12-01T10:30:00Z"
  },
  "horizon_triggered": [],
  "calls_day": "2026-12-03",
- "roster_review_calls": 1,
+ "roster_review_calls": 4,
  "follows_note": "2026-11-20 11:20Z sweep: no browser available, follows skipped (follow_mode browser).",
  "roster_review": {
-  "ran_at": "2026-12-01T10:30:00Z",
-  "reads_used": 1,
-  "added": 0,
-  "promoted": [
-   "@sageai_official",
-   "@zxlzr",
-   "@yining_hong",
-   "@ClementDelangue",
-   "@wei_wang"
+  "ran_at": "2026-12-04T10:35:00Z",
+  "reads_used": 4,
+  "list_writes": 2,
+  "added": [
+   "@bertholomusai",
+   "@Machinedelusion"
   ],
-  "retired": [
-   "@ElorianAI"
-  ],
+  "promoted": [],
+  "retired": [],
   "flagged": [
-   "@plotarmordev: 1 doubt flag level 2+ in 30 days (retire threshold is 2)",
-   "@StefanoErmon: last qualifying 2026-10-19, retire line 2026-12-03",
-   "@jyangballin and @yufan_zhuang: last qualifying 39 days ago",
-   "@JensenHuang and @ssi: stale but owner_requested, never auto-retired"
+   "@JensenHuang and @ssi: stale but owner_requested/owner_follow, never auto-retired",
+   "@_catwu, @trq212 reach 45 days 2026-12-08; @yufan_zhuang and @jyangballin reach 45 days 2026-12-07"
   ],
   "sunday_drafts": false,
-  "notes": "Run from the box; Tuesday so no drafts. Owner saves (30d): 2+ kept saves for @0xCodez, @treg_ai, @aibuilderclub_ (declined earlier) and @0xCodila (engagement-bait hype posts, not added); others already on roster. Promoted 5 trials with 2+ sweep items in the kept files. Retired @ElorianAI (verified with 1 get_users_posts read) and removed from the List. No candidates searched. No source leads added. Pruned sweep files dated before 2026-11-17."
+  "notes": "Run from the box; Friday so no drafts. Owner saves (30d) with 2+ kept saves and off roster: @0xCodez, @0xCodila (hype bait), @treg_ai (people-lookup product promo), @aibuilderclub_ (leak relay), @alexmichael (own-bot promo): all fail the screen, not added. Added @bertholomusai (2+ artifact posts) and @Machinedelusion (2 artifact posts), from sweep files, screened with 1 timeline read each. @javierbits had 2 measured posts but about 1 in 4 recent posts were bitcoin or meme, so skipped. No trial met promotion (14 days and 2+ sweep items since 2026-11-20). No doubt flags level 2+. No source leads added. Refreshed last_qualifying_post from sweep files. Pruned sweep files dated before 2026-11-20."
  },
  "follows_skipped": "2026-12-04T03:21Z sweep: no follows done (no browser). Central day Dec 3: 0 follows, 3 recommendations already logged; candidate @jundotkim listed in the sweep file only. Week Nov 30 to Dec 6: 6 of 15 follows.",
  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-04 (X resets at 2026-12-05T00:00Z): 17 at 03:21Z sweep (1 list page, 4 roster OR searches plus 3 window re-runs, 1 bookmarks page, 1 horizon, 1 security, 1 discovery, 1 get_posts_by_ids for hydrate plus 8 rechecks, 4 reply searches) = 17 of 450. UTC day 2026-12-03 closed at 88 of 450."
