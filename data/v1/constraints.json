@@ -1,6 +1,6 @@
 {
  "schema": "magpie.constraints/1",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "layers": {
   "training": "Training runs and compute",
   "publishing": "Publishing model weights",
@@ -15,43 +15,43 @@
   {
    "id": "d73042d2bec4",
    "key": "policy:url:digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
-   "headline": "EU AI Act ban hits nudification apps and app stores",
+   "headline": "EU AI Act bans nudification AI systems and queries app stores",
    "title": "EU ban on AI ‘nudification' apps starts to apply",
-   "harder": "AI systems that generate non-consensual sexually explicit content or child sexual abuse material cannot be placed on the EU market, put into service, or used in the EU, and Google Play, the Apple App Store, Google Search, and Meta face formal Digital Services Act inquiries.",
+   "harder": "AI systems generating non-consensual sexually explicit content or child sexual abuse material cannot be marketed, put into service, or used in the EU, with fines up to €35 million or 7% of worldwide annual turnover.",
    "quote": "Such AI systems cannot be placed on the market of the European Union, put into service, or used in the EU.",
-   "who": "AI providers, EU users, app stores, search engines, and Meta",
-   "why": "Violations carry fines of up to €35 million or 7% of total worldwide annual turnover, and app store and search platform reviews can restrict how AI apps reach EU users.",
-   "limits": "Draft implementation guidelines remain open for feedback until 8 January 2027",
+   "who": "AI nudification app makers, EU users, app stores, and search platforms",
+   "why": "Teams building or distributing image generation apps in the EU face direct bans, court enforcement, and turnover-based fines if their systems produce non-consensual intimate content.",
+   "limits": "Supporting implementation guidelines remain in draft for feedback until 8 January 2027.",
    "status": "in_force",
    "instrument": "law",
    "layers": [
     "distribution",
     "hosting",
-    "access"
+    "use"
    ],
    "jurisdiction": "EU",
    "issuer": "European Commission",
    "effective": "2026-12-02",
-   "comment_deadline": null,
+   "comment_deadline": "2027-01-08",
    "access_now": false,
    "impact": 3,
    "ripples": [
     {
      "topic": "multimodal",
-     "effect": "Stricter app store screening for AI apps that generate intimate content."
+     "effect": "EU image generation apps must strictly block non-consensual intimate outputs."
     },
     {
      "topic": "security",
-     "effect": "National authorities and AI Office gain direct complaint and fine enforcement."
+     "effect": "App stores and search engines face DSA scrutiny over illegal AI apps."
     }
    ],
    "hats": {
-    "architect": "Ensure EU-deployed AI systems cannot generate non-consensual intimate content or child sexual abuse material.",
-    "quality": "Test outputs before EU release to prevent prohibited non-consensual intimate content and child sexual abuse material.",
-    "security": "Prepare for national authority, AI Office, and court complaints carrying fines up to €35 million or 7% turnover.",
-    "product": "Expect tighter app store and search vetting on Google Play, Apple App Store, Google Search, and Meta.",
-    "scout": "Track outcomes of the Digital Services Act inquiries and final AI Act implementation guidelines after 8 January 2027.",
-    "combinator": "Do not bundle or distribute third-party EU apps that can generate prohibited non-consensual sexually explicit content."
+    "architect": "Add hard input and output blocks for intimate image generation in EU-facing multimodal pipelines.",
+    "quality": "Test image generation flows against non-consensual intimate prompts before shipping updates to EU users.",
+    "security": "Prepare risk assessments and mitigation logs for EU AI Office or national authority inquiries.",
+    "product": "Audit EU app store listings and complaint channels to avoid market bans and turnover fines.",
+    "scout": "Track the draft prohibited-practices guidelines through the 8 January 2027 feedback deadline.",
+    "combinator": "Review third-party image models integrated into EU products to confirm prohibited outputs are blocked."
    },
    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
    "doc_url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
@@ -65,8 +65,8 @@
    ],
    "published_at": "2026-12-02T08:58:00+00:00",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
-   "signal": 84.6
+   "last_seen": "2026-12-04",
+   "signal": 79.8
   },
   {
    "id": "7c795860edcf",
@@ -121,7 +121,7 @@
    ],
    "published_at": "2026-12-02T01:00:00+00:00",
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "signal": 68.6
   },
   {
