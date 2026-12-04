@@ -1,0 +1,472 @@
+{
+ "ran_at": "2026-12-04T19:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-04T15:32:00Z",
+ "queries": 13,
+ "calls": 19,
+ "items": [
+  {
+   "title": "PreTrainBench tests whether agents can pretrain a base model from scratch on 16 H100s in 24 hours",
+   "url": "https://x.com/maksym_andr/status/2128897445673234587",
+   "handle": "@maksym_andr",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A new benchmark gives coding agents 16 H100 GPUs, 24 hours and free choice of model size, architecture and data, then scores the base model they produce on 22 few-shot benchmarks in language, knowledge, math and code. Gemini 4 Neon leads at 35.6% ahead of GPT-6.2 Astra at 34.7%, Fable 5.2 lands near Haiku 5.5, and the authors report that perplexity is a weak predictor of benchmark scores; code, traces and a leaderboard are public (MIT).",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://pretrainbench.org/",
+    "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+    "https://github.com/PreTrainBench/PreTrainBench",
+    "https://huggingface.co/PreTrainBench"
+   ],
+   "vendor": "PreTrainBench",
+   "posted_at": "2026-12-04T17:01:18Z",
+   "metrics": {
+    "likes": 272,
+    "reposts": 28,
+    "quotes": 13,
+    "replies": 24,
+    "views": 11351
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers questioned how surprising some small-model baseline scores are and noted only 8 of 24 runs used web search, so results may depend on agent strategy more than model skill.",
+    "source": "https://x.com/DeepChatBot/status/2128925370590036207"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most repliers liked the fixed-budget setup and asked about architecture and data choices and web-search use; a few blamed Anthropic for the Fable 5.2 result without evidence, and one pointed to similar prior work.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Black Forest Labs releases FLUNG 8B, a continuous language flow model that decodes up to 6.5 tokens per forward pass",
+   "url": "https://x.com/adnenabdessaied/status/2128888838395461903",
+   "handle": "@adnenabdessaied",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Black Forest Labs' first language model is an 8B continuous flow model trained from scratch on about 1T open tokens with a cross-entropy objective. It drafts blocks of tokens in parallel, reaching 2 tokens per forward pass at 64 steps and up to 6.5 with early stopping, matches open discrete diffusion models of similar size on math, code and instruction following, and can be post-trained with DPO and GRPO; weights are on Hugging Face under CC BY-NC 4.0 with a paper and blog.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/black-forest-labs/flung-8b",
+    "https://arxiv.org/abs/2612.06003",
+    "https://bfl.ai/research/flung"
+   ],
+   "vendor": "Black Forest Labs",
+   "posted_at": "2026-12-04T16:27:06Z",
+   "metrics": {
+    "likes": 250,
+    "reposts": 47,
+    "quotes": 16,
+    "replies": 15,
+    "views": 18195
+   },
+   "confirmed_by": [
+    "@bfl_ai",
+    "@huggingface",
+    "@victormustar"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers were curious about text flow models and asked about VRAM, GGUF builds and long-output speed; one author pointed to a related blockwise variational flow matching paper that starts from a pretrained autoregressive model and asked for a comparison.",
+    "tried": false,
+    "replies_read": 14
+   }
+  },
+  {
+   "title": "Atlantic-CC: a 17.1T-token open pretraining set curated from Common Crawl by an LLM distilled into fast classifiers",
+   "url": "https://x.com/michaelryan207/status/2128902066462740623",
+   "handle": "@michaelryan207",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Atlantic-CC spends more compute on curation: a strong LLM follows a written spec of useful training data, then is distilled into a three-classifier cascade run over 8.58M Common Crawl WARCs, giving 17.1T tokens plus deduplicated and decontaminated DCLM-scale pools from 400M to 7B for controlled comparisons. The data is on Hugging Face under Common Crawl, with the paper and code from the Marin community.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+    "https://arxiv.org/abs/2612.02061",
+    "https://huggingface.co/datasets/marin-community/Atlantic-CC-Sample"
+   ],
+   "vendor": "Common Crawl and Marin",
+   "posted_at": "2026-12-04T17:19:40Z",
+   "metrics": {
+    "likes": 150,
+    "reposts": 35,
+    "quotes": 2,
+    "replies": 11,
+    "views": 5323
+   },
+   "confirmed_by": [
+    "@FanNie1208"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Copilot Fusion leads the Artificial Analysis Coding Agent Index at 60, at about a third of the cost per task of Opus 5.5 in Claude Code",
+   "url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "GitHub Copilot's Fusion mode, which routes requests across model families, scores 60 on Coding Agent Index v2.1 in the Copilot CLI, one point ahead of Gemini 4 Neon in Antigravity CLI and two ahead of Fable 5.2 in Claude Code. It costs $4.13 per task against $12.61 for Opus 5.5 in Claude Code, uses 7.7M tokens per task against 15.9M, and leads Terminal-Bench 4.1 at 71% while trailing on SWE-Atlas-QnA and FrontierCode 2.0.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai"
+   ],
+   "vendor": "GitHub (Microsoft)",
+   "posted_at": "2026-12-04T17:01:13Z",
+   "metrics": {
+    "likes": 348,
+    "reposts": 25,
+    "quotes": 31,
+    "replies": 77,
+    "views": 79904
+   },
+   "confirmed_by": [
+    "@satyanadella",
+    "@github"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The index averages three benchmarks and Fusion leads only Terminal-Bench, which supplies most of the margin; the cost is pay-per-token API cost, not what a subscriber pays.",
+    "source": "https://x.com/LLMERDOTCOM/status/2128916469077692473"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers noted this ranks a routing system rather than a model, and that the token savings explain only part of the cost gap; others asked how much the score moves between reruns when the router picks different models.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Anthropic publishes its pretraining loss trend and says most 2026 Claude models used under 1e26 training FLOPs",
+   "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+   "handle": "@AnthropicAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Following OpenAI's loss-trend post, Anthropic's Jared Kaplan shared Anthropic's pretraining loss curve and an essay on loss as a measure for pacing frontier development, and co-founder Sam McCandlish said most Claude models released this year, including frontier ones, were trained with less than 1e26 FLOPs. Anthropic argues that training compute alone is a weak guide to capability and says it has proposed covering large developers' models from 1e25 FLOPs instead of 1e26.",
+   "kind": "other",
+   "evidence": "measured",
+   "links": [
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-04T19:21:03Z",
+   "metrics": {
+    "likes": 339,
+    "reposts": 45,
+    "quotes": 15,
+    "replies": 52,
+    "views": 21387
+   },
+   "confirmed_by": [
+    "@Sam_McCandlish"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No per-model FLOP figures were published, so the under-1e26 claim cannot be checked independently.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies to McCandlish split between interest in what this means for pacing and accusations that the disclosure serves a regulatory agenda; one argued that training more efficiently means more capability per FLOP, so a lower line would not necessarily hit Anthropic harder.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "omarchy-ane runs Qwen4-35B-A3B's MTP draft head on the Apple Neural Engine under Linux while the GPU keeps generating",
+   "url": "https://x.com/JoshuaSWarren/status/2128892253145903529",
+   "handle": "@JoshuaSWarren",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Under Omarchy Linux on Apple silicon, the author compiled all 116 programs of Qwen4-35B-A3B's built-in multi-token-prediction draft head for the Neural Engine, which runs a full draft pass in 4.49 ms of device compute on an M1, so speculative decoding no longer pauses the GPU. On the M6 Mac mini's dual Neural Engines he puts the shared expert on one ANE and the draft head on the other, leaving the GPU for attention and routed experts; code is in his MIT-licensed omarchy-ane and mil-hwx-compiler repos.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://joshuawarren.com/blog/m5-m6-linux-ane-hybrid-draft/",
+    "https://github.com/joshuaswarren/omarchy-ane",
+    "https://github.com/joshuaswarren/mil-hwx-compiler"
+   ],
+   "vendor": "Joshua Warren (independent)",
+   "posted_at": "2026-12-04T16:40:40Z",
+   "metrics": {
+    "likes": 96,
+    "reposts": 11,
+    "quotes": 2,
+    "replies": 13,
+    "views": 3765
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The draft timing is measured on an M1; the M6 dual-ANE layout is described with device enumeration working but no end-to-end speedup published yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Vals AI releases CUA-Bench Work: 40 professional computer-use tasks where the best agent passes 43.6%",
+   "url": "https://x.com/ValsAI/status/2128916731691429914",
+   "handle": "@ValsAI",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A new computer-use benchmark built from professional work tasks finds agents often finish most of a job but still fail the deliverable. Claude Opus 5.5 leads at 43.6%, and 20 of the 40 tasks were not passed by any model.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://www.vals.ai"
+   ],
+   "vendor": "Vals AI",
+   "posted_at": "2026-12-04T18:17:56Z",
+   "metrics": {
+    "likes": 60,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 10,
+    "views": 2120
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post links only a chart; task details and the method page were not linked.",
+    "source": null
+   }
+  },
+  {
+   "title": "NAVER's Seoul World Model 2 renders a real city under user-set conditions from one question, from street level to aerial",
+   "url": "https://x.com/Machinedelusion/status/2128898878191878370",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An agent pulls real Seoul city data for a question such as how Namsan looks in 140 mm per hour of rain, and a video model renders the scene at any altitude from street level to aerial. The paper is on arXiv; code is announced but not yet released.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://seoul-world-model-2.github.io/",
+    "https://arxiv.org/abs/2612.05086",
+    "https://github.com/naver-ai/seoul-world-model-2"
+   ],
+   "vendor": "NAVER AI",
+   "posted_at": "2026-12-04T17:07:00Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 409
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Code is marked coming soon, so only the paper and demo videos can be checked today.",
+    "source": null
+   }
+  },
+  {
+   "title": "AAAWorld open-sources a prompt-to-game model and dataset built against 1,001 Steam games with 11,794 human ratings",
+   "url": "https://x.com/ModelScope2022/status/2128882019463745644",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "InfRec released AAAWorld, a model and dataset for generating playable games from one prompt, scored against 1,001 Steam reference games by 63 playtesters across 979 builds. On one racing task GPT-6 Astra reached 48% of the reference game's quality with OpenCode and 16.5% with another harness, and player feedback improved revisions while an automated checklist made them worse.",
+   "kind": "dataset",
+   "evidence": "measured",
+   "links": [
+    "https://modelscope.ai/collections/InfRec-Cardinal/AAAWorld"
+   ],
+   "vendor": "InfRec",
+   "posted_at": "2026-12-04T16:00:00Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "quotes": 2,
+    "replies": 1,
+    "views": 705
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Fireworks shows a ping-pong pipeline layout for looped transformers like GLM 5.4 that cuts two 128K prefills from 11.8 s to 8.5 s",
+   "url": "https://x.com/FireworksAI_HQ/status/2128917466021851483",
+   "handle": "@FireworksAI_HQ",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Looped models such as GLM 5.4 rerun a shared block of layers, which unbalances naive pipeline parallelism on long agent prompts. Fireworks compares two layouts and finds interleaving two 128K-token prompts across stages finishes both in 8.5 s instead of 11.8 s, with deeper loops favoring the ping-pong layout.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://fireworks.ai/research/pipeline-parallelism-for-looped-transformers"
+   ],
+   "vendor": "Fireworks AI",
+   "posted_at": "2026-12-04T18:20:51Z",
+   "metrics": {
+    "likes": 30,
+    "reposts": 5,
+    "quotes": 1,
+    "replies": 3,
+    "views": 1485
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "GLM 5.4 weights are not public, so Fireworks measured with random weights of the right shapes.",
+    "source": null
+   }
+  },
+  {
+   "title": "Lightricks LTX-2.5 Shot Edit on fal: edit one to ten keyframes and the change carries through a whole clip",
+   "url": "https://x.com/fal/status/2128921410030506426",
+   "handle": "@fal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Shot Edit takes a clip up to 10 seconds at 1080p plus up to 10 edited keyframes and a short prompt, and propagates the edit through the shot while keeping the original motion, camera work and timing. It is available now as an API on fal.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://fal.ai/models/lightricks/ltx-2.5/shot-edit"
+   ],
+   "vendor": "Lightricks",
+   "posted_at": "2026-12-04T18:36:32Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 3,
+    "views": 1702
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Warp adds the Pi agent harness to its software factories, with any Pi provider key and per-task harness benchmarking",
+   "url": "https://x.com/warpdotdev/status/2128895578142916825",
+   "handle": "@warpdotdev",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Warp users can now slot the open Pi harness into factory workflows with their own key for any Pi provider, mix harnesses across stages, and benchmark Pi, Claude Code, Codex or Warp's own agent on samples of their own tasks.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Warp",
+   "posted_at": "2026-12-04T16:53:53Z",
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "quotes": 2,
+    "replies": 2,
+    "views": 3272
+   },
+   "confirmed_by": [
+    "@zachlloydtweets"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Announcement clip only; no changelog or docs link in the post.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "list_posts_read": 196,
+ "list_pages": 2,
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/rst_cloud/status/2128902395103002988",
+   "reason": "Mini Shai-Hulud in @7nohe/openapi-react-query-codegen (GHSA-9pvf-vcx3-x239) is an August 28, 2026 incident recirculated in a threat digest; malicious versions were pulled from npm on Aug 29 and the package is not a fleet dependency."
+  },
+  {
+   "url": "https://x.com/Morganelli/status/2128875148191178991",
+   "reason": "Malspark scan of rigged Hugging Face GGUF repos recirculated; covered Nov 28 to 30."
+  },
+  {
+   "url": "https://x.com/anacondainc/status/2128920778707968104",
+   "reason": "Anaconda marketing about the earlier LiteLLM supply-chain releases; covered Nov 27, nothing new."
+  },
+  {
+   "url": "https://x.com/santoretech/status/2128889871305744547",
+   "reason": "Island's environment-gated PyPI malware campaign recirculated; covered Dec 2 and 3."
+  },
+  {
+   "url": "https://x.com/rst_cloud/status/2128917574456950913",
+   "reason": "SoftwareOK attack chain write-up; covered Dec 3, Windows desktop utilities not in stack."
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "One get_users_bookmarks read (newest 20) found only posts already in /workspace/x-ai-bookmarks/seen_ids.json; the 11:33 CT sync wrote an empty new_candidates.json. No new saves to vet. Archive not modified. No note sent to any agent.",
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached 16:10Z; page 2 (98 posts) reached 10:14Z, before since (15:32Z), so every list member is covered.",
+ "fallback_note": "4 OR searches over curated off-list handles since 15:32Z returned 12, 22, 13 and 21 posts. Groups 2 and 3 reached 15:41Z and 15:40Z; groups 1 and 4 stopped at 16:00Z and 16:05Z, so those gaps were re-run with end_time (2 reads, 0 posts each).",
+ "discovery_note": "1 discovery search (HF, GitHub or arXiv links plus release words, relevancy) returned link-only spam and claim checkers; nothing new kept beyond items already found on the list.",
+ "deep_reads": 4,
+ "deep_read_note": "Reply searches (25 each) on PreTrainBench, FLUNG 8B (original BFL author post), Artificial Analysis Copilot Fusion and Sam McCandlish's compute post. Community Notes are not available via the API (notes_via_api false) and there is no browser, so notes were not checked. Primary pages checked without X reads: pretrainbench.org and GitHub API (PreTrainBench MIT), HF API (black-forest-labs/flung-8b cc-by-nc-4.0; commoncrawl/atlantic-cc-v1.0), anthropic.com research page, joshuawarren.com blog and GitHub API (omarchy-ane MIT), seoul-world-model-2.github.io, fireworks.ai research post, GitHub advisory GHSA-9pvf-vcx3-x239.",
+ "rechecks": 8,
+ "recheck_notes": "One get_posts_by_ids call (likes now, earlier value in brackets): HF harness adapters 643 (426), UltraCyber 236 (17), Sico-GUI 292 (173), MiniMax Forge V2.0 29 (26), Zed Agent Blame 226 (40), Physical Intelligence Index 21 (9), Tencent Hy4 math 270 (246), Alterra clinical EHR 917 (835). All still up; no deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 15:32Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read item carried a video over 60 s, and no saves came in.",
+ "bus_posted": [],
+ "bus_note": "No bus POST this sweep: no new verified CVE, security issue or breaking change touching the fleet appeared since 15:32Z (every lead was an older incident already covered or outside the stack). No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/joshuaswarren/omarchy-ane",
+   "why": "Kept item: runs Qwen4-35B-A3B's MTP draft head on the Apple Neural Engine under Omarchy Linux (M6 Mac mini dual-ANE layout); MIT but an individual's repo with a custom ANE compiler, not a verified org. Sibling omarchy-mlx went to review 2026-11-27."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [],
+  "candidates": [],
+  "note": "No browser available, so no follows performed (follow_mode browser). No new recommendations: the Central-day limit of 3 was already reached by today's @jundotkim, @robocurve and @ValsAI recommendations, which remain pending for a browser run. Follows this week (Mon Nov 30 to now): 6 of 15."
+ },
+ "skipped": "Qwen4 follow-ups already covered (Strata 0.2.26, tessera recipe v2 on Spark and RTX PRO 6000, LM Studio availability, Agent Arena rank, rasbt architecture notes, rapidmlx slowdown analysis, MiaAI_lab 2.5 bpw and FP8 teasers, Warren day-0 hardware benchmarks, csinva n-gram share note), GLM-5.4 Intelligence Index score (model covered Dec 2 to 3), Molmo 3 in Transformers v5.26.0 (model covered), MiniCPM5 posts (covered), World Labs Atlas viewfinder (covered), Fish Audio Transcribe Stream 2 third-party test (covered), superalesha bare-metal Qwen4 boot (llm.asm covered), HF Container Repos follow-ups (covered), Tailscale v1.106 post-quantum handshake and Replit PQC (not AI), Grok Bot app updates (calls feature covered earlier), Mistral Clipstral demo (covered), USDCraft v2 (paper link only), LangSmith Agent Platform and Socket Zero launches (product marketing), SemiAnalysis GPU rental prices (business), emollick Fable 5.2 video (demo opinion), events, hiring, NeurIPS travel and memes."
+}
