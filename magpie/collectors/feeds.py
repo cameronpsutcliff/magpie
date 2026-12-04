@@ -7,11 +7,15 @@ import xml.etree.ElementTree as ET
 
 from ..items import Item
 from ..util import fetch, now_utc, parse_time, strip_html
+from . import changelogs
 
 # For feeds that cover more than AI: keep an entry only when its title or summary is about AI.
-AI_TEXT = re.compile(r"\b(?:AI|A\.I\.|LLMs?|GenAI|gen-?AI|generative AI|agentic|AI agents?|machine learning|"
-                     r"(?:large )?language models?|copilots?|coding assistants?|prompt engineering|model weights|"
-                     r"open[- ]weights?|RAG|MCP|Claude|GPT|ChatGPT|Gemini|Llama|Qwen|DeepSeek)\b")
+AI_TEXT = re.compile(
+    r"\b(?:AI|A\.I\.|LLMs?|GenAI|gen-?AI|generative AI|agentic|AI agents?|machine learning|"
+    r"(?:large )?language models?|copilots?|coding assistants?|prompt engineering|model weights|"
+    r"open[- ]weights?|RAG|MCP|Claude|GPT|ChatGPT|Gemini|Llama|Qwen|DeepSeek|"
+    r"Ergo|Nova|Bedrock|Trainium|SageMaker|Kimi|Grok|Mistral|GLM|Hunyuan|MiniMax|Strands)\b"
+)
 
 NS = {"atom": "http://www.w3.org/2005/Atom", "content": "http://purl.org/rss/1.0/modules/content/",
       "dc": "http://purl.org/dc/elements/1.1/", "media": "http://search.yahoo.com/mrss/"}
@@ -54,11 +58,13 @@ def parse_feed(raw: bytes) -> list[dict]:
 
 
 def collect_feed(src: dict) -> list[Item]:
-    raw = fetch(src["url"])
+    headers = {"User-Agent": "Mozilla/5.0"} if src.get("parser") else None
+    raw = fetch(src["url"], headers=headers)
     hours = src.get("window_hours", 36)
     cutoff = now_utc() - dt.timedelta(hours=hours)
+    entries = changelogs.parse_page(src["parser"], raw, src["url"]) if src.get("parser") else parse_feed(raw)
     out = []
-    for e in parse_feed(raw)[: src.get("max_entries", 60)]:
+    for e in entries[: src.get("max_entries", 60)]:
         t = parse_time(e["published"])
         if t is None or t < cutoff or not e["url"]:
             continue

@@ -117,6 +117,9 @@ def main() -> None:
     pk.add_argument("--date", help="edition date, default latest")
     pt = sub.add_parser("threats", help="add security threats and the recent fallbacks to today's edition")
     pt.add_argument("--date", help="edition date, default latest")
+    pr = sub.add_parser("radar", help="capture Thoughtworks Technology Radar and tag matching capabilities")
+    pr.add_argument("--date", help="edition date to tag, default latest")
+    pr.add_argument("--refresh", action="store_true", help="fetch the latest Radar from thoughtworks.com")
     pe = sub.add_parser("elements", help="rebuild the element pages from the editions since they started")
     pe.add_argument("--since", help="start the pages on this edition: the current start or one of the last 7 editions")
     bf = sub.add_parser("backfill", help="rebuild past editions from archives")
@@ -168,6 +171,10 @@ def main() -> None:
     if a.cmd == "threats":
         from .threats import run_for as threats_for
         threats_for(a.date)
+        return
+    if a.cmd == "radar":
+        from .radar import run_for as radar_for
+        radar_for(a.date, refresh=a.refresh)
         return
     if a.cmd == "elements":
         from .elements import run as elements_run

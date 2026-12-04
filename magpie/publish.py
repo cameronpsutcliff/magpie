@@ -111,6 +111,7 @@ def compose_day(date: str, items: list[dict], rising: dict, health: list[dict], 
 
 def publish_day(day: dict, events: list[dict], top_events: list[dict], *, force: bool = False) -> bool:
     """Write the day; move `latest` only forward; record first sightings. Returns False if it kept a richer edition."""
+    from . import radar
     from .enrich import clean_makers
     from .pages import stamp
     from .recent import attach
@@ -119,6 +120,12 @@ def publish_day(day: dict, events: list[dict], top_events: list[dict], *, force:
     assign_ids(day)  # every possibility has its page id, a cached one included
     stamp(day)  # every capability and possibility carries its page_url
     clean_makers(day)  # a maker or vendor is a text name or nothing
+    try:
+        radar_asset = radar.load_or_refresh(DATA, STATE)
+        if radar_asset:
+            radar.annotate_day(day, radar_asset)
+    except Exception as exc:
+        print(f"radar tagging skipped: {exc}", file=sys.stderr)
     scrub(day)
     date = day["date"]
     day_path = DATA / "days" / f"{date}.json"

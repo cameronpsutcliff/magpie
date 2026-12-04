@@ -493,16 +493,6 @@
    "window_hours": 36
   },
   {
-   "id": "midjourney-updates",
-   "name": "Midjourney updates",
-   "kind": "news",
-   "url": "https://updates.midjourney.com/rss/",
-   "trust": 0.75,
-   "vendor": "Midjourney",
-   "product": null,
-   "window_hours": 36
-  },
-  {
    "id": "uk-aisi",
    "name": "UK AI Security Institute (mirror)",
    "kind": "blog",
@@ -1293,6 +1283,244 @@
      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil"
     }
    ]
+  },
+  {
+   "id": "openai-api-changelog",
+   "name": "OpenAI API changelog",
+   "kind": "changelog",
+   "url": "https://developers.openai.com/api/docs/changelog/",
+   "parser": "openai_changelog",
+   "trust": 0.8,
+   "vendor": "OpenAI",
+   "product": "OpenAI API",
+   "window_hours": 336
+  },
+  {
+   "id": "gemini-api-changelog",
+   "name": "Gemini API changelog",
+   "kind": "changelog",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "parser": "gemini_changelog",
+   "trust": 0.8,
+   "vendor": "Google",
+   "product": "Gemini API",
+   "window_hours": 336
+  },
+  {
+   "id": "xai-api-release-notes",
+   "name": "xAI API release notes",
+   "kind": "changelog",
+   "url": "https://docs.x.ai/docs/release-notes",
+   "parser": "xai_release_notes",
+   "trust": 0.8,
+   "vendor": "xAI",
+   "product": "Grok API",
+   "window_hours": 336
+  },
+  {
+   "id": "deepseek-api-changelog",
+   "name": "DeepSeek API changelog",
+   "kind": "changelog",
+   "url": "https://api-docs.deepseek.com/updates",
+   "parser": "deepseek_updates",
+   "trust": 0.8,
+   "vendor": "DeepSeek",
+   "product": "DeepSeek API",
+   "window_hours": 336
+  },
+  {
+   "id": "mistral-release-notes",
+   "name": "Mistral platform release notes",
+   "kind": "changelog",
+   "url": "https://docs.mistral.ai/resources/release-notes",
+   "parser": "mistral_release_notes",
+   "trust": 0.8,
+   "vendor": "Mistral",
+   "product": "Mistral Platform",
+   "window_hours": 336
+  },
+  {
+   "id": "amazon-science",
+   "name": "Amazon Science blog",
+   "kind": "blog",
+   "url": "https://www.amazon.science/index.rss",
+   "ai_only": true,
+   "trust": 0.8,
+   "vendor": "Amazon",
+   "product": null,
+   "window_hours": 72
+  },
+  {
+   "id": "about-amazon-aws",
+   "name": "About Amazon: AWS news",
+   "kind": "news",
+   "url": "https://www.aboutamazon.com/news/aws.rss",
+   "ai_only": true,
+   "trust": 0.8,
+   "vendor": "Amazon",
+   "product": null,
+   "window_hours": 72
+  },
+  {
+   "id": "aws-whats-new-ai",
+   "name": "AWS What's New (AI)",
+   "kind": "changelog",
+   "url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+   "ai_only": true,
+   "trust": 0.8,
+   "vendor": "AWS",
+   "product": "AWS AI",
+   "window_hours": 168
+  },
+  {
+   "id": "aws-strands-agents",
+   "name": "AWS Strands Agents SDK releases",
+   "kind": "changelog",
+   "url": "https://github.com/strands-agents/sdk-python/releases.atom",
+   "trust": 0.75,
+   "vendor": "AWS",
+   "product": "Strands Agents",
+   "window_hours": 336
+  },
+  {
+   "id": "openai-engineering",
+   "name": "OpenAI engineering blog (mirror)",
+   "kind": "blog",
+   "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_engineering.xml",
+   "trust": 0.8,
+   "vendor": "OpenAI",
+   "product": null,
+   "window_hours": 72
+  },
+  {
+   "id": "openai-research",
+   "name": "OpenAI research (mirror)",
+   "kind": "blog",
+   "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_openai_research.xml",
+   "trust": 0.8,
+   "vendor": "OpenAI",
+   "product": null,
+   "window_hours": 72
+  },
+  {
+   "id": "anthropic-red-team",
+   "name": "Anthropic Frontier Red Team (mirror)",
+   "kind": "blog",
+   "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_red.xml",
+   "trust": 0.8,
+   "vendor": "Anthropic",
+   "product": null,
+   "window_hours": 72
+  },
+  {
+   "id": "meta-ai-blog",
+   "name": "Meta AI blog (mirror)",
+   "kind": "blog",
+   "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
+   "trust": 0.75,
+   "vendor": "Meta",
+   "product": null,
+   "window_hours": 72
+  },
+  {
+   "id": "meta-llama-stack",
+   "name": "Meta Llama Stack releases",
+   "kind": "changelog",
+   "url": "https://github.com/meta-llama/llama-stack/releases.atom",
+   "trust": 0.75,
+   "vendor": "Meta",
+   "product": "Llama Stack",
+   "window_hours": 336
+  },
+  {
+   "id": "moonshot-kimi-code",
+   "name": "Moonshot Kimi Code releases",
+   "kind": "changelog",
+   "url": "https://github.com/MoonshotAI/kimi-code/releases.atom",
+   "trust": 0.75,
+   "vendor": "Moonshot",
+   "product": "Kimi Code",
+   "window_hours": 336
+  },
+  {
+   "id": "minimax-code-releases",
+   "name": "MiniMax Code releases",
+   "kind": "changelog",
+   "url": "https://github.com/MiniMax-AI/minimax-code/releases.atom",
+   "trust": 0.7,
+   "vendor": "MiniMax",
+   "product": "MiniMax Code",
+   "window_hours": 336
+  },
+  {
+   "id": "zai-zcode-releases",
+   "name": "Zhipu ZCode releases",
+   "kind": "changelog",
+   "url": "https://github.com/zai-org/ZCode/releases.atom",
+   "trust": 0.7,
+   "vendor": "Zhipu",
+   "product": "ZCode",
+   "window_hours": 336
+  },
+  {
+   "id": "xiaomi-mimo-code",
+   "name": "Xiaomi MiMo Code releases",
+   "kind": "changelog",
+   "url": "https://github.com/XiaomiMiMo/MiMo-Code/releases.atom",
+   "trust": 0.7,
+   "vendor": "Xiaomi",
+   "product": "MiMo Code",
+   "window_hours": 336
+  },
+  {
+   "id": "bytedance-veomni",
+   "name": "ByteDance Seed VeOmni releases",
+   "kind": "changelog",
+   "url": "https://github.com/ByteDance-Seed/VeOmni/releases.atom",
+   "trust": 0.7,
+   "vendor": "ByteDance",
+   "product": "Seed VeOmni",
+   "window_hours": 336
+  },
+  {
+   "id": "mistral-vibe-releases",
+   "name": "Mistral Vibe releases",
+   "kind": "changelog",
+   "url": "https://github.com/mistralai/mistral-vibe/releases.atom",
+   "trust": 0.75,
+   "vendor": "Mistral",
+   "product": "Mistral Vibe",
+   "window_hours": 336
+  },
+  {
+   "id": "cohere-python-sdk",
+   "name": "Cohere Python SDK releases",
+   "kind": "changelog",
+   "url": "https://github.com/cohere-ai/cohere-python/releases.atom",
+   "trust": 0.7,
+   "vendor": "Cohere",
+   "product": "Cohere Python SDK",
+   "window_hours": 336
+  },
+  {
+   "id": "elevenlabs-python-sdk",
+   "name": "ElevenLabs Python SDK releases",
+   "kind": "changelog",
+   "url": "https://github.com/elevenlabs/elevenlabs-python/releases.atom",
+   "trust": 0.7,
+   "vendor": "ElevenLabs",
+   "product": "ElevenLabs Python SDK",
+   "window_hours": 336
+  },
+  {
+   "id": "sakana-ai-blog",
+   "name": "Sakana AI blog",
+   "kind": "blog",
+   "url": "https://sakana.ai/feed.xml",
+   "trust": 0.75,
+   "vendor": "Sakana AI",
+   "product": null,
+   "window_hours": 72
   }
  ],
  "apis": [
@@ -1410,6 +1638,14 @@
    "kind": "security",
    "url": "repo:inbox/threats.json",
    "trust": 0.85
+  },
+  {
+   "id": "thoughtworks-tech-radar",
+   "name": "Thoughtworks Technology Radar",
+   "kind": "reference",
+   "url": "https://www.thoughtworks.com/radar",
+   "trust": 0.85,
+   "vendor": "Thoughtworks"
   }
  ],
  "github_orgs": [
@@ -1959,6 +2195,60 @@
      "url": "https://lethain.com/passing-100-prs-in-a-week/"
     }
    ]
+  },
+  {
+   "org": "ByteDance-Seed",
+   "why": "Chinese frontier research org: VeOmni, Seed-ASR, Seed-TTS.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "stepfun-ai",
+   "why": "Chinese frontier lab: Step-Code and Step models.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "XiaomiMiMo",
+   "why": "Xiaomi frontier AI org: MiMo-Code, MiMo-VL, MiMo-ASR.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "meta-llama",
+   "why": "Meta Llama open models, Llama Stack, and PurpleLlama.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "amazon-science",
+   "why": "Amazon Science open AI research and benchmark repos.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "strands-agents",
+   "why": "AWS Strands agent framework SDKs.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "black-forest-labs",
+   "why": "Black Forest Labs FLUX open-weights image/video models.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "cohere-ai",
+   "why": "Cohere official SDKs and tooling.",
+   "origin": "owner",
+   "since": "2026-12-04"
+  },
+  {
+   "org": "elevenlabs",
+   "why": "ElevenLabs official voice and audio SDKs.",
+   "origin": "owner",
+   "since": "2026-12-04"
   }
  ],
  "policy_feeds": [
@@ -2509,6 +2799,20 @@
    "benched": {
     "date": "2026-11-28",
     "reason": "zero kept items in the last 21 live editions"
+   }
+  },
+  {
+   "id": "midjourney-updates",
+   "name": "Midjourney updates",
+   "kind": "news",
+   "url": "https://updates.midjourney.com/rss/",
+   "trust": 0.75,
+   "vendor": "Midjourney",
+   "product": null,
+   "window_hours": 36,
+   "benched": {
+    "date": "2026-12-04",
+    "reason": "updates.midjourney.com/rss/ now returns a 5KB HTML shell instead of RSS (ParseError)."
    }
   }
  ]
