@@ -19,7 +19,7 @@ import re
 import sys
 from pathlib import Path
 
-from . import schema
+from . import radar, schema, sdlc
 from .collectors import changelogs, feeds, policy, security
 from .util import ROOT, iso, load_json, now_utc, parse_time, short_hash, url_key, write_json
 
@@ -207,7 +207,7 @@ def _make_item(
             seen_v.add(cv.lower())
             vendors.append(cv)
 
-    return {
+    record = {
         "id": _deterministic_id(clean_url, clean_title, clean_summary, extra_id_text),
         "published_at": _format_ts(published_at, now),
         "category": category,
@@ -219,6 +219,10 @@ def _make_item(
         "affected_vendors_or_models": vendors[:10],
         "source_url": clean_url,
     }
+    stages = sdlc.classify_stages(clean_title, clean_summary, category=category)
+    if stages:
+        record["sdlc_stages"] = stages
+    return record
 
 
 def collect_x_breaking(
@@ -580,6 +584,41 @@ def prune_items(
     return ordered[:MAX_ITEMS]
 
 
+def attach_radar_refs(items: list[dict], data_dir: Path) -> None:
+    """Attach opt-in `radar_refs` metadata to matching breaking items from local `radar.json`."""
+    asset = load_json(data_dir / "radar.json", None)
+    blips = asset.get("blips") if isinstance(asset, dict) else None
+    if not blips:
+        for item in items:
+            item.pop("radar_refs", None)
+        return
+
+    matchers = [(b, radar._compile_blip_matcher(b)) for b in blips]
+    volume = asset["volume"]
+    for item in items:
+        event_proxy = {"title": item.get("title") or "", "summary": item.get("summary") or "", "key": ""}
+        hits: list[dict] = []
+        seen: set[str] = set()
+        for blip, pattern in matchers:
+            if blip["slug"] in seen:
+                continue
+            if radar._blip_matches_event(blip, pattern, event_proxy):
+                seen.add(blip["slug"])
+                hits.append({
+                    "name": blip["name"],
+                    "slug": blip["slug"],
+                    "quadrant": blip["quadrant"],
+                    "ring": blip["ring"],
+                    "url": blip["url"],
+                    "volume": volume,
+                })
+        if hits:
+            hits.sort(key=lambda h: (radar.RING_ORDER[h["ring"]], h["name"].lower()))
+            item["radar_refs"] = hits[:3]
+        else:
+            item.pop("radar_refs", None)
+
+
 def write_breaking_if_changed(
     items: list[dict],
     data_dir: Path,
@@ -662,6 +701,7 @@ def run(
             candidates.extend(collect_policy_breaking(sources, window_hours=window_hours, now=ref_now))
 
     final_items = prune_items(candidates, data_dir=d_dir, window_hours=window_hours, now=ref_now)
+    attach_radar_refs(final_items, d_dir)
     changed = write_breaking_if_changed(final_items, d_dir, window_hours=window_hours, now=ref_now)
     print(f"breaking: {len(final_items)} item(s) ({'updated' if changed else 'unchanged'})", file=sys.stderr)
     return changed, len(final_items)

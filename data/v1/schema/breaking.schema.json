@@ -103,6 +103,70 @@
     "source_url": {
      "type": "string",
      "format": "uri"
+    },
+    "sdlc_stages": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "spec",
+       "build",
+       "test",
+       "review",
+       "deploy",
+       "operate",
+       "govern"
+      ]
+     }
+    },
+    "radar_refs": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "name",
+       "slug",
+       "quadrant",
+       "ring",
+       "url",
+       "volume"
+      ],
+      "additionalProperties": false,
+      "properties": {
+       "name": {
+        "type": "string",
+        "minLength": 1
+       },
+       "slug": {
+        "type": "string",
+        "minLength": 1
+       },
+       "quadrant": {
+        "enum": [
+         "techniques",
+         "tools",
+         "platforms",
+         "languages-and-frameworks"
+        ]
+       },
+       "ring": {
+        "enum": [
+         "Adopt",
+         "Trial",
+         "Assess",
+         "Caution",
+         "Hold"
+        ]
+       },
+       "url": {
+        "type": "string",
+        "format": "uri"
+       },
+       "volume": {
+        "type": "integer",
+        "minimum": 1
+       }
+      }
+     }
     }
    }
   }

@@ -124,6 +124,7 @@ def main() -> None:
     pb.add_argument("--window-hours", type=int, default=24, help="rolling window in hours (default 24)")
     pb.add_argument("--skip-network", action="store_true", help="only inspect local inbox/x files and existing edition")
     pb.add_argument("--prune-only", action="store_true", help="only prune items already in the morning edition")
+    sub.add_parser("canary", help="verify live HTML changelog parsers and Radar pages return valid entries")
     pe = sub.add_parser("elements", help="rebuild the element pages from the editions since they started")
     pe.add_argument("--since", help="start the pages on this edition: the current start or one of the last 7 editions")
     bf = sub.add_parser("backfill", help="rebuild past editions from archives")
@@ -183,6 +184,10 @@ def main() -> None:
     if a.cmd == "breaking":
         from .breaking import run as breaking_run
         breaking_run(window_hours=a.window_hours, skip_network=a.skip_network, prune_only=a.prune_only)
+        return
+    if a.cmd == "canary":
+        from .canary import cli as canary_cli
+        canary_cli()
         return
     if a.cmd == "elements":
         from .elements import run as elements_run

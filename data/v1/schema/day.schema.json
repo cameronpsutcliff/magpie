@@ -1011,6 +1011,23 @@
        }
       }
      }
+    },
+    "sdlc_stages": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 3,
+     "description": "Deterministic software lifecycle stages tagged by code.",
+     "items": {
+      "enum": [
+       "spec",
+       "build",
+       "test",
+       "review",
+       "deploy",
+       "operate",
+       "govern"
+      ]
+     }
     }
    }
   },

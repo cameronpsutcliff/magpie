@@ -111,7 +111,7 @@ def compose_day(date: str, items: list[dict], rising: dict, health: list[dict], 
 
 def publish_day(day: dict, events: list[dict], top_events: list[dict], *, force: bool = False) -> bool:
     """Write the day; move `latest` only forward; record first sightings. Returns False if it kept a richer edition."""
-    from . import radar
+    from . import radar, sdlc
     from .enrich import clean_makers
     from .pages import stamp
     from .recent import attach
@@ -126,6 +126,10 @@ def publish_day(day: dict, events: list[dict], top_events: list[dict], *, force:
             radar.annotate_day(day, radar_asset)
     except Exception as exc:
         print(f"radar tagging skipped: {exc}", file=sys.stderr)
+    try:
+        sdlc.annotate_day(day)
+    except Exception as exc:
+        print(f"sdlc tagging skipped: {exc}", file=sys.stderr)
     scrub(day)
     date = day["date"]
     day_path = DATA / "days" / f"{date}.json"
