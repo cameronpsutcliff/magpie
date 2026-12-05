@@ -1,0 +1,704 @@
+{
+ "ran_at": "2026-12-05T03:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-04T19:21:00Z",
+ "queries": 16,
+ "calls": 21,
+ "items": [
+  {
+   "title": "Google Antigravity remote agents gain browser use, /swarm parallel cloud agents, scheduled automations and a terminal",
+   "url": "https://x.com/antigravity/status/2129018695574077667",
+   "handle": "@antigravity",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Antigravity's cloud-hosted remote agents now get most local-agent features: an in-sandbox browser for checking UI, /swarm to split work across parallel cloud workers on a shared board, hourly to weekly scheduled tasks that run with the laptop closed, uploaded skills, repo-scoped setup scripts, Git review and push, an interactive terminal, 80+ OAuth plugins, and API keys injected by a proxy only for allowed hosts. Available to Google AI Pro and Ultra personal accounts, rolling out gradually.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://antigravity.google/docs/remote-agents/"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-05T01:03:06Z",
+   "metrics": {
+    "likes": 1118,
+    "reposts": 63,
+    "quotes": 23,
+    "replies": 97,
+    "views": 78403
+   },
+   "confirmed_by": [
+    "@_mohansolo"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Most top replies are not about the features but about Antigravity quota draining faster than before and requests for a limit reset; availability excludes free, AI Plus and Workspace accounts.",
+    "source": "https://x.com/_mohansolo/status/2129020812846125450"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies to the release thread are dominated by complaints that 5-hour and weekly quotas drain fast and pleas for a reset; a few builders praise the release and one shipped a plugin and launch video built with it.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Claude Code desktop can draft CLAUDE.md for you and edit memory and settings.json in the app",
+   "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The Claude Code desktop app can now write a first CLAUDE.md for a local folder and lets you edit it, memory and settings.json in place on paid plans, alongside a before and after view for visual regression checks and other small fixes. It lowers the cost of giving an agent repo-specific rules.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-04T19:29:25Z",
+   "metrics": {
+    "likes": 4438,
+    "reposts": 188,
+    "quotes": 96,
+    "replies": 180,
+    "views": 369248
+   },
+   "confirmed_by": [
+    "@lydiahallie",
+    "@addyosmani"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most repliers welcome automatic CLAUDE.md drafting and ask whether it reads repo structure first; others want provenance for generated rules, criticise the new threads UI as token-hungry, and a few complain about account bans.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Grok Build ships a post-quantum migration Project that audits a codebase against the NSA's six actions and opens fix PRs",
+   "url": "https://x.com/build/status/2129007832523792545",
+   "handle": "@build",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Grok Build released a ready-made Project template that runs coordinated agents to inventory cryptography in a repo against the six priority actions in the NSA's Dec 2 post-quantum advisory and opens pull requests with fixes, with $1,000 in credits for eligible teams.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "xAI",
+   "posted_at": "2026-12-05T00:19:56Z",
+   "metrics": {
+    "likes": 3540,
+    "reposts": 472,
+    "quotes": 102,
+    "replies": 149,
+    "views": 788994
+   },
+   "confirmed_by": [
+    "@thecsguy"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "One team-account user reports the promised credits did not apply after starting the template; no replier yet reports results from an audit.",
+    "source": "https://x.com/build/status/2129007832523792545"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are mostly generic praise and requests for explanations of ML-KEM; one user says credits did not apply on a team account and another notes the six NSA actions matter more than the agent wrapper.",
+    "tried": true,
+    "replies_read": 24
+   }
+  },
+  {
+   "title": "Omarchy 4.6 ships one-click local models for coding agents, with ARM builds for DGX Spark, RTX Spark and Raspberry Pi 4",
+   "url": "https://x.com/omarchy/status/2128966822774890891",
+   "handle": "@omarchy",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Omarchy 4.6 adds a Use a local model option in the agents panel that lists open models that fit the machine (Inkling 2 Mini recommended, Qwen3.8 27B and others), installs and starts them, or points agents at a model on another tailnet machine. It also adds ARM ISOs for DGX Spark, RTX Spark and Raspberry Pi 4, Snapdragon and China editions, Secure Boot via a new bootloader, and a dual-boot install beside Windows.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://omarchy.org/news/2026/12/omarchy-4-6/",
+    "https://github.com/omacom/omarchy/pull/21250"
+   ],
+   "vendor": "Omarchy",
+   "posted_at": "2026-12-04T21:36:59Z",
+   "metrics": {
+    "likes": 1541,
+    "reposts": 158,
+    "quotes": 34,
+    "replies": 79,
+    "views": 75602
+   },
+   "confirmed_by": [
+    "@OmarchyUpdates"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Users report quick installs and one says it revived a six-year-old XPS; complaints are the new dock being on by default in tiling mode, the file manager losing its Network sidebar, a Dell webcam still not working, and requests for MLX and M4 Max support.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "SGLang v1.0.0: stable API rules, a Rust serving stack and up to 59% more throughput per GPU",
+   "url": "https://x.com/sgl_project/status/2129003710517063989",
+   "handle": "@sgl_project",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "SGLang's first stable release rejects settings it cannot honor instead of silently overriding them, removes deprecated flags, replaces the model gateway with sgl-router 0.1.0 and an experimental Rust frontend, adds 12 models including Kimi-K3.1-Pro, and reports up to 59% more throughput per GPU for DeepSeek-V4.1-Flash prefill-decode on GB300. Upgrades from 0.5 may need launch command changes.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+    "https://www.lmsys.org/blog/2026-12-04-sglang-v1"
+   ],
+   "vendor": "SGLang (LMSYS)",
+   "posted_at": "2026-12-05T00:03:34Z",
+   "metrics": {
+    "likes": 119,
+    "reposts": 22,
+    "quotes": 7,
+    "replies": 10,
+    "views": 6333
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon Ergo and MiniCPM5 MoE, plus background shell-tool tasks in llama-server",
+   "url": "https://x.com/ggml_org/status/2128962767902191951",
+   "handle": "@ggml_org",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "llama.cpp v1.1.1 adds support for Qwen4-35B-A3B, Amazon Ergo (1.1T MoE), MiniCPM5 MoE and Apertus v1.5, lets llama-server run the built-in shell tool as background tasks with a /tools/tasks API, lists MCP servers in GET /tools, and moves to ggml v1.2.0 with a batch API rename that breaks llama-ext.h callers.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+   ],
+   "vendor": "ggml-org",
+   "posted_at": "2026-12-04T21:20:52Z",
+   "metrics": {
+    "likes": 150,
+    "reposts": 18,
+    "quotes": 1,
+    "replies": 2,
+    "views": 5038
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA NIM now ships auto-tuned serving configs for 37 open models, up to 2x output throughput per GPU",
+   "url": "https://x.com/NVIDIAAI/status/2129009645079695859",
+   "handle": "@NVIDIAAI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "NIM microservices for 37 open LLMs and VLMs now come with automatically tuned and validated engine configurations; NVIDIA reports up to 2x output-token throughput per GPU against default engine settings on the same hardware within latency targets.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://catalog.ngc.nvidia.com/orgs/nim/nvidia/collections/certified-nim-llm-vlm"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-05T00:27:09Z",
+   "metrics": {
+    "likes": 123,
+    "reposts": 10,
+    "quotes": 3,
+    "replies": 11,
+    "views": 8888
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Throughput gains are vendor benchmarks against default settings; no third-party numbers yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Princeton's Goedel-Prover-V3: a 27B Lean agent that proves 665 of 672 PutnamBench problems on one GPU",
+   "url": "https://x.com/parksimon0808/status/2128945025480597656",
+   "handle": "@parksimon0808",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Goedel-Prover-V3 is a 27B model fine-tuned on agentic Lean 4 proof trajectories; it reports 99% on PutnamBench (pass@4), 59% on PhD-level FATE-X (first among open weights) and 17 of 46 research-level ArXivLean theorems, and runs on one 80 GB GPU or an H100 in FP8. The project page says weights and inference code are released, with full code and a paper to follow.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://princeton-pli.github.io/Goedel-Prover-V3/"
+   ],
+   "vendor": "Princeton Language and Intelligence",
+   "posted_at": "2026-12-04T20:10:22Z",
+   "metrics": {
+    "likes": 206,
+    "reposts": 31,
+    "quotes": 11,
+    "replies": 16,
+    "views": 15732
+   },
+   "confirmed_by": [
+    "@xingyudang"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Paper is still forthcoming and all numbers are the team's own; no outside reproduction yet.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers are enthusiastic about a 27B prover hitting 99% on PutnamBench locally; several plan to test it and one asks for comparisons with closed frontier models, but nobody reports results yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "OpenAI posts six manuscripts and a Lean formalization claiming exotic 4-spheres that disprove the smooth 4D Poincare conjecture",
+   "url": "https://x.com/askalphaxiv/status/2129022270459035832",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "OpenAI's openai/math repo (Apache-2.0) added six manuscripts written by an unnamed internal model that construct smooth homotopy four-spheres, detected by Khovanov homology, which would make the smooth four-dimensional Poincare conjecture false, plus about 2,500 Lean 4 files covering one construction. It is an unreviewed claim of AI-produced research math with a partial machine-checkable artifact.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/openai/math"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-05T01:17:19Z",
+   "metrics": {
+    "likes": 878,
+    "reposts": 150,
+    "quotes": 42,
+    "replies": 31,
+    "views": 43519
+   },
+   "confirmed_by": [
+    "@markchen90"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Not independently verified: careful posters note the Lean files cover only one exotic sphere, skip the infinitude and Khovanov parts and were not checked on merge, and OpenAI pulled three math papers in October; it is also not a Millennium Prize problem despite the framing.",
+    "source": "https://x.com/lyraxana/status/2129043942922404302"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "A topic search found heavy amplification plus careful posts stressing it is OpenAI's own unreviewed claim; separately OpenAI's Mark Chen denied the unrelated P=BQP rumor circulating the same evening.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "ARC Prize 2026 results: ARC-AGI-2 Grand Prize awarded at 91.25%, ARC-AGI-3 top score 72.56% under Kaggle limits",
+   "url": "https://x.com/arcprize/status/2128934871607214359",
+   "handle": "@arcprize",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Yi-Chia Chen (Fields Model) won the ARC-AGI-2 Grand Prize at 91.25% on the private set, with Tufa Labs second at 90.00%; Tufa Labs topped ARC-AGI-3 at 72.56%, all under Kaggle compute limits with no internet, and winning notebooks and write-ups are public. The foundation's analysis calls 2026 the year models learned to build symbolic models of unfamiliar environments.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+    "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/general-approaches-now-beat-domain-specific-tricks",
+    "https://arxiv.org/pdf/2607.20064"
+   ],
+   "vendor": "ARC Prize Foundation",
+   "posted_at": "2026-12-04T19:30:01Z",
+   "metrics": {
+    "likes": 122,
+    "reposts": 25,
+    "quotes": 17,
+    "replies": 8,
+    "views": 29319
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TRIP: RL during pretraining makes LLMs 2.3x to 3x more data-efficient than continued pretraining",
+   "url": "https://x.com/jackellishsieh/status/2128924181932978636",
+   "handle": "@jackellishsieh",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "TRIP is a reinforcement-learning pretraining method in which the model reasons through hard next-token predictions; on statML arXiv text it is 2.3x more data-efficient than tuned continued pretraining at 4B parameters and 3x at 8B, a route to learn more from limited text.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Stanford",
+   "posted_at": "2026-12-04T18:47:33Z",
+   "metrics": {
+    "likes": 123,
+    "reposts": 26,
+    "quotes": 5,
+    "replies": 6,
+    "views": 16486
+   },
+   "confirmed_by": [
+    "@StanfordAILab",
+    "@tatsu_hashimoto"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Results are from the authors' thread and one domain (statML arXiv); no paper link in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "GRAVITY removes an object from both video and its sound; the IsaacWave dataset is out under CC BY 4.0",
+   "url": "https://x.com/Machinedelusion/status/2129019674020950350",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "GRAVITY (UT Dallas, Aalto, Toronto, Adobe) erases an object from a clip along with the sound it makes, trained on IsaacWave, 49.6 hours of physically simulated before and after audio-video pairs from 11,391 scenes; the dataset is released under CC BY 4.0 and weights are promised.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://zijuncui.com/GRAVITY/"
+   ],
+   "vendor": "University of Texas at Dallas, Adobe Research",
+   "posted_at": "2026-12-05T01:07:00Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 638
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Model weights are not out yet; only the dataset is downloadable.",
+    "source": null
+   }
+  },
+  {
+   "title": "LiteLLM Lens tunes a blocking guardrail from traces you label allow or block",
+   "url": "https://x.com/mokhalil01/status/2129026153986043988",
+   "handle": "@mokhalil01",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "In LiteLLM's Lens, you swipe through existing request traces to mark which should have been blocked, a model tunes a decision guardrail from those labels, and you attach it to an API key to start blocking matching requests at the proxy.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/BerriAI/lens",
+    "https://docs.litellm.ai/docs/proxy/lens/signal-to-guardrail"
+   ],
+   "vendor": "BerriAI (LiteLLM)",
+   "posted_at": "2026-12-05T01:32:45Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 3,
+    "views": 572
+   },
+   "confirmed_by": [
+    "@LiteLLM"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Vals AI opens Valkyrie, eval infrastructure that runs SWE-bench Verified in about an hour instead of up to 12",
+   "url": "https://x.com/ValsAI/status/2128977561787216018",
+   "handle": "@ValsAI",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Vals AI made its Valkyrie evaluation infrastructure available to anyone; it cut a SWE-bench Verified run that used to occupy an EC2 instance for up to 12 hours to about one hour.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Vals AI",
+   "posted_at": "2026-12-04T22:19:39Z",
+   "metrics": {
+    "likes": 95,
+    "reposts": 6,
+    "quotes": 2,
+    "replies": 4,
+    "views": 5836
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Speedup is self-reported and the post carries no docs or pricing link.",
+    "source": null
+   }
+  },
+  {
+   "title": "Artificial Analysis: iPhone 18 Pro runs 33 small local LLMs a median 50% faster than iPhone 17 Pro",
+   "url": "https://x.com/ArtificialAnlys/status/2129013124951118239",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Running the same llama.cpp build on both 12 GB phones, Artificial Analysis measured a median ~50% output-speed gain for the iPhone 18 Pro over the 17 Pro across 33 small models, with per-model gains of 30 to 60%.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-05T00:40:58Z",
+   "metrics": {
+    "likes": 128,
+    "reposts": 5,
+    "quotes": 9,
+    "replies": 31,
+    "views": 12451
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Cognition launches Security Bot to cluster, prioritise and remediate open security findings",
+   "url": "https://x.com/cognition/status/2128964649962156146",
+   "handle": "@cognition",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Cognition's Security Bot groups related security findings into a remediation plan ranked by severity and complexity, pings code owners in Slack and drives fixes, aimed at teams with large scanner backlogs.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Cognition",
+   "posted_at": "2026-12-04T21:28:21Z",
+   "metrics": {
+    "likes": 205,
+    "reposts": 29,
+    "quotes": 14,
+    "replies": 11,
+    "views": 26438
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Launch video only; no docs, pricing or measured results in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "OpenRouter adds stealth/tinsel-alpha, a free 1M-context small model for coding edits and tool calls",
+   "url": "https://x.com/OpenRouter/status/2129023077044670466",
+   "handle": "@OpenRouter",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "OpenRouter and OpenCode Zen are serving tinsel-alpha, an unnamed small model tuned for high-volume code edits, tool calls and document extraction, free with a 1M-token context.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Undisclosed",
+   "posted_at": "2026-12-05T01:20:31Z",
+   "metrics": {
+    "likes": 110,
+    "reposts": 5,
+    "quotes": 8,
+    "replies": 16,
+    "views": 8777
+   },
+   "confirmed_by": [
+    "@aitrackerbot"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Maker undisclosed; @aitrackerbot claims API probes point to a new Meta model, which is unconfirmed.",
+    "source": "https://x.com/aitrackerbot/status/2128999303402119215"
+   }
+  },
+  {
+   "title": "Grok Bot on iOS connects to Apple Health, and an official Eight Sleep connector is live",
+   "url": "https://x.com/bot/status/2128962106926243931",
+   "handle": "@bot",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Grok Bot on iOS can now read Apple Health data to track workouts, pull in data synced from other apps and answer health questions, and a separate official Eight Sleep connector lets it report sleep and change Pod temperature or alarms.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "xAI",
+   "posted_at": "2026-12-04T21:18:15Z",
+   "metrics": {
+    "likes": 5992,
+    "reposts": 344,
+    "quotes": 238,
+    "replies": 1336,
+    "views": 585107
+   },
+   "confirmed_by": [
+    "@poteto"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are mostly users asking the bot to set it up for them, plus requests for Samsung Health and Garmin support; nobody reports results yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Embodied Olympics benchmark: coding agents engineer robot systems and compete live across 16 sports",
+   "url": "https://x.com/chi_gui_1/status/2128912298245030288",
+   "handle": "@chi_gui_1",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Embodied Olympics tests whether coding agents can build and keep improving robotic control systems through sustained head-to-head competition in 16 simulated sports, against opponents that also revise their code mid-match.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Embodied Olympics team",
+   "posted_at": "2026-12-04T18:00:19Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 8,
+    "quotes": 3,
+    "replies": 1,
+    "views": 2357
+   },
+   "confirmed_by": [
+    "@yining_hong"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Announcement video only; no paper, code or leaderboard link in the post.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/elonmusk/status/2128622506563055705",
+   "reason": "One-line quote post with no AI capability or link to check."
+  }
+ ],
+ "list_posts_read": 191,
+ "list_pages": 2,
+ "security_forwarded": [
+  {
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "matched": "breaking change on owner infrastructure: cameronsutcliff.com (Cloudflare edge cert issued by GTS WE1, an ECDSA P-256 CA) will be distrusted by Chrome from March 15, 2027",
+   "title": "Move cameronsutcliff.com off its ECDSA P-256 CA chain before Chrome distrusts it on March 15, 2027",
+   "note": "posted to Mini bus (kind task, lane personal, HTTP 201 at 2026-12-05T03:29:52Z)",
+   "seen_via": "https://x.com/juberti/status/2128990793717497888"
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/MartinShkreli/status/2128941103760220336",
+   "reason": "P=BQP 'disclosure' rumor from a terminal headline; OpenAI's Mark Chen denied it (https://x.com/markchen90/status/2129032404861907422) and no advisory exists. The real post-quantum guidance (NSA, Dec 2) was already handled Dec 3."
+  },
+  {
+   "url": "https://x.com/JoshuaSWarren/status/2129007505195852193",
+   "reason": "Reminder that some abliterated model uploads on Hugging Face were compromised; recirculation of the rigged-repo reports covered Nov 28 to 30, no new package or advisory."
+  },
+  {
+   "url": "https://x.com/Replit/status/2129025803300258294",
+   "reason": "Replit customer note on post-quantum encryption; vendor update with no fleet component affected beyond the NSA PQC move already handled Dec 3."
+  },
+  {
+   "url": "https://www.rfc-editor.org/info/rfc10024/",
+   "reason": "WebRTC guidance to adopt DTLS 1.3 with X25519MLKEM768 (via @juberti); the fleet runs no WebRTC service of its own."
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_note": "One save since 19:21Z (captured by the 15:33 CT AI bookmark sync at 21:33Z and already discarded there). One get_users_bookmarks read (newest 20) found nothing beyond /workspace/x-ai-bookmarks/seen_ids.json. Archive not modified. No note sent to any agent.",
+ "list_covered_since": true,
+ "list_note": "Page 1 (96 posts) reached 23:05Z; page 2 (95 posts) reached 19:18Z, before since (19:21Z), so every list member is covered.",
+ "fallback_note": "4 OR searches over 204 curated off-list handles since 19:21Z returned 22, 25, 25 and 24 posts. Groups 1 and 4 reached 19:21Z and 19:37Z (under the 25 cap, treated as covered). Group 2 capped at 21:20Z and was re-run with end_time (11 posts, covered). Group 3 was dominated by 18 @teortaxesTex posts (mostly non-AI politics); it was re-run twice without that handle with end_time 01:23Z (25, capped at 21:42Z) and 21:42Z (18, covered), so @teortaxesTex alone is uncovered for 19:21Z to 01:23Z.",
+ "discovery_note": "2 discovery reads: a link-plus-release search (url:huggingface.co/github.com/arxiv.org, min_likes 100) returned mostly Qwen4 recaps and small self-promoted repos, nothing kept; a topic search on the OpenAI 4D Poincare claim (also used as its doubt check) found the openai/math repo commit, verified via the GitHub API.",
+ "deep_reads": 7,
+ "deep_read_note": "Reply searches (25 each) on Antigravity remote agents (Varun Mohan thread), Claude Code desktop, Grok Build PQC Project, Omarchy 4.6, Goedel-Prover-V3 and Grok Bot Apple Health, plus a topic search for the Poincare claim. Community Notes not available via the API (notes_via_api false) and no browser, so notes were not checked. Primary pages checked without X reads: Google Chrome security blog, omarchy.org 4.6 post, arcprize.org results, princeton-pli Goedel-Prover-V3 page, antigravity.google remote-agents docs, zijuncui.com GRAVITY, GitHub API (sglang v1.0.0, llama.cpp v1.1.1, BerriAI/lens license NOASSERTION, openai/math Apache-2.0 commit 2026-12-05T00:56Z), live TLS chain of cameronsutcliff.com.",
+ "rechecks": 8,
+ "recheck_notes": "Hydrated in the same get_posts_by_ids call as candidates (likes now, earlier value in brackets): Qwen4-35B-A3B 21890 (6149), Flexion FUSE 633 (429), Zero-Cool-Mini 742 (329), Strata Qwen4 on RTX 3090 1806 (900), Kiln meshes 607 (376), AA caveman reasoning 458 (230), PreTrainBench 492 (272), FLUNG 8B 435 (250). All still up; no deletions or retractions seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 19:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read item carried a video over 60 s (Claude Code clip 20 s; others photos or none) and no new saves were kept.",
+ "bus_posted": [
+  "Move cameronsutcliff.com off its ECDSA P-256 CA chain before Chrome distrusts it on March 15, 2027"
+ ],
+ "bus_note": "One bus POST from the Mini (HTTP 201, event ts 2026-12-04 21:29:52 CT). An earlier malformed attempt in this run sent a non-JSON body and was rejected by the bus (a probe confirms non-JSON returns 400), so no stray event was created. No bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/BerriAI/lens",
+   "why": "Kept item: LiteLLM Lens guardrail tuning from labelled traces; LiteLLM is in stack.json, but the repo license is non-standard (GitHub reports NOASSERTION), so it is not clean MIT."
+  }
+ ],
+ "follows": {
+  "done": [],
+  "recommended": [],
+  "candidates": [
+   "@arcprize",
+   "@mokhalil01",
+   "@cognition"
+  ],
+  "note": "No browser, so no follows (follow_mode browser). Central day Dec 4 already has 3 recommendations (@jundotkim, @robocurve, @ValsAI), so none logged. Eligible for a later day: @arcprize (active, 4 kept items in 30 days, no doubt 2+), @mokhalil01 (active, 5), @cognition (curated, 5). Week Nov 30 to Dec 6: 6 of 15 follows."
+ },
+ "skipped": "Antigravity Chrome DevTools for agents and Modern Web Guidance (DevTools for agents covered Nov 26), Gemini API instant quota tiers and 100T Neon tokens (business), Gemini Decisions API guide (covered Dec 3), FLUX 3.1 on OpenRouter (covered), Kandinsky Video and Image SR 2.0 on fal (ImageSR 2.0 covered), MiniCPM5 speed reports and SAGE EXL3 quants (covered), Qwen4 follow-ups (Rapid-MLX support, MTP draft depth on Spark, RTX 3050 Strata, TensorFold 1.3.10 TFQ Ultra pack), MiniMax M4 Intelligence Index 47 and Agent Arena ranks (model covered), Ergo on Databricks and Arena (covered), Anthropic loss-trend reactions (covered), PreTrainBench papers and Atlantic-CC reactions (covered), Copilot CLI on HF Harness Leaderboard (covered), nemotron-3.5-bolt weights (covered Dec 3), Nostos world-model memory (code coming soon), LLM-as-Environment and FuncMap (no primary link), Wan 4.0 Black Falcon and tinsel Meta attribution (rumor), Quail eval-cost post and SemiAnalysis Trainium3 and KV-swap threads (analysis), Databricks Genie One skills, Modal GLM 5.4 post-training private beta, Fireworks Nexus, Bolt follow-up prompts, GitHub command palette, Hermes /context, MooncastOnline Step 5 quant preview, NeurIPS events, re:Invent wrap-ups, NVIDIA SEC filing and Jensen Huang politics, P=BQP and quantum-crypto commentary, memes."
+}
