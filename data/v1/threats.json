@@ -1,7 +1,844 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "threats": [
+  {
+   "id": "thr-2026-12-05-praisonai-packages-ship-insecure-server-and-file",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "PraisonAI packages ship insecure server and file defaults",
+   "headline": "Insecure defaults in PraisonAI packages let remote attackers invoke agent tools and load code.",
+   "summary": "Built-in servers may bind all interfaces or accept requests without tokens, file and fetch helpers lack confinement and private-address checks, and project config files are trusted. Remote attackers can invoke agent tools, read files outside the working folder, reach internal addresses, or use malicious project configs to start MCP servers and load tool code.",
+   "severity": "critical",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "pip praisonai",
+     "ecosystem": "PyPI",
+     "versions": "before 4.8.0"
+    },
+    {
+     "name": "praisonaiagents",
+     "ecosystem": "PyPI",
+     "versions": "before 1.8.0"
+    },
+    {
+     "name": "npm praisonai",
+     "ecosystem": "npm",
+     "versions": "before 1.8.0"
+    },
+    {
+     "name": "praisonai-bot",
+     "ecosystem": "package",
+     "versions": "before 0.2.0"
+    },
+    {
+     "name": "praisonai-browser",
+     "ecosystem": "package",
+     "versions": "before 0.2.0"
+    },
+    {
+     "name": "praisonai-code",
+     "ecosystem": "package",
+     "versions": "before 0.2.0"
+    },
+    {
+     "name": "praisonai-deploy",
+     "ecosystem": "package",
+     "versions": "before 0.2.0"
+    },
+    {
+     "name": "praisonai-mcp",
+     "ecosystem": "package",
+     "versions": "before 0.2.0"
+    },
+    {
+     "name": "praisonai-sandbox",
+     "ecosystem": "package",
+     "versions": "before 0.2.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "pip praisonai",
+     "version": "4.8.0"
+    },
+    {
+     "name": "praisonaiagents",
+     "version": "1.8.0"
+    },
+    {
+     "name": "npm praisonai",
+     "version": "1.8.0"
+    },
+    {
+     "name": "praisonai-bot",
+     "version": "0.2.0"
+    },
+    {
+     "name": "praisonai-browser",
+     "version": "0.2.0"
+    },
+    {
+     "name": "praisonai-code",
+     "version": "0.2.0"
+    },
+    {
+     "name": "praisonai-deploy",
+     "version": "0.2.0"
+    },
+    {
+     "name": "praisonai-mcp",
+     "version": "0.2.0"
+    },
+    {
+     "name": "praisonai-sandbox",
+     "version": "0.2.0"
+    }
+   ],
+   "actions": [
+    "Update pip praisonai to 4.8.0 or later",
+    "Update praisonaiagents to 1.8.0 or later",
+    "Update npm praisonai to 1.8.0 or later",
+    "Update praisonai-bot to 0.2.0 or later",
+    "Update praisonai-browser to 0.2.0 or later",
+    "Update praisonai-code to 0.2.0 or later",
+    "Update praisonai-deploy to 0.2.0 or later",
+    "Update praisonai-mcp to 0.2.0 or later",
+    "Update praisonai-sandbox to 0.2.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running PraisonAI agent servers",
+    "Developers using PraisonAI packages",
+    "Users opening untrusted projects with PraisonAI"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-145055"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Remote attackers can invoke agent tools on exposed servers, access files outside the working folder, or fetch internal addresses, and malicious project config files can start MCP servers or load tool code.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145055",
+   "idents": [
+    "CVE-2026-145055",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145055"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 12,
+   "wide": true
+  },
+  {
+   "id": "thr-2026-12-05-openclaw-delegation-authorization-bypass-enables-host-comman",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "OpenClaw delegation authorization bypass enables host command execution",
+   "headline": "Restricted OpenClaw agents can bypass tool policy to alter config and run host commands.",
+   "summary": "OpenClaw contains an authorization bypass in delegation through the openclaw tool. The flaw applies persistent configuration changes without approval even when tool policy blocks execution and file writes. Restricted agents can use this bypass to change settings and enable host command execution.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "OpenClaw",
+     "ecosystem": "agent",
+     "versions": "2026.9.2 before 2026.10.33"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "OpenClaw",
+     "version": "2026.10.33"
+    }
+   ],
+   "actions": [
+    "Update OpenClaw to 2026.10.33 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running OpenClaw with restricted agents",
+    "Operators relying on OpenClaw tool policies"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-145077"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145077",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145077",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Restricted agents can exploit this to change configuration and enable host command execution.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145077",
+   "idents": [
+    "CVE-2026-145077",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145077"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-langchain4j-embedding-store-metadata-filter-query-injection",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "LangChain4j embedding store metadata filter query injection",
+   "headline": "Unescaped filter values in LangChain4j let attackers inject queries and read or delete tenant data.",
+   "summary": "LangChain4j writes non-String metadata filter values into embedding store queries via toString() without escaping. Attackers who control loosely typed values, such as nested lists or maps from request JSON or LLM tool output, can inject SQL or query operators. This exposes pgvector, MariaDB, Milvus, MongoDB Atlas, and Chroma stores to cross-tenant document reads and row deletion through removeAll.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "LangChain4j",
+     "ecosystem": "Java",
+     "versions": "before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "LangChain4j",
+     "version": "1.5.4-beta11"
+    }
+   ],
+   "actions": [
+    "Update LangChain4j to 1.5.4-beta11 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Java teams using LangChain4j embedding stores"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-145153"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145153",
+   "idents": [
+    "CVE-2026-145153",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145153"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-open-multi-agent-symlink-sandbox-escape-exposes",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "open-multi-agent symlink sandbox escape exposes host secrets",
+   "headline": "Symlink sandbox escape in open-multi-agent lets prompt injection steal host keys and credentials.",
+   "summary": "open-multi-agent contains a sandbox escape in resolvePathWithinCwd when a repository commits .agent-workspace as a symlink to the filesystem root. Using prompt injection in repository content, attackers can make file_read retrieve .env files, SSH keys, and cloud credentials from the host. When file_write and file_edit are enabled, attackers can abuse those tools as well.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "open-multi-agent",
+     "ecosystem": "agent",
+     "versions": "1.5.0 before 1.27.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "open-multi-agent",
+     "version": "1.27.0"
+    }
+   ],
+   "actions": [
+    "Update open-multi-agent to 1.27.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Developers running open-multi-agent on untrusted repos",
+    "Teams giving agents file read or write tools"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-145356"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145356",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145356",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Attackers can use prompt injection in repository content to make file_read retrieve .env files, SSH keys and cloud credentials, or abuse file_write and file_edit when enabled.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145356",
+   "idents": [
+    "CVE-2026-145356",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145356"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-n8n-mcp-prototype-pollution-poisons-multi-tenant",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "n8n-mcp prototype pollution poisons multi-tenant server state",
+   "headline": "Prototype pollution in n8n-mcp lets MCP clients poison shared server state across tenants.",
+   "summary": "n8n-mcp allows MCP clients to modify Object.prototype by supplying reserved keys such as __proto__ as node names, connection types, or parameter paths. Attackers can invoke the workflow auto-fixer or partial update tools, or edit a connected workflow, to trigger the flaw. In multi-tenant HTTP mode, this poisons shared server state for other tenants.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "n8n-mcp",
+     "ecosystem": "npm",
+     "versions": "before 2.98.1"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "n8n-mcp",
+     "version": "2.98.1"
+    }
+   ],
+   "actions": [
+    "Update n8n-mcp to 2.98.1 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Operators running n8n-mcp in multi-tenant HTTP mode",
+    "Teams exposing n8n-mcp tools to untrusted clients"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-144960"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-144960",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144960",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Attackers can call the workflow auto-fixer or partial update tools, or edit a connected workflow, to poison shared server state affecting other tenants in multi-tenant HTTP mode.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-144960",
+   "idents": [
+    "CVE-2026-144960",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-144960"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-ag-ui-adk-missing-authentication-exposes-adk",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "ag-ui-adk missing authentication exposes ADK session state",
+   "headline": "Missing route authentication in ag-ui-adk lets remote attackers read agent state and chat history.",
+   "summary": "ag-ui-adk fails to apply caller-supplied route dependencies to the agents state route in add_adk_fastapi_endpoint(). Unauthenticated remote attackers who know threadId, appName, and userId values can query the route directly. This exposes existing ADK session state and conversation history.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "ag-ui-adk",
+     "ecosystem": "PyPI",
+     "versions": "0.8.0 before 0.14.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "ag-ui-adk",
+     "version": "0.14.0"
+    }
+   ],
+   "actions": [
+    "Update ag-ui-adk to 0.14.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams serving ADK agents with ag-ui-adk"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-145258"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145258",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145258",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Unauthenticated remote attackers who know threadId, appName and userId values can request the route to read existing ADK session state and conversation history.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145258",
+   "idents": [
+    "CVE-2026-145258",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145258"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-mcpjungle-missing-authentication-on-server-initialization-en",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "MCPJungle missing authentication on server initialization endpoint",
+   "headline": "Unauthenticated attackers can take over uninitialized MCPJungle enterprise servers and achieve remote code execution.",
+   "summary": "MCPJungle does not require authentication on its initialization endpoint for uninitialized enterprise-mode servers. An unauthenticated attacker can initialize the server to obtain the admin access token or switch it into development mode with authentication disabled. From there, the attacker can register STDIO MCP servers to achieve remote code execution.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "MCPJungle",
+     "ecosystem": "MCP",
+     "versions": "0.1.11 through 0.4.7"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Teams deploying MCPJungle in enterprise mode",
+    "Operators running uninitialized MCPJungle gateways"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-145359"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145359",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145359",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Attackers can obtain the admin access token or switch to development mode to disable authentication, then register STDIO MCP servers for remote code execution.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145359",
+   "idents": [
+    "CVE-2026-145359",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145359"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-agent-zero-api-authentication-middleware-missing-authenticat",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "agent-zero API authentication middleware missing authentication",
+   "headline": "Missing authentication in agent-zero API middleware exposes deployments to remote unauthenticated access.",
+   "summary": "A missing authentication weakness affects the API Authentication Middleware component of agent0ai agent-zero. Attackers can trigger the issue remotely. The vendor was contacted early about the disclosure but did not respond.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "agent0ai agent-zero",
+     "ecosystem": "agent",
+     "versions": "up to 2.16"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Teams running agent-zero deployments",
+    "Operators exposing agent-zero API endpoints"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-143808"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-143808",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143808",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "This manipulation causes missing authentication.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-143808",
+   "idents": [
+    "CVE-2026-143808",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-143808"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-vllm-chat-template-validation-bypass-on-systemone",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "vLLM chat template validation bypass on systemone endpoint",
+   "headline": "Remote callers can bypass vLLM chat template checks to override pinned system prompts.",
+   "summary": "vLLM lets remote callers supply untrusted chat templates through chat_template_kwargs on the systemone endpoint without running validate_chat_template(). Under the default configuration, attackers can replace operator-pinned system blocks. They can also inject special tokens or turn boundaries into serialized prompts.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "vLLM",
+     "ecosystem": "PyPI",
+     "versions": "from 0.32.0rc0 before 0.34.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "vLLM",
+     "version": "0.34.0"
+    }
+   ],
+   "actions": [
+    "Update vLLM to 0.34.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams serving models with vLLM",
+    "Operators enforcing pinned system prompts"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-145037"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145037",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Attackers can replace operator-pinned system blocks and inject special tokens or turn boundaries into serialized prompts under default configuration.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145037",
+   "idents": [
+    "CVE-2026-145037",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145037"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-mcp-proxy-logs-credentials-and-mcp-payloads",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "mcp-proxy logs credentials and MCP payloads in clear text",
+   "headline": "Default mcp-proxy logging exposes upstream credentials and MCP session payloads in plain text.",
+   "summary": "mcp-proxy logs credentials and MCP session data in clear text through httpx_client.py transport diagnostics at the default INFO level. Local users or processes with read access to logs can recover upstream credentials from unmasked headers, URL userinfo, or query strings. They can also read SSE session IDs and MCP message payloads.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "mcp-proxy",
+     "ecosystem": "PyPI",
+     "versions": "from 0.10.0 before 0.13.3"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "mcp-proxy",
+     "version": "0.13.3"
+    }
+   ],
+   "actions": [
+    "Update mcp-proxy to 0.13.3 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running mcp-proxy with default logging",
+    "Operators sharing hosts or log stores"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-144950"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-144950",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144950",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Local users or processes with log read access can recover upstream credentials from unmasked headers, URL userinfo or query strings, plus SSE session IDs and MCP message payloads.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-144950",
+   "idents": [
+    "CVE-2026-144950",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-144950"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-kiro-crew-world-readable-local-data-stores",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Kiro Crew world-readable local data stores expose agent secrets",
+   "headline": "World-readable Kiro Crew local data stores expose transcripts, memory, and credentials to local users.",
+   "summary": "Kiro Crew creates local data store files on macOS and Linux with permissions readable by all local users. Another user on the same host can read agent session transcripts, memory and knowledge databases, logs, and configuration files. Those files may contain credentials or source code.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "Kiro Crew",
+     "ecosystem": "agent",
+     "versions": "before 0.9.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Kiro Crew",
+     "version": "0.9.0"
+    }
+   ],
+   "actions": [
+    "Update Kiro Crew to 0.9.0 or later",
+    "Start Kiro Crew once after updating so it can restrict local data stores.",
+    "Restrict custom Kiro Crew data directories and any copies to the owning user."
+   ],
+   "action_quotes": [
+    {
+     "action": "Start Kiro Crew once after updating so it can restrict local data stores.",
+     "quote": "To remediate this issue, users should upgrade to Kiro Crew version 0.9.0 or later and start it once."
+    },
+    {
+     "action": "Restrict custom Kiro Crew data directories and any copies to the owning user.",
+     "quote": "Users whose data directory is in a custom location, or where Kiro Crew reports it cannot restrict the directory, should restrict that directory and any copies of it to the owner."
+    }
+   ],
+   "who": [
+    "macOS and Linux users running Kiro Crew",
+    "Developers on shared multi-user machines"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-144226"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-144226",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144226",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Incorrect default permissions in the local data stores in Kiro Crew before 0.9.0 on macOS and Linux might allow a local user on the same host to read another user's agent session transcripts",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-144226",
+   "idents": [
+    "CVE-2026-144226",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-144226"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-05-sglang-unified-radix-cache-remote-use-after",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "SGLang Unified Radix Cache remote use-after-free flaw",
+   "headline": "A remote use-after-free flaw in SGLang Unified Radix Cache exposes model servers.",
+   "summary": "SGLang contains a use-after-free vulnerability in the try_match_prefix function of its Unified Radix Cache component. Remote attackers can trigger the flaw through crafted manipulation. A pull request to fix the issue is still awaiting acceptance.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "SGLang",
+     "ecosystem": "PyPI",
+     "versions": "up to 0.5.23"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Teams serving models with SGLang",
+    "Operators using SGLang streaming sessions"
+   ],
+   "published": null,
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-05",
+   "cves": [
+    "CVE-2026-144771"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-144771",
+   "sources": [
+    {
+     "name": "NVD",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144771",
+     "primary": true,
+     "official": true
+    }
+   ],
+   "quote": "Executing a manipulation can lead to use after free.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-144771",
+   "idents": [
+    "CVE-2026-144771",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-144771"
+   ],
+   "last_seen": "2026-12-05",
+   "reach": 2,
+   "wide": false
+  },
   {
    "id": "thr-2026-12-01-artex-ai-pentest-agent-prompt-injection-rce",
    "kind": "threat",
@@ -77,7 +914,7 @@
     "url:github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58",
     "url:x.com/BursaMatus/status/2128778153338265635"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -157,7 +994,7 @@
     "url:enterprisedb.com/docs/security/advisories/cve2026141488",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-141488"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 5,
    "wide": true
   },
@@ -234,7 +1071,7 @@
     "url:github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142134"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 3,
    "wide": false
   },
@@ -303,7 +1140,7 @@
     "url:github.com/GreptimeTeam/greptimedb-mcp-server/releases/tag/v0.6.2",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144452"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -372,7 +1209,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144586",
     "url:vulncheck.com/advisories/langbot-through-4.11.9-symlink-following-via-mcp-stdio-workspace-staging"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -435,7 +1272,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142226",
     "url:vulncheck.com/advisories/deepseek-harness-experimental-inspector-through-0.2.3-alpha.3-rce-via-unauthenticated-cdp-websocket"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -497,7 +1334,7 @@
     "url:msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-118743"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -579,7 +1416,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-76092",
     "url:x.com/i/status/2128254195681706014"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -661,7 +1498,7 @@
     "url:vulncheck.com/advisories/joinly-0.3.2-before-0.5.4-unsafe-reflection-rce-via-joinly-settings-header",
     "url:x.com/i/status/2128191789022769446"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -738,7 +1575,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-76812",
     "url:x.com/i/status/2128199373376918005"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -815,7 +1652,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-141591",
     "url:x.com/i/status/2128228347389804691"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -879,7 +1716,7 @@
     "CVE-2026-142233",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142233"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -943,7 +1780,7 @@
     "CVE-2026-140425",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-140425"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -1024,7 +1861,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-127066",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-128867"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -1086,7 +1923,7 @@
     "url:github.com/advisories/GHSA-cffv-grgg-g429",
     "url:github.com/advisories/GHSA-m6fh-58r7-x697"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -1149,7 +1986,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142216",
     "url:vulncheck.com/advisories/gemini-mcp-tool-through-1.1.8-argument-injection-via-model-parameter"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -1203,7 +2040,7 @@
     "CVE-2026-142197",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142197"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -1273,7 +2110,7 @@
     "url:ibm.com/support/pages/node/7298679",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-136657"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 2,
    "wide": false
   },
@@ -2713,7 +3550,7 @@
     "url:osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2",
     "url:osv.dev/vulnerability/PYSEC-2026-4320"
    ],
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "reach": 12,
    "wide": true
   },
