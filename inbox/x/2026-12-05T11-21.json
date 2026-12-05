@@ -1,0 +1,373 @@
+{
+ "ran_at": "2026-12-05T11:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-05T03:21:00Z",
+ "queries": 11,
+ "calls": 13,
+ "items": [
+  {
+   "title": "Looped Qwen4-35B-A3B: a 22.8 MB MIT adapter over the frozen model lifts LiveCodeBench v6 from 48.3% to 66.7% with three passes",
+   "url": "https://x.com/jasontitus/status/2129020596189274305",
+   "handle": "@jasontitus",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A small recurrent-depth adapter runs Qwen4-35B-A3B's layers three times without changing base weights, reporting +18.3 pp on LiveCodeBench v6 and +6.7 pp on AIME 2024. Weights for sushi, Hibana and vLLM plus code are released, so local users can try the looped model on their own hardware.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/jasontitus/loopedqwen",
+    "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+    "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/"
+   ],
+   "vendor": "jasontitus (independent)",
+   "posted_at": "2026-12-05T01:10:40Z",
+   "metrics": {
+    "likes": 1889,
+    "reposts": 173,
+    "quotes": 52,
+    "replies": 85,
+    "views": 150327
+   },
+   "confirmed_by": [
+    "@plotarmordev"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier notes the coding gain rests on about 60 problems where the loop-off control alone swings 8 points, and three passes cost about 80% more layer work per token; an independent reproduction attempt is still open.",
+    "source": "https://x.com/NovaeonStudio/status/2129164320600969350"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Mostly enthusiastic; one user grafted the adapter onto an MLX port and reports coding gains, others ask for latency and wall-clock cost per solve, and one is checking a reproduction with the author.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "TensorFold runs Qwen4-35B-A3B NVFP4 bit-exact at 901.5 tok/s on a stock RTX 5090, and v1.3.10 runs it on Mac, NVIDIA and AMD on Windows",
+   "url": "https://x.com/lasse_ai/status/2129084270170009950",
+   "handle": "@lasse_ai",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Aktor Lab published an MIT-licensed NVFP4 build of Qwen4-35B-A3B that TensorFold serves at 901.5 tokens per second on one RTX 5090 with byte-exact output on the Basalt workload suite. TensorFold 1.3.10 also runs the model across Apple, NVIDIA and AMD Radeon on Windows a day after release.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/aktor-lab/Qwen4-Basalt-NVFP4",
+    "https://github.com/ashhart/TensorFold/releases/tag/v1.3.10"
+   ],
+   "vendor": "TensorFold / Aktor Lab",
+   "posted_at": "2026-12-05T05:23:41Z",
+   "metrics": {
+    "likes": 29,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 9,
+    "views": 3090
+   },
+   "confirmed_by": [
+    "@niklaslenz_ai",
+    "@plotarmordev",
+    "@ashxhart",
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Kindling AI tessera serves GLM-5.3-Flash with full 1M context on one RTX PRO 6000 at 187 to 231 tok/s",
+   "url": "https://x.com/bertholomusai/status/2129143569487380506",
+   "handle": "@bertholomusai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A new tessera recipe and EXLR8 weights raise single-chat decode on GLM-5.3-Flash to 187 to 231 tok/s and 128K prefill to 3,313 tok/s on a single 96 GB workstation card, with a 1.31M-token KV pool; prose decode dropped slightly. The DFlash2 drafter makes code generation 2.6x faster than no drafter.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/kindlingai/tessera/tree/main/examples/recipes/glm53f-pro6000",
+    "https://huggingface.co/kindlingai/glm-5.3-flash-exlr8-k2-k3-k4"
+   ],
+   "vendor": "Kindling AI",
+   "posted_at": "2026-12-05T09:19:19Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 1,
+    "views": 218
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Browser Use: Qwen4-35B-A3B scores 63% on its browser-agent benchmark running locally on an M5 Mac at about 90 tok/s",
+   "url": "https://x.com/browser_use/status/2129112076614512712",
+   "handle": "@browser_use",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Browser Use measured Qwen4-35B-A3B in 18 GB of RAM as a local browser agent: 63% on its benchmark at about 5 cents a task, against 74% for DeepSeek Flash and 82% for GPT-6.2 Sol. Fully local browser automation is now within reach of hosted models for many tasks.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Browser Use",
+   "posted_at": "2026-12-05T07:14:10Z",
+   "metrics": {
+    "likes": 60,
+    "reposts": 2,
+    "quotes": 2,
+    "replies": 13,
+    "views": 3850
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor-run benchmark with no linked method page.",
+    "source": null
+   }
+  },
+  {
+   "title": "An OpenAI dot found a new best-known constant-weight code, A(32,12,15) of at least 633, unprompted, and the owner verified it",
+   "url": "https://x.com/gdb/status/2129079697212629083",
+   "handle": "@gdb",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A researcher reports that their always-on ChatGPT dot, set to monitor a problem area, improved a two-day-old 630-word code to 633 words in about 12 seconds of hosted CPU search and gave a patch he checked independently. It shows background agents doing small, verifiable research steps on their own.",
+   "kind": "demo",
+   "evidence": "measured",
+   "links": [
+    "https://echo.ls/dots-cwc/"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-05T05:05:30Z",
+   "metrics": {
+    "likes": 2192,
+    "reposts": 99,
+    "quotes": 40,
+    "replies": 158,
+    "views": 255289
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The blog author calls it low-hanging fruit and a lower bound, not a proof; critics call the 'fundamental discovery' framing overstated for a seconds-long JavaScript search.",
+    "source": "https://x.com/superalesha/status/2129096257733804401"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers like the proactive find but several say their dots are noisy or forgetful and ask how novelty is checked; no one reported reproducing the code in replies.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "EwokOS: a from-scratch microkernel OS with open GPU drivers and KUDA, a CUDA-driver-compatible layer, runs quantized LLMs on edge boards",
+   "url": "https://x.com/superalesha/status/2129124952330662077",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "EwokOS (Apache-2.0) ships its own GLES, Vulkan, OpenCL and CUDA-driver-compatible KUDA stacks, including a hand-written NIR to sm_87 SASS compiler for Jetson Orin Nano, and runs quantized LLMs on-device, about 50 tok/s for Llama-3.2-1B Q4 on Adreno 690. It is a working alternative stack for edge AI boards without vendor drivers.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/MisaZhu/ewokos"
+   ],
+   "vendor": "EwokOS (Misa Zhu)",
+   "posted_at": "2026-12-05T08:05:20Z",
+   "metrics": {
+    "likes": 539,
+    "reposts": 53,
+    "quotes": 8,
+    "replies": 47,
+    "views": 20340
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post's claim that KUDA beats TensorRT Edge-LLM by nearly 50% does not appear in the repo README; repliers ask for independent benchmarks and note sensational coverage elsewhere.",
+    "source": "https://x.com/asimogo/status/2129172464051892592"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers praise the solo engineering and the low OS overhead on 8 GB boards; skeptics want independent benchmarks and point out Mesa already has a NIR to SASS path.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Omarchy agent resume can now restart a coding agent on every login, on a local model or a pay-as-you-go provider",
+   "url": "https://x.com/OmarchyUpdates/status/2129063743271379062",
+   "handle": "@OmarchyUpdates",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A merged Omarchy change extends 4.6 RC3's one-time agent resume so a coding agent session returns after every reboot, with a --local-model option. Long-running local agent sessions survive restarts without manual setup.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/omacom/omarchy/pull/21372"
+   ],
+   "vendor": "Omarchy",
+   "posted_at": "2026-12-05T04:02:07Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 1,
+    "views": 1032
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "HKU MMLab and JD train a native autoregressive video model that samples frame by frame in a few steps and holds past training length",
+   "url": "https://x.com/Machinedelusion/status/2129057423679742159",
+   "handle": "@Machinedelusion",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper trains a video generator causally from the start instead of converting a bidirectional model, aiming at few-step streaming generation that stays stable beyond its training length. Code is promised but not yet out.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.04334",
+    "https://native-ar-video.github.io/"
+   ],
+   "vendor": "HKU MMLab / JD",
+   "posted_at": "2026-12-05T03:37:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 413
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Code not yet released.",
+    "source": null
+   }
+  },
+  {
+   "title": "SAGE-EXL3 quants of Qwen4-35B-A3B at 4.65 and 3.27 bpw, with an inference recipe for RTX 4090 and DGX Spark",
+   "url": "https://x.com/ViC305/status/2129168909995507954",
+   "handle": "@ViC305",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Two EXL3 quantizations of Qwen4-35B-A3B keep the original n-gram table and up to 1M context, with an MIT recipe for running them on an RTX 4090 or a DGX Spark. The author claims higher fidelity than EXLR8, TensorFold and Unsloth GGUF quants.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/vcruz305/Qwen4-35B-A3B-SAGE-REXL3-4.65bpw",
+    "https://huggingface.co/vcruz305/Qwen4-35B-A3B-SAGE-REXL3-3.27bpw",
+    "https://github.com/vcruz305/Qwen4-35B-A3B-SAGE-EXL3-recipe"
+   ],
+   "vendor": "vcruz305 (independent)",
+   "posted_at": "2026-12-05T11:00:00Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 217
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The fidelity comparison against other quants is self-reported.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "list_posts_read": 97,
+ "list_pages": 1,
+ "security_forwarded": [],
+ "security_na": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "No new saves since 03:21Z: /workspace/x-ai-bookmarks/ archive last changed at the 2026-12-04 15:33 CT sync, new_candidates.json empty after the 23:33 CT sync. Bookmarks not re-fetched by instruction. No note sent to any agent.",
+ "list_covered_since": true,
+ "list_note": "Page 1 (97 posts) reached 02:29Z, before since (03:21Z), so every list member is covered with one page.",
+ "fallback_note": "4 OR searches over 204 curated off-list handles since 03:21Z returned 4, 9, 7 and 3 posts, all under the 25 cap, so all covered.",
+ "discovery_note": "2 discovery reads: a link-plus-release search (min_likes 100) returned 25 mostly low-signal self-promoted repos, nothing kept; a stack security search (CVE/malicious/compromised x npm, PyPI, MCP, Claude Code, Cursor, Codex, Ollama, vLLM, llama.cpp, Tailscale, Homebrew, Chromium, Playwright, Hermes Agent; min_reposts 10) returned 0.",
+ "deep_reads": 3,
+ "deep_read_note": "Reply searches (25 each) on Looped Qwen4 (plus 1 read of the author's own thread for links), the OpenAI dot discovery, and EwokOS. Community Notes not available via the API and no browser. Primary pages checked without X reads: echo.ls/dots-cwc blog, EwokOS README, GitHub API (jasontitus/loopedqwen MIT, aktor-lab/Qwen4-Basalt-NVFP4 MIT, kindlingai/tessera MIT, ashhart/TensorFold Apache-2.0, MisaZhu/ewokos Apache-2.0, vcruz305 recipe MIT), HF API (sliderforthewin/Looped-Qwen4-35B-A3B mit), native-ar-video page (arXiv 2612.04334).",
+ "rechecks": 8,
+ "recheck_notes": "Hydrated in the same get_posts_by_ids call (likes now, previous in brackets): OpenAI 4D Poincare claim 2689 (878), Antigravity remote agents 2443 (1118), Grok Build PQC Project 5750 (3540), Goedel-Prover-V3 301 (206), NVIDIA NIM auto-tuned configs 230 (123), Cognition Security Bot 261 (205), OpenRouter tinsel-alpha 257 (110), Copilot Fusion AA index 813 (348). All still up; no deletions or retractions seen. @superalesha calls the related OpenAI dot result overhyped (see item).",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 03:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No kept deep-read item carried a video over 60 s (Omarchy clip 27 s, others photos or none); no new saves.",
+ "bus_posted": [],
+ "bus_note": "No verified CVE, security issue or breaking tool change touching the stack this window, so no Mini bus POST and no bus-pending files.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/MisaZhu/ewokos",
+   "why": "Kept item (EwokOS/KUDA, 539 likes); individual owner and Apache-2.0, not clean MIT."
+  },
+  {
+   "url": "https://github.com/ashhart/TensorFold",
+   "why": "Kept item (TensorFold Qwen4 NVFP4 / v1.3.10); individual owner, Apache-2.0, not clean MIT."
+  },
+  {
+   "url": "https://github.com/jasontitus/loopedqwen",
+   "why": "Kept item (Looped Qwen4 adapter, vLLM plugin); MIT but individual unverified owner."
+  },
+  {
+   "url": "https://github.com/vcruz305/Qwen4-35B-A3B-SAGE-EXL3-recipe",
+   "why": "Kept item (SAGE-EXL3 quants recipe); MIT but individual unverified owner, created today, 0 stars."
+  },
+  {
+   "url": "https://github.com/aktor-lab/Qwen4-Basalt-NVFP4",
+   "why": "Kept item (Qwen4 NVFP4 build); MIT, small new org (created 2026-12-04), not verified."
+  },
+  {
+   "url": "https://github.com/kindlingai/tessera",
+   "why": "Kept item (GLM-5.3-Flash on RTX PRO 6000 recipe); MIT, small org, not verified."
+  }
+ ],
+ "follow_candidates": [
+  {
+   "handle": "@arcprize",
+   "why": "Active roster account, 3 kept items in 14 days (ARC Prize 2026 results), first-hand, no doubt flags."
+  },
+  {
+   "handle": "@mokhalil01",
+   "why": "Active roster account, 5 kept items in 14 days (LiteLLM releases incl. Lens), first-hand builder, no doubt flags."
+  },
+  {
+   "handle": "@cognition",
+   "why": "Curated lab account, 5 kept items in 14 days (Security Bot and others), first-hand, no doubt flags."
+  }
+ ],
+ "follows_note": "No browser, so no follows; 3 recommendations written to inbox/x-follows.json (Central day Dec 5: 3 of 3)."
+}
