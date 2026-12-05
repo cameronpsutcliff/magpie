@@ -1,0 +1,299 @@
+{
+ "ran_at": "2026-12-05T19:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-05T15:21:00Z",
+ "queries": 10,
+ "calls": 12,
+ "items": [
+  {
+   "title": "Anthropic and OpenAI say unreleased models found weaknesses in some internet cryptography, and both are pulling their own post-quantum migration into the first half of 2027",
+   "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+   "handle": "@AnthropicAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A joint statement says researchers at both labs, testing unreleased models, separately found long-standing mathematical weaknesses in some widely used (unnamed) cryptography, reported them to the US government, and that these are the discoveries behind the Dec 2 government call to speed up post-quantum migration. NIST post-quantum standards are said to be unaffected; both labs restricted access to the findings, are not publishing methods, and are adding model safeguards against helping build new cryptographic attacks.",
+   "kind": "other",
+   "evidence": "claim",
+   "links": [
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   ],
+   "vendor": "Anthropic and OpenAI",
+   "posted_at": "2026-12-05T17:21:26Z",
+   "metrics": {
+    "likes": 10677,
+    "reposts": 1846,
+    "quotes": 1479,
+    "replies": 1136,
+    "views": 1840147
+   },
+   "confirmed_by": [
+    "@OpenAI",
+    "@sama",
+    "@markchen90",
+    "@emollick",
+    "@trq212",
+    "@rasbt"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Nothing can be checked: the affected algorithms, methods and timelines are withheld, so the capability claim rests on the labs' word and the government's Dec 2 reference to it; many repliers call it hype or market positioning.",
+    "source": "https://x.com/AnthropicAI/status/2129264898932899987"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Top replies are dominated by crypto-market fear, accusations of fearmongering or stock positioning and calls to slow the labs; a minority defend it as practical disclosure, and quote posts mostly relay both source pages and the mid-2027 migration date. Nobody reports reproducing anything.",
+    "tried": false,
+    "replies_read": 50
+   }
+  },
+  {
+   "title": "Andon Labs MMM-Bench: Claude, GPT and Gemini each ran five real businesses with $1,000 apiece for 77 hours, and none of the 15 turned a profit",
+   "url": "https://x.com/andonlabs/status/2129017340528660765",
+   "handle": "@andonlabs",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A real-money benchmark where agents (Claude Fable 5.2, GPT-6.2 Astra, Gemini 4 Neon) picked an idea, built the product, bought ads and sold to real customers on the Pion platform with no human help. Fable was the only model selling steadily (11 sales, $698 revenue) but lost more on ads; Astra ranked first by losing the least while making zero sales, showing how far autonomous agents still are from profitable businesses and how much the scoring rule shapes the ranking.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://andonlabs.com/evals/mmm-bench"
+   ],
+   "vendor": "Andon Labs",
+   "posted_at": "2026-12-05T00:57:43Z",
+   "metrics": {
+    "likes": 3451,
+    "reposts": 183,
+    "quotes": 184,
+    "replies": 176,
+    "views": 513760
+   },
+   "confirmed_by": [
+    "@superalesha"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers note the 77-hour window is shorter than an ad platform's learning phase, so any ad spend looks like a loss and doing nothing wins; five runs per model is a small sample.",
+    "source": "https://x.com/andonlabs/status/2129017340528660765"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly enthusiastic about real money and real customers; the substantive replies question the short horizon and a scoring rule that ranks a zero-sales agent first, and ask for 30-day runs and other harnesses.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "DeepSeek Harness (DSH) v0.2.3-alpha.4 adds SSH remote environments, resumable sessions, background computer use and a Telegram adapter, with breaking plugin API changes",
+   "url": "https://x.com/xulijian1994/status/2129220960163365082",
+   "handle": "@xulijian1994",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "DeepSeek's MIT agent harness can now run file, search, shell and programmatic tool calls on a remote host over SSH under its sandbox policy, resume interrupted sessions after a restart, and drive keyboard and mouse in the background without taking over the desktop. Session, event and tool-definition interfaces changed, so third-party plugins need the upgrade guide (a dsh-upgrade-plugin skill is provided).",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.4",
+    "https://github.com/deepseek-ai/deepseek-harness"
+   ],
+   "vendor": "DeepSeek",
+   "posted_at": "2026-12-05T14:26:50Z",
+   "metrics": {
+    "likes": 87,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 9,
+    "views": 14052
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ViewNeXt: Apache-2.0 camera-controlled view synthesis that turns a few photos into new views or a fly-through video, with a 6-step distilled model",
+   "url": "https://x.com/Machinedelusion/status/2129261265990152192",
+   "handle": "@Machinedelusion",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "ViewNeXt keeps a frozen video diffusion backbone and adds precise camera control as a LoRA, so a handful of photos can be rendered from new viewpoints or as a camera path video; weights, a 6-step distilled variant and a demo are released.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/phai-lab/ViewNext",
+    "https://huggingface.co/Journey9ni/ViewNeXt",
+    "https://arxiv.org/abs/2612.06207"
+   ],
+   "vendor": "PHAI Lab",
+   "posted_at": "2026-12-05T17:07:00Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 563
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Small-reach post with no outside reports yet; repo has 83 stars and the HF card lists the LoRA over MiniMax-H3.",
+    "source": "https://github.com/phai-lab/ViewNext"
+   }
+  },
+  {
+   "title": "A 4.5M-parameter Tiny Voca English TTS retrain is reported #1 on Hugging Face's Open TTS Leaderboard for English without voice cloning",
+   "url": "https://x.com/n4ze3m/status/2129242908255539687",
+   "handle": "@n4ze3m",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A community retrain of the Apache-2.0 Tiny Voca text-to-speech model, about 4.5M parameters (small enough for CPU and browser use), is said to top the non-cloning English track of the Open TTS Leaderboard.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/oddadmix/tiny-voca-english",
+    "https://huggingface.co/n4ze3m/tiny-voca"
+   ],
+   "vendor": "Tiny Voca (community)",
+   "posted_at": "2026-12-05T15:54:03Z",
+   "metrics": {
+    "likes": 43,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 6,
+    "views": 1372
+   },
+   "confirmed_by": [
+    "@vanstriendaniel"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The leaderboard rank was not independently checked; the matching HF repo (oddadmix/tiny-voca-english, 4.54M params) is assumed to be the retrain named in the post.",
+    "source": "https://huggingface.co/oddadmix/tiny-voca-english"
+   }
+  },
+  {
+   "title": "Arena: China's lead in open-weight agentic models narrows to about 90 points on the Agent Arena Index (MiniMax-M4 1194 vs Inkling 2 Small 1104)",
+   "url": "https://x.com/arena/status/2129271233082757576",
+   "handle": "@arena",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Arena's December Agent Arena Index puts the best Chinese open-weight agentic model, MiniMax-M4, at 1194 against 1104 for the best US one, Inkling 2 Small, down from a roughly 250-point gap in August, which is useful for picking open models for agent work.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Arena",
+   "posted_at": "2026-12-05T17:46:36Z",
+   "metrics": {
+    "likes": 69,
+    "reposts": 2,
+    "quotes": 4,
+    "replies": 11,
+    "views": 9617
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/galakushi/status/2128934865940992368",
+   "reason": "Fan or entertainment video with no AI or developer content (sorted as Politics/Memes/Other by the bookmark sync)."
+  }
+ ],
+ "list_posts_read": 89,
+ "list_pages": 1,
+ "security_forwarded": [
+  {
+   "url": "https://x.com/peritumAI/status/2129278204149907702",
+   "matched": "always_forward agent tooling (MCP server): markdownify-mcp before 2.0.0 fetches any URL with no size limit or timeout (CVE-2026-145358, verified in OSV; fixed in 2.0.0). Not in stack.json, so no bus post."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2129255836778426425",
+   "matched": "always_forward supply chain (PyPI): tesec 2.7.0 malware, verified as OSV MAL-2026-21151; pip uninstall reportedly leaves the backdoor. Not in stack.json, so no bus post."
+  },
+  {
+   "url": "https://x.com/saltrocklabs/status/2129238874891128893",
+   "matched": "always_forward agent tooling (MCP client): AgentCrew before 0.25.1 resolves $ref in a malicious MCP server's tool inputSchema to local credential files or metadata URLs without approval. Not found in OSV yet (unverified); not in stack.json."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "reason": "No named algorithm, advisory or fix; the action it backs (speed up post-quantum migration after the NSA Dec 2 advisory) was already sent to the bus on Dec 3 as the Tailscale and PQ SSH/TLS task."
+  },
+  {
+   "url": "https://x.com/AirdropG0ds/status/2129236455612407852",
+   "reason": "Fake Lighter/Aster points-checker MCP repos (Apiiro) were already forwarded on 2026-12-04T11:26Z; crypto-wallet lure the fleet does not run."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-pgmr-8h6h-x8vv",
+   "reason": "websocket-driver memory exhaustion (CVE-2026-144302) is a server-side DoS in an npm library with no known fleet service exposing it."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-xfcm-rmv3-crmq",
+   "reason": "Mongoose projection bypass (CVE-2026-142596) affects MongoDB apps; no fleet component uses Mongoose."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2129259416641773651",
+   "reason": "SiYuan zip-bomb DoS (CVE-2026-145566); SiYuan is not run on the fleet."
+  },
+  {
+   "url": "https://x.com/OwnYourCompute/status/2129236856311308687",
+   "reason": "Synology DSM OAuth API CVE-2026-120382; no Synology device in stack.json."
+  },
+  {
+   "url": "https://x.com/cloudsa/status/2129236965430288388",
+   "reason": "CODESYS PLC2Shell (CVE-2026-127148) is industrial control software, not on the fleet; its trojanized MCP mention repeats the forwarded Apiiro item."
+  },
+  {
+   "url": "https://x.com/ksg93rd/status/2129293922266501266",
+   "reason": "Weekly roundup (fake game cheats on Hugging Face Spaces, Raspberry Pi OS cadence); nothing the fleet runs."
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_note": "1 new save since 15:21Z, captured by the 11:36 AM CT AI bookmark sync (17:36Z) and sorted to discarded.jsonl as entertainment; rejected here. No bookmarks call this sweep (archive is the source). No note sent to any agent.",
+ "list_covered_since": true,
+ "list_note": "Page 1 (89 posts) reached 13:45Z, before since (15:21Z), so every list member is covered with one page. Mostly Qwen4 and DGX Spark local-speed chatter, replies, reposts and the cryptography statement.",
+ "fallback_note": "4 OR searches over 204 curated off-list handles since 15:21Z returned 7, 5, 18 and 9 posts, all under the 25 cap, so all covered.",
+ "discovery_note": "2 discovery reads: a stack security search (CVE/malicious/compromised x npm, PyPI, MCP, Claude Code, Cursor, Codex, Ollama, vLLM, llama.cpp, Tailscale, Homebrew, Chromium, Playwright, Hermes Agent, DGX Spark, LM Studio, Omarchy, OpenClaw, Antigravity) gave the security leads above; a release-link search returned 25 low-signal self-promoted repos, nothing kept.",
+ "deep_reads": 2,
+ "deep_read_note": "Joint statement: 1 reply search (25) and 1 quote/share search (25); both source pages read without X reads (identical text). MMM-Bench: 1 reply search (25) plus the andonlabs.com results page. Community Notes not available via the API and no browser. MMM-Bench is also in today's edition via Hacker News; this X item adds reception.",
+ "rechecks": 8,
+ "recheck_notes": "Hydrated in the same get_posts_by_ids call as the new candidates (likes now, previous in brackets): Juice-1 33457 (28466), Sous Chef 100 (93), Antigravity remote agents 3367 (1118), Grok Build PQ migration 6884 (3540), OpenAI exotic 4-spheres via alphaXiv 3437 (878), Goedel-Prover-V3 337 (206), AA Copilot Fusion 916 (348), Cognition Security Bot 294 (205). All still up; no new notes or removals seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 15:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "MMM-Bench clip (242 s, deep-read) qualifies, but no video analysis hand-off is available in this unattended run, so it was skipped. Other clips were under 60 s or on items not deep-read.",
+ "bus_posted": [],
+ "bus_note": "No verified CVE, security issue or breaking tool change touching stack.json this window, so no Mini bus POST and no bus-pending files. Forwarded leads (markdownify-mcp, tesec, AgentCrew) do not match a fleet component.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/phai-lab/ViewNext",
+   "why": "Kept item (ViewNeXt view synthesis); Apache-2.0, not MIT, small lab org (83 stars, created 2026-11-16)."
+  }
+ ],
+ "follow_candidates": [],
+ "follows_note": "No browser, so no follows; no new recommendations because the Central-day limit (3 of 3 recommended on Dec 5) is already used. Week Nov 30 to Dec 6: 9 of 15."
+}
