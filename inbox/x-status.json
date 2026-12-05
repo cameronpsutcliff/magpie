@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T03:35:00Z",
- "job": "sweep",
+ "updated_at": "2026-12-05T10:50:00Z",
+ "job": "roster",
  "prompt": "v6.1",
  "calls_used_today": 21,
  "notes_via_api": false,
@@ -21,9 +21,9 @@
   "bus_pending": 0
  },
  "roster": {
-  "active": 81,
-  "trial": 66,
-  "retired": 9,
+  "active": 82,
+  "trial": 74,
+  "retired": 10,
   "note": "accounts total incl curated entries in x-roster.json"
  },
  "follows_this_week": 6,
@@ -122,7 +122,8 @@
   "Roster review 2026-12-04: @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael each have 2 kept saves but fail the screen; owner may add them to avoid (config not editable here). The 14-day pruning keeps files from 2026-11-20.",
   "Sweep 11:26Z (Dec 4): the roster List needed 2 pages (184 posts) to cover 8 hours on a busy Qwen4 day, so budget 2 list pages per sweep. Window re-runs with end_time returned 0 posts for all three groups, which suggests search_posts_all's next_token here does not mean more results; re-runs may be skippable when result_count is well under 25. The Fleet stack section still says forward to Bouncer while the run routes verified stack items to the Mini event bus.",
   "Sweep 15:32Z: search_posts_all rejects until_id together with start_time (400, still counted as reads); use end_time for window re-runs. Search pages return 25 results at most even when max_results is 100. Bookmarks were not read live this sweep by instruction (archive only), so saved_in reflects the 07:32 CT archive sync.",
-  "Sweep 03:21Z (Dec 5): curated @teortaxesTex filled 18 of 25 results in its OR group with mostly non-AI politics and culture war (Taiwan, Finns, race-war and missile-defense quotes), forcing extra re-runs; roster review may want to screen or retire it. The Chrome P-256 CA distrust (March 15, 2027) hit the owner's own site rather than a stack.json component; stack.json has no entry for public web hosting (Cloudflare and Vercel for cameronsutcliff.com), which may be worth adding."
+  "Sweep 03:21Z (Dec 5): curated @teortaxesTex filled 18 of 25 results in its OR group with mostly non-AI politics and culture war (Taiwan, Finns, race-war and missile-defense quotes), forcing extra re-runs; roster review may want to screen or retire it. The Chrome P-256 CA distrust (March 15, 2027) hit the owner's own site rather than a stack.json component; stack.json has no entry for public web hosting (Cloudflare and Vercel for cameronsutcliff.com), which may be worth adding.",
+  "Roster review 2026-12-05 (Saturday, no Sunday drafts): owner_saves found 5 authors with 2+ kept saves in 30 days (@0xCodez, @0xCodila, @alexmichael, @aibuilderclub_, @treg_ai); none added: recent posts are hype or aggregator recaps, bot promotion, or (treg_ai) a phone-number lookup product launch. Owner may add them to avoid; the saves are noted but not counted. Added 10 trials from sweep-evidenced capability posts: @ben_burtenshaw @adithya_s_k @openclaw @calebfahlgren @art_zucker @harris_p10 @lvwerra @wenhaocha1 @niklaslenz_ai @javierbits (10/day cap hit; deferred: @jullerino, @build, @exolabs, @AIbreakingnew aggregator skipped, @dhh culture-war risk skipped). Promoted @inco_ai to active (2 sweep items). Retired @ssi (no post since 2026-07-27) and removed from the List. @JensenHuang (owner_requested) still no qualifying post since 2026-09-03; not retired. last_qualifying_post refreshed for accounts seen in 14 days of sweep files. No account had 2+ doubt level 2 flags. X reads this review: 12 (1 search, 1 user lookup, 10 post reads) of 80; 11 list writes. Note: today's x_reads counter on X showed 971/1000 left for the shared day."
  ],
  "errors": [],
  "follows_today": 0,
@@ -140,7 +141,7 @@
   "owner": "@CameronSutcliff",
   "owner_id": "1521986356721123328",
   "private": true,
-  "member_count": 148,
+  "member_count": 154,
   "members": "every trial/active entry in inbox/x-roster.json (x_user_id, on_list)",
   "created_at": "2026-10-24T04:35:00Z",
   "updated_at": "2026-12-01T10:30:00Z"
