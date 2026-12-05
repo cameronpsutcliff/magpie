@@ -1,0 +1,129 @@
+{
+ "ran_at": "2026-12-05T15:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-05T11:21:00Z",
+ "queries": 10,
+ "calls": 15,
+ "items": [
+  {
+   "title": "MagicPath releases Juice-1, a 27B design taste model that returns a finished HTML page with its own generated photos, via app, API and coding-agent plugin",
+   "url": "https://x.com/skirano/status/2128907172826288167",
+   "handle": "@skirano",
+   "group": "applied",
+   "origin": "saved",
+   "summary": "Juice-1 is a 27B model trained to make design decisions; given a brief it returns one complete web or app page with generated photographs, and it can be called as a skill from other coding agents. MagicPath's own Slop Off benchmark scores 92% of its pages slop-free versus 67% for the next model, judged by a MagicPath model it says agrees with expert designers 82% of the time.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://tryjuice.ai/manifesto",
+    "https://tryjuice.ai/slop-off",
+    "https://news.sulat.com/2026/12/05/juice-design-model/"
+   ],
+   "vendor": "MagicPath",
+   "posted_at": "2026-12-04T17:39:57Z",
+   "metrics": {
+    "likes": 28466,
+    "reposts": 1695,
+    "quotes": 706,
+    "replies": 906,
+    "views": 2724746
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 2,
+    "community_note": null,
+    "pushback": "The benchmark is MagicPath's own: prompts and judge model are theirs and the judge is not released, the thread names Fable but the published comparison omits it, and the rival text models had no image generator, so the 92% vs 67% cannot be reproduced.",
+    "source": "https://news.sulat.com/2026/12/05/juice-design-model/"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many replies are cheers or tag requests; the hands-on ones say the pages still look generated or call it slop, and several ask who judged the benchmark and want blind designer comparisons.",
+    "tried": true,
+    "replies_read": 45
+   }
+  },
+  {
+   "title": "Sous Chef: an MIT local video editor where Hermes Agent makes the rough cut and learns your style from your corrections",
+   "url": "https://x.com/tonbistudio/status/2128990447947375052",
+   "handle": "@tonbistudio",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An open-source desktop editor for long screen recordings where Hermes Agent transcribes, cuts flubs and silences, adds zooms, captions and motion graphics, and drafts YouTube metadata, with a manual timeline to fix it. A Teach Hermes button diffs your final cut against its suggestions and writes the patterns into a reusable Hermes skill; remote Hermes agents (VPS, Spark) can edit through a tunnel with per-agent keys.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/tonbistudio/sous-chef",
+    "https://souschefcooks.com/"
+   ],
+   "vendor": "tonbistudio (Sous Chef)",
+   "posted_at": "2026-12-04T23:10:00Z",
+   "metrics": {
+    "likes": 93,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 10,
+    "views": 4739
+   },
+   "confirmed_by": [
+    "@witcheer"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "v1 by a single developer; README says Windows is the main tested platform and macOS and Linux are less tested.",
+    "source": "https://github.com/tonbistudio/sous-chef"
+   }
+  }
+ ],
+ "saved_rejected": [
+  {
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "reason": "Already delivered as a kept item in the 2026-12-04T03:21Z sweep (Qwen4-35B-A3B release); not repeated."
+  },
+  {
+   "url": "https://x.com/GoogleAIStudio/status/2128941754313269431",
+   "reason": "Already covered in earlier sweeps (Gemini Decisions API guide, Dec 3); a getting-started guide adds no new capability."
+  }
+ ],
+ "list_posts_read": 91,
+ "list_pages": 1,
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/SocketSecurity/status/2129222206316314672",
+   "reason": "Podcast segment on copy-button clipboard tricks in general; no specific advisory, package or stack component."
+  },
+  {
+   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "reason": "Verified upstream OpenSSH commit (Dec 3) switching the ssh-keygen default key type to ECDSA P-384; unreleased, not a vulnerability, affects only new keys made without -t, so no action and no bus post."
+  }
+ ],
+ "saved_in": 3,
+ "saved_kept": 1,
+ "saved_note": "3 new saves since 11:21Z, all captured by the 7:31 AM CT AI bookmark sync (13:31Z) into /workspace/x-ai-bookmarks/bookmarks_ai.jsonl: Juice-1 kept and deep-read; Qwen4-35B-A3B and the Gemini Decisions API guide were already delivered in earlier sweeps. No bookmarks call this sweep (archive is the source). No note sent to any agent.",
+ "list_covered_since": true,
+ "list_note": "Page 1 (91 posts) reached 10:01Z, before since (11:21Z), so every list member is covered with one page. Weekend window: most list posts were Qwen4 local-speed chatter, replies and a public dispute (see recheck_notes).",
+ "fallback_note": "4 OR searches over 204 curated off-list handles since 11:21Z returned 1, 5, 16 and 2 posts, all under the 25 cap, so all covered.",
+ "discovery_note": "2 discovery reads: a link-plus-release search (min_likes was not honored; 25 low-signal self-promoted repos, nothing kept) and a stack security search (CVE/malicious/compromised x npm, PyPI, MCP, Claude Code, Cursor, Codex, Ollama, vLLM, llama.cpp, Tailscale, Homebrew, Chromium, Playwright, Hermes Agent, DGX Spark, LM Studio, Omarchy; min_reposts 10) returned 0.",
+ "deep_reads": 1,
+ "deep_read_note": "Juice-1 (owner save): 1 reply search (25) and 1 quote-post read (25); Community Notes not available via the API and no browser. Primary pages read without X reads: tryjuice.ai manifesto, a Japanese explainer and the Sulat hands-on review of Slop Off. Sous Chef: 1 read of @tonbistudio's recent posts to find the original announcement and link; GitHub API confirms tonbistudio/sous-chef is MIT (33 stars, created 2026-11-22). Launch video is 39 s, under the 60 s threshold, so no video analysis.",
+ "rechecks": 8,
+ "recheck_notes": "Hydrated in one get_posts_by_ids call (likes now, previous in brackets): Looped Qwen4 2270 (1889), OpenAI dot discovery 2936 (2192), EwokOS 911 (539), Browser Use Qwen4 browser benchmark 84 (60), Anthropic pretraining loss trend 14288 (339), PreTrainBench 650 (272), HF Qwen4 harness adapters 919 (426), TensorFold/Aktor NVFP4 901.5 tok/s 37 (29). All still up. New pushback on the TensorFold item's circle: @Blackwellboy (441 likes, 114 replies, https://x.com/Blackwellboy/status/2129161960667451639) alleges coordinated amplification (byte-identical git trails, zombie accounts, identical hype posts seconds apart) around @ashxhart, @MiaAI_lab and related local-AI accounts; his evidence is in images the API does not return, and those accounts deny it. Unverified, so treat that item as doubt level 1. @fuzz_loop separately reports 893 tok/s on a 5090 with the Aktor recipe. Two more reads used: the allegation thread and its author's replies.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 11:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "Only candidate (Juice-1 launch clip) is 39 s, under video_min_seconds.",
+ "bus_posted": [],
+ "bus_note": "No verified CVE, security issue or breaking tool change touching the stack this window, so no Mini bus POST and no bus-pending files. The OpenSSH default-key-type change is unreleased and needs no action.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/tonbistudio/sous-chef",
+   "why": "Kept item (Hermes Agent video editor with remote-agent tunnel); MIT but individual unverified owner, created 2026-11-22."
+  }
+ ],
+ "follow_candidates": [],
+ "follows_note": "No browser, so no follows; no new recommendations because the Central-day limit (3 of 3 recommended on Dec 5) is already used. Week Nov 30 to Dec 6: 9 of 15."
+}
