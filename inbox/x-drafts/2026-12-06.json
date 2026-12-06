@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-06",
+  "posting_enabled": false,
+  "note": "Drafts only. Never posted.",
+  "drafts": [
+    {
+      "text": "A public vLLM docker-compose recipe serves the official Qwen4-35B-A3B FP8 checkpoint on one DGX Spark at 77 tok/s on agent turns, against 30.1 stock. Nothing is below 8 bits. It also finds that more draft tokens per step is slower on the Spark's 273 GB/s memory.",
+      "evidence": [
+        "https://x.com/wei_wang/status/2129414532053213476",
+        "https://github.com/prestonlogan/Qwen4-35B-FP8-Single-DGX-Spark",
+        "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-fp8-at-77-tok-s-on-one-dgx-spark-nothing-below-8-bits-vllm-docker-compose/391204"
+      ],
+      "why": "Measured local speedup with a reproducible recipe on hardware owners already have."
+    },
+    {
+      "text": "Rapid-MLX 1.1.5 speeds Qwen4-35B-A3B decode on Macs by about 35% by fusing many small GPU ops into fewer kernels. A new --ssd-offload flag lets the model fit on 32 and 36 GB machines.",
+      "evidence": [
+        "https://x.com/rapidmlx/status/2129304014483607705",
+        "https://github.com/raullenchai/Rapid-MLX/releases/tag/v1.1.5"
+      ],
+      "why": "A release with a measured gain that widens which Macs can run a current open model."
+    },
+    {
+      "text": "A 355-case lab matrix on a DGX Spark compares Qwen4 and Inkling 2 Mini. Qwen4 decodes 68 vs 16 tok/s, while Inkling scores 146/150 vs 109/150 on a held-out capability suite. The author also finds harness choice swings scores more than model choice.",
+      "evidence": [
+        "https://x.com/JoshuaSWarren/status/2129330936764367074",
+        "https://joshuawarren.com/blog/inkling-vs-qwen4-harness-and-hardware-guide/"
+      ],
+      "why": "A hands-on, numbers-first comparison with a memory-tier guide for choosing a local model."
+    }
+  ]
+}
