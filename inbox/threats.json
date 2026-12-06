@@ -520,6 +520,152 @@
    "official": true,
    "note": "Agenta before 0.122.5, POST /api/spans/query full-text filter. Published to NVD 2026-12-03.",
    "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+   "source": "nvd",
+   "title": "LiteLLM Enterprise proxy unauthenticated file read leaks master and provider keys via callback parameters (CVE-2026-145672)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, 1.106.x before 1.106.5, Enterprise-licensed proxies only. gcs_path_service_account and similar callback params make the proxy read /proc/self/environ and send it to an attacker URL. CVSS 10.0. Repo GHSA dated 2026-10-27; CVE published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8", "name": "litellm GHSA-w4c7-34wj-hqm8"},
+    {"url": "https://x.com/vuln_tracker/status/2129519724434276715", "name": "x @vuln_tracker"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145671",
+   "source": "nvd",
+   "title": "LiteLLM proxy request-body blocklist omits Azure Entra ID params, leaking LITELLM_MASTER_KEY via error messages (CVE-2026-145671)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "LiteLLM before 1.106.9 and later branches before 1.108.6, 1.109.1, 1.110.0-rc.2. Authenticated user with Azure model access sets client_id to an env var reference. CVSS 7.7. Repo GHSA dated 2026-11-12; CVE published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-2rwg-2wh4-7c4f", "name": "litellm GHSA-2rwg-2wh4-7c4f"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145673",
+   "source": "nvd",
+   "title": "LiteLLM /utils/transform_request accepts Vertex AI credentials, enabling local file read and command execution (CVE-2026-145673)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "LiteLLM before 1.88.6 and multiple 1.89 to 1.94 branches. A Google external_account credential makes the proxy read /proc/self/environ and post it to an attacker token_url. CVSS 8.1. GHSA published 2026-10-27; CVE published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-g5ff-637f-6q2m", "name": "litellm GHSA-g5ff-637f-6q2m"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+   "source": "nvd",
+   "title": "Obot MCP gateway authorization bypass: renaming yourself to anonymous skips MCP server access checks (CVE-2026-145654)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Obot 0.21.1 before 0.28.2. Bypasses ownership, access rules, virtual server profiles and API key scopes for any known MCP server ID. CVSS 9.6. Repo GHSA dated 2026-11-20; CVE published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p", "name": "obot GHSA-cp2w-pc8v-r54p"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+   "source": "nvd",
+   "title": "Obot remote MCP server OAuth sign-in not bound to initiating user, letting attackers run MCP tools as the victim (CVE-2026-145653)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Obot 0.8.0 before 0.28.2. Attacker starts a sign-in and sends the authorization link to a signed-in user; upstream token is stored for the attacker. CVSS 8.7. Repo GHSA dated 2026-11-20; CVE published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/obot-platform/obot/security/advisories/GHSA-gjv5-3gxw-g748", "name": "obot GHSA-gjv5-3gxw-g748"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145652",
+   "source": "nvd",
+   "title": "Obot MCP URL template injection redirects remote MCP connections and exposes admin-set static headers (CVE-2026-145652)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Obot 0.12.0 before 0.28.2. Crafted host template values route connections to attacker hosts, capturing shared API keys or bearer tokens. CVSS 6.3. Repo GHSA dated 2026-11-20; CVE published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/obot-platform/obot/security/advisories/GHSA-89qx-gch8-6rcw", "name": "obot GHSA-89qx-gch8-6rcw"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145600",
+   "source": "nvd",
+   "title": "SiYuan MCP OAuth callback mix-up sends honest issuer code and PKCE verifier to attacker token endpoint (CVE-2026-145600)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "SiYuan before 3.8.12. Accepts issuer-less authorization responses despite advertising iss support; malicious MCP operators can obtain tokens for approved scopes. CVSS 8.0. Repo GHSA dated 2026-11-20; CVE published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-gh54-3mj7-84w5", "name": "siyuan GHSA-gh54-3mj7-84w5"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145355",
+   "source": "nvd",
+   "title": "Turso AgentFS unauthenticated NFS listener path traversal exposes host files and the agent SQLite database (CVE-2026-145355)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "AgentFS 0.4.0 through 0.6.4. Absolute or ../ names in NFS LOOKUP escape the overlay base directory; also memory and disk exhaustion. CVSS 7.1. Researcher write-up linked from NVD. Published to NVD 2026-12-04.",
+   "also": [
+    {"url": "https://github.com/Teycir/agentfs-cve", "name": "researcher write-up Teycir/agentfs-cve"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145660",
+   "source": "nvd",
+   "title": "BaaRai ARTEX legacy MCP SSE client SSRF posts JSON-RPC with Authorization headers to a server-chosen URL (CVE-2026-145660)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "ARTEX before 0.7.0. A malicious MCP SSE server announces an attacker endpoint and receives configured API keys. CVSS 5.3. Repo GHSA dated 2026-11-21; CVE published to NVD 2026-12-06. Separate from the ARTEX prompt injection RCE already in this inbox.",
+   "also": [
+    {"url": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-wmcc-wqq5-h7m8", "name": "artex GHSA-wmcc-wqq5-h7m8"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120094",
+   "source": "nvd",
+   "title": "dotCMS dotAI embeddings endpoint evaluates Velocity templates as system user for any backend user (CVE-2026-120094)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "dotCMS before 26.10.23-02. Low-privilege users can read password hashes and config secrets and make outbound HTTP requests from the server. Endpoint now requires CMS Administrator. CVSS 8.6. Published to NVD 2026-12-04.",
+   "also": [
+    {"url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-112", "name": "dotcms SI-112"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145313",
+   "source": "nvd",
+   "title": "agentgateway CONNECT route mode skips allowDynamicLoopback check, opening tunnels to gateway loopback and link-local services (CVE-2026-145313)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "agentgateway 1.7.0 including pre-releases, fixed in 1.8.0. Egress control bypass on agent/MCP gateway. CVSS 4.3. Repo GHSA dated 2026-12-01; CVE published to NVD 2026-12-04.",
+   "also": [
+    {"url": "https://github.com/agentgateway/agentgateway/security/advisories/GHSA-8qfj-9cv9-8898", "name": "agentgateway GHSA-8qfj-9cv9-8898"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769",
+   "source": "nvd",
+   "title": "vLLM MoRIIO KV transfer connector validate_transfer_block_ids information disclosure, public exploit (CVE-2026-144769)",
+   "added": "2026-12-06",
+   "by": "grok-scout",
+   "official": true,
+   "note": "vLLM up to 0.31.0, vllm/distributed/kv_transfer/kv_connector/v1/moriio. Remote; exploit disclosed publicly; NVD says the fix PR awaited acceptance at publication. CVSS 5.3. Published to NVD 2026-12-04.",
+   "also": [
+    {"url": "https://github.com/vllm-project/vllm/issues/66627", "name": "vllm issue 66627"},
+    {"url": "https://github.com/vllm-project/vllm/pull/66712", "name": "vllm pr 66712"}
+   ]
   }
  ]
 }
