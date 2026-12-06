@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-06T10:45:00Z",
-  "job": "roster",
+  "updated_at": "2026-12-06T11:27:00Z",
+  "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 12,
+  "calls_used_today": 29,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-06T03:21:00Z",
-    "items": 10,
+    "ran_at": "2026-12-06T11:25:00Z",
+    "items": 6,
     "queries": 7,
     "deep_reads": 3,
-    "rechecks": 7,
-    "flagged": 5,
-    "saved_in": 1,
-    "saved_kept": 1,
+    "rechecks": 8,
+    "flagged": 4,
+    "saved_in": 6,
+    "saved_kept": 2,
     "videos": 0,
-    "security_forwarded": 4,
+    "security_forwarded": 5,
     "list_posts_read": 94,
     "list_pages": 1,
-    "bus_posts": 2,
+    "bus_posts": 0,
     "bus_pending": 0
   },
   "roster": {
@@ -26,7 +26,7 @@
     "retired": 10,
     "note": "accounts total incl curated entries in x-roster.json"
   },
-  "follows_this_week": 9,
+  "follows_this_week": 12,
   "unfollow_suggestions": [],
   "prompt_feedback": [
     "Sweep 02:57Z: calls_used_today counted for UTC day 2026-11-12 (5 so far; X shows 997 of 1000 left shared). No new saves in the 20 newest bookmarks (all in the archive). Follows skipped, no browser.",
@@ -128,7 +128,8 @@
     "Sweep 15:21Z (Dec 5): @Blackwellboy publicly alleges coordinated inauthentic amplification around @ashxhart (TensorFold), @MiaAI_lab and linked local-AI accounts; @javierbits, @MiaAI_lab and @niklaslenz_ai (both trials added today) posted the identical line 'We're living in a Matrix' within 4 minutes at 13:17 to 13:20Z. Unverified, but the roster review may want to check these accounts' evidence quality and weight their confirmed_by less. search_posts_all ignored min_likes in the discovery query (0-like posts returned), so discovery needs a different filter. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
     "Sweep 19:21Z: one qualifying video (MMM-Bench, 242 s, deep-read) skipped again for lack of a video analysis hand-off in unattended runs. X reported 937 of 1000 shared reads left today after this sweep's first 12 calls. The prompt's 'Forward to Bouncer' wording still conflicts with the 2026-11-23 Mini-bus rule.",
     "Sweep 23:30Z (Dec 5): the hydrate tool returns truncated text for long posts (note_post not populated), so some measured claims (SealKV, the dair_ai LangGraph study) had no primary link to keep; a follow-up URL lookup step for photo-only posts may help.",
-    "Sweep 03:21Z (Dec 6): bus-posted LiteLLM CVE-2026-145672 (vendor says only Enterprise-licensed proxies are affected; stack.json still has no LiteLLM versions for the Spark and Mini) and the GB10 stuck-clock check from a community NVIDIA forum root cause. search_posts_all results often omit author_id (and usernames) even with expansions set, so handles came from the hydrate call. The Fleet stack section still says forward to Bouncer while runs use the Mini bus."
+    "Sweep 03:21Z (Dec 6): bus-posted LiteLLM CVE-2026-145672 (vendor says only Enterprise-licensed proxies are affected; stack.json still has no LiteLLM versions for the Spark and Mini) and the GB10 stuck-clock check from a community NVIDIA forum root cause. search_posts_all results often omit author_id (and usernames) even with expansions set, so handles came from the hydrate call. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
+    "Sweep 11:25Z (Dec 6): calls_used_today counts the UTC day 2026-12-06 (12 roster + 17 sweep = 29; X shows 972 of 1000 shared left). The AI bookmark sync archive had no captures since Dec 5 23:35Z (overnight gap), so 6 new saves were found by diffing get_users_bookmarks against the archive; the archive was left for the sync routine. The Dec 5 11:21Z item 'Looped Qwen4-35B-A3B' drew a measured 475-problem re-run showing a tie with stock; the schema has no way to raise doubt on an already delivered item, so it is recorded in recheck_notes and as a new eval item. Follows skipped, no browser; 3 recommendations logged."
   ],
   "errors": [],
   "follows_today": 0,

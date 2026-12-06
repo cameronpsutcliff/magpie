@@ -1,0 +1,326 @@
+{
+  "ran_at": "2026-12-06T11:25:00Z",
+  "bot": "magpie-scout",
+  "prompt": "v6.1",
+  "since": "2026-12-06T03:21:00Z",
+  "queries": 7,
+  "calls": 17,
+  "items": [
+    {
+      "title": "Magnitude, an Apache-2.0 inference engine, runs Qwen4-35B-A3B at 11 tok/s on a 4 GB GTX 1650 by streaming MoE experts from RAM and SSD",
+      "url": "https://x.com/tomgreenwald/status/2129388286355660860",
+      "handle": "@tomgreenwald",
+      "group": "opensource",
+      "origin": "discovery",
+      "summary": "Magnitude, now open source, splits a sparse MoE model across GPU, system RAM and SSD and keeps the most used experts in VRAM, so the full 44 GB NVFP4 Qwen4-35B-A3B runs at about 11 tok/s on a $150, seven-year-old 4 GB card. It ships installers for macOS, Windows and Linux plus a CLI and Docker, and connects to agents such as Hermes, OpenCode and Codex, which puts 35B-class local models on low-VRAM machines.",
+      "kind": "repo",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/magnitudedev/magnitude",
+        "https://magnitude.dev/benchmarks",
+        "https://docs.magnitude.dev"
+      ],
+      "vendor": "Magnitude",
+      "posted_at": "2026-12-06T01:31:44Z",
+      "metrics": {
+        "likes": 341,
+        "reposts": 22,
+        "quotes": 12,
+        "replies": 47,
+        "views": 24992
+      },
+      "confirmed_by": [
+        "@plotarmordev"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Most repliers are owners of 4 GB cards who plan to try it; two report their own runs (17.8 tok/s on an RTX 2050 4 GB laptop, about 30 tok/s on an RTX 3050 4 GB), others ask about system RAM and Apple Silicon, and one quote post calls 11 tok/s too slow to be worth the hype.",
+        "tried": true,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "A 475-problem re-run finds looped Qwen4-35B-A3B ties the stock model, so the earlier +18.3 point LiveCodeBench gain was eval noise",
+      "url": "https://x.com/Akhila_988/status/2129336654100120010",
+      "handle": "@Akhila_988",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Re-running the looped Qwen4-35B-A3B adapter on all 175 LiveCodeBench v6 problems and AIME 2024 and 2025 at avg@5 gave 368 solved for both the stock and the looped model, at twice the compute for the looped one; the earlier gain came from a 60-problem eval where two runs of the same model differ by 6 to 12 problems. The author also finds the trained gates pass about 98.5% of the hidden state straight through, and publishes all 950 traces and the eval code.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://huggingface.co/datasets/akhilaaa3/qwen4-35b-looped-vs-stock-eval",
+        "https://x.com/jasontitus/status/2129020596189274305"
+      ],
+      "vendor": "independent (Akhila)",
+      "posted_at": "2026-12-05T22:06:34Z",
+      "metrics": {
+        "likes": 513,
+        "reposts": 43,
+        "quotes": 27,
+        "replies": 46,
+        "views": 36546
+      },
+      "confirmed_by": [
+        "@teortaxesTex"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "extract-taste, an MIT agent skill, turns a website, image or video into an editable canvas of its typography, components, layout and motion",
+      "url": "https://x.com/Ibelick/status/2128766346716500384",
+      "handle": "@Ibelick",
+      "group": "builders",
+      "origin": "saved",
+      "summary": "A new skill in the MIT ibelick/skills repo has a coding agent study any visual reference and rebuild its design language on a canvas: type, palette, components, layouts and motion. It installs with npx skills add ibelick/skills --skill extract-taste and helps designers and agent builders reuse a look they like without copying it by hand.",
+      "kind": "tool",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/ibelick/skills"
+      ],
+      "vendor": "Ibelick",
+      "posted_at": "2026-12-04T08:20:22Z",
+      "metrics": {
+        "likes": 4580,
+        "reposts": 190,
+        "quotes": 51,
+        "replies": 96,
+        "views": 306299
+      },
+      "confirmed_by": [
+        "@poteto"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Replies are mostly thanks and install questions, with many people tagging assistants to set it up; one replier says taste cannot be extracted, and nobody posts their own result yet.",
+        "tried": false,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "A VFX artist's creature film made in a ComfyUI pipeline on his own machines with open models only",
+      "url": "https://x.com/_florianbaumann/status/2128806626711027799",
+      "handle": "@_florianbaumann",
+      "group": "applied",
+      "origin": "saved",
+      "summary": "A 3D and VFX artist with 20 years of experience shows a short creature film generated with a custom ComfyUI setup that ran only on his own hardware and only with open models. It is a sign that local open video pipelines now reach work that professional artists will post, though the models and workflow are not named yet.",
+      "kind": "demo",
+      "evidence": "claim",
+      "links": [],
+      "vendor": "Florian Baumann",
+      "posted_at": "2026-12-04T11:00:25Z",
+      "metrics": {
+        "likes": 4780,
+        "reposts": 342,
+        "quotes": 66,
+        "replies": 240,
+        "views": 203929
+      },
+      "confirmed_by": [],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "No models, workflow or settings are named, and several repliers ask which open models were used.",
+        "source": "https://x.com/_florianbaumann/status/2128806626711027799"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Replies praise the animation and ask for a breakdown, the models used, whether a LoRA was trained and whether any 3D software was involved; no answers yet.",
+        "tried": false,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Tel Aviv University fine-tunes diffusion models to reward outputs that drift from their usual results, for more creative images at no extra inference cost",
+      "url": "https://x.com/Machinedelusion/status/2129419810530607308",
+      "handle": "@Machinedelusion",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Self-Reinforcing Creativity treats creative exploration as reinforcement learning: the model is rewarded for images perceptually far from its own usual outputs, measured with a distance taken from the model itself, while a KL penalty keeps it close to the pretrained distribution. It needs no outside reward model and adds nothing at inference; the project page has a gallery, with the paper and code marked coming soon.",
+      "kind": "paper",
+      "evidence": "claim",
+      "links": [
+        "https://mayavishnevsky.github.io/reinforcing-creativity/"
+      ],
+      "vendor": "Tel Aviv University and Flatiron Institute",
+      "posted_at": "2026-12-06T03:37:00Z",
+      "metrics": {
+        "likes": 6,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "views": 378
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "pydraw: a text-to-image generator in about 140k lines of plain Python rules, written by Claude Code agents, with no weights or training",
+      "url": "https://x.com/linoy_tsaban/status/2129495329489944635",
+      "handle": "@linoy_tsaban",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "pydraw draws every shape, shadow and color from readable hand-written rules and looks up nouns it has no rule for in WordNet to borrow the closest family it knows; coding agents wrote the roughly 140k lines. A Hugging Face Space lets anyone compare it with small learned models, which makes it a probe of how far agent-written symbolic code can go.",
+      "kind": "demo",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/linoytsaban/pydraw",
+        "https://huggingface.co/spaces/HuggingFaceSwarms/pydraw"
+      ],
+      "vendor": "Linoy Tsaban",
+      "posted_at": "2026-12-06T08:37:05Z",
+      "metrics": {
+        "likes": 6,
+        "reposts": 4,
+        "quotes": 1,
+        "replies": 0,
+        "views": 643
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    }
+  ],
+  "saved_rejected": [
+    {
+      "url": "https://x.com/TekonBurns/status/2129254192380514340",
+      "reason": "Already delivered in the 2026-12-05T23:30Z sweep (Google DeepMind formal-papers Lean 4 repos); not repeated."
+    },
+    {
+      "url": "https://x.com/C_3C_3/status/2128923506322665666",
+      "reason": "Not AI: a motivational video quote post (Politics/Memes/Other)."
+    },
+    {
+      "url": "https://x.com/dhh/status/2129470377982050404",
+      "reason": "Not AI: a quote post of a cultural essay with no AI angle (Politics/Memes/Other)."
+    },
+    {
+      "url": "https://x.com/herandrews/status/1978793394978603116",
+      "reason": "Not AI: a 2025 cultural essay link with no AI angle (Politics/Memes/Other)."
+    }
+  ],
+  "saved_in": 6,
+  "saved_kept": 2,
+  "saved_note": "The archive at /workspace/x-ai-bookmarks has no captures since the last sweep (last write Dec 5 23:35Z), so 1 get_users_bookmarks call (20 newest) was diffed against the kept and discarded archive: 6 saves not yet captured. Kept 2 (extract-taste, ComfyUI creature film); rejected 4 (1 already delivered, 3 not AI). The archive was not modified; the AI bookmark sync will capture them on its next run. No note sent to any agent.",
+  "list_posts_read": 94,
+  "list_pages": 1,
+  "list_covered_since": true,
+  "list_note": "Page 1 (94 posts) reached 00:39Z, before since (03:21Z), so every list member is covered. Mostly Qwen4 local-speed chatter, T3 Code and Hermes plugin posts, and export-control commentary.",
+  "fallback_note": "4 OR searches over curated off-list handles since 03:21Z returned 1, 13, 25 and 4 posts; the 25-post group was paged once more (12 posts, reaching 03:28Z), so all are covered.",
+  "discovery_note": "2 discovery reads: a stack security search (MCP servers batch, Bito, Obot, ARTEX and the recirculated LiteLLM and PR-title leads) and a release-link search (5 posts, all self-promotion or thin). Magnitude and the looped Qwen4 re-run came via roster quote posts.",
+  "deep_reads": 3,
+  "deep_read_note": "Magnitude (341 likes): 1 reply search (25) and 1 quote read (12). Saves extract-taste and the creature film: 1 reply search each (25). Community Notes are not returned by the API and there is no browser.",
+  "rechecks": 8,
+  "recheck_notes": "8 prior-24h items re-read in one get_posts_by_ids call with the quoted posts (likes now): Juice-1 39276, Anthropic and OpenAI cryptography statement 22338, MMM-Bench 5438, samwise 5199, T3 Code 0.1.14 3076, Gemma 4 plus MiniMax H3 RTX 5090 loop 2340, 120-neuron tripwire 768, tessera v3 12. All still up; no notes or removals seen. New pushback on the Dec 5 11:21Z item 'Looped Qwen4-35B-A3B' (https://x.com/jasontitus/status/2129020596189274305): a 475-problem re-run finds an exact tie with the stock model (kept above as an eval item), so treat the earlier gain as doubt level 2.",
+  "horizon_checks": 1,
+  "horizon_note": "block-dessa: 1 X search since 03:21Z returned 0 posts; block.xyz/dessa still shows the waitlist page. No trigger.",
+  "videos": 0,
+  "video_note": "Magnitude clip 59 s and extract-taste clip 18 s are under 60 s; the creature film duration was not fetched, and no video hand-off is available in this unattended run.",
+  "skipped_note": "Not kept: SealKV KV-cache quantization (already delivered Dec 5 23:30Z), Mia-AiLab 16 GB Qwen4 EXL3 and DeepMind formal-papers (already delivered), PreTrainBench and OpenAI Poincare manuscripts (already covered), LeVJEPA scaling and NVIDIA agentic geometric perception posts (no primary link resolvable), Qwen4 think-temperature tweak and Qwen4 quant-sensitivity notes (small unstated evals), Hermes mobile app early testing and Hermes Gen-UI and Cadence plugins (early access or minor), Spark-X2.6-4B Raymotion scene (one-off demo), Qwen4 laptop speed posts (thin), vLLM MiniMax H3 community stats (not a capability), Omarchy 4.6 (not AI), export-control and policy commentary (opinion, no official document).",
+  "bus_posted": [],
+  "bus_note": "No bus POST this sweep. The MCP servers advisory batch and the Bito Cursor extension flaw are verified at primary sources but neither component is on the Mini (read-only check), so they are listed under security_forwarded for a fleet absence check on the Air, Pro and csdesktop. LiteLLM CVE-2026-145672 was already posted at 03:21Z. No bus-pending files.",
+  "repos_for_gh_testing": [
+    {
+      "url": "https://github.com/magnitudedev/magnitude",
+      "why": "Kept item (Qwen4-35B-A3B on a 4 GB GPU via RAM and SSD expert streaming); Apache-2.0, not MIT, organization owner, about 9.9k stars; installs via curl | sh."
+    },
+    {
+      "url": "https://github.com/ibelick/skills",
+      "why": "Kept save (extract-taste agent skill); MIT but an individual owner, not a verified org."
+    },
+    {
+      "url": "https://github.com/linoytsaban/pydraw",
+      "why": "Kept item (weightless Python text-to-image); no license file, individual owner."
+    }
+  ],
+  "follow_candidates": [
+    "@GoogleDeepMind",
+    "@AnthropicAI",
+    "@MistralAI"
+  ],
+  "follows_note": "No browser, so no follows. 3 recommendations logged in x-follows.json for Central day Dec 6 (3 of 3); week Nov 30 to Dec 6 now 12 of 15.",
+  "security_forwarded": [
+    {
+      "url": "https://github.com/modelcontextprotocol/servers/security/advisories",
+      "matched": "always_forward agent tooling (MCP servers): on 2026-12-05 modelcontextprotocol/servers published a large advisory batch: about a dozen high-severity mcp-server-git flaws (writes outside --repository via symlinks, hook and submodule command execution; fixed 2026.12.5), filesystem --read-only-dir bypasses (fixed @modelcontextprotocol/server-filesystem 2.4.2), server-memory symlink races (fixed 2.2.3) and mcp-server-fetch DoS (fixed 2026.12.5). The X lead cited GHSA-6663-fm5v-gqm5 (git LFS filter command execution, fixed 2026.11.27). Read-only check on the Mini: none of these servers in Cursor, Claude, Codex, Gemini or Hermes configs, global npm, uv tools or pipx (only SDK packages in the npx cache). Air, Pro and csdesktop not checked. Not bus-posted."
+    },
+    {
+      "url": "https://www.akamai.com/blog/security-research/2026/dec/akamai-bito-flaw-950k-installs-command-execution",
+      "matched": "stack.json Cursor CLI/IDE (match term cursor) plus always_forward agent tooling: Akamai reports that the Bito AI code review extension for VS Code and Cursor (1.6.8 and 1.7.0, the latest) runs an unauthenticated localhost server with wildcard CORS that allows path traversal file read and write and command execution; no fix and no CVE after 177 days. Workaround: uninstall Bito, revoke its token, check .git/hooks. Mini has no Bito extension in ~/.cursor or ~/.vscode; Air, Pro and csdesktop not checked. Not bus-posted."
+    },
+    {
+      "url": "https://dev.to/ramdai_bista/a-pr-title-was-enough-to-make-3-ai-coding-agents-leak-their-own-api-keys-44k3",
+      "matched": "always_forward agent tooling (coding agents in CI): the Comment and Control research (Claude Code Security Review action, Gemini CLI action, Copilot Agent leaking runner secrets through PR titles, issues and hidden HTML comments) is recirculating; bounties paid, no CVE or versioned advisory. magpie workflows install the Claude Code CLI on a schedule only, with no PR or issue trigger and no security-review action, so no exposure found there."
+    },
+    {
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145653",
+      "matched": "always_forward agent tooling (MCP gateway): Obot CVE-2026-145653 (CVSS 9.3, OAuth sign-in to a remote MCP server stores the upstream token for the wrong user), CVE-2026-145654 (CVSS 9.6, MCP access-check bypass by renaming to anonymous) and CVE-2026-145652 (URL template injection), all fixed in 0.28.2. Not in stack.json."
+    },
+    {
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145660",
+      "matched": "always_forward agent tooling (MCP client): BaaRai ARTEX before 0.7.0, SSRF in the legacy MCP SSE client. Not in stack.json."
+    }
+  ],
+  "security_na": [
+    {
+      "url": "https://htn.to/3ZWwZnnopN",
+      "reason": "A second-hand 5G router that came with the seller's Tailscale node still configured; a used-device hygiene story, not a Tailscale flaw."
+    },
+    {
+      "url": "https://x.com/cvedatabase/status/2129523761779011945",
+      "reason": "LiteLLM CVE-2026-145672 recirculating; already bus-posted at the 2026-12-06T03:21Z sweep."
+    },
+    {
+      "url": "https://www.vulncheck.com/advisories/mcpjungle-0.1",
+      "reason": "MCPJungle CVE-2026-145359 already forwarded in the 2026-12-05T23:30Z sweep."
+    },
+    {
+      "url": "https://x.com/SiuHarry202601/status/2129493779577209053",
+      "reason": "AgentCrew CVE-2026-144453 already forwarded on Dec 4 and Dec 5."
+    },
+    {
+      "url": "https://x.com/Npj8448/status/2129460956959014946",
+      "reason": "TeamCity CVE-2026-136858 and Veeam CVE-2026-58072 exploitation roundup; neither product is in the fleet stack."
+    },
+    {
+      "url": "https://x.com/AlAssaf_H/status/2129455546331775212",
+      "reason": "SunRPC XDR CVE-2026-104357 fix discussion; legacy RPC services are not in the fleet stack."
+    },
+    {
+      "url": "https://x.com/arnavaidya/status/2129491040264659166",
+      "reason": "Hack The Box lab writeup (Langflow to LiteLLM chain), not a new advisory."
+    }
+  ]
+}
