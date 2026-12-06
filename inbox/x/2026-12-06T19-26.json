@@ -1,0 +1,353 @@
+{
+ "ran_at": "2026-12-06T19:26:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-06T15:22:00Z",
+ "queries": 7,
+ "calls": 14,
+ "items": [
+  {
+   "title": "SubQ Savant 1.4, the 4M-token-context subquadratic model, is now in OpenCode and free for a few days",
+   "url": "https://x.com/opencode/status/2129650503659483168",
+   "handle": "@opencode",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "OpenCode users can now pick SubQ Savant 1.4 as their coding model with a 4M-token context and multimodal input, at no cost until about Friday. The same model is on SubQ's own OpenAI-compatible API as subq-savant-1.4 at $0.10 in and $0.50 out per million tokens.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://subq.ai"
+   ],
+   "vendor": "Subquadratic (SubQ) and OpenCode",
+   "posted_at": "2026-12-06T18:53:41Z",
+   "metrics": {
+    "likes": 922,
+    "reposts": 28,
+    "quotes": 57,
+    "replies": 84,
+    "views": 27995
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly excitement about 4M context; a SubQ staffer says the free tier allows 15k messages a day and claims 96% NEEDLE-4M retention, and one replier warns that sending 4M-token requests without compaction multiplies cost per task.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Mini-Frontier-Lab: an MIT benchmark of 29 open-ended AI research tasks on 8 H100/H200 GPUs, plus a 54-hour train-from-scratch loop",
+   "url": "https://x.com/JiachengZhu_ML/status/2129615097903317421",
+   "handle": "@JiachengZhu_ML",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Researchers from Meta and collaborators release a benchmark where coding agents get a full 8-GPU node for up to 14 hours per task (pretraining speedruns, RL, distillation, serving a 763B MoE) and a chained 54-hour run to train their own chat model. The best agent reaches the human-expert bar on only 3.4% of runs, and the models agents trained solved 0 of 2,055 terminal tasks.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/facebookresearch/Mini-Frontier-Lab",
+    "https://mini-frontier-lab.ai/"
+   ],
+   "vendor": "Meta FAIR and academic collaborators",
+   "posted_at": "2026-12-06T16:33:00Z",
+   "metrics": {
+    "likes": 53,
+    "reposts": 9,
+    "quotes": 8,
+    "replies": 7,
+    "views": 4254
+   },
+   "confirmed_by": [
+    "@andylizf",
+    "@wenhaocha1"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Open-source launcher runs Qwen4-35B-A3B at 334 tok/s single-user decode at 512K context on one RTX PRO 6000, 3.6x its SGLang FP8 baseline",
+   "url": "https://x.com/Machinedelusion/status/2129640767018647879",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An Apache-2.0 repo packages a hardware-detecting launcher, autotuner and cross-engine benchmark (SGLang, vLLM, llama.cpp) for Qwen4-35B-A3B; on an RTX PRO 6000 Blackwell it reports 92 to 334 tok/s decode and warm first token from 994 ms to 99 ms, gated on a 17-task deterministic eval. Smaller GPUs fall back to the ISTA GSQ-RCO GGUFs.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/filliptm/qwen4-35b-a3b-fast-inference"
+   ],
+   "vendor": "Fillip Isgro (filliptm)",
+   "posted_at": "2026-12-06T18:15:00Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 403
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-author numbers on one card, repo created today with 1 star; GitHub does not detect the license although the LICENSE file is Apache-2.0.",
+    "source": "https://github.com/filliptm/qwen4-35b-a3b-fast-inference"
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B NVFP4 on RTX 5090, RTX 5060 Ti and one DGX Spark: 576, 141 and 97 tok/s code decode with published recipes",
+   "url": "https://x.com/niklaslenz_ai/status/2129621896664686660",
+   "handle": "@niklaslenz_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A same-prompt comparison on the Basalt engine gives prefill at 8K of 17,992, 4,364 and 3,919 tok/s and 8-request totals of 947, 117 and 197 tok/s; at 128K the Spark still decodes at 96 tok/s with a 34 s first token. The 16 GB 5060 Ti only fits by streaming part of the model from SSD.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/niklaslenz_ai/status/2129621897461580195"
+   ],
+   "vendor": "Qwen (model); Basalt recipes by the poster's lab",
+   "posted_at": "2026-12-06T17:00:01Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 7,
+    "views": 1359
+   },
+   "confirmed_by": [
+    "@lasse_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Two decode runs and three prefill runs per card, recipes said to be public but not linked in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Mia's AI Lab says a GLM 5.3 Flash quant for one DGX Spark keeps about 97 to 98 percent of 4-bit quality, release pending",
+   "url": "https://x.com/MiaAI_lab/status/2129618178724532717",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The lab reports testing a GLM 5.3 Flash conversion against full BF16 over 214K tokens in 11 domains and running it live on a single Spark, after cutting its own conversion time (Qwen4-35B in 35 minutes, Ergo in 3 hours). No files are out yet.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Mia's AI Lab (quant of Z.ai GLM 5.3 Flash)",
+   "posted_at": "2026-12-06T16:45:14Z",
+   "metrics": {
+    "likes": 362,
+    "reposts": 16,
+    "quotes": 6,
+    "replies": 61,
+    "views": 11784
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Nothing to download yet and no speed figures; repliers ask for tok/s, memory left for context, and whether the 97 to 98 percent holds across coding, agent and tool-calling tasks.",
+    "source": "https://x.com/count_slopula/status/2129634769696649638"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Enthusiastic replies from Spark owners and Hermes users; open questions on tok/s, context headroom and release date; nobody has tried it since it is not released.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "hermes-genui v0.4, an MIT plugin, lets Hermes Agent answer with live interactive UI blocks in Hermes Desktop and the web app",
+   "url": "https://x.com/witcheer/status/2129629443370938538",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Instead of text, the agent can render sliders that recompute charts, sortable tables, forms and checklists, plus boards that update in place with 8-version rollback and export to PNG, CSV, Markdown or JSON; the model emits validated JSON blocks rather than code. The poster installed it in a fresh Hermes Desktop 0.23.6 profile and ran it live.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/sagarmainkar/hermes-genui"
+   ],
+   "vendor": "Sagar Mainkar",
+   "posted_at": "2026-12-06T17:30:00Z",
+   "metrics": {
+    "likes": 34,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 10,
+    "views": 2229
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Scarlet open-source AI video editor adds linked computers, reusable Styles and Kits, and local per-task models",
+   "url": "https://x.com/MatthewBerman/status/2129630854972580137",
+   "handle": "@MatthewBerman",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The MIT-licensed macOS and Windows editor can now link machines so an edit continues from another computer, pick a local or different model per task, and adds multi-cam, 9 workflows, auto Log/HDR handling and better first-pass cuts (release 0.1.1168 today).",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Forward-Future/scarlet"
+   ],
+   "vendor": "Forward Future",
+   "posted_at": "2026-12-06T17:35:37Z",
+   "metrics": {
+    "likes": 120,
+    "reposts": 8,
+    "quotes": 1,
+    "replies": 16,
+    "views": 7119
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "SemiAnalysis: TPUv7 serving Kimi K3.1 Pro (2.8T) matches GB300 NVL72 and gives 2.3x the performance per dollar of GB200 NVL72 on agentic inference",
+   "url": "https://x.com/SemiAnalysis_/status/2129657234112090589",
+   "handle": "@SemiAnalysis_",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "A new benchmark submission runs the 2.8-trillion-parameter Kimi K3.1 Pro on TPUv7 with vLLM-TorchTPU, prefill/decode disaggregation, KV offload and wide expert parallelism over ICI, which makes TPUs a priced alternative to NVIDIA racks for serving frontier open-weight models.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Google TPU (submission); SemiAnalysis (benchmark)",
+   "posted_at": "2026-12-06T19:20:26Z",
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 2137
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Benchmark page and method were not linked in the first post of the thread; figures are as stated by SemiAnalysis.",
+    "source": null
+   }
+  },
+  {
+   "title": "ThinkerBell (Yonsei and Sony): sketch a few motion tracks and a video model re-renders the clip with new motion after reasoning about intent",
+   "url": "https://x.com/Machinedelusion/status/2129623653734134205",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The method first interprets sparse user-drawn trajectories, then conditions a video model to regenerate the motion, aimed at animators who want to change a move without full keyframing. Paper and project page only, no code.",
+   "kind": "paper",
+   "evidence": "claim",
+   "links": [
+    "https://arxiv.org/abs/2611.40295",
+    "https://minjung-s.github.io/thinkerbell"
+   ],
+   "vendor": "Yonsei University and Sony",
+   "posted_at": "2026-12-06T17:07:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 385
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Paper only; no code or weights to check.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "The AI bookmark sync archive was last changed at 13:28Z and its 17:31Z raw pull held only seen ids; 1 get_users_bookmarks call (20 newest) at 19:23Z found no id outside seen_ids.json, so there are no new saves. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 96,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (96 posts) reached 14:43Z, before since (15:22Z), so every list member is covered. Heavy on Qwen4 local-speed posts, Gemini 4 Neon praise, Hugging Face CEO TV segment and US-China compute commentary.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 15:22Z returned 4, 13, 6 and 9 posts, all under the cap, so all are covered.",
+ "discovery_note": "2 discovery reads: a stack security search (LiteLLM CVE-2026-145672 recirculation, mcp-ssh-manager and Dockhand CVEs already handled, Synology CVEs, MCP tool-description poisoning tip) and a release-link search (mostly listicles and self-promotion; openai/mcpfs and andrewyng/openworker already in Magpie; no kept items from it).",
+ "deep_reads": 3,
+ "deep_read_note": "1 reply search each (25 replies): SubQ Savant 1.4 in OpenCode (922 likes), Mia GLM 5.3 Flash on one Spark (362 likes), and 0xSero 392 tok/s pure-SASS Qwen4 on an RTX 5090 (508 likes; not kept: no code, method or quant named, and repliers note Basalt with a drafter already does about 890 tok/s on a 5090). Community Notes are not returned by the API and there is no browser.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h doubtful or deep-read items re-read in the hydrate call (likes now): ISTA GSQ-RCO 1811, Strata fork 476, Mia Spark FP8 recipe 375, M5 Ultra comparison 16, 120-neuron tripwire 995, Neon cache fix 1426, RTX 5090 Gemma plus MiniMax H3 2348, samwise 5979. All still up; no notes, removals or new pushback seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 15:21Z returned 0 posts; block.xyz/dessa is byte-identical to the 11:23Z copy (waitlist only; the page's Download button exports a demo clip). No trigger.",
+ "videos": 0,
+ "video_note": "Clips on kept items are under 60 s (niklaslenz 19 s, witcheer 47 s, ThinkerBell 20 s); no video hand-off in this unattended run.",
+ "skipped_note": "Not kept: PreTrainBench GPT-6.2 and Gemini Neon autonomous-pretraining follow-ups (PreTrainBench already delivered), NVIDIA Nemotron Decision Models first look (teaser, release later this month, no artifact), OpenAI dot money-saving posts by sama and gdb (product promotion, no new capability), Satya Nadella X article on evals (article body not readable via API; commentary), GitHub Agent Host Protocol blog (Nov 17 post, already in Magpie Nov 18), OpenRouter post-quantum TLS note (not an AI capability), Hugging Face Container Repos re-share (delivered), dair_ai weekly paper list (aggregator), YouTube AI-royalty commentary (company policy, not a constraint with a document), DRAM and FSD commentary, export-control and compute-gap commentary (opinion, no official document), Omarchy lid fix and code-signing tip (not AI).",
+ "bus_posted": 0,
+ "bus_posts": [],
+ "bus_note": "No bus POST this sweep: no new verified high-signal security lead. LiteLLM CVE-2026-145672 was already posted at 03:21Z; mcp-ssh-manager CVE-2026-129995 was handled on Dec 2 and Dockhand CVE-2026-145578 at 03:21Z today. No bus-pending files.",
+ "repos_for_gh_testing": 2,
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/filliptm/qwen4-35b-a3b-fast-inference",
+   "why": "Kept item; individual author, Apache-2.0 (not MIT), created today; launcher and autotuner for Qwen4-35B-A3B relevant to local GPUs."
+  },
+  {
+   "url": "https://github.com/sagarmainkar/hermes-genui",
+   "why": "Kept item; MIT but individual owner; Hermes Agent plugin that reads mail and calendar for its Today page, so worth a sandbox look before any install."
+  }
+ ],
+ "follow_candidates": 0,
+ "follows_note": "No browser, so no follows. Central day Dec 6 already has 3 of 3 recommendations, so none added; follows_this_week stays at 12 of 15.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/fc_vulns/status/2129641029280362520",
+   "reason": "LiteLLM CVE-2026-145672 recirculation; already bus-posted at 03:21Z (Enterprise-licensed proxies only)."
+  },
+  {
+   "url": "https://x.com/VibeIncidents/status/2129652189727703325",
+   "reason": "mcp-ssh-manager CVE-2026-129995 already handled on the Dec 2 sweep; not in stack.json."
+  },
+  {
+   "url": "https://x.com/cvedotnew/status/2129638568553529554",
+   "reason": "Dockhand CVE-2026-145578 already handled at 03:21Z; Dockhand not in stack.json."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2129635044444569644",
+   "reason": "Synology MailPlus and DSM CVEs; no Synology device in stack.json."
+  },
+  {
+   "url": "https://x.com/SoronaResearch/status/2129613540873125912",
+   "reason": "Generic MCP tool-description poisoning tip, a known technique with no new product or CVE."
+  }
+ ]
+}
