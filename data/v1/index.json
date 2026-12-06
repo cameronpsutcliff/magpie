@@ -2,6 +2,149 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-06",
+   "headline": "Finding crypto flaws, generating one-step video, serving GLM 5.4 on Bedrock, and more",
+   "events": 300,
+   "sources": 651,
+   "enriched": true,
+   "top": [
+    {
+     "id": "6f5e566e88dc",
+     "title": "Anthropic and OpenAI report model-found cryptographic weaknesses",
+     "impact": 5,
+     "vendor": "Anthropic and OpenAI",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-06-6f5e566e88dc"
+    },
+    {
+     "id": "3cd4e48abda1",
+     "title": "T3 Code 0.1.14 moves live coding agents between machines",
+     "impact": 4,
+     "vendor": "T3 (Ping Labs)",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-06-3cd4e48abda1"
+    },
+    {
+     "id": "c741b5ab93fc",
+     "title": "ICM Architect skill turns folders into agent workspaces",
+     "impact": 3,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-06-c741b5ab93fc"
+    },
+    {
+     "id": "acd7fb2173ac",
+     "title": "Z.ai GLM 5.4 reaches general availability on Amazon Bedrock",
+     "impact": 4,
+     "vendor": "Z.ai",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-06-acd7fb2173ac"
+    },
+    {
+     "id": "c3b7ffd475a2",
+     "title": "Mei generates video in one step with Apache-2.0 weights",
+     "impact": 4,
+     "vendor": "DDMD-V authors (viiika)",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-06-c3b7ffd475a2"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Qwen",
+    "Google",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "topics": {
+    "models": 104,
+    "multimodal": 75,
+    "agents": 71,
+    "coding": 66,
+    "infra": 46,
+    "local": 42,
+    "mcp": 28,
+    "memory": 27,
+    "research": 25,
+    "evals": 20,
+    "security": 14,
+    "reverse": 11,
+    "robotics": 8
+   },
+   "kinds": {
+    "video": 54,
+    "social": 41,
+    "paper": 39,
+    "repo": 36,
+    "newsletter": 31,
+    "model": 30,
+    "changelog": 24,
+    "space": 20,
+    "community": 14,
+    "blog": 10,
+    "news": 1
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-06-litellm-enterprise-proxy-unauthenticated-file-read",
+     "title": "LiteLLM Enterprise proxy unauthenticated file read",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-obot-mcp-gateway-authorization-bypass-via-anonymous",
+     "title": "Obot MCP gateway authorization bypass via anonymous rename",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-litellm-proxy-blocklist-omits-azure-entra-id",
+     "title": "LiteLLM proxy blocklist omits Azure Entra ID parameters",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-obot-remote-mcp-oauth-sign-in-hijack",
+     "title": "Obot remote MCP OAuth sign-in hijack",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-siyuan-mcp-oauth-callback-mix-up-vulnerability",
+     "title": "SiYuan MCP OAuth callback mix-up vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-dotcms-dotai-embeddings-endpoint-privilege-escalation",
+     "title": "dotCMS dotAI embeddings endpoint privilege escalation",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-turso-agentfs-nfs-listener-path-traversal",
+     "title": "Turso AgentFS NFS listener path traversal",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-obot-remote-mcp-url-template-injection",
+     "title": "Obot remote MCP URL template injection",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-vllm-moriio-connector-kv-cache-information-disclosure",
+     "title": "vLLM MoRIIO connector KV cache information disclosure",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-06-agentgateway-connect-route-mode-bypasses-loopback-restrictio",
+     "title": "agentgateway CONNECT route mode bypasses loopback restrictions",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "headline": "Shipping deduplicated AI containers, routing cheaper coding agents, decoding parallel flows, and more",
    "events": 446,
@@ -6289,5 +6432,5 @@
    }
   }
  ],
- "latest": "2026-12-05"
+ "latest": "2026-12-06"
 }

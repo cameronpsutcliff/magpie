@@ -1,7 +1,703 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "threats": [
+  {
+   "id": "thr-2026-12-06-litellm-enterprise-proxy-unauthenticated-file-read",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "LiteLLM Enterprise proxy unauthenticated file read",
+   "headline": "Unauthenticated requests can steal master and provider keys from LiteLLM Enterprise proxies",
+   "summary": "An unauthenticated file read vulnerability affects Enterprise-licensed BerriAI LiteLLM proxies. Callback parameters such as gcs_path_service_account on LLM routes let callers choose a local file path that the proxy reads and sends to an attacker-chosen destination.",
+   "severity": "critical",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "BerriAI LiteLLM",
+     "ecosystem": "PyPI",
+     "versions": "before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "BerriAI LiteLLM",
+     "version": "1.103.10"
+    }
+   ],
+   "actions": [
+    "Update BerriAI LiteLLM to 1.103.10 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running Enterprise-licensed LiteLLM proxies",
+    "Operators exposing LiteLLM LLM routes"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145672"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "litellm GHSA-w4c7-34wj-hqm8",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8",
+     "primary": true
+    },
+    {
+     "name": "x @vuln_tracker",
+     "url": "https://x.com/vuln_tracker/status/2129519724434276715",
+     "primary": true
+    }
+   ],
+   "quote": "Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145672",
+   "idents": [
+    "CVE-2026-145672",
+    "GHSA-w4c7-34wj-hqm8",
+    "url:github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145672",
+    "url:x.com/vuln_tracker/status/2129519724434276715"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-obot-mcp-gateway-authorization-bypass-via-anonymous",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Obot MCP gateway authorization bypass via anonymous rename",
+   "headline": "Authenticated Obot users can bypass MCP server access checks by renaming themselves to anonymous",
+   "summary": "Obot contains an authorization bypass that lets authenticated users skip MCP server access checks by renaming themselves to anonymous. Attackers who know a target MCP server ID can connect to that server and call its tools. This bypasses ownership checks, access rules, virtual server profiles, and API key scopes.",
+   "severity": "critical",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "Obot",
+     "ecosystem": "MCP",
+     "versions": "from 0.21.1 before 0.28.2"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Obot",
+     "version": "0.28.2"
+    }
+   ],
+   "actions": [
+    "Update Obot to 0.28.2 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running Obot MCP gateways",
+    "Organizations sharing MCP servers in Obot"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145654"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "obot GHSA-cp2w-pc8v-r54p",
+     "url": "https://github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p",
+     "primary": true
+    }
+   ],
+   "quote": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145654",
+   "idents": [
+    "CVE-2026-145654",
+    "GHSA-cp2w-pc8v-r54p",
+    "url:github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145654"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-litellm-proxy-blocklist-omits-azure-entra-id",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "LiteLLM proxy blocklist omits Azure Entra ID parameters",
+   "headline": "Authenticated Azure model users can leak LiteLLM master keys through Entra error messages",
+   "summary": "BerriAI LiteLLM has an incomplete proxy request-body blocklist that omits Azure Entra ID credential parameters. An authenticated user with access to an Azure model can set client_id to an environment variable reference in chat completion or image generation requests. The resulting Entra error messages can leak secrets such as LITELLM_MASTER_KEY.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "BerriAI LiteLLM",
+     "ecosystem": "PyPI",
+     "versions": "before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "BerriAI LiteLLM",
+     "version": "1.106.9"
+    }
+   ],
+   "actions": [
+    "Update BerriAI LiteLLM to 1.106.9 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Teams running LiteLLM proxies with Azure models",
+    "Multi-tenant LiteLLM proxy deployments"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145671"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145671",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145671",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "litellm GHSA-2rwg-2wh4-7c4f",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-2rwg-2wh4-7c4f",
+     "primary": true
+    }
+   ],
+   "quote": "An authenticated user with access to an Azure model can set client_id to an environment variable reference in /v1/chat/completions or /v1/images/generations requests, leaking secrets such as LITELLM_MASTER_KEY via Entra error messages.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145671",
+   "idents": [
+    "CVE-2026-145671",
+    "GHSA-2rwg-2wh4-7c4f",
+    "url:github.com/BerriAI/litellm/security/advisories/GHSA-2rwg-2wh4-7c4f",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145671"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-obot-remote-mcp-oauth-sign-in-hijack",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Obot remote MCP OAuth sign-in hijack",
+   "headline": "Attackers can trick Obot users into binding upstream MCP tokens to the attacker account",
+   "summary": "Obot does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who initiated it. An authenticated attacker can start a sign-in and send the authorization link to another signed-in Obot user. When the victim completes sign-in, Obot stores the upstream token for the attacker, who can run MCP tool calls as the victim.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "Obot",
+     "ecosystem": "MCP",
+     "versions": "0.8.0 before 0.28.2"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Obot",
+     "version": "0.28.2"
+    }
+   ],
+   "actions": [
+    "Update Obot to 0.28.2 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Organizations using Obot with remote MCP servers"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145653"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "obot GHSA-gjv5-3gxw-g748",
+     "url": "https://github.com/obot-platform/obot/security/advisories/GHSA-gjv5-3gxw-g748",
+     "primary": true
+    }
+   ],
+   "quote": "An authenticated attacker can start a sign-in and send the authorization link to a signed-in Obot user, then run MCP tool calls as the victim at the upstream service.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145653",
+   "idents": [
+    "CVE-2026-145653",
+    "GHSA-gjv5-3gxw-g748",
+    "url:github.com/obot-platform/obot/security/advisories/GHSA-gjv5-3gxw-g748",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145653"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-siyuan-mcp-oauth-callback-mix-up-vulnerability",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "SiYuan MCP OAuth callback mix-up vulnerability",
+   "headline": "Malicious MCP operators can steal OAuth codes and PKCE verifiers from SiYuan users",
+   "summary": "SiYuan has an OAuth mix-up flaw in its MCP OAuth callback route, which accepts state-valid authorization responses without an iss parameter even though metadata advertises issuer-response support. Malicious MCP operators can cross-wire authorization-server metadata so an honest issuer's authorization code and PKCE verifier are sent to an attacker-controlled token endpoint. Attackers may then obtain tokens for user-approved scopes.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "SiYuan",
+     "ecosystem": "MCP",
+     "versions": "before 3.8.12"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "SiYuan",
+     "version": "3.8.12"
+    }
+   ],
+   "actions": [
+    "Update SiYuan to 3.8.12 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "SiYuan users connecting to third-party MCP servers",
+    "Teams using SiYuan MCP OAuth integrations"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145600"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145600",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145600",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "siyuan GHSA-gh54-3mj7-84w5",
+     "url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-gh54-3mj7-84w5",
+     "primary": true
+    }
+   ],
+   "quote": "Malicious MCP operators can cross-wire authorization-server metadata so the honest issuer's code and PKCE verifier are sent to an attacker-controlled token endpoint, potentially obtaining tokens for user-approved scopes.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145600",
+   "idents": [
+    "CVE-2026-145600",
+    "GHSA-gh54-3mj7-84w5",
+    "url:github.com/siyuan-note/siyuan/security/advisories/GHSA-gh54-3mj7-84w5",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145600"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-dotcms-dotai-embeddings-endpoint-privilege-escalation",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "dotCMS dotAI embeddings endpoint privilege escalation",
+   "headline": "Any authenticated dotCMS backend user can run system-level templates via the dotAI embeddings endpoint",
+   "summary": "An improper authorization flaw in the dotCMS dotAI embeddings endpoint lets any authenticated backend user submit a Velocity template without administrator or Scripting Developer rights. The server evaluates the template as the system user with the full set of template tools. A low-privilege user can read password hashes and configuration secrets, access content with system privileges, and make outbound HTTP requests from the server.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "dotCMS",
+     "ecosystem": "CMS",
+     "versions": "before 26.10.23-02"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "dotCMS",
+     "version": "26.10.23-02"
+    }
+   ],
+   "actions": [
+    "Update dotCMS to 26.10.23-02 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Organizations running dotCMS with dotAI",
+    "dotCMS deployments with non-admin backend users"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-120094"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-120094",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120094",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "dotcms SI-112",
+     "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-112",
+     "primary": true
+    }
+   ],
+   "quote": "A low-privilege user can use this to read other accounts' password hashes and configuration secrets, access content with system privileges, and make outbound HTTP requests from the server.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-120094",
+   "idents": [
+    "CVE-2026-120094",
+    "url:dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-112",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-120094"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-turso-agentfs-nfs-listener-path-traversal",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Turso AgentFS NFS listener path traversal",
+   "headline": "Unauthenticated NFS clients can read host files and crash Turso AgentFS servers",
+   "summary": "Turso AgentFS contains a path traversal vulnerability in its unauthenticated NFS listener that lets clients escape the overlay base directory using absolute or parent-directory filenames in LOOKUP requests. Attackers reaching the listener can enumerate and read host files, including the AgentFS SQLite database. They can also exhaust server memory and disk space through large file copies.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "Turso AgentFS",
+     "ecosystem": "tool",
+     "versions": "0.4.0 through 0.6.4"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Builders running Turso AgentFS NFS listeners",
+    "Hosts exposing AgentFS overlay mode over NFS"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145355"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145355",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145355",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "researcher write-up Teycir/agentfs-cve",
+     "url": "https://github.com/Teycir/agentfs-cve",
+     "primary": true
+    }
+   ],
+   "quote": "Attackers reaching the unauthenticated NFS listener can read and enumerate host files, including the AgentFS SQLite database, or exhaust memory and disk via large file copies.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145355",
+   "idents": [
+    "CVE-2026-145355",
+    "url:github.com/Teycir/agentfs-cve",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145355"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-obot-remote-mcp-url-template-injection",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Obot remote MCP URL template injection",
+   "headline": "Crafted template values let Obot users redirect MCP traffic and steal admin static headers",
+   "summary": "Obot contains a URL template injection vulnerability in its remote MCP server connection handling. Authenticated users can inject URL syntax into host template variables to redirect connections to attacker-controlled hosts. Attackers can capture admin-set static headers such as shared API keys or bearer tokens.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "Obot",
+     "ecosystem": "MCP",
+     "versions": "from 0.12.0 before 0.28.2"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Obot",
+     "version": "0.28.2"
+    }
+   ],
+   "actions": [
+    "Update Obot to 0.28.2 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Obot deployments using shared static auth headers"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145652"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145652",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145652",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "obot GHSA-89qx-gch8-6rcw",
+     "url": "https://github.com/obot-platform/obot/security/advisories/GHSA-89qx-gch8-6rcw",
+     "primary": true
+    }
+   ],
+   "quote": "Attackers can inject URL syntax into host template variables to route connections to attacker-controlled hosts and capture admin-set static headers such as shared API keys or bearer tokens.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145652",
+   "idents": [
+    "CVE-2026-145652",
+    "GHSA-89qx-gch8-6rcw",
+    "url:github.com/obot-platform/obot/security/advisories/GHSA-89qx-gch8-6rcw",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145652"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-vllm-moriio-connector-kv-cache-information-disclosure",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "vLLM MoRIIO connector KV cache information disclosure",
+   "headline": "Remote MoRIIO connector flaw in vLLM can expose cross-tenant KV cache data",
+   "summary": "vLLM up to 0.31.0 has an information disclosure vulnerability in the MoRIIO KV transfer connector's validate_transfer_block_ids function. The issue can be triggered remotely and can lead to cross-tenant KV cache disclosure in MoRIIO WRITE mode when mismatched or incomplete transfers are not rejected. A pull request to fix the issue remains open.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "vllm-project vLLM",
+     "ecosystem": "PyPI",
+     "versions": "up to 0.31.0"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Teams serving models with vLLM MoRIIO connector",
+    "Multi-tenant vLLM deployments using KV transfer"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-144769"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144769",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "vllm issue 66627",
+     "url": "https://github.com/vllm-project/vllm/issues/66627",
+     "primary": true
+    },
+    {
+     "name": "vllm pr 66712",
+     "url": "https://github.com/vllm-project/vllm/pull/66712",
+     "primary": true
+    }
+   ],
+   "quote": "Such manipulation leads to information disclosure.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-144769",
+   "idents": [
+    "CVE-2026-144769",
+    "url:github.com/vllm-project/vllm/issues/66627",
+    "url:github.com/vllm-project/vllm/pull/66712",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-144769"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-06-agentgateway-connect-route-mode-bypasses-loopback-restrictio",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "agentgateway CONNECT route mode bypasses loopback restrictions",
+   "headline": "Clients can tunnel through agentgateway CONNECT routes to loopback and link-local services",
+   "summary": "In agentgateway 1.7.0 and its pre-releases, the allowDynamicLoopback setting is not enforced for CONNECT requests on listeners configured in route mode. When a CONNECT route uses a dynamic backend, untrusted clients can open tunnels to services on the gateway host's loopback interface or link-local addresses. Only deployments that enable CONNECT in route mode with a dynamic backend for untrusted clients are affected.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "active",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "agentgateway",
+     "ecosystem": "gateway",
+     "versions": "1.7.0, including its 1.7.0 pre-releases"
+    }
+   ],
+   "fixed_in": [],
+   "actions": [],
+   "action_quotes": [],
+   "who": [
+    "Teams running agentgateway with CONNECT route mode",
+    "Deployments routing untrusted CONNECT traffic to dynamic backends"
+   ],
+   "published": null,
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145313"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145313",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145313",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "agentgateway GHSA-8qfj-9cv9-8898",
+     "url": "https://github.com/agentgateway/agentgateway/security/advisories/GHSA-8qfj-9cv9-8898",
+     "primary": true
+    }
+   ],
+   "quote": "When this setting is false, dynamic backends must not connect to loopback or link-local addresses, but a CONNECT request routed to a dynamic backend skipped the check.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145313",
+   "idents": [
+    "CVE-2026-145313",
+    "GHSA-8qfj-9cv9-8898",
+    "url:github.com/agentgateway/agentgateway/security/advisories/GHSA-8qfj-9cv9-8898",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145313"
+   ],
+   "last_seen": "2026-12-06",
+   "reach": 2,
+   "wide": false
+  },
   {
    "id": "thr-2026-12-05-praisonai-packages-ship-insecure-server-and-file",
    "kind": "threat",
@@ -143,7 +839,7 @@
     "CVE-2026-145055",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145055"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 12,
    "wide": true
   },
@@ -207,7 +903,7 @@
     "CVE-2026-145077",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145077"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -270,7 +966,7 @@
     "CVE-2026-145153",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145153"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -334,7 +1030,7 @@
     "CVE-2026-145356",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145356"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -398,7 +1094,7 @@
     "CVE-2026-144960",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144960"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -461,7 +1157,7 @@
     "CVE-2026-145258",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145258"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -518,7 +1214,7 @@
     "CVE-2026-145359",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145359"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -575,7 +1271,7 @@
     "CVE-2026-143808",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-143808"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -639,7 +1335,7 @@
     "CVE-2026-145037",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145037"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -703,7 +1399,7 @@
     "CVE-2026-144950",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144950"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -778,7 +1474,7 @@
     "CVE-2026-144226",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144226"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -835,7 +1531,7 @@
     "CVE-2026-144771",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144771"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -914,7 +1610,7 @@
     "url:github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58",
     "url:x.com/BursaMatus/status/2128778153338265635"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -994,7 +1690,7 @@
     "url:enterprisedb.com/docs/security/advisories/cve2026141488",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-141488"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 5,
    "wide": true
   },
@@ -1071,7 +1767,7 @@
     "url:github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142134"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 3,
    "wide": false
   },
@@ -1140,7 +1836,7 @@
     "url:github.com/GreptimeTeam/greptimedb-mcp-server/releases/tag/v0.6.2",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144452"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1209,7 +1905,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144586",
     "url:vulncheck.com/advisories/langbot-through-4.11.9-symlink-following-via-mcp-stdio-workspace-staging"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1272,7 +1968,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142226",
     "url:vulncheck.com/advisories/deepseek-harness-experimental-inspector-through-0.2.3-alpha.3-rce-via-unauthenticated-cdp-websocket"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1334,7 +2030,7 @@
     "url:msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-118743"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1416,7 +2112,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-76092",
     "url:x.com/i/status/2128254195681706014"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1498,7 +2194,7 @@
     "url:vulncheck.com/advisories/joinly-0.3.2-before-0.5.4-unsafe-reflection-rce-via-joinly-settings-header",
     "url:x.com/i/status/2128191789022769446"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1575,7 +2271,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-76812",
     "url:x.com/i/status/2128199373376918005"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1652,7 +2348,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-141591",
     "url:x.com/i/status/2128228347389804691"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1716,7 +2412,7 @@
     "CVE-2026-142233",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142233"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1780,7 +2476,7 @@
     "CVE-2026-140425",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-140425"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1861,7 +2557,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-127066",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-128867"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1923,7 +2619,7 @@
     "url:github.com/advisories/GHSA-cffv-grgg-g429",
     "url:github.com/advisories/GHSA-m6fh-58r7-x697"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -1986,7 +2682,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142216",
     "url:vulncheck.com/advisories/gemini-mcp-tool-through-1.1.8-argument-injection-via-model-parameter"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -2040,7 +2736,7 @@
     "CVE-2026-142197",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142197"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -2110,7 +2806,7 @@
     "url:ibm.com/support/pages/node/7298679",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-136657"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -2939,9 +3635,9 @@
    "id": "thr-2026-10-27-litellm-proxy-arbitrary-local-file-read-via",
    "kind": "threat",
    "category": "ai-framework-vuln",
-   "title": "LiteLLM proxy arbitrary local file read via credentials alias",
-   "headline": "Low-privilege LiteLLM proxy users could read local files, exposing master and provider API keys",
-   "summary": "Reading environment files can disclose the master key and provider API keys, escalating to full proxy-admin control.",
+   "title": "LiteLLM arbitrary local file read via vertex_ai_credentials",
+   "headline": "Low-privilege LiteLLM users can read proxy files and steal master and provider keys",
+   "summary": "The request-body blocklist rejected vertex_credentials but missed its vertex_ai_credentials alias, letting the Vertex AI credential loader read a file and send it to an attacker-controlled host.",
    "severity": "high",
    "severity_basis": "advisory rating",
    "exploited": null,
@@ -2966,19 +3662,32 @@
    ],
    "action_quotes": [],
    "who": [
-    "LiteLLM proxy operators",
-    "deployments granting internal_user_viewer through SSO"
+    "Teams running LiteLLM proxies",
+    "LiteLLM deployments with SSO or viewer accounts"
    ],
    "published": "2026-10-27",
    "first_seen": "2026-10-28",
-   "updated": "2026-10-28",
-   "cves": [],
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145673"
+   ],
    "kev": false,
    "doc": "https://osv.dev/vulnerability/GHSA-g5ff-637f-6q2m",
    "sources": [
     {
      "name": "OSV.dev",
      "url": "https://osv.dev/vulnerability/GHSA-g5ff-637f-6q2m",
+     "primary": true
+    },
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145673",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "litellm GHSA-g5ff-637f-6q2m",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-g5ff-637f-6q2m",
      "primary": true
     }
    ],
@@ -2989,10 +3698,13 @@
    "merged_ids": [],
    "key": "threat:GHSA-g5ff-637f-6q2m",
    "idents": [
+    "CVE-2026-145673",
     "GHSA-g5ff-637f-6q2m",
+    "url:github.com/BerriAI/litellm/security/advisories/GHSA-g5ff-637f-6q2m",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145673",
     "url:osv.dev/vulnerability/GHSA-g5ff-637f-6q2m"
    ],
-   "last_seen": "2026-10-31",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -3285,9 +3997,9 @@
    "id": "thr-2026-10-27-litellm-proxy-reflected-xss-in-sso-debug",
    "kind": "threat",
    "category": "ai-framework-vuln",
-   "title": "LiteLLM proxy reflected XSS in SSO debug callback",
-   "headline": "Unauthenticated LiteLLM SSO debug route allowed script injection leading to proxy admin account takeover",
-   "summary": "An attacker with an account on the configured identity provider could craft a callback URL and deliver it to a logged-in proxy admin. Scripts running in the proxy origin can read the dashboard session cookie and act with the victim's privileges.",
+   "title": "LiteLLM reflected XSS in SSO debug callback",
+   "headline": "Unauthenticated SSO callback flaw lets attackers run scripts and hijack LiteLLM admin sessions",
+   "summary": "An attacker with an account on the configured identity provider can inject JavaScript through a field such as a display name and deliver the callback link to a logged-in admin. Scripts running in the proxy origin can read the dashboard session cookie and take over admin accounts.",
    "severity": "medium",
    "severity_basis": "advisory rating",
    "exploited": null,
@@ -3312,13 +4024,15 @@
    ],
    "action_quotes": [],
    "who": [
-    "LiteLLM proxy admins",
-    "deployments using SSO"
+    "Teams running LiteLLM proxies with SSO",
+    "LiteLLM proxy dashboard administrators"
    ],
    "published": "2026-10-27",
    "first_seen": "2026-10-28",
-   "updated": "2026-10-28",
-   "cves": [],
+   "updated": "2026-12-06",
+   "cves": [
+    "CVE-2026-145674"
+   ],
    "kev": false,
    "doc": "https://osv.dev/vulnerability/GHSA-hhww-mrg2-969h",
    "sources": [
@@ -3335,10 +4049,11 @@
    "merged_ids": [],
    "key": "threat:GHSA-hhww-mrg2-969h",
    "idents": [
+    "CVE-2026-145674",
     "GHSA-hhww-mrg2-969h",
     "url:osv.dev/vulnerability/GHSA-hhww-mrg2-969h"
    ],
-   "last_seen": "2026-10-31",
+   "last_seen": "2026-12-06",
    "reach": 2,
    "wide": false
   },
@@ -3550,7 +4265,7 @@
     "url:osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2",
     "url:osv.dev/vulnerability/PYSEC-2026-4320"
    ],
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "reach": 12,
    "wide": true
   },
