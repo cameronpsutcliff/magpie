@@ -1,0 +1,379 @@
+{
+ "ran_at": "2026-12-06T23:22:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-06T19:26:00Z",
+ "queries": 10,
+ "calls": 14,
+ "items": [
+  {
+   "title": "Antigravity can now show context-window usage and quota in the app, toggled from settings",
+   "url": "https://x.com/_mohansolo/status/2129671417801441444",
+   "handle": "@_mohansolo",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Google's Antigravity coding agent adds an opt-in display of how full the context window is and how much plan quota is left, so users can see what is burning their limits before they hit them.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/_mohansolo/status/2129671417801441444"
+   ],
+   "vendor": "Google (Antigravity)",
+   "posted_at": "2026-12-06T20:16:48Z",
+   "metrics": {
+    "likes": 1825,
+    "reposts": 56,
+    "quotes": 29,
+    "replies": 182,
+    "views": 58057
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Users welcome the transparency and ask for an always-visible meter with 5-hour and weekly limits as numbers; many replies use the thread to complain about tight quotas, resets and bans rather than the feature.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "GPT 6.2 Astra hand-writes document embeddings that beat trained embedding models on small BEIR sets",
+   "url": "https://x.com/jxmnop/status/2129696948122943677",
+   "handle": "@jxmnop",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "An embeddings researcher had OpenAI's Astra read each document set and iteratively adjust raw vectors, and reports retrieval scores above prior state of the art including his own CDE model (for example ArguAna 54.9 to 76.4). It suggests per-corpus retrieval can be engineered by an agent instead of trained.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "OpenAI (GPT 6.2 Astra); experiment by John X. Morris",
+   "posted_at": "2026-12-06T21:58:14Z",
+   "metrics": {
+    "likes": 501,
+    "reposts": 30,
+    "quotes": 8,
+    "replies": 29,
+    "views": 23849
+   },
+   "confirmed_by": [
+    "@gdb"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask whether tuning vectors on the evaluation corpus is fitting the test set and whether it generalizes to new documents; the author says Astra never saw the test queries but did read the documents, and no code is posted.",
+    "source": "https://x.com/jwuphysics/status/2129708761300226393"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Amazement plus pointed questions on test-set leakage, cost per embedding and out-of-distribution use; the author says much of the gain is per-dataset TF-IDF-style weighting; nobody reports reproducing it.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Atomic Chat runs Qwen 4 35B-A3B on an 8 GB iPhone 16 Pro with a 2-bit GGUF that streams experts from flash",
+   "url": "https://x.com/atomic_chat_hq/status/2129647464882098436",
+   "handle": "@atomic_chat_hq",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The app's 24 GB 2-bit quant fits in 8 GB of RAM by offloading the experts and a 12 GB Engram table to flash storage, putting a 35B MoE on a phone, at about 4 tokens per second per repliers. The team claims about 80 percent of the original model's accuracy.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://atomic.chat"
+   ],
+   "vendor": "Atomic Chat",
+   "posted_at": "2026-12-06T18:41:37Z",
+   "metrics": {
+    "likes": 391,
+    "reposts": 43,
+    "quotes": 14,
+    "replies": 32,
+    "views": 45372
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "About 4 tok/s with thinking is called unusable and demo territory, the 80 percent accuracy figure has no benchmark named, and some Android users cannot find the model in the app.",
+    "source": "https://x.com/Darkolorin/status/2129715916858634450"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Excitement and people downloading it on iPhones, offset by complaints about 4 tok/s speed, quality and heat; the team is answering crash reports.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Kindling AI tessera serves GLM-5.3-Flash at 2.48 bpw with full 1M context on one DGX Spark, recipe and weights public",
+   "url": "https://x.com/bertholomusai/status/2129714746425512359",
+   "handle": "@bertholomusai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A new MIT recipe for a single DGX Spark raises GLM-5.3-Flash to 8 concurrent chats at 90 tok/s total, 1M context per slot and a 1.31M-token KV pool, with HumanEval 155/164; a faster 2.01 bpw profile gives 62 tok/s on code. The 2.48 bpw pack cuts KL divergence against BF16 by 27 percent versus the previous one.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/kindlingai/recipes/tree/main/glm-5.3-flash/dgx-spark/1x/exlr8-tessera",
+    "https://huggingface.co/kindlingai/glm-5.3-flash-exlr8-k2-k3-k4"
+   ],
+   "vendor": "Kindling AI (model by Z.ai)",
+   "posted_at": "2026-12-06T23:08:58Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 52
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Datasette Apps lets users build HTML and JavaScript apps inside Datasette that query their own data",
+   "url": "https://x.com/simonw/status/2129697003789779187",
+   "handle": "@simonw",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Simon Willison's new Datasette feature works like Claude Artifacts for a database: small custom apps, which an LLM can write, live inside Datasette and run SQL against your tables. A video demo and blog post walk through it.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+    "https://www.youtube.com/watch?v=nOL3aDkAjZg"
+   ],
+   "vendor": "Datasette",
+   "posted_at": "2026-12-06T21:58:28Z",
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 35,
+    "views": 7869
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "inkling-metal4: an MIT, zero-dependency Metal 4 engine runs Inkling 2 Mini at 147 tok/s decode on an M5 Max",
+   "url": "https://x.com/taha_rafiq/status/2129681270213152951",
+   "handle": "@taha_rafiq",
+   "group": "builders",
+   "origin": "discovery",
+   "summary": "A standalone Apple Silicon inference engine, written with Gemini Neon in Antigravity, reports 99.1 percent of DRAM bandwidth peak, 147 tok/s decode (4.3x llama.cpp, 2.3x MLX), 2,486 tok/s prefill and 20 ms vision for Inkling 2 Mini.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/taharafiq/inkling-metal4"
+   ],
+   "vendor": "Taha Rafiq",
+   "posted_at": "2026-12-06T20:55:57Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 5,
+    "views": 408
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-author numbers on one machine; repo created today with 0 stars.",
+    "source": "https://github.com/taharafiq/inkling-metal4"
+   }
+  },
+  {
+   "title": "Beers (ERNIE research) trains a vision-language model to generate and edit images in pixel space with its own encoder",
+   "url": "https://x.com/Machinedelusion/status/2129700661415559532",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The method keeps a VLM's own vision encoder and language backbone, so one model can understand, generate and edit images without a separate diffusion decoder. Apache-2.0 training code is out; weights are said to be coming to Hugging Face.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/ernie-research/Beers"
+   ],
+   "vendor": "Baidu ERNIE research",
+   "posted_at": "2026-12-06T22:13:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 175
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Weights not released yet, so results cannot be checked without training.",
+    "source": null
+   }
+  },
+  {
+   "title": "Cyber-Frost-35B FP8 vs BE-Spark-35B on one DGX Spark: same eval battery, FP8 edges quality, 4-bit wins single-stream speed",
+   "url": "https://x.com/JoshuaSWarren/status/2129686801405071615",
+   "handle": "@JoshuaSWarren",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A same-day comparison of two Qwen4-35B derivatives on a GB10 Spark: BE-Spark (GPTQ 4-bit on Basalt) leads one stream at 143 vs 81 tok/s, Cyber-Frost FP8 (TensorFold-Zig with DFlash2) leads 16 streams at 271 vs 237 tok/s total, with quality within noise (case355 276 vs 272 of 355).",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://joshuawarren.com/blog/cyber-frost-35b-fp8-vs-be-spark-35b-on-a-dgx-spark/"
+   ],
+   "vendor": "Blackfrost AI and BlackwellBoy (builds); Joshua Warren (eval)",
+   "posted_at": "2026-12-06T21:17:55Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 3,
+    "views": 654
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "FITQ, a new quantization format, gets public Qwen 4 35B recipes for DGX Spark and Mac (62 tok/s code on M5 Ultra, 87 with drafts)",
+   "url": "https://x.com/niklaslenz_ai/status/2129674488849875276",
+   "handle": "@niklaslenz_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Aktor Lab published step-by-step TensorFold recipes using FITQ, a format built to keep more quality per bit while unpacking fast, with 4.00, 5.00 and 6.00 packs on Hugging Face; the lab notes oMLX is still faster on the same Mac.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/AktorLab/status/2129697390240370968"
+   ],
+   "vendor": "Aktor Lab (FITQ format by Morrowmake)",
+   "posted_at": "2026-12-06T20:29:00Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 2,
+    "views": 774
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Recipe and pack links were not in the posts read; the lab says FITQ is still slower than oMLX on Mac.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "Archive last synced 21:35Z (new_candidates empty); 1 get_users_bookmarks call (20 newest) at 23:19Z found no id outside seen_ids.json, so there are no new saves. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 96,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (96 posts) reached 18:19Z, before since (19:26Z), so every list member is covered. Sunday evening, heavy on Qwen4 local-speed and quant posts, Higgsfield Black Falcon video clips, Gemini 4 Neon praise and software-factory debate.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 19:26Z returned 1, 6, 7 and 12 posts, all under the cap, so all are covered.",
+ "discovery_note": "2 discovery reads: a stack security search (LiteLLM, gemini-mcp-tool, Docker MCP Gateway, MCPJungle, pnpm, websocket-driver and Bito leads already handled in earlier sweeps; MCP Inspector 2.18.0 new) and a release-link search (inkling-metal4 kept; the rest were bare links or articles).",
+ "deep_reads": 3,
+ "deep_read_note": "1 reply search each (25 replies): Antigravity context and quota meter (1825 likes), jxmnop Astra embeddings (501 likes), Atomic Chat Qwen4 on iPhone (391 likes). Community Notes are not returned by the API and there is no browser.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h doubtful or deep-read items re-read in the hydrate call (likes now): SubQ in OpenCode 3094, Mia GLM 5.3 Flash Spark claim 515, filliptm launcher 12, ISTA GSQ-RCO 2114, Strata fork 574, Mia Spark FP8 recipe 416, extract-taste 7892, ComfyUI creature film 7209. All still up; no notes, removals or new pushback seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 19:24Z returned 0 posts; block.xyz/dessa is byte-identical to the 19:24Z copy (waitlist only). No trigger.",
+ "videos": 0,
+ "video_note": "No kept deep-read item has a clip over 60 s (Atomic Chat 28 s); no video hand-off in this unattended run.",
+ "skipped_note": "Not kept: Lumine 2 Cyberpunk run (already in today's edition), Mia-AiLab EXL3 16 GB pack (already in edition), Gemini Decision 1 OpenRouter playground and Jev video praise (Gemini Decisions covered since Nov 12), Mia one-click installer and FP8 builds (teasers), thecsguy 335 tok/s RTX 5090 claim and Inkling 2 Mini beats Sonnet 5.5 claim (results only in replies), latent KV steering hype post (no link), Mini-Frontier-Lab re-shares (delivered at 19:26Z), PreTrainBench plots (delivered), Modular Research launch (org and hiring), GitHub Replica and accessibility framework post (no detail), goose contribution stats, Anthropic agent-security talk clips (YouTube talk, not a release), Claude-BugHunter promo, Higgsfield Black Falcon clips (not yet available), China AI and Pershing Square commentary, encryption and P=BQP rumor threads (commentary), Omarchy touchpad fix (not AI).",
+ "bus_posted": 0,
+ "bus_posts": [],
+ "bus_note": "No bus POST this sweep: the only new verified lead (MCP Inspector GHSA-2mr9-588x-f57x, terminal escape injection, fixed in 2.18.0 and 1.0.8) is moderate and Inspector is not in stack.json, so it goes to Bouncer only. LiteLLM CVE-2026-145672 was posted at 03:21Z; other leads were handled on earlier sweeps. No bus-pending files.",
+ "repos_for_gh_testing": 2,
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/taharafiq/inkling-metal4",
+   "why": "Kept item; MIT but individual owner, created today, 0 stars; Metal 4 engine for Inkling 2 Mini on Apple Silicon, relevant to the Macs."
+  },
+  {
+   "url": "https://github.com/kindlingai/recipes",
+   "why": "Kept item; MIT, small unverified org; new GLM-5.3-Flash 1M-context recipe for one DGX Spark, relevant to cs-spark."
+  }
+ ],
+ "follow_candidates": 0,
+ "follows_note": "No browser, so no follows. Central day Dec 6 already has 3 of 3 recommendations, so none added; week stands at 12 of 15.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/modelcontextprotocol/inspector/releases/tag/2.18.0",
+   "matched": "always_forward: agent tooling (MCP Inspector CLI, mcpdo and TUI printed server-controlled terminal control characters raw, GHSA-2mr9-588x-f57x; fixed in 2.18.0 and v1 1.0.8, which also fixes GHSA-v2hc-926m-x3hr sandbox proxy message delivery). Seen via https://x.com/Supreme_Agents/status/2129701673446642025"
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/sirifu4k1/status/2129710237343187168",
+   "reason": "LiteLLM CVE-2026-145672 recirculation; already bus-posted at 03:21Z."
+  },
+  {
+   "url": "https://x.com/Faseel_infosec/status/2129659745363533978",
+   "reason": "gemini-mcp-tool CVE-2026-142216 already handled on the Dec 3 and Dec 4 sweeps."
+  },
+  {
+   "url": "https://x.com/WuBistro2/status/2129683127182229529",
+   "reason": "Docker MCP Gateway CVE-2026-76099 already handled on the Dec 2 and Dec 3 sweeps."
+  },
+  {
+   "url": "https://x.com/nagasawatsubasa/status/2129700475582689786",
+   "reason": "MCPJungle CVE-2026-145359 already handled on the Dec 5 and Dec 6 sweeps."
+  },
+  {
+   "url": "https://x.com/Hsbhashbird/status/2129681224230969734",
+   "reason": "pnpm CVE-2026-145650 already handled at 15:22Z."
+  },
+  {
+   "url": "https://x.com/stackwatch_de/status/2129676621120774335",
+   "reason": "websocket-driver CVE-2026-140016 already handled on earlier sweeps."
+  },
+  {
+   "url": "https://x.com/rocklambros/status/2129696386472186121",
+   "reason": "Bito extension (Akamai) already handled at 11:25Z."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2129712649751625894",
+   "reason": "Routine daily malicious npm/PyPI package list; none of the named packages are in stack.json."
+  }
+ ]
+}
