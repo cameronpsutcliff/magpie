@@ -1,0 +1,416 @@
+{
+ "ran_at": "2026-12-06T03:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-05T23:30:00Z",
+ "queries": 7,
+ "calls": 12,
+ "items": [
+  {
+   "title": "Qwen4-35B-A3B FP8 recipe on one DGX Spark reaches 77 tok/s on agent turns with nothing below 8 bits, 2.56x stock FP8",
+   "url": "https://x.com/wei_wang/status/2129414532053213476",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A public vLLM docker-compose recipe serves the official Qwen4-35B-A3B-FP8 checkpoint on a single DGX Spark at 77 tok/s single-stream on agent turns (30.1 stock) and 94.7 on code, keeping weights, experts, KV cache and heads at 8 bits or more; the biggest gain came from a Triton W8A8 block-FP8 MoE backend. A comparison of two Spark recipes also finds more draft tokens per step (MTP 3, DFlash2 4) is slower on the Spark's 273 GB/s memory.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/prestonlogan/Qwen4-35B-FP8-Single-DGX-Spark",
+    "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-fp8-at-77-tok-s-on-one-dgx-spark-nothing-below-8-bits-vllm-docker-compose/391204",
+    "https://forums.developer.nvidia.com/t/qwen4-35b-a3b-in-one-click-on-a-spark-136-7-tok-s-on-math-106-5-on-code-the-full-1m-context/391154",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+   ],
+   "vendor": "community (prestonlogan) on vLLM",
+   "posted_at": "2026-12-06T03:16:01Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 40
+   },
+   "confirmed_by": [
+    "@AktorLab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "A 120-neuron tripwire makes Qwen3.8-27B brick itself when someone abliterates it, with no change in normal use",
+   "url": "https://x.com/deepaksinghml/status/2129300537598525539",
+   "handle": "@deepaksinghml",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "A researcher planted a small set of neurons in Qwen3.8-27B that leave benign behavior unchanged but, after an abliteration (refusal-direction removal) edit, collapse the model: 0 of 653 harmful requests answered, 0 on MMLU-Pro and blank output on 250 safe prompts. It shows open-weight checkpoints can carry hidden weight-space traps, which matters for anyone downloading modified models.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "independent research (Deepak Singh)",
+   "posted_at": "2026-12-05T19:43:03Z",
+   "metrics": {
+    "likes": 462,
+    "reposts": 32,
+    "quotes": 14,
+    "replies": 41,
+    "views": 33995
+   },
+   "confirmed_by": [
+    "@rikiyatakehi",
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No paper or code is linked in the first post, and repliers ask whether it survives adaptive abliteration or a long fine-tune.",
+    "source": "https://x.com/deepaksinghml/status/2129300537598525539"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Safety-minded repliers call it strong work and ask for a write-up and whether adaptive or per-layer edits defeat it; local-model users object that it is DRM for weights; one replier reports similar results in their own ablation-resistance work.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Google cut Gemini 4 Neon cache misses in Antigravity from about 80% of running cost to about 40%",
+   "url": "https://x.com/SemiAnalysis_/status/2129380384475349205",
+   "handle": "@SemiAnalysis_",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "SemiAnalysis measured that in Neon's launch week, prompt-cache misses made up about 80% of what Gemini 4 Neon cost to run inside Antigravity; after Google's caching fix it is about 40%, cutting the cost of long agent loops. Replies note a reported 15-minute cache expiry and ask for the TTL.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Google (Antigravity, Gemini 4 Neon)",
+   "posted_at": "2026-12-06T01:00:20Z",
+   "metrics": {
+    "likes": 528,
+    "reposts": 19,
+    "quotes": 12,
+    "replies": 50,
+    "views": 50526
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers work through the cache-hit economics, several heavy Neon users say their quota use dropped, and others ask how long Antigravity keeps prompt caches alive.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Mei generates video in one step, distilled from URSA with DDMD-V; Apache-2.0 weights and a demo are out",
+   "url": "https://x.com/Machinedelusion/status/2129382061970710986",
+   "handle": "@Machinedelusion",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "DDMD-V distills the URSA discrete video diffusion model into Mei, a one-step video generator, with Apache-2.0 code, weights and a Hugging Face demo, so short clips no longer need many denoising steps.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/viiika/DDMD-V",
+    "https://huggingface.co/papers/2612.06298"
+   ],
+   "vendor": "DDMD-V authors (viiika)",
+   "posted_at": "2026-12-06T01:07:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 356
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Ergo-1.1T EXL3 quant sized to fit across 4 DGX Sparks, 5.68x smaller than BF16",
+   "url": "https://x.com/MiaAI_lab/status/2129361010310234491",
+   "handle": "@MiaAI_lab",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Mia-AiLab posted EXL3 weights of the 1.1T-parameter Ergo model sized for four DGX Sparks, 5.68x smaller than BF16, with the serving recipe still to come. A 12 GB build of its Qwen4-35B-A3B EXL3 series also went up.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Mia-AiLab/Ergo-1.1T-EXL3-4x-DGX-Sparks",
+    "https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-2.0bpw"
+   ],
+   "vendor": "Mia-AiLab",
+   "posted_at": "2026-12-05T23:43:21Z",
+   "metrics": {
+    "likes": 117,
+    "reposts": 6,
+    "quotes": 1,
+    "replies": 19,
+    "views": 7722
+   },
+   "confirmed_by": [
+    "@niklaslenz_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 'hard to tell apart from BF16' quality claim has no numbers yet and the recipe is not posted; the account was named in an unverified amplification allegation on Dec 5.",
+    "source": "https://x.com/MiaAI_lab/status/2129361010310234491"
+   }
+  },
+  {
+   "title": "One RTX 5090 runs Gemma 4 12B and MiniMax H3 together for a fully local, near real-time talking-anime loop",
+   "url": "https://x.com/yu_ichi_suzuki/status/2128682591851319638",
+   "handle": "@yu_ichi_suzuki",
+   "group": "builders",
+   "origin": "saved",
+   "summary": "After moving MiniMax H3 generation from ComfyUI to a custom Rust and CUDA engine, a builder fits Gemma 4 12B (Q4_K_M in llama.cpp) next to H3 on one RTX 5090: Gemma writes lines and expressions, H3 (pi-H3 v1.5, 4 steps) renders 768x448 16 fps video with voice, producing 123.8 s of footage in 110.5 s.",
+   "kind": "demo",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "independent (Yuichi Suzuki); MiniMax H3, Google Gemma 4",
+   "posted_at": "2026-12-04T02:47:33Z",
+   "metrics": {
+    "likes": 2331,
+    "reposts": 289,
+    "quotes": 69,
+    "replies": 34,
+    "views": 191525
+   },
+   "confirmed_by": [
+    "@DynamicWebPaige"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The engine is not released, so the timing cannot be reproduced; repliers ask for a GitHub release.",
+    "source": "https://x.com/yu_ichi_suzuki/status/2128682591851319638"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly admiration; repliers ask for the code, note GPU cost, and ask whether the 0.89x real-time margin holds over long runs.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "GenAV-1.5M: 1.5 million captioned in-the-wild audio-visual clips for open audio-video generation",
+   "url": "https://x.com/Saksham41721570/status/2129381471576326247",
+   "handle": "@Saksham41721570",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "A CC-BY-4.0 dataset of 1.5M curated, captioned audio-visual clips with a paper, aimed at training open models that generate video and sound together.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2611.36699",
+    "https://huggingface.co/datasets/singhsaksham/GenAV-1.5M",
+    "https://sakshamsingh1.github.io/genav_webpage/"
+   ],
+   "vendor": "GenAV authors",
+   "posted_at": "2026-12-06T01:04:39Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 70
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "How SGLang sped up diffusion LLM serving for LLaDA 2.0: multi-block prefill doubles output throughput",
+   "url": "https://x.com/KiwiJWY/status/2129281271943811094",
+   "handle": "@KiwiJWY",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A write-up of the SGLang changes behind block-diffusion LLM serving, with per-change benchmarks: multi-block prefill raised output throughput by 112%, and first-done-first-out scheduling and vectorized denoising added about 12% and 16%.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://jinweiyao.me/blog/sglang-dllm-serving/?lang=en"
+   ],
+   "vendor": "SGLang",
+   "posted_at": "2026-12-05T18:26:30Z",
+   "metrics": {
+    "likes": 10,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 2,
+    "views": 2501
+   },
+   "confirmed_by": [
+    "@sgl_project"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "vLLM runs DeepSeek V4.1 Flash on GB300 NVL72 1.7x faster on agentic long-context work than six weeks ago",
+   "url": "https://x.com/SemiAnalysis_/status/2129411529778798984",
+   "handle": "@SemiAnalysis_",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "SemiAnalysis benchmarks show vLLM throughput for DeepSeek V4.1 Flash on GB300 NVL72 rose more than 1.7x in six weeks on agentic long-context inference, from work by Inferact and NVIDIA engineers.",
+   "kind": "other",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "vLLM / Inferact",
+   "posted_at": "2026-12-06T03:04:05Z",
+   "metrics": {
+    "likes": 20,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 5,
+    "views": 5552
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hermes Agent adds /blueprint templates that set up recurring jobs without writing cron syntax",
+   "url": "https://x.com/witcheer/status/2129395651897094587",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Hermes Agent's /blueprint (or /bp) command, in the CLI, TUI, messengers, Desktop and web dashboard, lists ready-made automation templates and asks setup questions one at a time (or takes values inline) before it creates the job, and plugins can add their own templates.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Nous Research (Hermes Agent)",
+   "posted_at": "2026-12-06T02:01:00Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 1024
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No changelog or docs link in the post.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 1,
+ "saved_kept": 1,
+ "saved_note": "1 new save since 23:30Z in /workspace/x-ai-bookmarks (captured 23:35Z): a quote post whose original (the RTX 5090 Gemma 4 + MiniMax H3 loop) is kept above. No bookmarks call this sweep. No note sent to any agent.",
+ "list_posts_read": 94,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (94 posts) reached 22:07Z, before since (23:30Z), so every list member is covered. Heavy Qwen4 local-speed chatter, Antigravity computer-use (Cua Driver) reposts and Gemini quota-reset posts.",
+ "fallback_note": "4 OR searches over curated off-list handles since 23:30Z returned 0, 2, 16 and 5 posts, all under the cap, so all covered.",
+ "discovery_note": "2 discovery reads: a stack security search (gave the LiteLLM CVE and the leads below) and a release-link search (mostly self-promoted repos; GenAV-1.5M and the tripwire post came via roster reposts and quotes).",
+ "deep_reads": 3,
+ "deep_read_note": "Tripwire (462 likes), Neon caching (528 likes) and the saved RTX 5090 loop: 1 reply search each (25 replies). Community Notes not available via the API and no browser.",
+ "rechecks": 7,
+ "recheck_notes": "Hydrated in the same get_posts_by_ids call as the candidates (likes now): Juice-1 37482, samwise 4099, T3 Code 0.1.14 2417, Mia Qwen4 16 GB EXL3 713, SwarmHarm 97, tessera v3 11, Ivonar Mini 0. All still up; no notes or removals seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 search since 23:30Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "Deep-read and saved clips were all under 60 s (tripwire 42 s, Neon 10 s, RTX 5090 loop 57 s). No video hand-off in this unattended run.",
+ "skipped_note": "Not kept: SID-2 search-swarm report (@askalphaxiv) and METR perplexity-vs-ECI note (no primary link in the posts), Cua Driver for Antigravity (guide up since Nov 2, older), Omarchy 4.6 RC2 and Datasette Agent (already covered), papercraft skill (Nov repo, demo clip), Black Falcon video model (arena claims, no access), Qwen4-Basalt NVFP4 and AktorLab prose speed (thin, folded into the Spark item), Gemini iOS rewrite (not AI capability), Tencent OpenClaw donation, NVIDIA NT 10-Q, DeepSeek policy-page removal and ByteDance gossip (business or drama).",
+ "bus_posted": [
+  "Check LiteLLM installs for CVE-2026-145672 (CVSS 10, Enterprise proxies)",
+  "Check DGX Spark for the stuck GB10 GPU clock (RTC write to EC)"
+ ],
+ "bus_note": "Both POSTs to the Mini event bus returned ok at 21:28 CT. LiteLLM verified in NVD and the BerriAI GHSA (vendor says unlicensed open-source proxies are not affected). The Spark clock item is a community root cause on the NVIDIA developer forum, not yet confirmed by NVIDIA; posted as a read-only check task, with the workaround gated on Cameron's GO.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/prestonlogan/Qwen4-35B-FP8-Single-DGX-Spark",
+   "why": "Kept item (Qwen4-35B-A3B FP8 at 77 tok/s on one Spark, vLLM docker compose); no license file, individual owner, created Dec 5."
+  },
+  {
+   "url": "https://github.com/viiika/DDMD-V",
+   "why": "Kept item (Mei one-step video generator); Apache-2.0, individual owner, 4 stars."
+  }
+ ],
+ "follow_candidates": [],
+ "follows_note": "No browser, so no follows; no new recommendations because the Central day Dec 5 (run at 9:21 PM CT) already has 3 of 3. Week Nov 30 to Dec 6: 9 of 15.",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/i/status/2129399986362155167",
+   "matched": "stack.json LiteLLM (Spark, Mini): CVE-2026-145672 / GHSA-w4c7-34wj-hqm8, unauthenticated file read on Enterprise-licensed proxies, fixed 1.103.10/1.104.8/1.105.6/1.106.5 (verified NVD + GHSA). Bus-posted."
+  },
+  {
+   "url": "https://x.com/wei_wang/status/2129396413700173999",
+   "matched": "stack.json Linux kernel / nvidia (Spark): GB10 stuck GPU clock traced to kernel RTC write to the EC (NVIDIA forum thread 391208). Bus-posted as a check task."
+  },
+  {
+   "url": "https://x.com/i/status/2129397586876625167",
+   "matched": "always_forward agent tooling: PraisonAI insecure defaults (unauthenticated servers on all interfaces, unconfined file/fetch, trusted project configs that can start MCP servers), CVE-2026-145055, CVSS 9.8, fixed praisonai 4.8.0 / npm 1.8.0 / sub-packages 0.2.0 (verified NVD + GHSA-9426-q567-pc36). Not in stack.json; no bus post."
+  },
+  {
+   "url": "https://x.com/i/status/2129377601764421994",
+   "matched": "always_forward supply chain (PyPI): daily malware list adds 'tesec' to the compress-template / py-parsedecode / apimpact-sync set forwarded Dec 5. Not in stack.json."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/i/status/2129407540287140285",
+   "reason": "Docker Sandboxes CVE-2026-136998 (fixed 0.55.0): already tracked in sweeps since Nov 30; no new facts."
+  },
+  {
+   "url": "https://x.com/i/status/2129381308505719152",
+   "reason": "Crawl4AI Docker server CVE-2026-145586/145591/145589 (fixed 0.9.6): the fleet does not run Crawl4AI."
+  },
+  {
+   "url": "https://x.com/i/status/2129381303950684303",
+   "reason": "Dockhand command injection CVE-2026-145578: a Docker management UI the fleet does not run; not a container runtime flaw."
+  },
+  {
+   "url": "https://x.com/i/status/2129397029214248963",
+   "reason": "SiYuan MCP OAuth mix-up CVE-2026-145600: the fleet does not run SiYuan."
+  },
+  {
+   "url": "https://x.com/i/status/2129380365811020239",
+   "reason": "Recirculated NVIDIA SkillSpector skill-audit numbers (covered Nov 24 and Nov 29); no new vulnerability."
+  },
+  {
+   "url": "https://x.com/i/status/2129373192406143206",
+   "reason": "Preprint on agents following planted 'don't tell the user' instructions in agent files; research, not a flaw with a fix."
+  }
+ ]
+}

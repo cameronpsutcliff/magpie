@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-05T23:40:00Z",
+ "updated_at": "2026-12-06T03:31:00Z",
  "job": "sweep",
  "prompt": "v6.1",
- "calls_used_today": 73,
+ "calls_used_today": 12,
  "notes_via_api": false,
  "last_sweep": {
-  "ran_at": "2026-12-05T23:30:00Z",
-  "items": 11,
-  "queries": 8,
+  "ran_at": "2026-12-06T03:21:00Z",
+  "items": 10,
+  "queries": 7,
   "deep_reads": 3,
-  "rechecks": 8,
+  "rechecks": 7,
   "flagged": 5,
-  "saved_in": 0,
-  "saved_kept": 0,
+  "saved_in": 1,
+  "saved_kept": 1,
   "videos": 0,
   "security_forwarded": 4,
-  "list_posts_read": 96,
+  "list_posts_read": 94,
   "list_pages": 1,
-  "bus_posts": 0,
+  "bus_posts": 2,
   "bus_pending": 0
  },
  "roster": {
@@ -127,7 +127,8 @@
   "Sweep 11:21Z (Dec 5): quiet overnight window; one list page covered 8 hours. The Fleet stack section still says forward security leads to Bouncer while runs route verified stack items to the Mini event bus; consider updating the prompt to match.",
   "Sweep 15:21Z (Dec 5): @Blackwellboy publicly alleges coordinated inauthentic amplification around @ashxhart (TensorFold), @MiaAI_lab and linked local-AI accounts; @javierbits, @MiaAI_lab and @niklaslenz_ai (both trials added today) posted the identical line 'We're living in a Matrix' within 4 minutes at 13:17 to 13:20Z. Unverified, but the roster review may want to check these accounts' evidence quality and weight their confirmed_by less. search_posts_all ignored min_likes in the discovery query (0-like posts returned), so discovery needs a different filter. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
   "Sweep 19:21Z: one qualifying video (MMM-Bench, 242 s, deep-read) skipped again for lack of a video analysis hand-off in unattended runs. X reported 937 of 1000 shared reads left today after this sweep's first 12 calls. The prompt's 'Forward to Bouncer' wording still conflicts with the 2026-11-23 Mini-bus rule.",
-  "Sweep 23:30Z (Dec 5): the hydrate tool returns truncated text for long posts (note_post not populated), so some measured claims (SealKV, the dair_ai LangGraph study) had no primary link to keep; a follow-up URL lookup step for photo-only posts may help."
+  "Sweep 23:30Z (Dec 5): the hydrate tool returns truncated text for long posts (note_post not populated), so some measured claims (SealKV, the dair_ai LangGraph study) had no primary link to keep; a follow-up URL lookup step for photo-only posts may help.",
+  "Sweep 03:21Z (Dec 6): bus-posted LiteLLM CVE-2026-145672 (vendor says only Enterprise-licensed proxies are affected; stack.json still has no LiteLLM versions for the Spark and Mini) and the GB10 stuck-clock check from a community NVIDIA forum root cause. search_posts_all results often omit author_id (and usernames) even with expansions set, so handles came from the hydrate call. The Fleet stack section still says forward to Bouncer while runs use the Mini bus."
  ],
  "errors": [],
  "follows_today": 0,
@@ -171,6 +172,6 @@
   "sunday_drafts": false,
   "notes": "Run from the box; Friday so no drafts. Owner saves (30d) with 2+ kept saves and off roster: @0xCodez, @0xCodila (hype bait), @treg_ai (people-lookup product promo), @aibuilderclub_ (leak relay), @alexmichael (own-bot promo): all fail the screen, not added. Added @bertholomusai (2+ artifact posts) and @Machinedelusion (2 artifact posts), from sweep files, screened with 1 timeline read each. @javierbits had 2 measured posts but about 1 in 4 recent posts were bitcoin or meme, so skipped. No trial met promotion (14 days and 2+ sweep items since 2026-11-20). No doubt flags level 2+. No source leads added. Refreshed last_qualifying_post from sweep files. Pruned sweep files dated before 2026-11-20."
  },
- "follows_skipped": "2026-12-05T23:30Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 5 already 3 of 3). Week Nov 30 to Dec 6: 9 of 15.",
- "calls_note": "calls_used_today is the Magpie sweep share for UTC day 2026-12-05 (X resets at 2026-12-06T00:00Z): 03:21Z sweep 21; 11:21Z sweep 13; 15:21Z sweep 15 (1 list page, 4 roster OR searches, 1 hydrate with 8 rechecks, 2 Juice-1 deep reads, 2 reads on the Blackwellboy allegation, 1 tonbistudio timeline search, 2 discovery, 1 horizon) = 49; 19:21Z sweep 12 (61); 23:30Z sweep 12 (1 list page, 4 roster OR searches, 2 discovery, 1 horizon, 1 hydrate with 8 rechecks, 3 reply searches) = 73/450. The 12 roster-review reads today are separate. X showed 928 of 1000 shared reads left at 23:27Z."
+ "follows_skipped": "2026-12-06T03:21Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 5 already 3 of 3). Week Nov 30 to Dec 6: 9 of 15.",
+ "calls_note": "calls_used_today is the Magpie sweep share for UTC day 2026-12-06 (X reports the shared counter resets at 2026-12-07T00:00Z): 03:21Z sweep 12 (1 list page, 4 roster OR searches, 2 discovery, 1 horizon, 1 hydrate with 7 rechecks, 3 reply searches) = 12/450. X showed 993 of 1000 shared reads left at 03:24Z."
 }
