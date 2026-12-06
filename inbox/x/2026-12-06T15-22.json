@@ -1,0 +1,247 @@
+{
+  "ran_at": "2026-12-06T15:22:00Z",
+  "bot": "magpie-scout",
+  "prompt": "v6.1",
+  "since": "2026-12-06T11:25:00Z",
+  "queries": 11,
+  "calls": 14,
+  "items": [
+    {
+      "title": "ISTA-DASLab releases GSQ-RCO GGUFs of Qwen4-35B-A3B under 12 GB, claiming over 99% of base-model quality at 3.25 bits per weight",
+      "url": "https://x.com/mhelcig/status/2129493071955972108",
+      "handle": "@mhelcig",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "ISTA-DASLab's non-uniform GSQ-RCO quantization now covers Qwen4-35B-A3B, with IQ2_S, IQ3_XXS, IQ3_S and Q2_K_XL GGUFs plus vision projector and n-gram draft files under Apache-2.0. A 35B multimodal MoE fits on 12 GB and 16 GB consumer GPUs with the lab's own benchmark plots showing near-lossless retention.",
+      "kind": "model",
+      "evidence": "artifact",
+      "links": [
+        "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+      ],
+      "vendor": "ISTA-DASLab",
+      "posted_at": "2026-12-06T08:28:07Z",
+      "metrics": {
+        "likes": 1354,
+        "reposts": 113,
+        "quotes": 32,
+        "replies": 86,
+        "views": 84241
+      },
+      "confirmed_by": [
+        "@superalesha",
+        "@Machinedelusion"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Several repliers doubt that 99% retention holds at about 3 bpw under independent tests and ask for KL and top-1 agreement numbers; the retention figure is the lab's own.",
+        "source": "https://x.com/ivan85_petrov/status/2129578849688006942"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Mostly enthusiasm and fit questions (8 GB, RTX 5080, tool calling); one user reports it running on an RTX 3060, another says ISTA's earlier GSQ-RCO quants held up over billions of tokens, and a few call the retention claim too good to be true.",
+        "tried": true,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Strata fork adds native IQ2 and IQ3 CUDA kernels for GSQ-RCO and runs Qwen4-35B-A3B on one RTX 3090 at up to 1004 tok/s on edits, 550 tok/s batched",
+      "url": "https://x.com/superalesha/status/2129549226761671163",
+      "handle": "@superalesha",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A fork of the Strata local engine adds CUDA kernels for ISTA's GSQ-RCO non-uniform quants, so Qwen4-35B-A3B runs with all experts in 24 GB VRAM, a full 256K int8 KV cache and vision on the CPU. The author reports up to 1004 tok/s single stream on repetitive code edits via n-gram drafting, about 265 tok/s on prose and 550 tok/s with continuous batching, with a turnkey Hugging Face pack.",
+      "kind": "tool",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/alesha-pro/Strata",
+        "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF"
+      ],
+      "vendor": "alesha-pro (Strata fork)",
+      "posted_at": "2026-12-06T12:11:15Z",
+      "metrics": {
+        "likes": 300,
+        "reposts": 13,
+        "quotes": 5,
+        "replies": 34,
+        "views": 12413
+      },
+      "confirmed_by": [
+        "@mhelcig"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Repliers note the 1004 tok/s figure comes from highly repetitive edit workloads and ask for prefill, decode and concurrency splits; one reports a broken second GGUF shard on Hugging Face, and the post says Apache-2.0 while the GitHub repo is MIT.",
+        "source": "https://x.com/qenluo/status/2129573090791506032"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Users report switching to it; one gets 126 tok/s versus 70 on a Radeon AI Pro R9700 and another 221 tok/s on a 250 W 3090 with the earlier int8 setup, while others want realistic coding benchmarks and flag a corrupted shard.",
+        "tried": true,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Mia's AI Lab recipe serves Qwen4-35B-A3B FP8 on one DGX Spark at about 80 tok/s single stream and 233 tok/s across 16 streams with 512K context",
+      "url": "https://x.com/MiaAI_lab/status/2129537632572965133",
+      "handle": "@MiaAI_lab",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "An Apache-2.0 recipe serves Qwen4-35B-A3B in FP8 from a single DGX Spark through TensorFold's Zig engine with DFlash2 speculative drafting, 512K default context, about 3.9M KV tokens across 16 streams, vision, and opt-in looped depth and a cyber fine-tune lane. The page reports 79.4 tok/s for one request, 233.2 tok/s for sixteen and 5,378 tok/s prefill at 32K.",
+      "kind": "tool",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/MiaAI-Lab/Qwen4-35B-FP8-DGX-Spark",
+        "https://mia-ai.net/models/Qwen4-35B-FP8-DGX-Spark",
+        "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+      ],
+      "vendor": "Mia's AI Lab",
+      "posted_at": "2026-12-06T11:25:11Z",
+      "metrics": {
+        "likes": 289,
+        "reposts": 23,
+        "quotes": 5,
+        "replies": 44,
+        "views": 17625
+      },
+      "confirmed_by": [
+        "@ashxhart"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "One user posting screenshots says they are not getting close to the README's 80 tok/s prose figure, and another reports vision broken by missing image codec versions; the author is checking.",
+        "source": "https://x.com/BropeJim/status/2129595597498069207"
+      },
+      "reception": {
+        "sentiment": "mixed",
+        "summary": "Spark owners welcome the throughput and long context and ask about full-context speed and memory split; two early users report a speed shortfall and broken vision, and the author says one reported issue is already fixed.",
+        "tried": true,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Qwen4-35B-A3B vs Qwen3.8-27B vs Inkling 2 Mini on an M5 Ultra: Qwen4 prefills about 5.8x faster than the 27B and keeps 83% of prefill speed at 128K, but wins no quality test outright",
+      "url": "https://x.com/niklaslenz_ai/status/2129576597888155652",
+      "handle": "@niklaslenz_ai",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A same-engine, same-quant comparison on a 256 GB Mac Studio M5 Ultra (oMLX 0.8.5, about 5-bit packs) measures code prefill and decode of 11,220 and 220 tok/s for Qwen4, 1,948 and 107 for Qwen3.8-27B, and 5,771 and 135 for Inkling 2 Mini. Quality is close: the dense 27B keeps up on every test, so the speed gap is the main reason to switch on Apple silicon.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://x.com/lasse_ai/status/2129587918742106506"
+      ],
+      "vendor": "Qwen / Thinking Machines (tested independently)",
+      "posted_at": "2026-12-06T14:00:01Z",
+      "metrics": {
+        "likes": 11,
+        "reposts": 1,
+        "quotes": 1,
+        "replies": 6,
+        "views": 1024
+      },
+      "confirmed_by": [
+        "@lasse_ai"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Two runs per number on one machine, and the quality tests are the author's own.",
+        "source": null
+      }
+    },
+    {
+      "title": "StepFun's Step 5 ranks fourth among open-weight models on the FrontierCS 2 leaderboard, level with Kimi K3.1 Pro and GLM 5.3",
+      "url": "https://x.com/wenhaocha1/status/2129544841444860287",
+      "handle": "@wenhaocha1",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "The FrontierCS 2 benchmark of open-ended computer-science research and engineering tasks now lists the released Step 5, which places fourth among open models and well above Step 5 Preview, roughly tied with Kimi K3.1 Pro and GLM 5.3.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://frontier-cs.org"
+      ],
+      "vendor": "StepFun (scored by FrontierCS)",
+      "posted_at": "2026-12-06T11:53:49Z",
+      "metrics": {
+        "likes": 31,
+        "reposts": 1,
+        "quotes": 2,
+        "replies": 1,
+        "views": 2185
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    }
+  ],
+  "saved_rejected": [],
+  "saved_in": 0,
+  "saved_kept": 0,
+  "saved_note": "The AI bookmark sync last captured at 13:28Z (after the 11:25Z sweep) and added nothing new; 1 get_users_bookmarks call (20 newest) confirmed the newest save is still the DeepMind Lean repos post already handled at 11:25Z, so there are no new saves this sweep. Archive not modified. No note sent to any agent.",
+  "list_posts_read": 96,
+  "list_pages": 1,
+  "list_covered_since": true,
+  "list_note": "Page 1 (96 posts) reached 05:40Z, before since (11:25Z), so every list member is covered. Mostly Qwen4 quant and local-speed posts, Hugging Face CEO TV appearance, and export-control commentary.",
+  "fallback_note": "4 OR searches over the 204 curated off-list handles since 11:25Z returned 0, 6, 8 and 4 posts, all under the 25-result cap, so all are covered. One further search call was spent by mistake on a malformed query (counted).",
+  "discovery_note": "2 discovery reads: a stack security search (LiteLLM CVE recirculation, pnpm CVE-2026-145650, TrojanPony recirculation, PraisonAI, MIOU recap) and a release-link search (25 posts, all self-promotion, listicles or already delivered such as Molmo 3 and MedGemma 2).",
+  "deep_reads": 3,
+  "deep_read_note": "1 reply search each (25 replies) for the ISTA GSQ-RCO release (1354 likes), the Strata fork (300 likes) and the Mia Spark recipe (289 likes). Community Notes are not returned by the API and there is no browser.",
+  "rechecks": 8,
+  "recheck_notes": "8 prior-24h items re-read in the same get_posts_by_ids call (likes now): extract-taste 6223, creature film 5049, Mia EXL3 16 GB 1135, Magnitude 647, Ergo-1.1T EXL3 182, Hermes /blueprint 30, pydraw 14, Tel Aviv creativity fine-tune 12. All still up; no notes, removals or new pushback seen.",
+  "horizon_checks": 1,
+  "horizon_note": "block-dessa: 1 X search since 11:23Z returned 0 posts; block.xyz/dessa is byte-identical to the 11:25Z copy (waitlist only). No trigger.",
+  "videos": 0,
+  "video_note": "Clips on kept items are under 60 s (Strata 24 s, niklaslenz 20 s); no video hand-off is available in this unattended run.",
+  "skipped_note": "Not kept: llama.cpp draft-mtp flags for Qwen4 (already delivered Dec 4), AktorLab 6.5% engine-pin speedup and aktor-verify (minor; AktorLab recipe delivered Dec 6 03:21Z), Turbo-DDCM video compression retweet (already delivered), icm-architect trending skill (repo from July, not new), Thinking Machines base-model recovery note (claim not found on the linked Inkling 2 Small page), lasse_ai prefill-retention post (merged into the M5 Ultra item), Lattice game engine and The Grill patch (minor updates), Hermes memory and replacement threads (opinion), Gemini serving cache note (no artifact), vLLM H3 Open Day stats (not a capability), Omarchy color picker (not AI), export-control and policy commentary (opinion, no official document).",
+  "bus_posted": 0,
+  "bus_posts": [],
+  "bus_note": "No bus POST this sweep. pnpm CVE-2026-145650 is verified (CVE record and GHSA-385w-h9pq-mg7q) but the Mini runs pnpm 12.11.2 (fixed) with enable-global-virtual-store unset, so it is listed under security_forwarded for a fleet absence check instead. LiteLLM CVE-2026-145672 was already posted at 03:21Z and TrojanPony was bus-sent on Nov 28. No bus-pending files.",
+  "repos_for_gh_testing": 4,
+  "follow_candidates": 0,
+  "follows_note": "No browser, so no follows. Central day Dec 6 already has 3 of 3 recommendations, so none added; week Nov 30 to Dec 6 stays at 12 of 15.",
+  "security_forwarded": [
+    {
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-145650",
+      "matched": "always_forward supply chain (npm package manager): pnpm 12.0.0 to before 12.10.0, path traversal via a crafted dependency version string when enable-global-virtual-store is on, letting a malicious package overwrite files such as git hooks (CVSS 10.0, VulnCheck CNA; GHSA-385w-h9pq-mg7q, upstream GHSA-jg5c-8mvg-5wph). Fixed in 12.10.0. Read-only check on the Mini: /opt/homebrew/bin/pnpm 12.11.2 (fixed), enable-global-virtual-store unset. Air, Pro and csdesktop not checked. Not bus-posted."
+    }
+  ],
+  "security_na": [
+    {
+      "url": "https://x.com/Nileshblog/status/2129588143384941029",
+      "reason": "LiteLLM CVE-2026-145672 recirculation; already bus-posted at 03:21Z Dec 6."
+    },
+    {
+      "url": "https://x.com/StatsWire/status/2129584146192507046",
+      "reason": "TrojanPony fake Claude Code skills (AIR, Nov 26) recirculation; already bus-sent Nov 28; Windows payload."
+    },
+    {
+      "url": "https://x.com/UpwindMDR/status/2129538664875110669",
+      "reason": "PraisonAI CVE-2026-145055; not in stack.json, already logged at 03:21Z."
+    },
+    {
+      "url": "https://x.com/arkaydeus/status/2129591946821976264",
+      "reason": "Claimed macOS OpenSSH weaknesses tied to the AI cryptography statement; opinion with no advisory or CVE."
+    },
+    {
+      "url": "https://x.com/nike49424/status/2129571374398353621",
+      "reason": "Promotion of a PyPI scanner citing MAL-2026-21158 (compress-template); package not in stack."
+    },
+    {
+      "url": "https://x.com/hakkakirisaki/status/2129551597130965352",
+      "reason": "MIOU MCP startup attack recap video; already logged Dec 3 and Dec 5, no new advisory."
+    }
+  ]
+}
