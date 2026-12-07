@@ -1,0 +1,547 @@
+{
+ "ran_at": "2026-12-07T15:20:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-07T11:24:00Z",
+ "queries": 7,
+ "calls": 14,
+ "items": [
+  {
+   "title": "Cohere releases Transcribe 2.0 (2B) and Transcribe 2.0 Nano (0.5B) open speech recognition models under Apache 2.0",
+   "url": "https://x.com/cohere/status/2129946885452615697",
+   "handle": "@cohere",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Cohere's second open ASR generation ships a 2B model and a 0.5B Nano with day-0 Transformers support, 14 languages and 10 ms timestamps. The model card reports 4.97 average WER on the Open ASR Leaderboard, first among open models on English, multilingual and long-form, and Nano at thousands of times real time on one GPU, so teams can self-host near-commercial transcription.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+    "https://huggingface.co/CohereLabs/cohere-transcribe-2.0#usage"
+   ],
+   "vendor": "Cohere",
+   "posted_at": "2026-12-07T14:31:00Z",
+   "metrics": {
+    "likes": 520,
+    "reposts": 58,
+    "quotes": 28,
+    "replies": 21,
+    "views": 15605
+   },
+   "confirmed_by": [
+    "@EricBezzam"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The lead over the next open model is thin (4.97 vs 5.02 WER) and the card puts it third overall behind two commercial APIs; Nano's speed is aggregate batch throughput, not single-stream latency.",
+    "source": "https://x.com/fiveeightnine_x/status/2129951847905361971"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers praised the Apache 2.0 license and Nano size; CrispASR and a hosting partner said they support it from day one, one user said it is strong on short kids' utterances, and others noted no overlapping-speaker support and asked about Parakeet comparisons.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Vidu S3 open-sourced: real-time interactive avatar and live video editing models with day-0 vLLM-Omni and SGLang support",
+   "url": "https://x.com/ViduAI_official/status/2129940341440786600",
+   "handle": "@ViduAI_official",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Shengshu released code and weights for Vidu S3, which animates a portrait live from speech, text or reference images and edits a live or recorded camera feed while keeping the source motion. Pro backbones are sparse MoE (132.8B total, 23.6B active for Avatar) and Mini backbones are dense 12.8B to 19.2B, streamed in chunks with block-causal attention.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/shengshu-ai/Vidu-S3",
+    "https://huggingface.co/GensPI/Vidu-S3",
+    "https://modelscope.cn/models/GensPI/Vidu-S3",
+    "https://arxiv.org/abs/2612.05429"
+   ],
+   "vendor": "Shengshu (Vidu)",
+   "posted_at": "2026-12-07T14:05:00Z",
+   "metrics": {
+    "likes": 88,
+    "reposts": 5,
+    "quotes": 12,
+    "replies": 5,
+    "views": 4497
+   },
+   "confirmed_by": [
+    "@vllm_project",
+    "@sgl_project",
+    "@ModelScope2022"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Weights are under a custom Vidu S3 Community Model License, not an OSI license, and the StreamEval rankings are the vendor's own.",
+    "source": null
+   }
+  },
+  {
+   "title": "vLLM sleep mode now frees the whole GPU for colocated RL training, leaving 3 MiB instead of 16.7 GB",
+   "url": "https://x.com/vllm_project/status/2129957084586537082",
+   "handle": "@vllm_project",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "With NVIDIA and Alibaba Cloud, vLLM cut the memory a sleeping inference engine leaves behind from 16,730 MiB on the busiest GPU to 3 MiB per GPU on DeepSeek-V4.1-Flash (DP4EP4, one GB300 node). After the first cycle it sleeps in 3 to 6 s and wakes in 4 to 7 s with unchanged accuracy, so RL trainers sharing GPUs with rollout engines get nearly all memory back.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu"
+   ],
+   "vendor": "vLLM",
+   "posted_at": "2026-12-07T15:11:00Z",
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 0,
+    "views": 600
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Gemini API adds durable implicit caching on SSD for Gemini 4 models and roughly halves global cache misses since Nov 29",
+   "url": "https://x.com/patloeber/status/2129906548365287800",
+   "handle": "@patloeber",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Google's Gemini team says implicit prompt caching for Gemini 4 models now persists on SSD, cache hit rates are often more than 10% higher, and global cache misses are about half what they were on Nov 29. Long-running agents that pause between turns should keep their cache instead of paying full input cost again.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/patloeber/status/2129906548365287800"
+   ],
+   "vendor": "Google (Gemini API)",
+   "posted_at": "2026-12-07T11:51:00Z",
+   "metrics": {
+    "likes": 2690,
+    "reposts": 125,
+    "quotes": 79,
+    "replies": 212,
+    "views": 158601
+   },
+   "confirmed_by": [
+    "@osanseviero"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No docs or method behind the percentages; several repliers still report cache misses and fast weekly-quota burn in Antigravity.",
+    "source": "https://x.com/argonote_vox/status/2129958309990174890"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many replies welcomed it as a win for long-running agents and one confirmed better usage, but others said cross-chat caching still misses in Antigravity, asked for quota resets, and listed unrelated bugs.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Unsloth grafts Qwen's official Qwen4-35B MTP update into its GGUFs: 15 to 20% faster speculative decoding without a re-download",
+   "url": "https://x.com/danielhanchen/status/2129947240072724692",
+   "handle": "@danielhanchen",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Qwen updated the multi-token-prediction head of Qwen4-35B-A3B and Unsloth measured 15 to 20% faster decoding for every draft length of 2 or more. A grafting script with SHA checks patches only the last MTP module in shard 0 of existing Unsloth GGUFs, so local users get the speedup without pulling the full model again.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/66"
+   ],
+   "vendor": "Unsloth / Qwen",
+   "posted_at": "2026-12-07T14:32:00Z",
+   "metrics": {
+    "likes": 63,
+    "reposts": 12,
+    "quotes": 1,
+    "replies": 8,
+    "views": 2659
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "FrontierExperiment benchmark: 100 private full-cycle lab records test whether agents can design experiments; best setup averages 28% and 4 of 100 pass all stages",
+   "url": "https://x.com/chenru_duan/status/2129923820127686950",
+   "handle": "@chenru_duan",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The benchmark gives models only the knowledge available at each step of 100 real experiments from ten labs, including failed runs, and grades experiment design, protocol drafting and raw-data analysis. Per the authors' replies, a frontier model scores 14.3 alone and 28.6 inside Claude Code, and Tencent's Hy4 Flash was the most cost-efficient.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/chenru_duan/status/2129923820127686950"
+   ],
+   "vendor": "FrontierExperiment authors",
+   "posted_at": "2026-12-07T12:59:00Z",
+   "metrics": {
+    "likes": 251,
+    "reposts": 18,
+    "quotes": 15,
+    "replies": 25,
+    "views": 82266
+   },
+   "confirmed_by": [
+    "@omarsar0",
+    "@TencentHunyuan"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Records are private, so results cannot be reproduced; one replier noted the LLM judge is within one point of scientists only 73% of the time.",
+    "source": "https://x.com/shreyassub/status/2129944305766683128"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers liked that failed runs are included and called 4 of 100 full passes the honest number; questions were about how design is graded when several protocols could work and judge agreement with scientists.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Critical batch size for GRPO: paper measures how far LLM policy optimization parallelizes across prompts and rollouts per prompt",
+   "url": "https://x.com/rach_it_/status/2129906009728831766",
+   "handle": "@rach_it_",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper measures the critical batch size for GRPO separately along the number of prompts and the rollouts per prompt, finding they behave differently, and shows where adding parallel compute stops speeding up RL. Teams sizing RL runs can use it to avoid wasting time or GPUs.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.07110"
+   ],
+   "vendor": "Critical Batch Size authors",
+   "posted_at": "2026-12-07T11:48:00Z",
+   "metrics": {
+    "likes": 52,
+    "reposts": 12,
+    "quotes": 0,
+    "replies": 4,
+    "views": 1978
+   },
+   "confirmed_by": [
+    "@wenhaocha1"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Amazon Chronos-3: Apache-2.0 time-series forecasting models in five sizes (25M to 1.5B) that can be steered with plain-text notes",
+   "url": "https://x.com/ErmiyaBM/status/2129956285038604451",
+   "handle": "@ErmiyaBM",
+   "group": "applied",
+   "origin": "discovery",
+   "summary": "Chronos-3 does zero-shot univariate, multivariate and covariate forecasting with 32K context, 103 quantile levels and aggregate forecasts, and accepts text such as a holiday note to steer a forecast. The 25M tiny model runs on CPU; weights and the chronos-forecasting 3.0 package are public.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/amazon/chronos-3-large",
+    "https://github.com/amazon-science/chronos-forecasting",
+    "https://huggingface.co/amazon/chronos-3-tiny"
+   ],
+   "vendor": "Amazon Science",
+   "posted_at": "2026-12-07T15:08:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 4
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The roughly 30% error cut from a holiday note is the vendor's example; fine-tuning is not yet supported.",
+    "source": null
+   }
+  },
+  {
+   "title": "RoboColosseum adds a real-world navigation track: frontier models drive an Earth Rover Mini+ in homes and streets on three continents",
+   "url": "https://x.com/RoboColosseum/status/2129947473481494929",
+   "handle": "@RoboColosseum",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Models get one spoken-style prompt and drive a FrodoBots rover zero-shot in Argentina, Botswana and China; people pick the better of two back-to-back runs and pairwise verdicts update ratings. GPT-6.2 Astra leads with Gemini 4 Hydrogen close behind, and model makers can apply for free evaluation.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://robocolosseum.ai/leaderboard?robot=earth_rover_mini_plus&track=open"
+   ],
+   "vendor": "RoboColosseum",
+   "posted_at": "2026-12-07T14:33:00Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "quotes": 2,
+    "replies": 1,
+    "views": 474
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B NVFP4 on a 16 GB RTX 5060 Ti outruns one DGX Spark on code generation: 141 vs 97 tok/s",
+   "url": "https://x.com/niklaslenz_ai/status/2129938982381203689",
+   "handle": "@niklaslenz_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Using the same public Basalt recipe, a 772 euro RTX 5060 Ti wrote code at 141 tok/s and read an 8K prompt at 4,364 tok/s, against 97 and 3,919 on a DGX Spark, with prefill medians of three runs. For a small MoE like Qwen4-35B, a cheap card with partial offload can beat the Spark on single-user speed.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/niklaslenz_ai/status/2129938983291392061"
+   ],
+   "vendor": "niklaslenz_ai",
+   "posted_at": "2026-12-07T14:00:00Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 6,
+    "views": 1055
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The author calls it unfair: different DFlash2 slot counts and pack files, and part of the model stays off the 16 GB card.",
+    "source": null
+   }
+  },
+  {
+   "title": "Inkling 2 Mini runs natively on a Windows on ARM laptop from the same recipe as DGX Spark: 115 tok/s on code, on battery",
+   "url": "https://x.com/plotarmordev/status/2129931433691255215",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A merged port of Mia's AI Lab Spark recipe runs Inkling 2 Mini on a Windows on ARM laptop without Docker or WSL, and the lab says all its one-Spark recipes will now also work on RTX Spark machines. The author measured 115 tok/s on code while on battery.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/MiaAI_lab/status/2129899198556549560"
+   ],
+   "vendor": "Mia's AI Lab",
+   "posted_at": "2026-12-07T13:30:00Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 4,
+    "views": 1712
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Speed is the porter's own measurement; no repo link in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "AWE-bench measures how reliably LLM agents can repair a small model by editing its weights: 10 of 12 editors close most of the gap, 1 passes the strict audit",
+   "url": "https://x.com/mandarparikh/status/2129956819409788930",
+   "handle": "@mandarparikh",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Liu et al. ran 12 agent editors for 69 runs on tasks that require fixing Qwen3.5-0.8B through direct weight edits. Ten closed about three quarters of the gap, but only one passed the strict audit and no editor met every numeric gate across all three sessions, a baseline for agents doing model surgery.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.06726"
+   ],
+   "vendor": "AWE-bench authors",
+   "posted_at": "2026-12-07T15:10:00Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 2
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Prime Intellect and Synopsys post-train Nemotron to turn chip specs into verification tests: 11x token efficiency, 11% higher UVM coverage pass rate",
+   "url": "https://x.com/PrimeIntellect/status/2129954586127405311",
+   "handle": "@PrimeIntellect",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Prime Intellect RL-post-trained an NVIDIA Nemotron model with Synopsys to write UVM verification tests from hardware specs, reporting 11x better token efficiency and an 11% higher coverage pass rate than a frontier baseline. It is an example of small open models specialized by RL beating frontier APIs on a narrow engineering task.",
+   "kind": "technique",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/PrimeIntellect/status/2129954586127405311"
+   ],
+   "vendor": "Prime Intellect, Synopsys",
+   "posted_at": "2026-12-07T15:02:00Z",
+   "metrics": {
+    "likes": 33,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 1,
+    "views": 1475
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No paper, weights or method linked in the post; baseline model not named.",
+    "source": null
+   }
+  },
+  {
+   "title": "Sidecar for Chrome: an Apache-2.0 Hermes Agent plugin that drives your own signed-in Chrome from a side panel with approval cards for risky actions",
+   "url": "https://x.com/witcheer/status/2129946532577497121",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Now in the Hermes Agent Marketplace, Sidecar lets Hermes act in the user's existing Chrome profile instead of a fresh headless browser. Ordinary reads run without prompting, while typing into sensitive fields, uploading files, cross-site writes and opening downloads require approval.",
+   "kind": "feature",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/witcheer/status/2129946532577497121"
+   ],
+   "vendor": "Jonathan Rivera (Hermes Agent Marketplace)",
+   "posted_at": "2026-12-07T14:30:00Z",
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 982
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Third-party plugin; no repo link in the post, and driving a signed-in browser raises the stakes of any prompt injection.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "Archive /workspace/x-ai-bookmarks/ unchanged since the 19:28 CT Dec 6 sync (already vetted); the 07:32 CT sync found no new candidates. One get_users_bookmarks call (20 newest) at about 15:22Z found nothing outside seen_ids.json, bookmarks_ai.jsonl or discarded.jsonl. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 87,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (87 posts) reached 11:18Z, before since, so every list member is covered. Morning: Vidu S3 open release threads, Cohere Transcribe 2.0, vLLM sleep blog, Qwen4 local speed posts, RoboColosseum navigation track, Anthropic AI-bill commentary.",
+ "fallback_note": "4 OR searches over curated off-list handles since 11:24Z returned 2, 15, 25 and 7 posts; the 25-post group was re-run with end_time 11:46Z (1 more), so all are covered.",
+ "discovery_note": "2 discovery reads: a stack security search and a release-link search (min_likes was ignored; mostly self-promoted repos; Chronos-3 and AWE-bench kept).",
+ "deep_reads": 3,
+ "deep_read_note": "3 reply searches (25 replies each): Cohere Transcribe 2.0 (520 likes), Gemini caching update (2690 likes), FrontierExperiment (251 likes). Community Notes are not returned by the API and there is no browser.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read items re-read in the hydrate call (likes now): SubQ Savant 1.4 in OpenCode 5019, Mia GLM 5.3 Flash Spark 762, Antigravity context meter 3717, jxmnop Astra embeddings 2915, Atomic Chat Qwen4 iPhone 894, MFlashKV 4222, Opus 5.5 silent-override paper 3542, SWE-PreTrain 782. All still up; no notes, removals or new pushback seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 11:22Z returned 0 posts; block.xyz/dessa is byte-identical to the last saved copy (waitlist only). No trigger.",
+ "videos": 0,
+ "video_note": "Deep-read items: Cohere clip is 57.5 s (under 60 s); Gemini caching and FrontierExperiment have no video. No saves this sweep.",
+ "skipped_note": "Not kept: Claude Code /advisor explainer (usage guide, not a new release), Gemini rate limits tripled (quota change), Gemini Decision 1 multimodal recap (month-old model), Zed Delta November recap (monthly roundup), DeepMind agent-swarm governance paper via omarsar0 (aggregator post, paper link not resolvable), Swamp skills-to-workflows (promotional framing, link not resolvable), Strata and orca trending-repo posts (Strata covered; orca star count only), OpenBMB Weekly Analyst (minor app demo, similar to Closing Guard Nov 24), PaddleOCR-VL 1.8 early cases (teaser, no release), Qwen4 3090-over-USB4 explainer (summary of an earlier post), Omarchy 4.6 network model tip (covered Nov 27 and Dec 5), Google rerouting Neon and DeepSeek V5 sightings (rumor), StepFun Step 5 interview, Nace Drex demo (promotional), kaizenai.codes, NeurIPS near-miss repro film, Dario Amodei AI-bill and pause commentary (no official action), MLCC supply post, NeurIPS and DevCon event posts, levelsio and teortaxesTex non-AI posts.",
+ "bus_posted": 0,
+ "bus_posts": [],
+ "bus_note": "No new verified item that touches the stack. LiteLLM CVE-2026-145672 and the NHN NVIDIA-driver breach were already bus-posted; Obot CVE-2026-145654 and VS Code MCP CVE-2026-120779 were handled earlier. Wiz's zeroday.cloud event (Dec 9 and 10) lists Docker, NVIDIA Container Toolkit and LiteLLM zero-days but no advisories exist yet. No bus-pending files.",
+ "repos_for_gh_testing": 2,
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "why": "Kept item; custom Vidu S3 Community Model License (not MIT), repo created Dec 7; real-time avatar and video-editing inference code with large MoE weights. Low fleet relevance."
+  },
+  {
+   "url": "https://x.com/witcheer/status/2129946532577497121",
+   "why": "Sidecar for Chrome Hermes plugin (Apache-2.0 per the post, third-party author, repo URL not in the post); it would drive a signed-in Chrome from Hermes, which the owner runs. Test before any install."
+  }
+ ],
+ "follow_candidates": 1,
+ "follows_note": "No browser, so no follows (follow_mode browser). Recommended @ModelScope2022 (active, 25 kept items in 30 days, official platform account, no doubt flag of 2 or more). Central day Dec 7: 3 of 3 recommendations used; week Dec 7 to 13: 3 of 15.",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/wiz_io/status/2129951513040884197",
+   "matched": "stack.json Docker and LiteLLM, plus always_forward containers: Wiz's zeroday.cloud 2026 (Dec 9 and 10, London) will demo 23 zero-days across the Linux kernel, Docker, gVisor, NVIDIA Container Toolkit and LiteLLM. No advisories or CVEs yet; watch for vendor advisories after the event."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/CCBalert/status/2129945987485446247",
+   "reason": "LiteLLM CVE-2026-145672 recirculation; already bus-posted Dec 6."
+  },
+  {
+   "url": "https://x.com/zaidmarji/status/2129940713299472871",
+   "reason": "Obot MCP gateway CVE-2026-145654 already handled Dec 6."
+  },
+  {
+   "url": "https://x.com/volumeloapp/status/2129949038757752862",
+   "reason": "VS Code MCP notification-link CVE-2026-120779 already logged Nov 28."
+  },
+  {
+   "url": "https://x.com/trendz_2u/status/2129938787816067493",
+   "reason": "NHN Cloud NVIDIA-driver breach; bus-posted in the 03:23Z sweep."
+  },
+  {
+   "url": "https://x.com/0xKetone/status/2129943413697007949",
+   "reason": "Vectoral decoy LiteLLM, vLLM and Ollama honeypot study; exposure guidance, no vulnerability; seen Nov 27."
+  },
+  {
+   "url": "https://x.com/aramirezh/status/2129958641021092091",
+   "reason": "Azure API Management Classic CVE-2026-139934; the fleet does not run Azure APIM."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2129957198167998690",
+   "reason": "Single malicious scoped npm package (@d0ug_dc_1/fulfillment-cuprum-auth-widget); not a dependency anywhere in the fleet."
+  },
+  {
+   "url": "https://x.com/fenzlabs/status/2129945690222846313",
+   "reason": "Fake DocSend viewer swapping Ledger and Trezor apps on Windows; crypto wallets, not in the fleet."
+  }
+ ]
+}
