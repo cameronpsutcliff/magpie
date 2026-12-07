@@ -666,6 +666,90 @@
     {"url": "https://github.com/vllm-project/vllm/issues/66627", "name": "vllm issue 66627"},
     {"url": "https://github.com/vllm-project/vllm/pull/66712", "name": "vllm pr 66712"}
    ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808",
+   "source": "nvd",
+   "title": "Hugging Face Transformers serve ignores force_model pin, letting unauthenticated clients load arbitrary models (CVE-2026-145808)",
+   "added": "2026-12-07",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Transformers before 5.25.0, /load_model and /v1/audio/transcriptions handlers. Arbitrary local dirs or Hub repos load and never unload (memory/GPU exhaustion); with trust_remote_code enabled, attacker-chosen repo code executes. CVSS 7.5. Published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/huggingface/transformers/pull/50927", "name": "transformers pr 50927"},
+    {"url": "https://github.com/huggingface/transformers/commit/f6b7cbef762d0b5997a2dcab0a6ea33f28f68753", "name": "fix commit"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145676",
+   "source": "nvd",
+   "title": "LiteLLM pass-the-hash: exposed unsalted SHA-256 password hashes replayable at /v2/login to log in as other users (CVE-2026-145676)",
+   "added": "2026-12-07",
+   "by": "grok-scout",
+   "official": true,
+   "note": "LiteLLM before 1.83.0. Hashes leak via /user/info, /user/update and /spend/users, then replay to /v2/login for privilege escalation. CVSS 8.1. Published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-69x8-hrgq-fjj8", "name": "GHSA-69x8-hrgq-fjj8"},
+    {"url": "https://www.vulncheck.com/advisories/litellm-before-1.83.0-authentication-bypass-via-password-hash-exposure-and-pass-the-hash", "name": "VulnCheck advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145674",
+   "source": "nvd",
+   "title": "LiteLLM unauthenticated /sso/debug/callback reflected XSS enables proxy admin session takeover (CVE-2026-145674)",
+   "added": "2026-12-07",
+   "by": "grok-scout",
+   "official": true,
+   "note": "LiteLLM 1.65.5 before 1.85.0. IdP claim containing </script> is reflected into an inline script via json.dumps; attacker sends callback URL to an admin to steal cookies. CVSS 6.8. Published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-hhww-mrg2-969h", "name": "GHSA-hhww-mrg2-969h"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145675",
+   "source": "nvd",
+   "title": "LiteLLM /key/info lets userless virtual keys read other teams' key records (CVE-2026-145675)",
+   "added": "2026-12-07",
+   "by": "grok-scout",
+   "official": true,
+   "note": "LiteLLM before 1.106.12, 1.108.x before 1.108.13, 1.109.x before 1.109.3, 1.110.x before 1.110.2. Exposes aliases, teams, allowed models, budgets, spend and metadata. CVSS 4.3. Published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4xm2-x5g5-wc8q", "name": "GHSA-4xm2-x5g5-wc8q"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145651",
+   "source": "nvd",
+   "title": "Obot same-site CSRF lets sibling subdomains create admins, add malicious MCP servers or redirect model providers (CVE-2026-145651)",
+   "added": "2026-12-07",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Obot before 0.28.2. text/plain POSTs skip CORS preflight and session/bootstrap cookies lack origin checks. CVSS 7.1. Published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/obot-platform/obot/security/advisories/GHSA-jwgp-hqmv-m4p6", "name": "GHSA-jwgp-hqmv-m4p6"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145602",
+   "source": "nvd",
+   "title": "SiYuan AgentSessionPanel DOM XSS via unescaped model-generated session titles (CVE-2026-145602)",
+   "added": "2026-12-07",
+   "by": "grok-scout",
+   "official": true,
+   "note": "SiYuan 3.8.10 before 3.8.12. Model output lands in an aria-label without escaping double quotes, so prompt-influenced titles can inject script. CVSS 7.5. Published to NVD 2026-12-06.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145588",
+   "source": "nvd",
+   "title": "Crawl4AI Docker server memory exhaustion via unchecked markdown generator options, reachable from the MCP crawl tool (CVE-2026-145588)",
+   "added": "2026-12-07",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Crawl4AI before 0.9.6. Authenticated clients set html2text blockquote counter huge via /crawl, /crawl/stream, /crawl/job or MCP crawl to kill workers. CVSS 6.5. Published to NVD 2026-12-06.",
+   "also": [
+    {"url": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-jfhw-vrxg-wpcw", "name": "GHSA-jfhw-vrxg-wpcw"}
+   ]
   }
  ]
 }
