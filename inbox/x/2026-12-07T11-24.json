@@ -1,0 +1,420 @@
+{
+ "ran_at": "2026-12-07T11:24:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-07T03:23:00Z",
+ "queries": 9,
+ "calls": 13,
+ "items": [
+  {
+   "title": "SWE-PreTrain: a 22.8M model trained from scratch only on coding agent traces solves 3 of 91 SWE-bench Verified subset tasks; the 905M version solves 34",
+   "url": "https://x.com/wenhaocha1/status/2129788689173577743",
+   "handle": "@wenhaocha1",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Wenhao Chai pre-trains small models with no general text and no teacher, only on 1.76M coding agent sessions at 32K context, and picks architectures by bits per byte on tool-call arguments. A 72-agent swarm found a recipe (Inkling 2 backbone, 32K tokenizer) that beats the baseline at every size; on all 484 offline-gradable Verified tasks the 905M model solves 43 (8.9%). Code (MIT), experiment logs and the trace datasets are public.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://wenhaochai.com/blogs/swe-pretrain.html",
+    "https://github.com/wenhaochai/swe-pretrain",
+    "https://wenhaochai.com/exps/swe-pretrain.html",
+    "https://github.com/FrontierCS/Pumpkin",
+    "https://huggingface.co/datasets/nvidia/Open-SWE-Traces"
+   ],
+   "vendor": "Wenhao Chai",
+   "posted_at": "2026-12-07T04:02:47Z",
+   "metrics": {
+    "likes": 591,
+    "reposts": 72,
+    "quotes": 21,
+    "replies": 39,
+    "views": 42836
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The headline 3 of 91 and 34 of 91 use subset91, an easier set of Verified tasks already solved by at least three nanochat models; the 22.8M baseline solves 0 of the full 484 (the blog states this and reports a contamination audit).",
+    "source": "https://x.com/0xarshia/status/2129842235990769764"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most repliers called the small-model result striking; the specific questions were the easy subset, overlap between OpenHands or SWE-agent traces and Verified repos, and whether the tool-argument metric generalizes. Nobody reported reproducing it.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "llama.cpp b13030 adds native FP8 (E4M3) Metal kernels: Qwen3.8-27B-NVFP4 now runs fully on Mac GPU, prompt processing 4.5 to about 340 tok/s",
+   "url": "https://x.com/plotarmordev/status/2129874808993378683",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "llama.cpp release b13030 adds F8_E4M3 dequantization and Metal kernels for matmul, MoE matmul, flash attention and copies, so FP8 and NVFP4 checkpoints no longer fall back to the CPU on Apple Silicon. The release notes report graph splits dropping from 290 to 2 on Qwen3.8-27B-NVFP4, prompt processing from 4.5 to about 340 tok/s and generation from about 3 to 25 tok/s, with backend tests passing.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/ggml-org/llama.cpp/releases/tag/b13030"
+   ],
+   "vendor": "ggml / llama.cpp",
+   "posted_at": "2026-12-07T09:45:00Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 551
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Diffusers loads ComfyUI quantized checkpoints natively through a Comfy Kitchen backend, including mixed per-layer FP8, NVFP4, MXFP8 and INT8",
+   "url": "https://x.com/RisingSayak/status/2129868248472781127",
+   "handle": "@RisingSayak",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Diffusers main now has a Comfy Quantization path: from_single_file can load a ComfyUI quantized checkpoint directly, in formats such as FP8, NVFP4, MXFP8, INT8 and W4A4. One checkpoint can mix formats layer by layer and keep sensitive layers in full precision, so ComfyUI and Diffusers users can share the same quantized files.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/docs/diffusers/main/en/quantization/comfy",
+    "https://github.com/huggingface/diffusers/pull/15209"
+   ],
+   "vendor": "Hugging Face Diffusers",
+   "posted_at": "2026-12-07T09:18:56Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 750
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Search-ASR: an Apache-2.0 speech recognizer that runs a web search to spell unfamiliar names while transcribing English and Chinese",
+   "url": "https://x.com/ModelScope2022/status/2129850902035185794",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "FunAudioLLM fine-tuned Qwen3-Omni-30B-A3B so that, when a name in the audio is uncertain, it checks web results against the audio and context before writing it. On the authors' entity-focused benchmark it reports 2.15% English word error rate, a 53.1% relative cut in English WER and 25.5% in Chinese CER versus Qwen3-Omni. BF16 weights and code are Apache-2.0; search needs tool setup.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/FunAudioLLM/Search-ASR",
+    "https://modelscope.ai/models/FunAudioLLM/Search-ASR"
+   ],
+   "vendor": "FunAudioLLM (Alibaba Tongyi)",
+   "posted_at": "2026-12-07T08:10:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 811
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Gains are on the authors' own entity-focused benchmark.",
+    "source": null
+   }
+  },
+  {
+   "title": "MiniMax Sparse Attention 2 paper: 4x smaller per-layer KV cache than M3 and 4.48x and 8x sparse-attention throughput in FP8 prefill and decode",
+   "url": "https://x.com/_akhaliq/status/2129846411361722601",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "MiniMax's paper describes the attention used in every layer of MiniMax-M4: a shared-KV main branch with wider heads, a cheap max-over-logits block indexer with a 2-layer lookahead that moves KV loading off the critical path and allows full KV-cache offload during decoding, plus custom kernels and a context-parallel training system. It is the design behind the MFlashKV SSD offload released this weekend.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/papers/2612.07395"
+   ],
+   "vendor": "MiniMax",
+   "posted_at": "2026-12-07T07:52:09Z",
+   "metrics": {
+    "likes": 46,
+    "reposts": 4,
+    "quotes": 3,
+    "replies": 15,
+    "views": 6659
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Particle Forcing (ParForce): particle and surface-depth guidance for physics-aware video generation, with a four-step student and weights on Hugging Face",
+   "url": "https://x.com/Machinedelusion/status/2129782198496834003",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Researchers from SJTU, CMU, Nanjing and HKU guide a video model with projected particle states and surface depth to control motion and occlusion, then distill a four-step student that generates from a first frame and text without the particles. Built on MiniMax H3; code, paper and weights are public.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Brady-png/ParForce",
+    "https://huggingface.co/BRADY99/ParForce",
+    "https://brady-png.github.io/parforce-project/"
+   ],
+   "vendor": "SJTU and collaborators",
+   "posted_at": "2026-12-07T03:37:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 536
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repo has no license file yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Seven public Qwen4-35B NVFP4 packs compared against BF16: same file size, up to 28% more error in the worst; closer packs also speed DFlash2 decode on DGX Spark",
+   "url": "https://x.com/lasse_ai/status/2129872297385210145",
+   "handle": "@lasse_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A head-to-head of seven public NVFP4 weight packs of Qwen4-35B-A3B measured error against the unquantized model on prose, code and conversation; the worst pack had 28% more error than the best. Better BF16 alignment also raised speculative-decoding acceptance, giving single-stream decode gains of 2 to 12.5% on RTX PRO 6000, PRO 4500 and DGX Spark with no kernel changes.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/lasse_ai/status/2129872297385210145"
+   ],
+   "vendor": "lasse_ai",
+   "posted_at": "2026-12-07T09:35:01Z",
+   "metrics": {
+    "likes": 10,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 2,
+    "views": 508
+   },
+   "confirmed_by": [
+    "@niklaslenz_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The winning pack is the author's own recipe; results are posted as images with no separate repo.",
+    "source": null
+   }
+  },
+  {
+   "title": "PokéWorld: a video world model trained to keep hours-long game logic in Pokémon Emerald, with the PokéLogic benchmark and code",
+   "url": "https://x.com/_akhaliq/status/2129847956442661374",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "SNU researchers build PokéLogic, a benchmark from annotated gameplay that tests whether a video world model remembers choices made minutes to hours earlier, and show standard training fails on it. Their three-stage recipe (short clips, stateful training, paired rollouts) carries state across long play.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/papers/2612.07628",
+    "https://github.com/SNU-VGILab/pokeworld",
+    "https://sisyphm.com/pokeworld-page/"
+   ],
+   "vendor": "Seoul National University VGI Lab",
+   "posted_at": "2026-12-07T07:58:18Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 6,
+    "quotes": 2,
+    "replies": 9,
+    "views": 6634
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Generate, Track, Match: zero-shot dense 3D shape correspondence by generating morph videos with a pretrained video model",
+   "url": "https://x.com/_akhaliq/status/2129848294541340913",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "GTM renders two coarsely aligned shapes from several views, has a video model generate a transition between them, tracks points through the video and projects them back onto the target mesh. It needs no correspondence-specific training.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/papers/2612.05610",
+    "https://github.com/royvelich/gtm",
+    "https://generate-track-match.github.io/"
+   ],
+   "vendor": "GTM authors",
+   "posted_at": "2026-12-07T07:59:38Z",
+   "metrics": {
+    "likes": 47,
+    "reposts": 7,
+    "quotes": 1,
+    "replies": 8,
+    "views": 7060
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Unrender: an MIT agent skill for Claude Code or Codex that rebuilds a photo as Blender Python code and renders it in Cycles",
+   "url": "https://x.com/zyvre_ic/status/2129893842522443836",
+   "handle": "@zyvre_ic",
+   "group": "builders",
+   "origin": "discovery",
+   "summary": "Given one photo, the skill solves the camera, writes the scene layer by layer as Blender Python (meshes, materials, lights) with no 3D reconstruction or imported models, and checks each render against the photo. A coding agent can then edit or animate the scene as code.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/chingswy/unrender",
+    "https://x.com/i/status/2129598778407551175"
+   ],
+   "vendor": "chingswy",
+   "posted_at": "2026-12-07T11:00:00Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Only the author's demo so far; repo is one day old.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "The archive has not changed since the 19:28 CT (01:28Z) sync, which the 03:23Z sweep already vetted; the 23:31 CT sync found nothing new. One get_users_bookmarks call (20 newest) at about 11:20Z found nothing outside seen_ids.json. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 193,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (97 posts) reached 04:08Z, page 2 reached 22:41Z Dec 6, so every list member is covered since 03:23Z. Overnight: Qwen4 local speed and quant posts, Strata recaps, Spark-X2.6-4B community tests, SWE-PreTrain thread, Dario Amodei pause and AI-bill commentary, Omarchy updates.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 03:23Z returned 5, 11, 25 and 6 posts; the 25-post group was paged once more (13 more) to reach 03:35Z, so all are covered.",
+ "discovery_note": "2 discovery reads: a stack security search and a release-link search (mostly self-promoted repos; Unrender kept; Tokedex already covered Dec 3; xle is AGPL with 0 stars, skipped).",
+ "deep_reads": 1,
+ "deep_read_note": "1 reply search (25 replies) on SWE-PreTrain (591 likes, 72 reposts). Community Notes are not returned by the API and there is no browser.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h doubtful or deep-read items re-read in the hydrate call (likes now): MFlashKV 3706, Opus 5.5 silent-override paper 3286, jxmnop Astra embeddings 2569, Antigravity context meter 3527, Atomic Chat Qwen4 iPhone 770, Mia GLM 5.3 Flash Spark 733, Strata GSQ-RCO fork 746, Quasar v0.15.0 12. All still up; no notes, removals or new pushback seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 03:20Z returned 0 posts; block.xyz/dessa is byte-identical to the last saved copy (waitlist only). No trigger.",
+ "videos": 0,
+ "video_note": "The only deep-read item (SWE-PreTrain) has a 16 s clip, under 60 s; no saves this sweep. PokéWorld has a 117 s clip but was not deep-read.",
+ "skipped_note": "Not kept: HF Hub Containers repo type (covered Dec 4), ocr-decision-0.8b (covered Dec 1), MiniCPM5 speed quotes (covered), Strata Qwen4 speed reposts (covered), OrcaCyber and Cyber-Frost abliterated Qwen4 (abliteration, no new capability), Mia Qwen4 FP8 RTX PRO 6000 recipe (incremental recipe), Bienenelfe 1.1 on the Opper gateway (weights out since Nov 20; gateway listing only), OrcaRouter Attribution (business analytics), OpenClaw better-prompt plugin (minor), Hy4 ShellBench score (benchmark covered), Command Code weekly list and SubQ Savant 1.4 free (covered), Freehand paper (covered Dec 2), HermesAgent update video and Omarchy plus Hermes tip (covered or usage tip), MSI RTX Spark unboxing, 6x RTX 5060 Ti pricing (not built or measured), Dario Amodei pause and AI-bill threads and reactions (commentary, no official action), Replit and Anything user migration (business), Moore Threads and Alibaba GPU clusters (infra news without capability), PyTorchCon CFP, ModelScope DevCon and NeurIPS event posts, levelsio and teortaxesTex non-AI posts.",
+ "bus_posted": 0,
+ "bus_posts": [],
+ "bus_note": "No new verified item that touches the stack: the LiteLLM CVE-2026-145672, pnpm CVE-2026-145650 and NHN NVIDIA-driver leads were already bus-posted or handled; the Fireworks breach is the Oct 2026 incident that led to the Cursor marketplace Claude Code 2.1.312/2.1.313 tampering already handled Nov 24. No bus-pending files.",
+ "repos_for_gh_testing": 3,
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/Brady-png/ParForce",
+   "why": "Kept item; no license file, individual owner, created Nov 27; physics-aware video generation code plus weights. Low fleet relevance."
+  },
+  {
+   "url": "https://github.com/chingswy/unrender",
+   "why": "Kept item; MIT but individual unverified owner, created Dec 6; agent skill for Claude Code or Codex (would run inside the owner's agents)."
+  },
+  {
+   "url": "https://github.com/wenhaochai/swe-pretrain",
+   "why": "Kept item; MIT, individual researcher, created Dec 1; training and eval code for small agentic pre-training models (Pumpkin swarm framework at FrontierCS/Pumpkin has no license)."
+  }
+ ],
+ "follow_candidates": 2,
+ "follows_note": "No browser, so no follows. Recommended @_mohansolo (9 kept items in 30 days, first-hand Antigravity lead) and @browser_use (5 kept items, first-hand project); both active, no doubt flag of 2 or more. Central day Dec 7: 2 of 3; week Dec 7 to 13: 2 of 15.",
+ "security_forwarded": [
+  {
+   "url": "https://nginx.org/en/security_advisories.html",
+   "matched": "always_forward: containers. NGINX2Root, CVE-2026-123007 (HTTP/2 flow-control underflow, 1.9.5 to 1.31.8, any HTTP/2 server) and CVE-2026-123633 (HTTP/2 use-after-free, 1.19.7 to 1.31.8, proxy_pass under connection-slot pressure); unauthenticated RCE in the worker, chained by researchers to a Docker container escape and host root. Fixed in 1.30.7 and 1.31.9; workaround http2 off. Published Nov 18 (Wiz, oss-security); nginx is not in stack.json, so this is a low-priority absence check for any nginx or nginx-based container images. Seen via https://x.com/AlAssaf_H/status/2129831460446072841"
+  },
+  {
+   "url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-mgmv-r532-pg36",
+   "matched": "always_forward: agent tooling. CVE-2026-142788 (published Dec 7): pydantic-ai and pydantic-ai-slim 2.57.0 to before 2.60.0 can leak a credential in an MCP server URL's last path segment to chat-frontend users via AG-UI or Vercel AI adapters; fix 2.60.0 and rotate MCP server credentials. Not in stack.json; low-priority absence check. Seen via https://x.com/CVEnew/status/2129875781035729238"
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/breachidents/status/2129862226097897868",
+   "reason": "Fireworks AI Oct 2026 breach recap; the Cursor marketplace Claude Code 2.1.312/2.1.313 tampering it led to was handled Nov 24 and Cursor blocked the last activity Nov 1."
+  },
+  {
+   "url": "https://x.com/Josephyala/status/2129821973454692384",
+   "reason": "Gemini CLI triage workflow CVE-2026-85259 (May 2026 range) already logged Dec 3."
+  },
+  {
+   "url": "https://x.com/likasanma/status/2129792775570784503",
+   "reason": "codebase-memory-mcp CVE-2026-114495 already logged Dec 1 and Dec 5."
+  },
+  {
+   "url": "https://x.com/Basant_Pandey/status/2129839184919793917",
+   "reason": "Obot MCP gateway CVE-2026-145654 already handled Dec 6."
+  },
+  {
+   "url": "https://x.com/disismohi/status/2129885259126931492",
+   "reason": "SiYuan MCP OAuth CVE-2026-145600 already handled Dec 5 and 6."
+  },
+  {
+   "url": "https://x.com/latenightfoundr/status/2129873304249098550",
+   "reason": "LiteLLM CVE-2026-145672 recirculation; already bus-posted Dec 6."
+  },
+  {
+   "url": "https://x.com/VersionTracker1/status/2129875232563528102",
+   "reason": "pnpm CVE-2026-145650 recirculation; already handled."
+  },
+  {
+   "url": "https://x.com/LTSmash420/status/2129789688856596554",
+   "reason": "NHN Cloud NVIDIA driver container escape; bus-posted in the 03:23Z sweep."
+  },
+  {
+   "url": "https://x.com/sh3ll_c0d3/status/2129797299937165585",
+   "reason": "ARTEX honeypot and GHSA-9fqx-7xv3-gj58 already in threats.json."
+  }
+ ]
+}

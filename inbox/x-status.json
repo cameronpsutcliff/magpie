@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-07T10:35:00Z",
-  "job": "roster",
+  "updated_at": "2026-12-07T11:24:00Z",
+  "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 14,
+  "calls_used_today": 27,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-07T03:23:00Z",
-    "items": 6,
+    "ran_at": "2026-12-07T11:24:00Z",
+    "items": 10,
     "queries": 9,
-    "deep_reads": 2,
+    "deep_reads": 1,
     "rechecks": 8,
-    "flagged": 4,
-    "saved_in": 3,
-    "saved_kept": 1,
+    "flagged": 5,
+    "saved_in": 0,
+    "saved_kept": 0,
     "videos": 0,
     "security_forwarded": 2,
-    "list_posts_read": 93,
-    "list_pages": 1,
-    "bus_posts": 1,
+    "list_posts_read": 193,
+    "list_pages": 2,
+    "bus_posts": 0,
     "bus_pending": 0
   },
   "roster": {
@@ -26,7 +26,7 @@
     "retired": 10,
     "note": "accounts total incl curated entries in x-roster.json"
   },
-  "follows_this_week": 12,
+  "follows_this_week": 2,
   "unfollow_suggestions": [],
   "prompt_feedback": [
     "Sweep 02:57Z: calls_used_today counted for UTC day 2026-11-12 (5 so far; X shows 997 of 1000 left shared). No new saves in the 20 newest bookmarks (all in the archive). Follows skipped, no browser.",
@@ -134,10 +134,11 @@
     "Sweep 19:26Z (Dec 6): the bookmark sync's 17:31Z raw pull already showed no new saves, so the bookmarks read only covered 17:31Z to 19:23Z; allowing the sweep to skip it when the sync ran within the last 2 hours would save a read. Recommendation cap for the Central day was already met (3 of 3), so no follow candidates were added. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
     "Sweep 23:22Z: no new saves (bookmarks diffed against seen_ids.json). MCP Inspector 2.18.0 / 1.0.8 security release (GHSA-2mr9-588x-f57x) listed under security_forwarded as agent tooling; Inspector is not in stack.json, so no bus post. Follows skipped, no browser.",
     "Sweep 03:23Z (Dec 7 UTC, Dec 6 21:00 CT run): the 19:28 CT bookmark sync captured 3 saves after the 23:22Z sweep, so the sweep vetted them from the archive and used 1 bookmarks read only to cover 01:28Z to 03:19Z (nothing new). MFlashKV was posted at 16:07Z, before since, but first reached the roster through quotes in this window, so it is delivered now. The Fleet stack section still says forward to Bouncer while runs use the Mini bus; this run did both (security_forwarded list plus 1 bus post). stack.json has no NVIDIA driver version for cs-spark or csdesktop; adding a verified driver version would make driver bulletins easy to triage.",
-    "Roster review 2026-12-07 (Monday, no Sunday drafts): 2 X reads (timelines for @yufan_zhuang and @jyangballin). Owner saves: no off-roster author with 2+ kept saves in 30 days. Promoted to active (14 days, 2+ sweep items): @GoogleAIStudio, @simonw, @vllm_project, @sgl_project, @LiteLLM, @OpenRouter, @lmsysorg. No retirements: @yufan_zhuang last qualifying 2026-11-03 and @jyangballin 2026-12-03 re-checked. @JensenHuang (owner_requested) has no qualifying post since 2026-09-03, flagged only. @bcherny, @_catwu and @trq212 (owner_requested trials) reach 45 days on 2026-12-08, flag only. No new candidates added; no new source leads. Pruned 5 sweep files."
+    "Roster review 2026-12-07 (Monday, no Sunday drafts): 2 X reads (timelines for @yufan_zhuang and @jyangballin). Owner saves: no off-roster author with 2+ kept saves in 30 days. Promoted to active (14 days, 2+ sweep items): @GoogleAIStudio, @simonw, @vllm_project, @sgl_project, @LiteLLM, @OpenRouter, @lmsysorg. No retirements: @yufan_zhuang last qualifying 2026-11-03 and @jyangballin 2026-12-03 re-checked. @JensenHuang (owner_requested) has no qualifying post since 2026-09-03, flagged only. @bcherny, @_catwu and @trq212 (owner_requested trials) reach 45 days on 2026-12-08, flag only. No new candidates added; no new source leads. Pruned 5 sweep files.",
+    "Sweep 11:24Z (Mon 05:17 CT run): no new saves (bookmarks diffed against seen_ids.json; archive unchanged since 19:28 CT). The list needed 2 pages overnight (97 posts reached only 04:08Z). get_lists_posts returns referenced posts under includes.posts (not includes.tweets) when expansions uses referenced_posts. search_posts_all returns at most 25 per call, so a 25-result OR group needs paging. No bus post: every stack-matching lead was a recirculation already handled. Fireworks breach recaps keep resurfacing; it is the Oct incident behind the Cursor Claude Code extension tampering handled Nov 24. Follows skipped, no browser."
   ],
   "errors": [],
-  "follows_today": 0,
+  "follows_today": 2,
   "last_roster_review": {
     "date": "2026-12-06",
     "reads": 2,
@@ -185,6 +186,6 @@
     "sunday_drafts": true,
     "notes": "Run from the box (Sunday). Owner saves (30d) with 2+ kept saves and off roster: @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_, @alexmichael, all previously failed the screen, not added. 1 batched search for 6 candidates from recent editions: added @alvarobartt (2 measured or artifact posts, little promotion). Skipped @alterralabsai (2 measured posts but most of the rest event or partnership promo), @fermion_ai, @TransluceAI and @ProximalHQ (1 qualifying post each in the window), @hgarrereyn (no posts returned). Promoted 8 trials at 14 days with 2+ sweep items. No doubt flags level 2+ on roster accounts. No new source leads. Refreshed last_qualifying_post from sweep files. Pruned sweep files dated before 2026-11-22. Drafts: 3 written, never posted."
   },
-  "follows_skipped": "2026-12-07T03:23Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 6 already 3 of 3). Week Nov 30 to Dec 6: 12 of 15.",
-  "calls_note": "calls_used_today is the Magpie sweep share for UTC day 2026-12-07 (UTC day 2026-12-06 closed at 71/450): 03:23Z sweep 12 (1 list page, 4 roster OR searches, 1 bookmarks, 1 get_posts_by_ids with 8 rechecks and 4 originals, 2 reply searches, 1 security, 1 discovery, 1 horizon) = 12/450. X showed 990 of 1000 shared reads left at 03:20Z."
+  "follows_skipped": "2026-12-07T11:24Z sweep: no follows (no browser, follow_mode browser); recommended @_mohansolo and @browser_use (Central day Dec 7: 2 of 3; week Dec 7 to 13: 2 of 15 recommendations).",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-07: 03:23Z sweep 12 + roster review 2 + 11:24Z sweep 13 (2 list pages, 5 roster OR searches incl. 1 extra page, 1 bookmarks, 1 get_posts_by_ids with 8 rechecks and 4 candidates, 1 reply search, 1 security, 1 discovery, 1 horizon) = 27/450. X showed 977 of 1000 shared reads left at about 11:22Z."
 }
