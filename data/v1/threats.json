@@ -1,7 +1,384 @@
 {
  "schema": "magpie.threats/1",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "threats": [
+  {
+   "id": "thr-2026-12-07-hugging-face-transformers-serve-ignores-model-pin",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Hugging Face Transformers serve ignores model pin",
+   "headline": "Unauthenticated clients can load arbitrary models on Hugging Face Transformers servers and execute remote code.",
+   "summary": "Hugging Face Transformers fails to enforce the force_model pin in the serve command's model loading and audio transcription handlers. Unauthenticated clients can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory. When trust_remote_code is enabled, an attacker can also execute chosen repository code.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "Hugging Face Transformers",
+     "ecosystem": "PyPI",
+     "versions": "before 5.25.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Hugging Face Transformers",
+     "version": "5.25.0"
+    }
+   ],
+   "actions": [
+    "Update Hugging Face Transformers to 5.25.0 or later",
+    "Restrict unauthenticated network access to the Transformers model server.",
+    "Disable remote code execution on exposed Transformers model servers."
+   ],
+   "action_quotes": [
+    {
+     "action": "Restrict unauthenticated network access to the Transformers model server.",
+     "quote": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models."
+    },
+    {
+     "action": "Disable remote code execution on exposed Transformers model servers.",
+     "quote": "Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust_remote_code enabled, executing chosen repository code."
+    }
+   ],
+   "who": [
+    "Teams running Transformers serve",
+    "Exposed Hugging Face model servers"
+   ],
+   "published": null,
+   "first_seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "cves": [
+    "CVE-2026-145808"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145808",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "transformers pr 50927",
+     "url": "https://github.com/huggingface/transformers/pull/50927",
+     "primary": true
+    },
+    {
+     "name": "fix commit",
+     "url": "https://github.com/huggingface/transformers/commit/f6b7cbef762d0b5997a2dcab0a6ea33f28f68753",
+     "primary": true
+    }
+   ],
+   "quote": "Attackers can load arbitrary local directories or Hub repositories that are never unloaded, exhausting host or GPU memory and, with trust_remote_code enabled, executing chosen repository code.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145808",
+   "idents": [
+    "CVE-2026-145808",
+    "url:github.com/huggingface/transformers/commit/f6b7cbef762d0b5997a2dcab0a6ea33f28f68753",
+    "url:github.com/huggingface/transformers/pull/50927",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145808"
+   ],
+   "last_seen": "2026-12-07",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-07-litellm-password-hash-exposure-enables-authentication-bypass",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "LiteLLM password hash exposure enables authentication bypass",
+   "headline": "Authenticated LiteLLM users can steal exposed SHA-256 password hashes and log in as other users.",
+   "summary": "LiteLLM stored user passwords as unsalted SHA-256 hashes and returned those hashes from multiple API endpoints to any authenticated user regardless of role. The login endpoint also accepted raw SHA-256 hashes directly as valid passwords. An authenticated user can retrieve another user's hash and replay it to achieve full privilege escalation in three HTTP requests.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "LiteLLM",
+     "ecosystem": "PyPI",
+     "versions": "before 1.83.0"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "LiteLLM",
+     "version": "1.83.0"
+    }
+   ],
+   "actions": [
+    "Update LiteLLM to 1.83.0 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "LiteLLM proxy operators",
+    "Multi-user LiteLLM deployments"
+   ],
+   "published": null,
+   "first_seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "cves": [
+    "CVE-2026-145676"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145676",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145676",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "GHSA-69x8-hrgq-fjj8",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-69x8-hrgq-fjj8",
+     "primary": true
+    },
+    {
+     "name": "VulnCheck advisory",
+     "url": "https://www.vulncheck.com/advisories/litellm-before-1.83.0-authentication-bypass-via-password-hash-exposure-and-pass-the-hash",
+     "primary": true
+    }
+   ],
+   "quote": "Attackers can retrieve password hashes from the /user/info, /user/update, or /spend/users endpoints and submit them to /v2/login to escalate privileges.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145676",
+   "idents": [
+    "CVE-2026-145676",
+    "GHSA-69x8-hrgq-fjj8",
+    "url:github.com/BerriAI/litellm/security/advisories/GHSA-69x8-hrgq-fjj8",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145676",
+    "url:vulncheck.com/advisories/litellm-before-1.83.0-authentication-bypass-via-password-hash-exposure-and-pass-the-hash"
+   ],
+   "last_seen": "2026-12-07",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-07-obot-cross-site-request-forgery-allows-admin",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Obot cross-site request forgery allows admin creation",
+   "headline": "Same-site attackers can abuse Obot cookies to create admins, add MCP servers, or redirect model providers.",
+   "summary": "Obot has a cross-site request forgery vulnerability because session and bootstrap cookies lack origin checks. Same-site attackers on sibling subdomains can send plain-text POST requests without a CORS preflight to perform actions as signed-in users. This lets attackers create local admin accounts, add malicious MCP servers, or redirect model providers.",
+   "severity": "high",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": true,
+   "affects": [
+    {
+     "name": "Obot",
+     "ecosystem": "platform",
+     "versions": "before 0.28.2"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Obot",
+     "version": "0.28.2"
+    }
+   ],
+   "actions": [
+    "Update Obot to 0.28.2 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Obot deployments",
+    "Organizations hosting Obot on shared domains"
+   ],
+   "published": null,
+   "first_seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "cves": [
+    "CVE-2026-145651"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145651",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145651",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "GHSA-jwgp-hqmv-m4p6",
+     "url": "https://github.com/obot-platform/obot/security/advisories/GHSA-jwgp-hqmv-m4p6",
+     "primary": true
+    }
+   ],
+   "quote": "Attackers on sibling subdomains can send text/plain POST requests without CORS preflight to create local admin accounts, add malicious MCP servers, or redirect model providers.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145651",
+   "idents": [
+    "CVE-2026-145651",
+    "GHSA-jwgp-hqmv-m4p6",
+    "url:github.com/obot-platform/obot/security/advisories/GHSA-jwgp-hqmv-m4p6",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145651"
+   ],
+   "last_seen": "2026-12-07",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-07-litellm-authorization-flaw-exposes-other-teams-key",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "LiteLLM authorization flaw exposes other teams' key records",
+   "headline": "Userless virtual keys in LiteLLM can read stored key records belonging to other teams.",
+   "summary": "BerriAI LiteLLM has an authorization flaw in its key information endpoint affecting non-admin virtual keys that are not assigned to a user. Attackers holding a service-account or userless key can query stored records of other userless keys belonging to other teams. This exposes key aliases, teams, allowed models, budgets, spend, and metadata.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "BerriAI LiteLLM",
+     "ecosystem": "PyPI",
+     "versions": "before 1.106.12, 1.108.x before 1.108.13, 1.109.x before 1.109.3, and 1.110.x before 1.110.2"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "BerriAI LiteLLM",
+     "version": "1.106.12"
+    }
+   ],
+   "actions": [
+    "Update BerriAI LiteLLM to 1.106.12 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Multi-team LiteLLM deployments",
+    "LiteLLM users with service-account keys"
+   ],
+   "published": null,
+   "first_seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "cves": [
+    "CVE-2026-145675"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145675",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145675",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "GHSA-4xm2-x5g5-wc8q",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-4xm2-x5g5-wc8q",
+     "primary": true
+    }
+   ],
+   "quote": "Attackers holding a service-account or userless key can query keys belonging to other teams to expose their aliases, teams, allowed models, budgets, spend, and metadata.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145675",
+   "idents": [
+    "CVE-2026-145675",
+    "GHSA-4xm2-x5g5-wc8q",
+    "url:github.com/BerriAI/litellm/security/advisories/GHSA-4xm2-x5g5-wc8q",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145675"
+   ],
+   "last_seen": "2026-12-07",
+   "reach": 2,
+   "wide": false
+  },
+  {
+   "id": "thr-2026-12-07-crawl4ai-docker-server-memory-exhaustion-via-crawl",
+   "kind": "threat",
+   "category": "ai-framework-vuln",
+   "title": "Crawl4AI Docker server memory exhaustion via crawl tool",
+   "headline": "Authenticated clients can crash Crawl4AI Docker workers through crawl endpoints or the MCP crawl tool.",
+   "summary": "Crawl4AI Docker server passes unchecked DefaultMarkdownGenerator options to html2text, creating a memory exhaustion vulnerability. Authenticated API clients can set the internal blockquote counter to a huge value through crawl endpoints or the MCP crawl tool. Attackers can use this flaw to repeatedly kill workers and deny service.",
+   "severity": "medium",
+   "severity_basis": "editor",
+   "exploited": null,
+   "exploited_quote": null,
+   "status": "patched",
+   "act_now": false,
+   "affects": [
+    {
+     "name": "Crawl4AI Docker server",
+     "ecosystem": "Docker",
+     "versions": "before 0.9.6"
+    }
+   ],
+   "fixed_in": [
+    {
+     "name": "Crawl4AI Docker server",
+     "version": "0.9.6"
+    }
+   ],
+   "actions": [
+    "Update Crawl4AI Docker server to 0.9.6 or later"
+   ],
+   "action_quotes": [],
+   "who": [
+    "Crawl4AI Docker server operators",
+    "MCP crawl tool deployments"
+   ],
+   "published": null,
+   "first_seen": "2026-12-07",
+   "updated": "2026-12-07",
+   "cves": [
+    "CVE-2026-145588"
+   ],
+   "kev": false,
+   "doc": "https://nvd.nist.gov/vuln/detail/CVE-2026-145588",
+   "sources": [
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145588",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "GHSA-jfhw-vrxg-wpcw",
+     "url": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-jfhw-vrxg-wpcw",
+     "primary": true
+    }
+   ],
+   "quote": "Attackers can set the internal blockquote counter to a huge value via /crawl, /crawl/stream, /crawl/job, or the MCP crawl tool to repeatedly kill workers and deny service.",
+   "evidence": "official",
+   "incident": null,
+   "children": [],
+   "merged_ids": [],
+   "key": "threat:url:nvd.nist.gov/vuln/detail/CVE-2026-145588",
+   "idents": [
+    "CVE-2026-145588",
+    "GHSA-jfhw-vrxg-wpcw",
+    "url:github.com/unclecode/crawl4ai/security/advisories/GHSA-jfhw-vrxg-wpcw",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145588"
+   ],
+   "last_seen": "2026-12-07",
+   "reach": 2,
+   "wide": false
+  },
   {
    "id": "thr-2026-12-06-litellm-enterprise-proxy-unauthenticated-file-read",
    "kind": "threat",
@@ -75,7 +452,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145672",
     "url:x.com/vuln_tracker/status/2129519724434276715"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -146,7 +523,7 @@
     "url:github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145654"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -217,7 +594,7 @@
     "url:github.com/BerriAI/litellm/security/advisories/GHSA-2rwg-2wh4-7c4f",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145671"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -287,7 +664,7 @@
     "url:github.com/obot-platform/obot/security/advisories/GHSA-gjv5-3gxw-g748",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145653"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -358,7 +735,7 @@
     "url:github.com/siyuan-note/siyuan/security/advisories/GHSA-gh54-3mj7-84w5",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145600"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -428,7 +805,7 @@
     "url:dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-112",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-120094"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -491,7 +868,7 @@
     "url:github.com/Teycir/agentfs-cve",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145355"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -561,7 +938,7 @@
     "url:github.com/obot-platform/obot/security/advisories/GHSA-89qx-gch8-6rcw",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145652"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -630,7 +1007,7 @@
     "url:github.com/vllm-project/vllm/pull/66712",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144769"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -694,7 +1071,7 @@
     "url:github.com/agentgateway/agentgateway/security/advisories/GHSA-8qfj-9cv9-8898",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145313"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -839,7 +1216,7 @@
     "CVE-2026-145055",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145055"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 12,
    "wide": true
   },
@@ -903,7 +1280,7 @@
     "CVE-2026-145077",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145077"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -966,7 +1343,7 @@
     "CVE-2026-145153",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145153"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1030,7 +1407,7 @@
     "CVE-2026-145356",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145356"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1094,7 +1471,7 @@
     "CVE-2026-144960",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144960"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1157,7 +1534,7 @@
     "CVE-2026-145258",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145258"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1214,7 +1591,7 @@
     "CVE-2026-145359",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145359"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1271,7 +1648,7 @@
     "CVE-2026-143808",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-143808"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1335,7 +1712,7 @@
     "CVE-2026-145037",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145037"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1399,7 +1776,7 @@
     "CVE-2026-144950",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144950"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1474,7 +1851,7 @@
     "CVE-2026-144226",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144226"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1531,7 +1908,7 @@
     "CVE-2026-144771",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144771"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1610,7 +1987,7 @@
     "url:github.com/BaaRai/ARTEX/security/advisories/GHSA-9fqx-7xv3-gj58",
     "url:x.com/BursaMatus/status/2128778153338265635"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1690,7 +2067,7 @@
     "url:enterprisedb.com/docs/security/advisories/cve2026141488",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-141488"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 5,
    "wide": true
   },
@@ -1767,7 +2144,7 @@
     "url:github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142134"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 3,
    "wide": false
   },
@@ -1836,7 +2213,7 @@
     "url:github.com/GreptimeTeam/greptimedb-mcp-server/releases/tag/v0.6.2",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144452"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1905,7 +2282,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-144586",
     "url:vulncheck.com/advisories/langbot-through-4.11.9-symlink-following-via-mcp-stdio-workspace-staging"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -1968,7 +2345,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142226",
     "url:vulncheck.com/advisories/deepseek-harness-experimental-inspector-through-0.2.3-alpha.3-rce-via-unauthenticated-cdp-websocket"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2030,7 +2407,7 @@
     "url:msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-118743"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2112,7 +2489,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-76092",
     "url:x.com/i/status/2128254195681706014"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2194,7 +2571,7 @@
     "url:vulncheck.com/advisories/joinly-0.3.2-before-0.5.4-unsafe-reflection-rce-via-joinly-settings-header",
     "url:x.com/i/status/2128191789022769446"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2271,7 +2648,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-76812",
     "url:x.com/i/status/2128199373376918005"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2348,7 +2725,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-141591",
     "url:x.com/i/status/2128228347389804691"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2412,7 +2789,7 @@
     "CVE-2026-142233",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142233"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2476,7 +2853,7 @@
     "CVE-2026-140425",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-140425"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2557,7 +2934,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-127066",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-128867"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2619,7 +2996,7 @@
     "url:github.com/advisories/GHSA-cffv-grgg-g429",
     "url:github.com/advisories/GHSA-m6fh-58r7-x697"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2682,7 +3059,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142216",
     "url:vulncheck.com/advisories/gemini-mcp-tool-through-1.1.8-argument-injection-via-model-parameter"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2736,7 +3113,7 @@
     "CVE-2026-142197",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-142197"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -2806,7 +3183,7 @@
     "url:ibm.com/support/pages/node/7298679",
     "url:nvd.nist.gov/vuln/detail/CVE-2026-136657"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -3704,7 +4081,7 @@
     "url:nvd.nist.gov/vuln/detail/CVE-2026-145673",
     "url:osv.dev/vulnerability/GHSA-g5ff-637f-6q2m"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -4029,7 +4406,7 @@
    ],
    "published": "2026-10-27",
    "first_seen": "2026-10-28",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "cves": [
     "CVE-2026-145674"
    ],
@@ -4039,6 +4416,17 @@
     {
      "name": "OSV.dev",
      "url": "https://osv.dev/vulnerability/GHSA-hhww-mrg2-969h",
+     "primary": true
+    },
+    {
+     "name": "nvd",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145674",
+     "primary": true,
+     "official": true
+    },
+    {
+     "name": "GHSA-hhww-mrg2-969h",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-hhww-mrg2-969h",
      "primary": true
     }
    ],
@@ -4051,9 +4439,11 @@
    "idents": [
     "CVE-2026-145674",
     "GHSA-hhww-mrg2-969h",
+    "url:github.com/BerriAI/litellm/security/advisories/GHSA-hhww-mrg2-969h",
+    "url:nvd.nist.gov/vuln/detail/CVE-2026-145674",
     "url:osv.dev/vulnerability/GHSA-hhww-mrg2-969h"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 2,
    "wide": false
   },
@@ -4265,7 +4655,7 @@
     "url:osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2",
     "url:osv.dev/vulnerability/PYSEC-2026-4320"
    ],
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "reach": 12,
    "wide": true
   },

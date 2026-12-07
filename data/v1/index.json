@@ -2,6 +2,118 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-07",
+   "headline": "Offloading KV cache to SSD, streaming MoEs locally, steering multiplayer agents, and more",
+   "events": 279,
+   "sources": 651,
+   "enriched": true,
+   "top": [
+    {
+     "id": "0a49f1ce9ea6",
+     "title": "Magnitude streams MoE models across GPU, RAM, SSD",
+     "impact": 5,
+     "vendor": "Magnitude",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-07-0a49f1ce9ea6"
+    },
+    {
+     "id": "8814ca113b2b",
+     "title": "MiniMax open-sources MFlashKV for SSD-backed KV cache",
+     "impact": 5,
+     "vendor": "MiniMax",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-07-8814ca113b2b"
+    },
+    {
+     "id": "4cb4fbbf4fab",
+     "title": "ISTA-DASLab packs Qwen4-35B-A3B into under 12 GB",
+     "impact": 4,
+     "vendor": "ISTA-DASLab",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-07-4cb4fbbf4fab"
+    },
+    {
+     "id": "2dfd123ff4bd",
+     "title": "PokéWorld tests hours-long memory in video world models",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-07-2dfd123ff4bd"
+    },
+    {
+     "id": "e738276593f5",
+     "title": "MiniMax Sparse Attention 2 cuts KV cache fourfold",
+     "impact": 3,
+     "vendor": "MiniMax",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-07-e738276593f5"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "Qwen",
+    "Anthropic",
+    "OpenAI",
+    "Google"
+   ],
+   "topics": {
+    "models": 96,
+    "coding": 75,
+    "multimodal": 71,
+    "agents": 65,
+    "local": 43,
+    "infra": 33,
+    "evals": 28,
+    "research": 26,
+    "mcp": 20,
+    "memory": 19,
+    "robotics": 10,
+    "security": 9,
+    "reverse": 9
+   },
+   "kinds": {
+    "video": 41,
+    "paper": 40,
+    "repo": 39,
+    "social": 37,
+    "model": 30,
+    "newsletter": 27,
+    "community": 21,
+    "space": 20,
+    "changelog": 13,
+    "blog": 11
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-07-hugging-face-transformers-serve-ignores-model-pin",
+     "title": "Hugging Face Transformers serve ignores model pin",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-07-litellm-password-hash-exposure-enables-authentication-bypass",
+     "title": "LiteLLM password hash exposure enables authentication bypass",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-07-obot-cross-site-request-forgery-allows-admin",
+     "title": "Obot cross-site request forgery allows admin creation",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-07-litellm-authorization-flaw-exposes-other-teams-key",
+     "title": "LiteLLM authorization flaw exposes other teams' key records",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-07-crawl4ai-docker-server-memory-exhaustion-via-crawl",
+     "title": "Crawl4AI Docker server memory exhaustion via crawl tool",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "headline": "Finding crypto flaws, generating one-step video, serving GLM 5.4 on Bedrock, and more",
    "events": 300,
@@ -6432,5 +6544,5 @@
    }
   }
  ],
- "latest": "2026-12-06"
+ "latest": "2026-12-07"
 }
