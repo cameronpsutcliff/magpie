@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T03:25:00Z",
-  "job": "sweep",
+  "updated_at": "2026-12-07T10:35:00Z",
+  "job": "roster",
   "prompt": "v6.1",
-  "calls_used_today": 12,
+  "calls_used_today": 14,
   "notes_via_api": false,
   "last_sweep": {
     "ran_at": "2026-12-07T03:23:00Z",
@@ -21,8 +21,8 @@
     "bus_pending": 0
   },
   "roster": {
-    "active": 90,
-    "trial": 67,
+    "active": 97,
+    "trial": 60,
     "retired": 10,
     "note": "accounts total incl curated entries in x-roster.json"
   },
@@ -133,7 +133,8 @@
     "Sweep 15:22Z (Dec 6): the AI bookmark sync had already captured past the previous sweep (13:28Z), so the bookmarks read only confirmed no new saves; the prompt could allow skipping that read when the archive's last capture is newer than since. One search read was wasted on a malformed query (counted). The Strata fork post says Apache-2.0 but the GitHub repo reports MIT; recorded as pushback. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
     "Sweep 19:26Z (Dec 6): the bookmark sync's 17:31Z raw pull already showed no new saves, so the bookmarks read only covered 17:31Z to 19:23Z; allowing the sweep to skip it when the sync ran within the last 2 hours would save a read. Recommendation cap for the Central day was already met (3 of 3), so no follow candidates were added. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
     "Sweep 23:22Z: no new saves (bookmarks diffed against seen_ids.json). MCP Inspector 2.18.0 / 1.0.8 security release (GHSA-2mr9-588x-f57x) listed under security_forwarded as agent tooling; Inspector is not in stack.json, so no bus post. Follows skipped, no browser.",
-    "Sweep 03:23Z (Dec 7 UTC, Dec 6 21:00 CT run): the 19:28 CT bookmark sync captured 3 saves after the 23:22Z sweep, so the sweep vetted them from the archive and used 1 bookmarks read only to cover 01:28Z to 03:19Z (nothing new). MFlashKV was posted at 16:07Z, before since, but first reached the roster through quotes in this window, so it is delivered now. The Fleet stack section still says forward to Bouncer while runs use the Mini bus; this run did both (security_forwarded list plus 1 bus post). stack.json has no NVIDIA driver version for cs-spark or csdesktop; adding a verified driver version would make driver bulletins easy to triage."
+    "Sweep 03:23Z (Dec 7 UTC, Dec 6 21:00 CT run): the 19:28 CT bookmark sync captured 3 saves after the 23:22Z sweep, so the sweep vetted them from the archive and used 1 bookmarks read only to cover 01:28Z to 03:19Z (nothing new). MFlashKV was posted at 16:07Z, before since, but first reached the roster through quotes in this window, so it is delivered now. The Fleet stack section still says forward to Bouncer while runs use the Mini bus; this run did both (security_forwarded list plus 1 bus post). stack.json has no NVIDIA driver version for cs-spark or csdesktop; adding a verified driver version would make driver bulletins easy to triage.",
+    "Roster review 2026-12-07 (Monday, no Sunday drafts): 2 X reads (timelines for @yufan_zhuang and @jyangballin). Owner saves: no off-roster author with 2+ kept saves in 30 days. Promoted to active (14 days, 2+ sweep items): @GoogleAIStudio, @simonw, @vllm_project, @sgl_project, @LiteLLM, @OpenRouter, @lmsysorg. No retirements: @yufan_zhuang last qualifying 2026-11-03 and @jyangballin 2026-12-03 re-checked. @JensenHuang (owner_requested) has no qualifying post since 2026-09-03, flagged only. @bcherny, @_catwu and @trq212 (owner_requested trials) reach 45 days on 2026-12-08, flag only. No new candidates added; no new source leads. Pruned 5 sweep files."
   ],
   "errors": [],
   "follows_today": 0,
