@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-06T23:24:00Z",
+  "updated_at": "2026-12-07T03:25:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 71,
+  "calls_used_today": 12,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-06T23:22:00Z",
-    "items": 9,
-    "queries": 10,
-    "deep_reads": 3,
+    "ran_at": "2026-12-07T03:23:00Z",
+    "items": 6,
+    "queries": 9,
+    "deep_reads": 2,
     "rechecks": 8,
-    "flagged": 6,
-    "saved_in": 0,
-    "saved_kept": 0,
+    "flagged": 4,
+    "saved_in": 3,
+    "saved_kept": 1,
     "videos": 0,
-    "security_forwarded": 1,
-    "list_posts_read": 96,
+    "security_forwarded": 2,
+    "list_posts_read": 93,
     "list_pages": 1,
-    "bus_posts": 0,
+    "bus_posts": 1,
     "bus_pending": 0
   },
   "roster": {
@@ -132,7 +132,8 @@
     "Sweep 11:25Z (Dec 6): calls_used_today counts the UTC day 2026-12-06 (12 roster + 17 sweep = 29; X shows 972 of 1000 shared left). The AI bookmark sync archive had no captures since Dec 5 23:35Z (overnight gap), so 6 new saves were found by diffing get_users_bookmarks against the archive; the archive was left for the sync routine. The Dec 5 11:21Z item 'Looped Qwen4-35B-A3B' drew a measured 475-problem re-run showing a tie with stock; the schema has no way to raise doubt on an already delivered item, so it is recorded in recheck_notes and as a new eval item. Follows skipped, no browser; 3 recommendations logged.",
     "Sweep 15:22Z (Dec 6): the AI bookmark sync had already captured past the previous sweep (13:28Z), so the bookmarks read only confirmed no new saves; the prompt could allow skipping that read when the archive's last capture is newer than since. One search read was wasted on a malformed query (counted). The Strata fork post says Apache-2.0 but the GitHub repo reports MIT; recorded as pushback. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
     "Sweep 19:26Z (Dec 6): the bookmark sync's 17:31Z raw pull already showed no new saves, so the bookmarks read only covered 17:31Z to 19:23Z; allowing the sweep to skip it when the sync ran within the last 2 hours would save a read. Recommendation cap for the Central day was already met (3 of 3), so no follow candidates were added. The Fleet stack section still says forward to Bouncer while runs use the Mini bus.",
-    "Sweep 23:22Z: no new saves (bookmarks diffed against seen_ids.json). MCP Inspector 2.18.0 / 1.0.8 security release (GHSA-2mr9-588x-f57x) listed under security_forwarded as agent tooling; Inspector is not in stack.json, so no bus post. Follows skipped, no browser."
+    "Sweep 23:22Z: no new saves (bookmarks diffed against seen_ids.json). MCP Inspector 2.18.0 / 1.0.8 security release (GHSA-2mr9-588x-f57x) listed under security_forwarded as agent tooling; Inspector is not in stack.json, so no bus post. Follows skipped, no browser.",
+    "Sweep 03:23Z (Dec 7 UTC, Dec 6 21:00 CT run): the 19:28 CT bookmark sync captured 3 saves after the 23:22Z sweep, so the sweep vetted them from the archive and used 1 bookmarks read only to cover 01:28Z to 03:19Z (nothing new). MFlashKV was posted at 16:07Z, before since, but first reached the roster through quotes in this window, so it is delivered now. The Fleet stack section still says forward to Bouncer while runs use the Mini bus; this run did both (security_forwarded list plus 1 bus post). stack.json has no NVIDIA driver version for cs-spark or csdesktop; adding a verified driver version would make driver bulletins easy to triage."
   ],
   "errors": [],
   "follows_today": 0,
@@ -156,7 +157,7 @@
     "updated_at": "2026-12-06T10:45:00Z"
   },
   "horizon_triggered": [],
-  "calls_day": "2026-12-06",
+  "calls_day": "2026-12-07",
   "roster_review_calls": 2,
   "follows_note": "2026-12-04 15:32Z sweep: no browser available, follows skipped (follow_mode browser); recommended @robocurve and @ValsAI (with @jundotkim, 3 recommendations today).",
   "roster_review": {
@@ -183,6 +184,6 @@
     "sunday_drafts": true,
     "notes": "Run from the box (Sunday). Owner saves (30d) with 2+ kept saves and off roster: @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_, @alexmichael, all previously failed the screen, not added. 1 batched search for 6 candidates from recent editions: added @alvarobartt (2 measured or artifact posts, little promotion). Skipped @alterralabsai (2 measured posts but most of the rest event or partnership promo), @fermion_ai, @TransluceAI and @ProximalHQ (1 qualifying post each in the window), @hgarrereyn (no posts returned). Promoted 8 trials at 14 days with 2+ sweep items. No doubt flags level 2+ on roster accounts. No new source leads. Refreshed last_qualifying_post from sweep files. Pruned sweep files dated before 2026-11-22. Drafts: 3 written, never posted."
   },
-  "follows_skipped": "2026-12-06T23:22Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 6 already 3 of 3). Week Nov 30 to Dec 6: 12 of 15.",
-  "calls_note": "calls_used_today is the Magpie sweep share for UTC day 2026-12-06 (shared counter resets 2026-12-07T00:00Z): 12 roster + 17 (11:25Z sweep) + 14 (15:22Z sweep) + 14 (19:26Z sweep) + 14 (23:22Z sweep: 1 list page, 4 roster OR searches, 1 security, 1 discovery, 1 horizon, 1 bookmarks, 1 get_posts_by_ids with 8 rechecks and 10 originals, 1 get_posts_by_ids for 3 originals, 3 reply searches) = 71/450. X showed 940 of 1000 shared reads left at 23:19Z."
+  "follows_skipped": "2026-12-07T03:23Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 6 already 3 of 3). Week Nov 30 to Dec 6: 12 of 15.",
+  "calls_note": "calls_used_today is the Magpie sweep share for UTC day 2026-12-07 (UTC day 2026-12-06 closed at 71/450): 03:23Z sweep 12 (1 list page, 4 roster OR searches, 1 bookmarks, 1 get_posts_by_ids with 8 rechecks and 4 originals, 2 reply searches, 1 security, 1 discovery, 1 horizon) = 12/450. X showed 990 of 1000 shared reads left at 03:20Z."
 }
