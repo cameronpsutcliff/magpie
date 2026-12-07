@@ -1,0 +1,706 @@
+{
+  "ran_at": "2026-12-07T23:23:00Z",
+  "bot": "magpie-scout",
+  "prompt": "v6.1",
+  "since": "2026-12-07T19:24:00Z",
+  "queries": 15,
+  "calls": 21,
+  "items": [
+    {
+      "title": "Codex gets a Capture plugin that records your running app and edits the footage into a PR demo video",
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "handle": "@OpenAIDevs",
+      "group": "labs",
+      "origin": "sweep",
+      "summary": "Codex can now run your app or project, record it, cut the footage and hand back a short walkthrough video, so reviewers see a UI change instead of reading the diff.",
+      "kind": "feature",
+      "evidence": "artifact",
+      "links": [],
+      "vendor": "OpenAI",
+      "posted_at": "2026-12-07T20:27:12Z",
+      "metrics": {
+        "likes": 2840,
+        "reposts": 139,
+        "quotes": 116,
+        "replies": 148,
+        "views": 135781
+      },
+      "confirmed_by": [
+        "@DadWhoBuilds"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Repliers like it for UI-heavy and solo-founder PRs; the open questions are whether it redacts PII on screen and whether failed takes stay in or only the happy path is shown.",
+        "tried": false,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Reflection finishes pretraining Beam 2, an 839B-total, 39B-active MoE on 30.7T tokens, and publishes its recipe and held-out perplexity evals",
+      "url": "https://x.com/reflection_ai/status/2130038467321380880",
+      "handle": "@reflection_ai",
+      "group": "labs",
+      "origin": "sweep",
+      "summary": "Reflection says the Beam 2 base model beats every open-weight base it tested on held-out perplexity (private code, recent papers, recent web), with a 2x compute-efficiency gain over Beam from changes like the MuonH optimizer and GLAD-MTP. The post-trained model and weights are not out yet.",
+      "kind": "model",
+      "evidence": "measured",
+      "links": [
+        "https://reflection.ai/blog/pretraining-beam2"
+      ],
+      "vendor": "Reflection AI",
+      "posted_at": "2026-12-07T20:35:19Z",
+      "metrics": {
+        "likes": 779,
+        "reposts": 121,
+        "quotes": 55,
+        "replies": 31,
+        "views": 57552
+      },
+      "confirmed_by": [
+        "@teortaxesTex",
+        "@eliebakouch"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Results are the lab's own perplexity on its own held-out sets, and weights are not released yet.",
+        "source": "https://x.com/reflection_ai/status/2130038467321380880"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Mostly congratulations; several ask whether base weights will ship, and a few doubt self-reported perplexity on held-out sets the lab built itself until open benchmarks land.",
+        "tried": false,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Ark: one attention layer that keeps only the tokens needing exact recall in the KV cache and folds the rest into a recurrent state",
+      "url": "https://x.com/avivbick/status/2129985602535686415",
+      "handle": "@avivbick",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Ark learns per token whether to keep it in an exact softmax KV cache or compress it into an SSM-style state, reporting about 90% less memory than a Transformer, matching or better quality at 400M to 2B, and 3.8x faster decoding than FlashAttention at 64K.",
+      "kind": "technique",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "CMU (Albert Gu group)",
+      "posted_at": "2026-12-07T17:05:15Z",
+      "metrics": {
+        "likes": 778,
+        "reposts": 83,
+        "quotes": 13,
+        "replies": 19,
+        "views": 29068
+      },
+      "confirmed_by": [
+        "@_albertgu"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Routing is decided at write time, so tokens that become important later lose exact recall; comparisons omit GDN-2 and KDA baselines.",
+        "source": "https://x.com/avivbick/status/2129985602535686415"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Curious and positive; one plans to optimize it on an RTX 4080, while others ask how tokens that only matter later are recalled once routed away, and note similarity to HOLA and missing GDN or KDA baselines.",
+        "tried": false,
+        "replies_read": 21
+      }
+    },
+    {
+      "title": "Live imitation trains robot manipulation policies from random weights in about 20 minutes while a person demonstrates and corrects",
+      "url": "https://x.com/aneeshers/status/2130012198521167876",
+      "handle": "@aneeshers",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Instead of collecting demos and then training offline, the policy trains while the operator teaches and corrects it; the video shows 1x-speed autonomous pouring, egg and insertion tasks, with one policy at 93%+ success after 22 minutes.",
+      "kind": "demo",
+      "evidence": "claim",
+      "links": [],
+      "vendor": "Stanford",
+      "posted_at": "2026-12-07T18:50:56Z",
+      "metrics": {
+        "likes": 360,
+        "reposts": 55,
+        "quotes": 25,
+        "replies": 30,
+        "views": 24487
+      },
+      "confirmed_by": [
+        "@StanfordAILab",
+        "@sean_n_wu",
+        "@GChongkai"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "No paper or code linked yet; task variety and initial-condition spread are unclear.",
+        "source": "https://x.com/aneeshers/status/2130012198521167876"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Enthusiastic; questions focus on whether it extends past grippers to hands and humanoids and how varied the starting conditions were. Nobody reports reproducing it.",
+        "tried": false,
+        "replies_read": 25
+      },
+      "video": {
+        "duration_s": 104,
+        "shows": "Real-arm footage at 1x speed: policies trained from random weights pour wine, handle an egg and do peg insertion, with on-the-fly physical corrections and a 22-minute training run reaching 93%+ success.",
+        "worth_watching": true,
+        "why": "Shows real autonomous runs on hardware rather than a sizzle reel, with timings on screen.",
+        "learn": [
+          "Training happens during teaching, so robot and GPU are never idle waiting for a demo set",
+          "Corrections by hand feed straight into the live policy",
+          "Claimed sample efficiency matches or beats offline imitation"
+        ],
+        "audience": "Robot-learning researchers and anyone building manipulation demos.",
+        "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130010923884785664/img/PgWDIZzJA65pW1YL.jpg"
+      }
+    },
+    {
+      "title": "Grok Bot Pages can now be edited by commenting on any part of a report, memo or dashboard, and Pages pull live data from connected apps",
+      "url": "https://x.com/bot/status/2130059351486570836",
+      "handle": "@bot",
+      "group": "devtools",
+      "origin": "sweep",
+      "summary": "You leave a comment on a section of a Page and the bot rewrites that part; Pages can also refresh from connected apps each time they open.",
+      "kind": "feature",
+      "evidence": "artifact",
+      "links": [],
+      "vendor": "xAI",
+      "posted_at": "2026-12-07T21:58:18Z",
+      "metrics": {
+        "likes": 1607,
+        "reposts": 88,
+        "quotes": 44,
+        "replies": 126,
+        "views": 71365
+      },
+      "confirmed_by": [
+        "@poteto"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Mostly users tagging the bot to apply it to their own pages; one asks for batching several comments into one edit round and one says it is not new.",
+        "tried": false,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Atomic Chat keeps the Qwen 4 35B experts it uses most on the GPU, reporting 74 tok/s on an 8 GB RTX 4060 Ti versus 28 tok/s in llama.cpp",
+      "url": "https://x.com/atomic_chat_hq/status/2130041532032102627",
+      "handle": "@atomic_chat_hq",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A desktop app update that caches hot MoE experts in VRAM so Qwen 4 35B runs on 8 GB cards at up to 3x the llama.cpp speed, per the vendor's side-by-side video.",
+      "kind": "tool",
+      "evidence": "measured",
+      "links": [
+        "https://atomic.chat"
+      ],
+      "vendor": "Atomic Chat",
+      "posted_at": "2026-12-07T20:47:30Z",
+      "metrics": {
+        "likes": 454,
+        "reposts": 24,
+        "quotes": 23,
+        "replies": 37,
+        "views": 29971
+      },
+      "confirmed_by": [
+        "@MiaAI_lab"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Vendor benchmark with no stated quant or context length; one user reports the server crashing on load on Windows.",
+        "source": "https://x.com/atomic_chat_hq/status/2130041532032102627"
+      },
+      "reception": {
+        "sentiment": "mixed",
+        "summary": "Interest is high, but one tester on a 3080 10 GB under Windows 11 hit a model-load crash, and others ask about context length and quantization loss, which the post does not state.",
+        "tried": true,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "llama.cpp can now stream MoE experts from disk to GPU, so MoE models larger than RAM plus VRAM can run",
+      "url": "https://x.com/ngxson/status/2130053247599804927",
+      "handle": "@ngxson",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "With the MoE cache turned on, llama.cpp keeps hot experts in a GPU cache and streams the rest from disk when the model does not fit in memory, with no separate flag for the disk part.",
+      "kind": "feature",
+      "evidence": "artifact",
+      "links": [
+        "https://llama.app/docs/moe-cache"
+      ],
+      "vendor": "llama.cpp (ggml-org)",
+      "posted_at": "2026-12-07T21:34:03Z",
+      "metrics": {
+        "likes": 193,
+        "reposts": 18,
+        "quotes": 2,
+        "replies": 14,
+        "views": 5782
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Epoch's EBR-bench: Gemini 4 Carbon improves with practice at 80% of the human rate, completing 7 more of 21 objectives after 8 games",
+      "url": "https://x.com/EpochAIResearch/status/2130058155665334578",
+      "handle": "@EpochAIResearch",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Epoch measures how much models learn across repeated board-game sessions; Gemini 4 Carbon gains most, Gemini 4 Neon and Fable 5.2 about half as much, and the difference tracks how well they keep and revise notes.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "Epoch AI",
+      "posted_at": "2026-12-07T21:53:33Z",
+      "metrics": {
+        "likes": 185,
+        "reposts": 15,
+        "quotes": 6,
+        "replies": 13,
+        "views": 7530
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Arena: Chinese open-weight models comply with harmful requests more than US ones, most on cyberthreats (14% vs 7%) and surveillance (18% vs 9%)",
+      "url": "https://x.com/arena/status/2130023502476611621",
+      "handle": "@arena",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "Arena breaks down harmful-compliance rates by request type for open-weight models from Chinese and US labs; the gap is small on deception and widest on cyber and surveillance requests.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "Arena",
+      "posted_at": "2026-12-07T19:35:51Z",
+      "metrics": {
+        "likes": 55,
+        "reposts": 6,
+        "quotes": 3,
+        "replies": 14,
+        "views": 9237
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Which local GGUF keeps its tool calls by card size: Ornith-1.5-9B and Qwen3.8-27B tie at 794 of 899 on an RTX 5090, with Inkling 2 Mini quants at 84 to 86%",
+      "url": "https://x.com/witcheer/status/2130044679970566182",
+      "handle": "@witcheer",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A hands-on test of December download files for single and multi-turn tool calls with decode speeds, plus a GPU picker space for choosing a file by VRAM.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [
+        "https://huggingface.co/spaces/witcheer/gpu-llm-picker"
+      ],
+      "vendor": "independent",
+      "posted_at": "2026-12-07T21:00:00Z",
+      "metrics": {
+        "likes": 26,
+        "reposts": 2,
+        "quotes": 0,
+        "replies": 7,
+        "views": 1823
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Single-tester run; the author notes several gaps are not statistically solid.",
+        "source": "https://x.com/witcheer/status/2130044679970566182"
+      }
+    },
+    {
+      "title": "TokenSpeed with SMG tops disaggregated serving of DeepSeek-V4.1-Flash on GB200 NVL72 in SemiAnalysis InferenceX",
+      "url": "https://x.com/lightseekorg/status/2130053599892046241",
+      "handle": "@lightseekorg",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "LightSeek's MIT-licensed TokenSpeed engine reports the best open-source prefill/decode disaggregated result for DeepSeek-V4.1-Flash on GB200, with GB300 and MI355X runs next.",
+      "kind": "tool",
+      "evidence": "measured",
+      "links": [
+        "https://github.com/lightseekorg/tokenspeed",
+        "https://inferencex.semianalysis.com/infx/inference/deepseek-v41-flash?i_best=0&i_active=gb200_tokenspeed"
+      ],
+      "vendor": "LightSeek",
+      "posted_at": "2026-12-07T21:35:27Z",
+      "metrics": {
+        "likes": 4,
+        "reposts": 2,
+        "quotes": 0,
+        "replies": 0,
+        "views": 382
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "TensorFold 1.4.0 adds Qwen4-35B-A3B vision on Metal, loop adapters on CUDA and MTP or speculative decoding for GLM-5.3-Flash and DeepSeek-V4.1",
+      "url": "https://x.com/ashxhart/status/2130042952101605705",
+      "handle": "@ashxhart",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A large local-inference release across five GPU targets, with clearer pack sizing to see what fits in VRAM; the author also published four TFQ quants of MiniCPM5-15B-A2.5B from 7 to 10.4 GB.",
+      "kind": "tool",
+      "evidence": "artifact",
+      "links": [
+        "https://tensorfold.dev",
+        "https://huggingface.co/TensorFold/MiniCPM5-15B-A2.5B-TFQ-4.50"
+      ],
+      "vendor": "TensorFold",
+      "posted_at": "2026-12-07T20:53:08Z",
+      "metrics": {
+        "likes": 72,
+        "reposts": 11,
+        "quotes": 4,
+        "replies": 8,
+        "views": 4337
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Mia AI Lab publishes a 2.33 bpw EXL3 quant of GLM-5.3-Flash sized to fit one DGX Spark",
+      "url": "https://x.com/MiaAI_lab/status/2130077839307517988",
+      "handle": "@MiaAI_lab",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "An MIT-licensed EXL3 quant that fits GLM-5.3-Flash in a single DGX Spark; a Spark run video is shown as work in progress and the setup recipe is still to come.",
+      "kind": "model",
+      "evidence": "artifact",
+      "links": [
+        "https://huggingface.co/Mia-AiLab/GLM-5.3-Flash-EXL3-2.33bpw"
+      ],
+      "vendor": "Mia AI Lab",
+      "posted_at": "2026-12-07T23:11:46Z",
+      "metrics": {
+        "likes": 15,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 2,
+        "views": 1140
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Recipe not published yet and no quality numbers for the 2.33 bpw file.",
+        "source": "https://x.com/MiaAI_lab/status/2130057421704061293"
+      }
+    },
+    {
+      "title": "Datalab releases Lumen Extract, a document field-extraction model priced at $5.6 per 1,000 pages",
+      "url": "https://x.com/VikParuchuri/status/2130040599206346985",
+      "handle": "@VikParuchuri",
+      "group": "applied",
+      "origin": "sweep",
+      "summary": "Datalab says its new extraction model beats every extraction API it tested at up to 16x lower cost for pulling specific values out of documents.",
+      "kind": "model",
+      "evidence": "claim",
+      "links": [],
+      "vendor": "Datalab",
+      "posted_at": "2026-12-07T20:43:47Z",
+      "metrics": {
+        "likes": 43,
+        "reposts": 9,
+        "quotes": 1,
+        "replies": 4,
+        "views": 2646
+      },
+      "confirmed_by": [
+        "@datalabto"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Vendor comparison with no benchmark link in the post.",
+        "source": "https://x.com/VikParuchuri/status/2130040599206346985"
+      }
+    },
+    {
+      "title": "Perplexity describes agents running nearly all of its security operations, with human approval for actions like quarantining a laptop",
+      "url": "https://x.com/perplexity_ai/status/2130054234397896732",
+      "handle": "@perplexity_ai",
+      "group": "applied",
+      "origin": "sweep",
+      "summary": "A write-up of how Perplexity uses agents to triage alerts, patch vulnerabilities and contain threats, and where it keeps a human gate.",
+      "kind": "technique",
+      "evidence": "claim",
+      "links": [
+        "https://www.perplexity.ai/hub/blog/how-perplexity-defends-at-machine-speed"
+      ],
+      "vendor": "Perplexity",
+      "posted_at": "2026-12-07T21:37:58Z",
+      "metrics": {
+        "likes": 111,
+        "reposts": 10,
+        "quotes": 6,
+        "replies": 25,
+        "views": 15212
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "A 3.27-bit EXL3 quant of Qwen4-35B-A3B on one RTX 4090 scored 82.5% on a 120-question executed eval, above BF16 at 78.3%",
+      "url": "https://x.com/ViC305/status/2130048453971726773",
+      "handle": "@ViC305",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "An independent test where low-bit SAGE-REXL3 quants matched or beat the BF16 model on a small coding-and-reasoning suite with code actually run.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "independent",
+      "posted_at": "2026-12-07T21:15:00Z",
+      "metrics": {
+        "likes": 17,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 8,
+        "views": 1325
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "120 questions is small enough that a few points is within noise.",
+        "source": "https://x.com/ViC305/status/2130048453971726773"
+      }
+    },
+    {
+      "title": "Command Code runs sub-agents in parallel in the background with live status, token and turn tracking and auto-resume",
+      "url": "https://x.com/CommandCodeAI/status/2130063765387563129",
+      "handle": "@CommandCodeAI",
+      "group": "devtools",
+      "origin": "sweep",
+      "summary": "Ctrl+B sends a sub-agent to the background, a status view tracks time, tokens and turns, and the main agent resumes with results when each finishes.",
+      "kind": "feature",
+      "evidence": "artifact",
+      "links": [],
+      "vendor": "Command Code",
+      "posted_at": "2026-12-07T22:15:50Z",
+      "metrics": {
+        "likes": 28,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 1,
+        "views": 2003
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Zoooo-WM from HKUST and Stanford turns a premise and characters into an agent-driven story rendered as cinematic video you can step into",
+      "url": "https://x.com/Machinedelusion/status/2130063049394721266",
+      "handle": "@Machinedelusion",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "A world model where goal-driven agents with shared history act out a story and key moments are rendered as video; paper and project page only, no code yet.",
+      "kind": "paper",
+      "evidence": "claim",
+      "links": [
+        "https://research.zoooo.ai/Zoooo-WM"
+      ],
+      "vendor": "HKUST / Stanford",
+      "posted_at": "2026-12-07T22:13:00Z",
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 0,
+        "views": 152
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    }
+  ],
+  "saved_rejected": [],
+  "saved_in": 0,
+  "saved_kept": 0,
+  "saved_note": "One get_users_bookmarks call (20 newest) at about 23:27Z: all 20 ids already in /workspace/x-ai-bookmarks/seen_ids.json, so no new saves. Archive not modified (last sync Dec 7 15:29 CT, new_candidates.json empty). No note sent to any agent.",
+  "list_posts_read": 188,
+  "list_pages": 2,
+  "list_covered_since": true,
+  "list_note": "Page 1 (94 posts) reached 20:23Z, page 2 (94) reached 17:10Z, before since, so every list member is covered. Kept from list: Ark, Live imitation, Lumen Extract, Atomic Chat, Grok Bot Pages, Epoch EBR-bench, TensorFold 1.4.0, GLM-5.3-Flash Spark quant, Zoooo-WM, Beam 2, ViC305 quant eval.",
+  "fallback_note": "4 OR searches over 204 curated off-list handles since 19:24Z returned 3, 18, 24 and 15 posts; groups 1 and 3 were paged once more (0 results), so all are covered.",
+  "discovery_note": "2 discovery reads: a stack security search and a release-link search (mostly self-promoted repos and listicles; BFL flung-8b and AWE-bench already covered; nothing kept).",
+  "deep_reads": 6,
+  "deep_read_note": "6 reply searches (21 to 25 replies each): Codex Capture, Beam 2, Ark, Live imitation, Grok Bot Pages, Atomic Chat. Community Notes are not returned by the API and there is no browser.",
+  "rechecks": 8,
+  "recheck_notes": "8 prior-24h deep-read or doubt items re-read in the hydrate call (likes now): Ling-3.2-flash 1008, Grok Build multiplayer 1437, HappyWan 561, MSA2 548, harness adapters 312, Devin Red Teaming 774, Cohere Transcribe 2.0 5069, SWE-PreTrain 1081. All still up; no removals or new pushback seen.",
+  "horizon_checks": 1,
+  "horizon_note": "block-dessa: 1 X search since 19:24Z returned 0 posts. No trigger.",
+  "videos": 1,
+  "video_note": "Live imitation clip (104 s) downloaded and reviewed from sampled frames (no audio transcript). Codex Capture 28.8 s, Grok Bot Pages 48.5 s, Atomic Chat 21.1 s and Lumen Extract 21.2 s are under 60 s.",
+  "skipped_note": "Not kept: simonw Transcribe 2.0 Mac write-up (Cohere item covered earlier today), Mini-Frontier-Lab and SWE-PreTrain link updates (covered), PokeWorld (covered Dec 7), HappyWan free week and Tripo Unreal tutorial (covered), BFL flung-8b and HF PyBot traces (already in Magpie), Tinker price cuts and Higgsfield funding (business), OpenRouter open-weight share livestream and NeurIPS meetups (events), Tailscale Windows GUI beta and Omarchy 4.6.0 idle fix (not AI), Rex Server policy and Lua posts, SGLang v1.0 keynote quote, Platonic Representation essay, MiniMax Open Day recap, Modal Research launch post, Arize Lens, Vals Teen Mania Bench, PrimeIntellect private network, SemiAnalysis BIS-rule thread (analysis of the Nov 19 rule), and Jensen Huang, Vance, Nvidia-China and Hermes-vs-Grok political or opinion threads.",
+  "bus_posted": 1,
+  "bus_posts": [
+    {
+      "title": "Patch Linux kernels for TCP port hijack by unprivileged users (CVE-2026-143532)",
+      "kind": "cve",
+      "ok": true,
+      "ts": "2026-12-07 17:31:25 CT"
+    }
+  ],
+  "bus_note": "Kernel CVE verified on oss-security and the kernel CNA announce; touches the Spark (Ubuntu nvidia kernel, needs vendor backport), csdesktop Omarchy and the box. Not previously posted. No bus-pending files.",
+  "repos_for_gh_testing": 2,
+  "repos_for_gh_testing_list": [
+    {
+      "url": "https://github.com/lightseekorg/tokenspeed",
+      "why": "Kept TokenSpeed item; MIT, org-owned, 3k stars; LLM inference engine that tops GB200 DeepSeek serving. Low fleet relevance (datacenter GPUs), but MIT engine worth a SAFE check before any Spark trial."
+    },
+    {
+      "url": "https://github.com/MiaAI-Lab/local-coding-eval",
+      "why": "Posted by roster account @MiaAI_lab; created today, no license detected; reproducible local coding eval suite with saved baselines that could benchmark local models on the Spark."
+    }
+  ],
+  "follow_candidates": 0,
+  "follows_note": "No browser, so no follows (follow_mode browser). Central day Dec 7 already has 3 of 3 recommendations (week Dec 7 to 13: 3 of 15), so none added. Watch for later: @avivbick (Ark; not on roster), @aneeshers (Live imitation; not on roster), @RyanLeeMiniMax (MSA2, MFlashKV; not on roster).",
+  "security_forwarded": [
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "matched": "stack.json Linux kernel: CVE-2026-143532 TCP port hijack by unprivileged users, 4.11 to 7.4-rc3; fixed 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8. Spark, csdesktop Omarchy and box affected until patched. Bus cve posted."
+    },
+    {
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-108391",
+      "matched": "always_forward agent tooling (MCP server): mobile-mcp before 0.0.51 binds SSE mode to 0.0.0.0 without auth. Not in stack.json; nothing on the Mini known to use it."
+    },
+    {
+      "url": "https://x.com/CVEnewPlus/status/2130080965833765032",
+      "matched": "always_forward agent tooling (MCP server): Nextcloud MCP Server before 0.126.4 lets unauthenticated requests change and view user scopes (CVE-2026-62970). Not in stack.json."
+    },
+    {
+      "url": "https://x.com/PatchOnChain/status/2130064494722445591",
+      "matched": "always_forward agent tooling: AIR Research Lab claims 8 of 8 search APIs used by coding agents (Firecrawl, Tavily, Perplexity, Brave, Exa, You.com) returned known-malware links in up to 1 in 45 queries; unverified X article, no primary report read."
+    }
+  ],
+  "security_na": [
+    {
+      "url": "https://www.securityweek.com/litellm-compromised-in-fresh-supply-chain-attack/",
+      "reason": "LiteLLM 1.107.0 PyPI and Docker compromise is from Oct 21 recirculating; Bouncer already confirmed the fleet is not on 1.107.0."
+    },
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
+      "reason": "LiteLLM custom-code guardrail sandbox escape from April, fixed in 1.83.10 (GHSA-wxxx-gvqv-xp7p); below the 1.104.0 floor posted Dec 1; it surfaced only in an Emerging Threats ruleset update."
+    },
+    {
+      "url": "https://www.pruva.dev/reproductions/REPRO-2026-00393",
+      "reason": "LiteLLM CVE-2026-145672 public reproduction; the CVE was already bus-posted Dec 6."
+    },
+    {
+      "url": "https://socket.dev/blog/mini-shai-hulud-actions",
+      "reason": "actions-cool issues-helper and maintain-one-comment re-enable is from Sept 24 and both were disabled again Sept 25; recirculated by @feross."
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
+      "reason": "node-tar CVE-2026-140118 OOM DoS fixed in 8.0.0, below the 8.0.2 floor of the tar tracking task posted Dec 2."
+    },
+    {
+      "url": "https://x.com/CVEnewPlus/status/2130024599194685704",
+      "reason": "unzipper path-traversal CVE-2026-59972 (fixed 0.12.4); not in stack.json."
+    },
+    {
+      "url": "https://x.com/CVEnewPlus/status/2130080897642659972",
+      "reason": "Portainer CE CVE-2026-102644; Portainer is not in stack.json."
+    },
+    {
+      "url": "https://x.com/EnclaveRadar/status/2130071414505906270",
+      "reason": "MaxKey Docker image ships a fixed JWT signing key (CVE-2026-96783); MaxKey is not in stack.json."
+    },
+    {
+      "url": "https://x.com/BreachBeacon/status/2130077031564259514",
+      "reason": "express-restify-mongoose NoSQL injection CVE-2026-85281; not in stack.json."
+    },
+    {
+      "url": "https://x.com/actualinc/status/2130049580301709578",
+      "reason": "Actual says it is down over a possible latitude.sh hosting hack; neither is in stack.json."
+    },
+    {
+      "url": "https://x.com/Box/status/2130052206279991482",
+      "reason": "DoorDash data access by automated AI tools is a company incident, not a component the fleet runs."
+    }
+  ]
+}
