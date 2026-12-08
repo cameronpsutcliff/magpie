@@ -1,0 +1,394 @@
+{
+ "ran_at": "2026-12-08T11:20:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-08T03:25:00Z",
+ "queries": 9,
+ "calls": 16,
+ "items": [
+  {
+   "title": "Strata 0.2.29 adds Qwen's updated MTP draft layer, opt-in DFlash2 drafting and GSQ-RCO Qwen4-35B-A3B builds in the app",
+   "url": "https://x.com/coldniko/status/2130218230912544931",
+   "handle": "@coldniko",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The open local inference engine now ships Qwen's Dec 7 MTP file for Qwen4-35B-A3B, an opt-in DFlash2 drafter for RTX 20 series and newer, and 13.4 to 16.6 GB GSQ-RCO quants in the app, on NVIDIA for Windows and Linux. The release notes say default answers are unchanged (0 differences on 36 prompts) and an empty-answer bug on GSQ-RCO IQ3_XXS fell from 16 of 60 to 0 of 220.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Niko1221/Strata/releases/tag/v0.2.29",
+    "https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2"
+   ],
+   "vendor": "Strata (Niko1221)",
+   "posted_at": "2026-12-08T08:29:38Z",
+   "metrics": {
+    "likes": 406,
+    "reposts": 50,
+    "quotes": 18,
+    "replies": 37,
+    "views": 21984
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 2,000 tok/s headline needs opt-in speed flags and applies to C=1 file and JSON edits; a contributor reply puts stock defaults at about 417 to 520 tok/s median on mixed 1K to 32K prompts, and the greedy tune is no longer bit-exact to llama.cpp.",
+    "source": "https://x.com/i/status/2130258695548440703"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Users confirm it running on a 3060 12 GB and older cards, ask whether 2,000 tok/s is sustained or peak, and one reports a slowdown on dual Turing Quadros; the Mac build is not out yet.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Notion publishes an official setup guide that turns Notion into shared, durable context for any agent through the Notion MCP",
+   "url": "https://x.com/NotionHQ/status/2130144833054572839",
+   "handle": "@NotionHQ",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "A copy-paste page for agents walks them through connecting the Notion MCP, creating an Agent Operating Guide, adding custom instructions and a daily update loop, and saving existing memories and skills, so several agents read and write the same workspace. Version 0.0.7 is dated Dec 7.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://developers.notion.com/prompts/setup",
+    "https://developers.notion.com/prompts/setup/changelog"
+   ],
+   "vendor": "Notion",
+   "posted_at": "2026-12-08T03:37:59Z",
+   "metrics": {
+    "likes": 569,
+    "reposts": 33,
+    "quotes": 10,
+    "replies": 31,
+    "views": 71652
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier notes the page only starts a setup: later chats consult Notion only if you add the custom instructions it generates, and others ask how stale notes are handled.",
+    "source": "https://x.com/i/status/2130218784849850614"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers like one shared context for several agents; a few already run manual versions, one reports a 404 reading memories from another client, and many simply asked an assistant to set it up.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "OpenClaw adds Advisor, a background fork that audits long agent runs every 20 minutes and posts one short correction",
+   "url": "https://x.com/openclaw/status/2130143852715806732",
+   "handle": "@openclaw",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Advisor forks the running session, self-audits the work and nudges the agent back on course before a drifting run burns more time and tokens. The maintainer announcement says it checks in every 20 minutes and is aimed at long sessions.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://x.com/obviyus/status/2130139553390604729"
+   ],
+   "vendor": "OpenClaw",
+   "posted_at": "2026-12-08T03:34:05Z",
+   "metrics": {
+    "likes": 164,
+    "reposts": 8,
+    "quotes": 3,
+    "replies": 19,
+    "views": 32921
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No docs link or numbers on how much waste it catches; only a 24-second clip.",
+    "source": null
+   }
+  },
+  {
+   "title": "Artificial Analysis open-sources a 52-task office browser-use benchmark after top models saturated it",
+   "url": "https://x.com/ArtificialAnlys/status/2130226719311401195",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "On Excel, Word and PowerPoint for the web, driven only by screenshots, clicks and keystrokes, GPT-6 Astra, GPT-6.1 Terra and Claude Opus 5.5 at max settings score almost perfectly. Doing the same tasks through code tools scores about the same at roughly a half to a third of the cost, and none of the harder task designs they tried separated the top models fairly.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-08T09:03:22Z",
+   "metrics": {
+    "likes": 184,
+    "reposts": 11,
+    "quotes": 11,
+    "replies": 59,
+    "views": 22348
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post names no data or repo link for the released tasks.",
+    "source": null
+   }
+  },
+  {
+   "title": "TMin: an RL recipe that post-trains terminal agents on four workstation GPUs and matches TMax at a tenth of the compute",
+   "url": "https://x.com/_akhaliq/status/2130218129876041753",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "TMin trains on a small adaptive pool of learnable tasks; TMin-4B on four RTX 6000 Ada cards matches TMax-4B on TerminalBench-Lite and TerminalBench 2.1, and TMin-27B matches TMax-27B with one eighth of the GPUs. The authors use it to build a cheap model organism for studying reward hacking. Code is Apache-2.0.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/papers/2612.04874",
+    "https://github.com/joykirat18/Tmin"
+   ],
+   "vendor": "TMin authors",
+   "posted_at": "2026-12-08T08:29:14Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 10,
+    "views": 4844
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA's nanolize has agents rewrite repositories into compact, behavior-checked versions, cutting code tokens 45% on average",
+   "url": "https://x.com/_akhaliq/status/2130216943160561718",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "An agent rewrites a repository from a behavioral spec while frozen tests and baseline outputs from the original act as checks. Across nine repos including Detectron2 the rewrites are 45.3% smaller in tokens and pass all 715 behavior checks, which lowers the token cost for coding agents that later work in them. Code is Apache-2.0 under NVlabs.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/papers/2612.10354",
+    "https://github.com/NVlabs/nanolize"
+   ],
+   "vendor": "NVIDIA (NVlabs)",
+   "posted_at": "2026-12-08T08:24:31Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 3,
+    "views": 4502
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Inference Optimization Playbook refresh: 148 tested hypotheses for local inference on 1 to 4 RTX 3090s, with negative results and an agent skill",
+   "url": "https://x.com/superalesha/status/2130255494497329484",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An MIT field notebook logs the verdict, numbers and test conditions for each tuning idea across 8 model cases and engines including Strata, llama.cpp, exllamav3 and vLLM. Examples include Ling-3.2-air 32K prefill rising from 2,230 to 5,439 tok/s on four cards, and it ships a SKILL.md so coding agents can check whether an idea was already tried.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/alesha-pro/inference-optimization-playbook"
+   ],
+   "vendor": "Alexey Fateev",
+   "posted_at": "2026-12-08T10:57:42Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 3,
+    "views": 880
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-author, self-reported measurements on one rig.",
+    "source": null
+   }
+  },
+  {
+   "title": "Kindling AI tessera serves Hy4-flash on one 256 GB Mac Studio at 105 tok/s for code, with a 1M-context needle test",
+   "url": "https://x.com/bertholomusai/status/2130167415560687990",
+   "handle": "@bertholomusai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The tessera engine reports 105 tok/s in one chat and 145 tok/s total across 8 chats, a 27.7x decode gain from a Metal 4 tuning pass, and a needle found at 1,039,180 tokens, using 94.5 GB at boot. The recipe and weights are posted in the thread.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Kindling AI",
+   "posted_at": "2026-12-08T05:07:43Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 3,
+    "views": 612
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-reported numbers; the recipe link sits in a reply that was not read.",
+    "source": null
+   }
+  },
+  {
+   "title": "LiteLLM passes rerank instructions to Fireworks and supports dedicated Fireworks reranker deployments",
+   "url": "https://x.com/LiteLLM/status/2130200190917411175",
+   "handle": "@LiteLLM",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Two merged PRs let apps and agents behind the LiteLLM gateway tell the Fireworks reranker what to prioritize, sent as its task field, and route to a team's dedicated Fireworks reranker deployment.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/BerriAI/litellm/pull/56900",
+    "https://github.com/BerriAI/litellm/pull/56892"
+   ],
+   "vendor": "LiteLLM (BerriAI)",
+   "posted_at": "2026-12-08T07:17:57Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 431
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Fireworks offers free fine-tuning of Inkling 2 Small and GLM-5.3-Flash through Jan 7, driven from a coding agent",
+   "url": "https://x.com/FireworksAI_HQ/status/2130226141134762394",
+   "handle": "@FireworksAI_HQ",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Training SDK 1.2.44 adds training skills so a coding agent can set up and run the job. Fireworks reports that training GLM-5.3-Flash on two agent skills kept the same eval scores with the skill files removed from the prompt, cutting estimated serving cost by up to 51%.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "http://fireworks.com/blog/train-inkling-2-small-and-glm-5.3-flash-for-free"
+   ],
+   "vendor": "Fireworks AI",
+   "posted_at": "2026-12-08T09:01:04Z",
+   "metrics": {
+    "likes": 179,
+    "reposts": 12,
+    "quotes": 6,
+    "replies": 14,
+    "views": 8630
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor-reported result with no eval details; the blog link returned HTTP 500 and the fireworks.ai path a 404 when fetched.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "One get_users_bookmarks call (20 newest) at about 11:24Z: all 20 ids already in /workspace/x-ai-bookmarks/seen_ids.json (archive last updated Dec 7 CT), so no new saves. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 195,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached only 04:57Z, so page 2 (97 posts) was read and reached 23:25Z, before since 03:25Z: every list member is covered. 87 non-reply posts since 03:25Z. Kept from list: Strata 0.2.29, Notion agent setup, OpenClaw Advisor, Inference Optimization Playbook, tessera Hy4-flash, LiteLLM reranker.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 03:25Z returned 3, 16, 25 and 15 posts. Group 3 hit the 25 cap at 06:44Z, so one end_time-bounded rerun for 03:25Z to 06:44Z returned 15 more; all groups covered.",
+ "discovery_note": "2 discovery reads: a stack security search (HashiCorp, mcp-server-git and NHN recirculating; Socket Mops Stealer report new) and a release-link search (mostly small self-promoted repos and 'uncensored AI' bait; nothing kept).",
+ "deep_reads": 2,
+ "deep_read_note": "Strata 0.2.29 (406 likes): 25 replies. Notion setup guide (569 likes): 25 replies. @addyosmani article post (1,093 likes) was resolved with one read: an essay titled 'Good writing, with or without an agent', opinion, not kept.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read items re-read in the hydrate call (likes now): abc claim 19562, Feynman-0 Flash 580, Ling-3.2-flash 1474, HappyWan 666, MSA2 888, HF harness adapters 428, Devin Red Teaming 984, Transcribe 2.0 6885. All still up; no removals or Community Notes returned (notes_via_api false).",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 03:25Z returned 0 posts; block.xyz/dessa still shows a waitlist and no weights, API or paper. No trigger.",
+ "videos": 0,
+ "video_note": "No kept deep-read item had a clip over 60 s (Strata and Notion posts have no video; OpenClaw Advisor clip 24 s, Artificial Analysis 11 s, TMin 42 s). BLIP-3D clip (97 s) is on an item already covered Dec 7.",
+ "skipped_note": "Skipped as already covered: BLIP-3D (Dec 7), Vernier, Kimi safety monitors, llama.cpp MoE streaming, Microsoft FreeHand, Cohere Transcribe 2.0, Ling-3.2-flash, MSA2, Copilot CLI harness leaderboard. Skipped as teaser, opinion or business: @thsottiaux 'big' (3,300 likes, no content), Gemini nano-banana-3 quota-catalog sighting (rumor), @MiaAI_lab GLM 5.3 Flash Spark recipe teaser, otter-alpha and Tinsel Alpha stealth-model guesses, SemiAnalysis looped-transformer explainer, MiniMax M4 partner note, Higgsfield run rate, T3 Code usage share and thread-groups nightly, DeepSeek V5 leak (debunked as a unit-test screenshot by @superalesha), Antseed Colony tester call, AWS agent-action check preview (5-like post linking only an X article; not verified), HiDream-O1-Video-1.1 leaderboard (model from Nov 25), California AI bill reposts (no document), Nvidia ballroom politics.",
+ "bus_posted": false,
+ "bus_posts": 0,
+ "bus_note": "No new verified CVE or tool break in a stack.json component this window. Socket's Mops Stealer report is verified on socket.dev (Dec 7) but it uses Windows lure downloads, GitHub has already removed the accounts, and nothing suggests the fleet ran one, so it is forwarded only.",
+ "bus_titles": [],
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/Niko1221/Strata",
+   "why": "Strata 0.2.29 adds DFlash2 and GSQ-RCO Qwen4 builds; MIT but user-owned (about 57k stars), so not a trusted org. Worth a SAFE check before running it on the Spark or csdesktop."
+  },
+  {
+   "url": "https://github.com/alesha-pro/inference-optimization-playbook",
+   "why": "MIT, user-owned (163 stars) playbook with a SKILL.md meant to be loaded by coding agents; check the skill before any agent loads it."
+  },
+  {
+   "url": "https://github.com/joykirat18/Tmin",
+   "why": "TMin terminal-agent RL recipe; Apache-2.0 (not MIT) and user-owned, 6 stars."
+  }
+ ],
+ "follow_candidates": 3,
+ "follows_note": "No browser, so no follows (follow_mode browser). Central day Dec 8 had 0 of 3 used and week Dec 7 to 13 had 3 of 15, so 3 recommendations logged in inbox/x-follows.json: @LiteLLM, @code, @BAAIBeijing (each 4 kept sweep items in 30 days, no doubt 2+, first-hand official accounts).",
+ "security_forwarded": [
+  {
+   "url": "https://socket.dev/blog/github-mops-stealer",
+   "matched": "always_forward supply chain (GitHub): Socket (Dec 7) mapped 3,560+ malicious GitHub repos across 350+ accounts with fake stars, forks and hourly commits, whose Pages sites hand out password-protected win64 ZIPs that install Mops Stealer; it takes browser credentials, wallets, VPN and server logins and AI coding tool config folders. GitHub has deleted the accounts. Windows only; relevant to csdesktop hygiene. Seen via https://x.com/SocketSecurity/status/2130155823653666952."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/superalesha/status/2130144916252623017",
+   "reason": "NHN Cloud national AI data center breach via an Nvidia GPU driver container escape; already verified against the NVIDIA bulletin and forwarded in the 2026-12-07T03:23Z sweep."
+  },
+  {
+   "url": "https://x.com/KostyaAI/status/2130225089111076937",
+   "reason": "mcp-server-git and MCP reference servers advisory batch (fixed 2026.12.5); already forwarded in the 2026-12-06T11:25Z sweep."
+  },
+  {
+   "url": "https://x.com/i/status/2130254692378644637",
+   "reason": "HashiCorp CI bot-account breach recirculating; already verified (HCSEC-2026-64) and forwarded 2026-12-07T19:24Z."
+  },
+  {
+   "url": "https://x.com/i/status/2130146242428534983",
+   "reason": "Microsoft Exchange OWA zero-day; no Exchange in the fleet."
+  },
+  {
+   "url": "https://x.com/i/status/2130229395998577010",
+   "reason": "PHP2Shell and GitLab RCE follow-up; PHP and GitLab are in checked_not_present."
+  },
+  {
+   "url": "https://x.com/i/status/2130235798305812738",
+   "reason": "Fake-client screen-share lure that hands developers a malicious repo; social engineering with no named package or CVE."
+  }
+ ]
+}
