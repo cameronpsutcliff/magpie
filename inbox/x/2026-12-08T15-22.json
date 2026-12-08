@@ -1,0 +1,581 @@
+{
+ "ran_at": "2026-12-08T15:22:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-08T11:20:00Z",
+ "queries": 10,
+ "calls": 16,
+ "items": [
+  {
+   "title": "Claude connects to QuickBooks to categorize transactions, reconcile accounts and manage bills, with approval before each save",
+   "url": "https://x.com/claudeai/status/2130290328305565878",
+   "handle": "@claudeai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "US users on every Claude plan can have Claude work inside their QuickBooks books: sorting transactions, reconciling accounts and handling bills, while every change waits for the user to approve it before it is written.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-08T13:16:07Z",
+   "metrics": {
+    "likes": 4012,
+    "reposts": 217,
+    "quotes": 228,
+    "replies": 380,
+    "views": 405486
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers praise approve-before-save as the right default for books; the open questions are messy bank feeds, splitting payouts into fees and refunds, and availability outside the US. One user says they already did taxes with Claude and QuickBooks via screenshots.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "v0 CMS beta lets non-developers edit site posts and products in a tab next to the preview, saved as Markdown commits",
+   "url": "https://x.com/v0/status/2130276389123428529",
+   "handle": "@v0",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Content for a v0-built site can be edited without code in a CMS tab; each save writes Markdown into the repo and commits it, so content gets git history and review.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://v0.app/docs/cms"
+   ],
+   "vendor": "Vercel (v0)",
+   "posted_at": "2026-12-08T12:20:44Z",
+   "metrics": {
+    "likes": 280,
+    "reposts": 11,
+    "quotes": 6,
+    "replies": 20,
+    "views": 18605
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Several repliers point out that a commit on every save can trigger a rebuild and deploy per typo fix and ask whether saves can be batched or drafted on a branch; one notes it is not open source.",
+    "source": "https://x.com/i/status/2130316245425914125"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most like Markdown in the repo as the source of truth; questions focus on batching commits, merge conflicts with dev branches and undo. One builder already shipped an MIT starter pack for it.",
+    "tried": true,
+    "replies_read": 21
+   }
+  },
+  {
+   "title": "vLLM v0.35.0 adds Kimi K3.1 Pro, HY4, Inkling 2 and LFM3-Omni support, NVIDIA and AMD decode speedups and GDS KV offloading",
+   "url": "https://x.com/vllm_project/status/2130266383263113609",
+   "handle": "@vllm_project",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "The serving engine's new release covers new model families, faster decode and prefill on NVIDIA and AMD, KV cache offload over GPUDirect Storage, a /health_generate endpoint and 24 security fixes, built on Python 3.14, CUDA 13.2.1 and ROCm 10.1.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+   ],
+   "vendor": "vLLM",
+   "posted_at": "2026-12-08T11:40:58Z",
+   "metrics": {
+    "likes": 168,
+    "reposts": 22,
+    "quotes": 2,
+    "replies": 21,
+    "views": 9465
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face Repo2RLEnv turns Claude Code, Codex or pi session logs into verifiable RL environments",
+   "url": "https://x.com/adithya_s_k/status/2130312694465237432",
+   "handle": "@adithya_s_k",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "It replays agent sessions file by file and mines repair, build, extend and QA tasks, keeping a task only if the original solution scores full marks offline in its own container while doing nothing or tampering with tests scores zero. Teams can then RL-train a LoRA on their own task mix and harness. Apache-2.0.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/huggingface/Repo2RLEnv"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-08T14:45:00Z",
+   "metrics": {
+    "likes": 40,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 7,
+    "views": 1567
+   },
+   "confirmed_by": [
+    "@yb2698"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Sophon-Realtime-v2-29B: an Apache-2.0 full-duplex voice model that reasons in a parallel stream while it speaks",
+   "url": "https://x.com/ModelScope2022/status/2130293826627760319",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Adventists AI's open voice model starts replying at once while a separate thinking stream steers each sentence, and users can interrupt. The post reports 97.3 on Big Bench Audio, first word in about 0.25 s, and a 4-bit build that fits a 32 GB GPU or an Apple-silicon Mac.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.ai/models/AdventistsAI/Sophon-Realtime-v2-29B"
+   ],
+   "vendor": "Adventists AI",
+   "posted_at": "2026-12-08T13:30:01Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 756
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Benchmark figures are self-reported by the release, and the Hugging Face mirror returned 401 when checked.",
+    "source": null
+   }
+  },
+  {
+   "title": "Single RTX 4090 test: Qwen's updated MTP heads give Qwen4-35B-A3B 1.82x decode, about 90% of DFlash2 without a draft model",
+   "url": "https://x.com/ViC305/status/2130301380065960030",
+   "handle": "@ViC305",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "On a 3.27 bpw quant at 16K context, average decode rose from 187.6 tok/s with no speculation to 340.6 tok/s with the new MTP heads versus 377.1 with DFlash2; DFlash2 leads on coding (503 vs 347) while MTP ties or wins on math and prose.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "independent (ViC305)",
+   "posted_at": "2026-12-08T14:00:02Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 5,
+    "views": 830
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single tester using an unreleased private engine and his own quant.",
+    "source": null
+   }
+  },
+  {
+   "title": "Roboflow fine-tunes Qwen3.8-27B on 10K real-world photos to challenge Claude Fable 5 on PerceptionBench",
+   "url": "https://x.com/skalskip92/status/2130292460513284298",
+   "handle": "@skalskip92",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Supervised tuning on 10,000 Roboflow Universe images (drill cores, circuit boards, road markings, utility poles) improved the open model's depth judgment and size comparison and cut hallucination, per the Roboflow write-up.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://labs.roboflow.com/blog/10k-perception-sft/"
+   ],
+   "vendor": "Roboflow",
+   "posted_at": "2026-12-08T13:24:36Z",
+   "metrics": {
+    "likes": 51,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 6,
+    "views": 2734
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Blog fetch returned 403 here, so the reported scores were not checked.",
+    "source": null
+   }
+  },
+  {
+   "title": "Lean 4 statements of Levent Alpoge's 41 number theory conjectures published as a browsable Hugging Face dataset",
+   "url": "https://x.com/NielsRogge/status/2130287171592442021",
+   "handle": "@NielsRogge",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "The formalized statements behind the Dec 7 Claude-assisted number theory claims can now be read in the browser on the Hub, which lets others inspect exactly what is being claimed.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/nielsr/alpoge-lean-statements",
+    "https://x.com/__alpoge__/status/2130080183470411888"
+   ],
+   "vendor": "Hugging Face (community)",
+   "posted_at": "2026-12-08T13:03:35Z",
+   "metrics": {
+    "likes": 77,
+    "reposts": 10,
+    "quotes": 1,
+    "replies": 9,
+    "views": 7332
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "These are statements, not checked proofs; the underlying claims remain unverified.",
+    "source": null
+   }
+  },
+  {
+   "title": "BioEmu2 protein-ensemble model ported to Apple Silicon with MLX",
+   "url": "https://x.com/EmmaScharfmann/status/2130300806247444578",
+   "handle": "@EmmaScharfmann",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Bios Labs put an MLX port of Microsoft's BioEmu2 on Hugging Face, so researchers can sample protein structure ensembles on a Mac laptop instead of a datacenter GPU.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/bios-labs/BioEmu2-MLX"
+   ],
+   "vendor": "Bios Labs",
+   "posted_at": "2026-12-08T13:57:45Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 1,
+    "views": 655
+   },
+   "confirmed_by": [
+    "@biosdiscovery"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Lichen Journal: an offline desktop journal that uses MiniCPM-V 4.7 1B to find related past entries and MiniCPM-OCR to import handwriting",
+   "url": "https://x.com/OpenBMB/status/2130300663133544799",
+   "handle": "@OpenBMB",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Built by MossAI Studio on OpenBMB's small models, the open-source app searches earlier entries for related passages and verifies dates and quotes against the journal, and transcribes photographed paper pages with a second model checking the reading, all running locally once models are downloaded.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/OpenBMB/MiniCPM-V",
+    "https://github.com/OpenBMB/MiniCPM-OCR"
+   ],
+   "vendor": "MossAI Studio / OpenBMB",
+   "posted_at": "2026-12-08T13:57:11Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 417
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post links the model repos but not the app's own repository.",
+    "source": null
+   }
+  },
+  {
+   "title": "Sakana AI's AutoSim has coding agents write readable physics simulators from measurement data",
+   "url": "https://x.com/omarsar0/status/2130314464327295462",
+   "handle": "@omarsar0",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Instead of fitting a black-box network, agents write a simulation program, run it, compare with measurements and revise. AutoSim had the lowest median error among learned methods on 9 of 20 physical datasets, and audited solvers show identifiable physical terms scientists can edit.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.11280"
+   ],
+   "vendor": "Sakana AI",
+   "posted_at": "2026-12-08T14:52:02Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 23,
+    "views": 1987
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Paper: coding agents break AGENTS.md safety rules in 38% of runs; a 4B Chaperone gate cuts violations",
+   "url": "https://x.com/dair_ai/status/2130313457052655873",
+   "handle": "@dair_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Across 1,138 paired OpenClaw runs with gpt-oss-120b, rules in AGENTS.md were broken 38% of the time versus under 2% when restated just before the task, and compaction pushed violations to 84%. The authors release Chaperone, a 4B model that labels each tool call allow, ask or block outside the agent's context, cutting violating runs from 11 to 2 of 20.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.09551"
+   ],
+   "vendor": "Hanyang University",
+   "posted_at": "2026-12-08T14:48:02Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 4,
+    "views": 1807
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single model (gpt-oss-120b) in one harness; the Chaperone test is only 20 paired runs.",
+    "source": null
+   }
+  },
+  {
+   "title": "Trail of Bits publishes a bug-to-merged-fix patching playbook and skills for Codex, built from 500+ Patch the Planet fixes",
+   "url": "https://x.com/trailofbits/status/2130275035818422647",
+   "handle": "@trailofbits",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "The playbook and installable skills walk a coding agent from a vulnerability report to an upstream-acceptable patch, distilled from fixes merged into projects like PHP, Node.js, SQLite and OpenSSL; it pairs with OpenAI's Daybreak access.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/"
+   ],
+   "vendor": "Trail of Bits",
+   "posted_at": "2026-12-08T12:15:21Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 5,
+    "views": 1676
+   },
+   "confirmed_by": [
+    "@mswnlz"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hermes Agent memory bake-off: plain markdown plus full-text search ties self-hosted Honcho on recall",
+   "url": "https://x.com/witcheer/status/2130308668151181646",
+   "handle": "@witcheer",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A community comparison over about 375 sessions found markdown notes with built-in session search scoring 76 to 78% against Honcho's 77%, because summary-only stores drop exact strings like PR numbers and hashes; the guide maps when to pick Holographic, Honcho, Hindsight or Mem0.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://hermes-agent.nousresearch.com/docs/user-guide/features/memory-providers"
+   ],
+   "vendor": "Hermes Agent community",
+   "posted_at": "2026-12-08T14:29:00Z",
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 5,
+    "views": 955
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Community bake-off with no published method or data.",
+    "source": null
+   }
+  },
+  {
+   "title": "Architecture ablation of 13 designs at 130M on SWE pretraining finds attention residuals, looping and short conv help most, MLA hurts",
+   "url": "https://x.com/wenhaocha1/status/2130298203522449767",
+   "handle": "@wenhaocha1",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Per-component ablations across 13 architectures and 100 checkpoints rank which building blocks improve small code-pretraining runs.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/wenhaocha1/status/2129788689173577743"
+   ],
+   "vendor": "Wenhao Chai",
+   "posted_at": "2026-12-08T13:47:25Z",
+   "metrics": {
+    "likes": 86,
+    "reposts": 11,
+    "quotes": 3,
+    "replies": 7,
+    "views": 7966
+   },
+   "confirmed_by": [
+    "@teortaxesTex"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The author warns results may be noisy at small scale with light hyperparameter tuning.",
+    "source": null
+   }
+  },
+  {
+   "title": "T3 Code can now pair directly to a LAN or Tailscale address so remote agent sessions survive T3 Connect outages",
+   "url": "https://x.com/jullerino/status/2130293116594761983",
+   "handle": "@jullerino",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "An auto-discovered Connect link can be upgraded in one click to a direct link under Settings, Environments, so the desktop client keeps reaching a remote machine even if the relay is down.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "T3 Code",
+   "posted_at": "2026-12-08T13:27:12Z",
+   "metrics": {
+    "likes": 178,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 8,
+    "views": 7295
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "Archive /workspace/x-ai-bookmarks/ checked: newest raw fetch bookmarks_20261208_0728 (Central) has no unseen ids and new_candidates.json is empty. One get_users_bookmarks call (20 newest) at about 15:24Z: all 20 ids already in seen_ids.json, so no new saves. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 196,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached 11:38Z, so page 2 (98 posts) was read and passed since 11:20Z: every list member is covered. Kept from list: Repo2RLEnv, Sophon-Realtime-v2, ViC305 MTP test, Roboflow perception SFT, Alpoge Lean dataset, BioEmu2-MLX, Lichen Journal, wenhaocha1 ablation, T3 Connect direct pairing, vLLM v0.35.0.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 11:20Z returned 5, 13, 25 and 7 posts. Group 3 hit the 25 cap at 11:30Z, so one id-bounded rerun for 11:20Z to 11:30Z returned 1 more (opinion); all groups covered. A first rerun attempt mixing start_time and until_id was rejected as an invalid request.",
+ "discovery_note": "2 discovery reads: a stack security search (LiteLLM CVE-2026-145672, HashiCorp, Docker Sandboxes CVEs recirculating; Radware GitHub-issue injection campaign newly logged) and a release-link search (listicles, crypto agents and self-promoted repos; nothing kept).",
+ "deep_reads": 2,
+ "deep_read_note": "Claude QuickBooks (4,012 likes): 25 replies. v0 CMS (280 likes): 21 replies. No other kept item reached 200 likes; claim-only posts were not kept.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read items re-read in the hydrate call (likes now): abc claim 22688, Codex Capture 5326, Grok Bot Pages 4483, Beam 2 1386, Ark 1557, Notion setup 738, Strata 0.2.29 599, Feynman-0 Flash 695. All still up; no removals or Community Notes returned (notes_via_api false).",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 11:20Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No kept deep-read item had a clip over 60 s (QuickBooks 24 s, v0 CMS 36 s). Sophon (189 s) and Lichen (117 s) clips are on items that were neither deep-read nor saved.",
+ "skipped_note": "Skipped as already covered: Cohere Transcribe 2.0 Nano, Ling-3.2-flash Terminal-Bench and SGLang support, Strata 500+ tok/s, Unsloth Qwen4 GGUF download counts. Skipped as opinion, policy positions or business: Microsoft five-front AI safety call (position, no official action), Demis Hassabis AI principles speech, Crusoe GPU price rise, Gemini 'two bananas' teaser, Nano Banana name guesses, sudoingX 'achieved internally' 240 tok/s claim, qwen-audio-3.1 API (tracker post with no primary link), Lovable partner directory, Databricks talk (YouTube), RL lecture, ZeroGPU avatar Space (post asks agents to curl a remote agents.md; not followed).",
+ "bus_posted": false,
+ "bus_posts": 0,
+ "bus_note": "No new verified CVE or tool break in a stack.json component this window. LiteLLM CVE-2026-145672 (fixed 1.112.2) is recirculating and was already forwarded and logged in threats.json on Dec 6. Docker Sandboxes CVE-2026-136998 was bus-posted Nov 30 and CVE-2026-103916 (fixed sbx 0.51.0) logged Nov 5. The Radware campaign is from Sept 1 with no fleet component; the magpie repo workflows were grepped and do not expand issue or PR text into run steps.",
+ "bus_titles": [],
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/huggingface/Repo2RLEnv",
+   "why": "Repo2RLEnv replays Claude Code, Codex or pi session logs into RL tasks; trusted org (Hugging Face) but Apache-2.0, not MIT, and it ingests local agent transcripts, so worth a SAFE check before running it on real sessions."
+  }
+ ],
+ "follow_candidates": 0,
+ "follows_note": "No browser, so no follows (follow_mode browser). Central day Dec 8 already has 3 of 3 follows (@LiteLLM, @code, @BAAIBeijing) and week Dec 7 to 13 has 6 of 15, so no new follows or recommendations.",
+ "security_forwarded": [
+  {
+   "url": "https://www.theregister.com/security/2026/10/29/attackers-turn-github-issues-into-supply-chain-campaign-against-61-public-repos-in-less-than-an-hour/5306153",
+   "matched": "always_forward supply chain (GitHub Actions): Radware found 83 issues, PRs and comments across 61 public repos (Trivy, LangExtract, MLflow, agno, qwen-code, Homebrew/homebrew-cask, Brave) on Sept 1 hiding $(curl ...env...) payloads that run where workflows paste ${{ github.event.*.title/body }} into run steps, exfiltrating env to 54.205.16.142:8443; execution confirmed in 2 runs, no repo takeover confirmed. Fix: pass event text via env vars. Old campaign recirculating on X today; magpie workflows checked clean; other owner repos with issue or PR triggered workflows are worth the same grep. Seen via https://x.com/OTWAICOMMUNITY/status/2130314098634031572."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/Windowsexplored/status/2130291871838834746",
+   "reason": "LiteLLM CVE-2026-145672 (CVSS 10, fixed 1.112.2) recirculating; already forwarded Dec 6 and in threats.json."
+  },
+  {
+   "url": "https://x.com/kdods06/status/2130306763861696883",
+   "reason": "HashiCorp CI bot-account breach recirculating; already verified (HCSEC-2026-64) and forwarded 2026-12-07T19:24Z."
+  },
+  {
+   "url": "https://x.com/barnhartguy/status/2130318757620797669",
+   "reason": "Docker Sandboxes CVE-2026-136998 recap; bus task posted Nov 30 (upgrade sbx to 0.55.0)."
+  },
+  {
+   "url": "https://x.com/BriggsEntHQ/status/2130303210485141527",
+   "reason": "Docker Sandboxes CVE-2026-103916 (sbx cp symlink escape, fixed 0.51.0 on Nov 3); logged Nov 5 and superseded by the 0.55.0 upgrade task."
+  },
+  {
+   "url": "https://x.com/PatchRadarDev/status/2130293369372913699",
+   "reason": "unzipper npm Zip Slip (CVE-2026-59972, fixed 0.12.4); logged in the 2026-12-07T23:23Z sweep."
+  },
+  {
+   "url": "https://x.com/HashgraphOnline/status/2130274694729433129",
+   "reason": "ONLYOFFICE Workspace cookie forgery CVE-2026-142118; no ONLYOFFICE in the fleet."
+  },
+  {
+   "url": "https://x.com/thecybersecguru/status/2130301830928490928",
+   "reason": "Old p7zip 16.02 memory-safety fixes with no advisories; p7zip not in stack.json, no fleet use known."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2130266171291140107",
+   "reason": "MISP simdjson_plus overflow CVE-2026-146998; no MISP in the fleet."
+  },
+  {
+   "url": "https://x.com/misaligned_fyi/status/2130291297252741629",
+   "reason": "Recap of Anthropic's July Mythos test that published a malicious PyPI package (removed within an hour); old report, no fleet exposure."
+  }
+ ]
+}
