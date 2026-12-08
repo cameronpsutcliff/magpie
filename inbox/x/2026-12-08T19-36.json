@@ -1,0 +1,1071 @@
+{
+ "ran_at": "2026-12-08T19:36:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-08T15:22:00Z",
+ "queries": 13,
+ "calls": 26,
+ "items": [
+  {
+   "title": "Google releases Nano Banana 3 with layered SVG output, masks, transparent backgrounds and up to 8K upscaling",
+   "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+   "handle": "@GoogleDeepMind",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Google's new image model treats generation as an editing workflow: isolate objects, split scenes into 3 to 6 layers, export transparent PNGs or layered SVG, and pin exact hex colors and fonts. It is live in the Gemini app, AI Studio and the Gemini API at the Nano Banana 2.1 price (from $0.034 per 1K image), and on fal and Replicate.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://aistudio.google.com/learn/visual-perception-with-nano-banana-3",
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://fal.ai/models/google/nano-banana-3"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-08T17:02:42Z",
+   "metrics": {
+    "likes": 13826,
+    "reposts": 1044,
+    "quotes": 892,
+    "replies": 397,
+    "views": 936777
+   },
+   "confirmed_by": [
+    "@OfficialLoganK",
+    "@GoogleAIStudio",
+    "@GeminiApp",
+    "@demishassabis",
+    "@koraykv",
+    "@sundarpichai",
+    "@GoogleAI",
+    "@_philschmid",
+    "@fal",
+    "@_mohansolo",
+    "@replicate",
+    "@aitrackerbot",
+    "@MiaAI_lab",
+    "@thecsguy"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are mostly excitement and Photoshop comparisons; a brand designer singles out hex color and font control, and one user reports the app labels the model Banana 3 while Gemini itself says Banana 2. No one posted a hands-on comparison.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Meta releases Muse Ember 1.1, its efficient-tier model, at about half the cost per task of Ember 1.0",
+   "url": "https://x.com/AIatMeta/status/2130332900449001661",
+   "handle": "@AIatMeta",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Muse Ember 1.1 is aimed at subagent work under a larger planner model. Artificial Analysis scores it 41 on its Intelligence Index (up 5), it debuts #27 in Arena's Agent index at $0.03 median cost per task and tops Vals' legal benchmark; API price is $0.07/$0.35 per million tokens after a free week, also in OpenCode.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://research.meta.ai/blog/muse-ember-1-1"
+   ],
+   "vendor": "Meta",
+   "posted_at": "2026-12-08T16:05:17Z",
+   "metrics": {
+    "likes": 1790,
+    "reposts": 142,
+    "quotes": 86,
+    "replies": 128,
+    "views": 85120
+   },
+   "confirmed_by": [
+    "@ArtificialAnlys",
+    "@arena",
+    "@ValsAI",
+    "@opencode",
+    "@Box",
+    "@aitrackerbot",
+    "@MooncastOnline"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Builders like the price for background subagents; one reports about 400 tok/s on the Meta API and several point to free access via OpenRouter and OpenCode. Recurring ask: release open weights alongside the API; one asks for consistency numbers over repeated runs rather than peak scores.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Claude Managed Agents and Claude Tag add Workload Authorization Grants so agents get their own scoped identity",
+   "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "WAG, built on OAuth, lets an agent authenticate to enterprise systems with its own short-lived, scoped credentials instead of borrowing a user's, so admins can audit and revoke per agent. It is in beta in Claude Managed Agents and Claude Tag; the spec is proposed as an IETF draft co-authored with Defakto, Okta, OpenAI and Ping Identity.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.com/resources/articles/workload-authorization-grant"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-08T17:50:23Z",
+   "metrics": {
+    "likes": 1073,
+    "reposts": 76,
+    "quotes": 42,
+    "replies": 71,
+    "views": 96669
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers note WAG is a proposed IETF draft, not yet a ratified standard, and one argues per-agent identity widens what a misbehaving agent can do.",
+    "source": "https://x.com/ClaudeDevs/status/2130359349377986909"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Security-minded repliers welcome per-agent identity over shared keys; a vocal minority calls it a bad idea, and several replies are off-topic account complaints.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Anthropic publishes agent harness anti-patterns that limit Claude, plus a skill to find and fix them",
+   "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "A claude.dev post lists harness habits that hold agents back, such as stacked instruction files and over-wrapped tool calls, and ships a skill that audits an existing harness. Useful for anyone running Claude Code or custom agent loops.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-08T19:04:11Z",
+   "metrics": {
+    "likes": 876,
+    "reposts": 54,
+    "quotes": 18,
+    "replies": 75,
+    "views": 54862
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Practitioners add their own examples (instruction files with contradictory stacked rules, a second checker model raising cost about 89% with no accuracy gain) and point to Claude Code's audit commands; many replies are off-topic demands for new models.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "PhD student uses Claude to find a new dwarf planet candidate in public telescope data",
+   "url": "https://x.com/AnthropicAI/status/2130380794904317956",
+   "handle": "@AnthropicAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Nolan Koblischke (University of Toronto) used Claude to write the search and stacking code that surfaced a bright trans-Neptunian dwarf planet candidate in public survey data. Anthropic's write-up explains the method, and the data being public lets others check it.",
+   "kind": "demo",
+   "evidence": "measured",
+   "links": [
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-08T19:15:36Z",
+   "metrics": {
+    "likes": 1189,
+    "reposts": 124,
+    "quotes": 60,
+    "replies": 110,
+    "views": 54628
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly awe and naming jokes; one reply notes an MIT team independently found the same object in the same public data, which supports the result. Several spam replies promote a governance token vote.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "T3 Code lets users hot-swap its frontend for a custom UI built by their own agent",
+   "url": "https://x.com/jullerino/status/2130342514599264324",
+   "handle": "@jullerino",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The open-source T3 Code client can now load a custom frontend against your real environment, so contributors can test UI changes or users can have an agent build a personal UI from the custom-frontends doc without forking.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/pingdotgg/t3code/blob/main/docs/user/custom-frontends.md",
+    "https://github.com/pingdotgg/t3code"
+   ],
+   "vendor": "T3 (Ping)",
+   "posted_at": "2026-12-08T16:43:29Z",
+   "metrics": {
+    "likes": 943,
+    "reposts": 16,
+    "quotes": 23,
+    "replies": 63,
+    "views": 29478
+   },
+   "confirmed_by": [
+    "@thecsguy",
+    "@theo"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Users plan to try it for small UI additions like usage meters and ask for a library of shared frontends and mobile support; one reports a multi-account PR view bug.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "World Labs publishes the Atlas technical report on one model for 3D reconstruction and generation, weights due early 2027",
+   "url": "https://x.com/theworldlabs/status/2130362451237748764",
+   "handle": "@theworldlabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Atlas reconstructs scenes from image collections, generates unseen views from one image or text, and keeps thousands of views consistent (2,048 from 8 inputs) via keyframes then in-betweens; Atlas-3D predicts depth and Gaussian splats. The report includes comparisons and ablations; open weights are promised for early 2027 with AMD.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://worldlabs.ai/blog/atlas-paper"
+   ],
+   "vendor": "World Labs",
+   "posted_at": "2026-12-08T18:02:43Z",
+   "metrics": {
+    "likes": 779,
+    "reposts": 95,
+    "quotes": 53,
+    "replies": 30,
+    "views": 54374
+   },
+   "confirmed_by": [
+    "@DrJimFan"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Weights are only promised for early 2027 and license terms are not stated; today's release is the report and demos.",
+    "source": "https://x.com/theworldlabs/status/2130362451237748764"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Researchers are enthusiastic; a World Labs researcher says the smallest planned model is 5B parameters, and repliers ask about commercial licensing, ROCm support and whether Atlas-3D weights ship too.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "UK AISI: open-weight Kimi K3.1 Pro performs comparably to Claude Mythos 5 on three new cyber ranges",
+   "url": "https://x.com/AISecurityInst/status/2130331607638872158",
+   "handle": "@AISecurityInst",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The UK AI Security Institute tested Kimi K3.1 Pro on three new held-out cyber ranges and found it roughly matches the June 2026 closed frontier, suggesting a 4 to 7 month lag from closed to open on offensive tasks. The blog gives the per-range method and results.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   ],
+   "vendor": "UK AI Security Institute",
+   "posted_at": "2026-12-08T16:00:09Z",
+   "metrics": {
+    "likes": 291,
+    "reposts": 31,
+    "quotes": 24,
+    "replies": 21,
+    "views": 24012
+   },
+   "confirmed_by": [
+    "@htihle"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers focus on implications: no refusals from Kimi, open models reaching frontier offense within months, and contamination risk once results are public; AISI staff say the ranges are held out and stronger setups will be tested.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "atomic.chat releases a Pi-agent LoRA for Qwen 4 35B that cuts agent time 33% and solves more tasks",
+   "url": "https://x.com/atomic_chat_hq/status/2130356205969182752",
+   "handle": "@atomic_chat_hq",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Using Hugging Face's harness-adapter RL recipe inside the Pi agent, atomic.chat trained Qwen 4 35B to stop over-checking its work: on 96 SWE-bench Pro and UltraTerminal runs it took 28 minutes instead of 42 and solved 85 instead of 79. The LoRA and five GGUFs from 21.2 GB are on Hugging Face.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Pi-LoRA",
+    "https://atomic.chat/"
+   ],
+   "vendor": "atomic.chat",
+   "posted_at": "2026-12-08T17:37:54Z",
+   "metrics": {
+    "likes": 243,
+    "reposts": 16,
+    "quotes": 11,
+    "replies": 16,
+    "views": 10427
+   },
+   "confirmed_by": [
+    "@yb2698"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask whether the 96 eval tasks were held out from training, since a pass-only reward can teach skipping checks that matter on rare tasks.",
+    "source": "https://x.com/atomic_chat_hq/status/2130356205969182752"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Local-agent users welcome the speedup and ask about 24 GB fit and using the LoRA in Atomic's engine; one independent builder reports a similar 1.86x gain with his own Pi LoRA; two replies raise the held-out question.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Weight Space Labs releases Theta, a foundation model that reads and writes neural network weights",
+   "url": "https://x.com/WeightSpaceLabs/status/2130286280332505465",
+   "handle": "@WeightSpaceLabs",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Theta was trained on the weights of 50,000 Hugging Face models across 2,345 architectures and maps any network into one latent space to embed, refine or optimize it. 200M, 1B and 3B checkpoints are on Hugging Face.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://weightspacelabs.ai/theta",
+    "https://huggingface.co/weightspacelabs/theta-3B",
+    "https://huggingface.co/weightspacelabs/theta-1B",
+    "https://huggingface.co/weightspacelabs/theta-200M"
+   ],
+   "vendor": "Weight Space Labs",
+   "posted_at": "2026-12-08T13:00:02Z",
+   "metrics": {
+    "likes": 3418,
+    "reposts": 417,
+    "quotes": 172,
+    "replies": 86,
+    "views": 234480
+   },
+   "confirmed_by": [
+    "@ClementDelangue"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Curiosity and speculation about using it as a fine-tuning starting point or for loss-landscape study; nobody reports running it yet.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Google Magenta releases Magenta RealTime 3, an open-weights live accompaniment model steered by live audio",
+   "url": "https://x.com/GoogleMagenta/status/2130345319649219027",
+   "handle": "@GoogleMagenta",
+   "group": "labs",
+   "origin": "discovery",
+   "summary": "MRT3 listens to a mic or DAW input and plays along in real time, following harmony and rhythm or leading somewhere new, and runs locally. Code is on GitHub (v3.0.0, Apache-2.0) and weights on Hugging Face (CC-BY-4.0).",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://magenta.withgoogle.com/mrt3",
+    "https://github.com/magenta/magenta-realtime",
+    "https://huggingface.co/google/magenta-realtime-3"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-08T16:54:38Z",
+   "metrics": {
+    "likes": 309,
+    "reposts": 54,
+    "quotes": 37,
+    "replies": 18,
+    "views": 16472
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Kyutai releases MIRAGE, open streaming video models that decide frame by frame when to speak",
+   "url": "https://x.com/kyutai_labs/status/2130337528238456910",
+   "handle": "@kyutai_labs",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "MIRAGE models (0.8B to 9B, built on Qwen bases) watch a live camera feed and choose when to comment or stay silent, enabling proactive video assistants. Weights, data, code and a live demo are public.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/kyutai-labs/mirage",
+    "https://huggingface.co/kyutai/mirage-Qwen3.5-9B",
+    "https://huggingface.co/kyutai"
+   ],
+   "vendor": "Kyutai",
+   "posted_at": "2026-12-08T16:23:41Z",
+   "metrics": {
+    "likes": 167,
+    "reposts": 22,
+    "quotes": 7,
+    "replies": 8,
+    "views": 8347
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face releases voice-agent to drive coding agents and the computer by voice",
+   "url": "https://x.com/lvwerra/status/2130330279835206053",
+   "handle": "@lvwerra",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "voice-agent (uvx hf-voice-agent) lets you talk to coding agents, check progress hands-free and have it build new tools for itself. Open source under Apache-2.0.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/huggingface/voice-agent"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-08T15:54:52Z",
+   "metrics": {
+    "likes": 93,
+    "reposts": 9,
+    "quotes": 12,
+    "replies": 52,
+    "views": 14079
+   },
+   "confirmed_by": [
+    "@DirhousssiAmine"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "UltraTerminal Hard: 2.4k validated hard terminal RL tasks with prebuilt containers",
+   "url": "https://x.com/ben_burtenshaw/status/2130324022617374942",
+   "handle": "@ben_burtenshaw",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A Hugging Face RL split of 2,226 validated terminal tasks (SWE, science, ML, cyber) with pinned images, six validation passes and zero overlap with frozen Terminal-Bench holdouts; harness adapters trained on it used 35 to 59% fewer output tokens.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/harness-hub/UltraTerminal"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-08T15:30:01Z",
+   "metrics": {
+    "likes": 75,
+    "reposts": 7,
+    "quotes": 1,
+    "replies": 13,
+    "views": 3078
+   },
+   "confirmed_by": [
+    "@yb2698",
+    "@atomic_chat_hq"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold FITQ quants for Qwen4-35B-A3B: near-BF16 fidelity at up to 544 tok/s single-user on Blackwell",
+   "url": "https://x.com/lasse_ai/status/2130358193234542878",
+   "handle": "@lasse_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Trellis-quantized FITQ packs and serving recipes from 16 GB cards to 96 GB and DGX Spark report 0.025 to 0.037 KL to BF16 and 544 tok/s single-user, 1,536 at concurrency 8 on an RTX PRO 6000; a 3.00 bpw pack runs on one RTX 5060 Ti at 92.5 tok/s.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/aktor-lab/Qwen4-TensorFold-FITQ"
+   ],
+   "vendor": "Aktor Lab",
+   "posted_at": "2026-12-08T17:45:48Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 5,
+    "views": 1006
+   },
+   "confirmed_by": [
+    "@niklaslenz_ai",
+    "@AktorLab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Benchmarks are the authors' own receipts, labeled self-reported; no independent reproduction yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "Speculative MTP makes Qwen3.8-27B 2.4x faster on a Mac Studio with oMLX",
+   "url": "https://x.com/niklaslenz_ai/status/2130346673247494579",
+   "handle": "@niklaslenz_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Same model file and machine (M5 Ultra, oMLX 0.8.5, about 5-bit pack), only MTP toggled: decode rose from 43.7 to 106.9 tok/s on code with prefill and first-token latency unchanged. Practical for Mac-local agent setups.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/niklaslenz_ai/status/2130346674170315245"
+   ],
+   "vendor": "oMLX",
+   "posted_at": "2026-12-08T17:00:01Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 3,
+    "views": 262
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-machine test with no linked repo or script.",
+    "source": null
+   }
+  },
+  {
+   "title": "Hot-swapping mutated GPU machine code during live LLM inference lifts Qwen3-8B from 208 to 235 tok/s",
+   "url": "https://x.com/superalesha/status/2130347902715191411",
+   "handle": "@superalesha",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "On two RTX 3090s, one GPU serves Qwen3-8B while the other mutates raw SM86 SASS kernels and swaps faster binaries in mid-generation without stopping, slightly beating nvcc -O3. Code is in the llm.asm repo.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/alesha-pro/llm.asm/tree/alesha-pro/spec-sass/07-spec-sass"
+   ],
+   "vendor": "llm.asm",
+   "posted_at": "2026-12-08T17:04:54Z",
+   "metrics": {
+    "likes": 110,
+    "reposts": 9,
+    "quotes": 0,
+    "replies": 25,
+    "views": 4664
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-setup result from the author; gain over nvcc -O3 is under 1%.",
+    "source": null
+   }
+  },
+  {
+   "title": "RELAI open-sources verdict, a skill that turns your merged PRs into evals to pick the best coding agent",
+   "url": "https://x.com/FeiziSoheil/status/2130346920128479425",
+   "handle": "@FeiziSoheil",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "RELAI's verdict replays your own merged PRs as tasks across Claude Code, Codex, Antigravity and models, then reports which wins on your code, with confidence and cost. On 50 tasks from 20 repos the winner varied by repo. Apache-2.0.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/relai-ai/agent-eval-loop"
+   ],
+   "vendor": "RELAI",
+   "posted_at": "2026-12-08T17:01:00Z",
+   "metrics": {
+    "likes": 50,
+    "reposts": 16,
+    "quotes": 16,
+    "replies": 26,
+    "views": 8025
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "RoboColosseum cloth-in-basket trials compare eight robot policies across three embodiments",
+   "url": "https://x.com/RoboColosseum/status/2130361546102763580",
+   "handle": "@RoboColosseum",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "On a fine-tune track (100 demos, 25 tries each on Franka) MolmoAct2 placed the towel 25/25 and pi0.5 24/25; in blind open-track runs Dream-1 made the only full placement on YAM. Trials, index and the training dataset are public.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://robocolosseum.ai/evals?robot=franka&track=fine-tuning&dataset=ds_6eab6fd55c548456ef76cfcd&episode=0",
+    "https://huggingface.co/datasets/RoboColosseum/droid-towel-in-basket"
+   ],
+   "vendor": "RoboColosseum",
+   "posted_at": "2026-12-08T17:59:07Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 1,
+    "views": 235
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA Earth-2 STRATA runs 24-hour global storm simulations at 4.9 km with 50x the energy efficiency",
+   "url": "https://x.com/NVIDIAAI/status/2130347746905432434",
+   "handle": "@NVIDIAAI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Trained on 17 days of DOE SCREAM output, STRATA stitches local predictions into global kilometer-scale simulations at over 50x the energy efficiency of the physics model. NeurIPS 2026 paper with a technical blog.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-08T17:04:17Z",
+   "metrics": {
+    "likes": 190,
+    "reposts": 21,
+    "quotes": 4,
+    "replies": 4,
+    "views": 11618
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ElevenAgents add Memory and Routines so voice agents remember customers and act after calls",
+   "url": "https://x.com/ElevenLabs/status/2130331291375816761",
+   "handle": "@ElevenLabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Memory captures per-customer context across conversations; Routines, built in a visual editor or with ElevenLabs Architect, handle pre- and post-call steps like collecting documents and follow-ups. In beta.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://elevenlabs.io/blog/memory-and-routines"
+   ],
+   "vendor": "ElevenLabs",
+   "posted_at": "2026-12-08T15:58:54Z",
+   "metrics": {
+    "likes": 161,
+    "reposts": 42,
+    "quotes": 84,
+    "replies": 9,
+    "views": 97748
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Gradium's real-time TTS ships 10 more languages and ranks #1 among real-time models on Voice Arena's Arabic MSA board",
+   "url": "https://x.com/voicearena_ai/status/2130358070677286977",
+   "handle": "@voicearena_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Blind-preference Elo boards put Gradium's new voice-agent TTS at #1 real-time in Arabic MSA, #2 in German and Japanese, and #4 in Hindi and Egyptian Arabic, on top of last week's English, Portuguese, Spanish and French placements.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://voicearena.com/tts-leaderboard"
+   ],
+   "vendor": "Gradium",
+   "posted_at": "2026-12-08T17:45:18Z",
+   "metrics": {
+    "likes": 31,
+    "reposts": 22,
+    "quotes": 1,
+    "replies": 3,
+    "views": 19387
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Notion Custom Blocks beta lets agents build interactive blocks and views from Notion data",
+   "url": "https://x.com/NotionHQ/status/2130372794101932270",
+   "handle": "@NotionHQ",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Users can have Notion Agent or an external coding agent build custom visualizations, database views or full-page tools that run on their workspace data.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://www.notion.com/releases"
+   ],
+   "vendor": "Notion",
+   "posted_at": "2026-12-08T18:43:49Z",
+   "metrics": {
+    "likes": 280,
+    "reposts": 16,
+    "quotes": 22,
+    "replies": 22,
+    "views": 13132
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Announcement post has no docs link; release notes page only.",
+    "source": null
+   }
+  },
+  {
+   "title": "Databricks Agent Bricks adds sandboxed execution, persistent memory and a CLI",
+   "url": "https://x.com/databricks/status/2130347032434868648",
+   "handle": "@databricks",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Agents on Agent Bricks get isolated execution for untrusted generated code, cross-session memory (internal evals: 3x task pass rate, 31% fewer tokens) and a terminal workflow to build and deploy.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://docs.databricks.com/aws/en/agents/"
+   ],
+   "vendor": "Databricks",
+   "posted_at": "2026-12-08T17:01:27Z",
+   "metrics": {
+    "likes": 24,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 2,
+    "views": 1636
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Memory gains are from internal evals with no published method.",
+    "source": null
+   }
+  },
+  {
+   "title": "Concept post-trains Inkling 2 Small on its own Slack to write like a teammate, beating frontier APIs at 12x lower cost",
+   "url": "https://x.com/omarsar0/status/2130353174741729734",
+   "handle": "@omarsar0",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Concept's Operator-1, trained with Tinker and served on Baseten, turned human ratings into rubrics and ran RL on ten months of its own Slack; on held-out questions it beat every frontier API tested, and restating known facts fell from 48% to 16% of messages.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/tkkong/status/2130346912008270015"
+   ],
+   "vendor": "Concept",
+   "posted_at": "2026-12-08T17:25:51Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 8,
+    "views": 2853
+   },
+   "confirmed_by": [
+    "@tinkerapi",
+    "@baseten"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Results are on the company's private Slack data; no public eval set or paper.",
+    "source": null
+   }
+  },
+  {
+   "title": "Wharton's first Pre-Obsoleted Report releases game-making scaffolds that newer models made unnecessary",
+   "url": "https://x.com/emollick/status/2130337565706420430",
+   "handle": "@emollick",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "After six months building scaffolding so AI could make games, the lab found newer models did not need it, and released the tools and lessons as a report on research lapped by model progress.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://gail.wharton.upenn.edu/research-and-insights/pre-obsoleted-report-1/"
+   ],
+   "vendor": "Wharton Generative AI Labs",
+   "posted_at": "2026-12-08T16:23:50Z",
+   "metrics": {
+    "likes": 267,
+    "reposts": 22,
+    "quotes": 12,
+    "replies": 104,
+    "views": 17679
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "UniGaussianGPT generates 3D Gaussian scenes token by token as separate, editable objects",
+   "url": "https://x.com/Machinedelusion/status/2130348429696004208",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An autoregressive model that writes and labels a Gaussian-splat scene so each piece of furniture is a complete object you can select, move or delete. MIT-licensed code with checkpoints on Hugging Face.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/AresCheah/UniGaussianGPT"
+   ],
+   "vendor": "UniGaussianGPT authors",
+   "posted_at": "2026-12-08T17:07:00Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 238
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "All 1,318 Lean files from Google's Anneal published as a browsable Hugging Face dataset",
+   "url": "https://x.com/NielsRogge/status/2130368065007411458",
+   "handle": "@NielsRogge",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Google DeepMind's Anneal Lean 4 code is mirrored as a dataset readable in the Hub's Lean viewer, giving formal-math and prover builders easy access.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/nielsr/anneal"
+   ],
+   "vendor": "Google DeepMind (mirrored by Hugging Face)",
+   "posted_at": "2026-12-08T18:25:01Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 443
+   },
+   "confirmed_by": [
+    "@DynamicWebPaige"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "Archive /workspace/x-ai-bookmarks/ checked: newest raw fetch bookmarks_20261208_1233 (Central), new_candidates.json empty. One get_users_bookmarks call (20 newest) at about 19:31Z: all 20 ids already in seen_ids.json, so no new saves. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 197,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached 17:29Z, so page 2 (99 posts) was read and passed since 15:22Z (oldest 14:05Z): every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 15:22Z returned 21, 25, 25 and 25 posts. Groups 2 to 4 hit the cap, so 3 end_time reruns covered 15:22Z to the oldest returned post (7, 6 and 5 more); all groups covered.",
+ "discovery_note": "2 discovery reads plus 1 follow-up: a stack security search (first query form returned 0, a simpler rerun returned 25), a release-link search (Magenta RealTime 3, verdict, MFlashKV and Vernier repeats, uncensored-model bait), and one search for Magenta RT 3 originals and the Weight Space Labs release.",
+ "deep_reads": 10,
+ "deep_read_note": "Reply searches (20 each) for Nano Banana 3, Muse Ember 1.1, Claude WAG, harness anti-patterns, dwarf planet, T3 Code frontends, World Labs Atlas, AISI Kimi ranges, atomic.chat Pi LoRA, Theta. Magenta RT 3 (309 likes) and Notion Custom Blocks (280) qualified but the cap of 10 was reached.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read or doubted items re-read in the hydrate call (likes now): Claude QuickBooks 8581, v0 CMS 403, Strata 0.2.29 683, Notion setup 800, abc claim 24943, Feynman-0 Flash 742, Roboflow perception SFT 71, Alpoge Lean statements 177. All still up; no removals; notes not returned by the API (notes_via_api false).",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 15:22Z returned 0 posts; block.xyz/dessa still shows a waitlist and safety-researcher early access only. No trigger.",
+ "videos": 0,
+ "video_note": "No kept deep-read item had a clip over 60 s (Nano Banana 3 34 s, Atlas 19 s, T3 frontends 25 s; Muse Ember and AISI images only). MIRAGE (168 s), voice-agent (132 s) and ElevenLabs (96 s) clips are on items that were neither deep-read nor saved.",
+ "skipped_note": "Skipped as covered or old: Cohere Transcribe 2.0 on vLLM, Strata 0.2.29, Vernier (Dec 2), MFlashKV, CAD 1,000 hours dataset (created Aug 2026), Olmicro community recap, Qwen4 on Modal. Skipped as teasers or claims: Gemini Neon 'release today' hint, Ideogram 'tomorrow at noon', Amp Commander prototype, Crux-Alpha stealth model identity guess, Hermes mobile app hype. Skipped as business, promotion or opinion: LiteLLM Series A, Ollama and LiteLLM enterprise interviews, OpenRouter State of AI usage report, white circle and Antseed funding, Perplexity at NVIDIA, fal on Claude Marketplace, Replit Work IQ, llama_index and LlamaParse referrals, Fireworks free training promo, Pruna holiday promo, Fish Audio case study, Warp Learn course, AI:AM podcast clips, Satya Nadella and Mustafa Suleyman opinion posts, Higgsfield prompt promos, uncensored-AI repo bait.",
+ "bus_posted": false,
+ "bus_posts": 0,
+ "bus_titles": [],
+ "bus_note": "No new verified CVE or tool break in a stack.json component this window. GitHub Copilot CVE-2026-132567 (NVD and MSRC, published today, CVSS 7.8) affects only GitHub Copilot CLI for Windows, fixed in 1.0.60; Copilot CLI is not in stack.json, so it is listed under security_forwarded (agent tooling) for the parent to confirm whether csdesktop runs it, not bus-posted. LiteLLM CVE-2026-42271 (fixed 1.83.7, May) is superseded by the 1.112.2 upgrade already logged.",
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/huggingface/voice-agent",
+   "why": "HF voice-agent drives coding agents and the computer by voice; trusted org but Apache-2.0 (not MIT) and it controls the desktop, so a SAFE check is needed before running."
+  },
+  {
+   "url": "https://github.com/relai-ai/agent-eval-loop",
+   "why": "RELAI verdict skill replays merged PRs across coding agents to pick the best one; org account, Apache-2.0, runs agents on your repos."
+  },
+  {
+   "url": "https://github.com/aktor-lab/Qwen4-TensorFold-FITQ",
+   "why": "FITQ quant packs and serving recipes for Qwen4-35B on 16 GB to DGX Spark; small org, Apache-2.0, includes copy-paste agent install steps."
+  },
+  {
+   "url": "https://github.com/pingdotgg/t3code",
+   "why": "T3 Code custom frontends feature; MIT org repo, but loading a custom frontend executes agent-written UI code against the real environment."
+  },
+  {
+   "url": "https://github.com/kyutai-labs/mirage",
+   "why": "Kyutai MIRAGE streaming video models; MIT org repo, but brand-new (3 stars) and takes live camera input."
+  }
+ ],
+ "follow_candidates": 0,
+ "follows_note": "No browser, so no follows (follow_mode browser). Central day Dec 8 already has 3 of 3 follows and week Dec 7 to 13 has 6 of 15, so no new follows or recommendations this sweep.",
+ "security_forwarded": [
+  {
+   "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567",
+   "matched": "always_forward agent tooling (coding agent CLI): GitHub Copilot RCE via uncontrolled search path, CVSS 7.8, NVD published 2026-12-08; MSRC lists only GitHub Copilot CLI for Windows, fixed in 1.0.60. Not in stack.json; check whether csdesktop (Windows) has Copilot CLI. Seen via https://x.com/grok/status/2130376394001551814."
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42271",
+   "matched": "stack.json LiteLLM: honeypot report of an AI agent exploiting exposed LiteLLM MCP test endpoints (stdio command injection, fixed 1.83.7) to steal stored Anthropic keys. Already covered by the 1.112.2 upgrade; new signal is in-the-wild agent exploitation. Seen via https://x.com/AIHoneypotWatch/status/2130369487417360420."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/superdoccimo/status/2130357043701612650",
+   "reason": "jsdiff (npm diff) applyPatches recursion DoS CVE-2026-147505 (NVD today, through 9.0.0); library crash on hostile multi-file patches, no known direct fleet use."
+  },
+  {
+   "url": "https://x.com/UntrustedBrief/status/2130345902380605662",
+   "reason": "Browserbase Eve CVE-2026-142233 (fixed 0.2.3); already in threats.json."
+  },
+  {
+   "url": "https://x.com/GlobalFeedAI/status/2130372039185661962",
+   "reason": "Nextcloud MCP Server CVE-2026-62970 (fixed 0.126.4); already in threats.json, no Nextcloud in the fleet."
+  },
+  {
+   "url": "https://x.com/NewChefWorld/status/2130342925494256027",
+   "reason": "Docker Sandboxes CVE-2026-136998 recap; bus task posted Nov 30 (upgrade sbx to 0.55.0)."
+  },
+  {
+   "url": "https://x.com/lnxsec/status/2130364305019216353",
+   "reason": "Same Docker Sandboxes CVE-2026-136998 analysis; already handled."
+  },
+  {
+   "url": "https://x.com/harishcrawlq/status/2130346677169213914",
+   "reason": "MCP Inspector CVE-2025-49596 (fixed 0.14.1, 2025); old advisory recirculating."
+  },
+  {
+   "url": "https://x.com/dailycve/status/2130374220400243043",
+   "reason": "Aggregator labels CVE-2026-9999 as a GitHub Actions flaw, but NVD shows it is a May 2026 Chrome ANGLE bug; mislabeled, not applicable."
+  },
+  {
+   "url": "https://x.com/getpharon/status/2130343011670171970",
+   "reason": "GKE CRD data race CVE-2026-124275; no GKE in the fleet."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2130342990744850432",
+   "reason": "MISP simdjson_plus CVE-2026-146998; no MISP in the fleet, logged earlier."
+  },
+  {
+   "url": "https://x.com/rtehrani/status/2130357248081707077",
+   "reason": "Synology DSM old-bug exploitation; no Synology in stack.json."
+  }
+ ]
+}
