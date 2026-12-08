@@ -1,0 +1,405 @@
+{
+ "ran_at": "2026-12-08T03:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-07T23:23:00Z",
+ "queries": 11,
+ "calls": 19,
+ "items": [
+  {
+   "title": "Anthropic number theorist Levent Alpöge claims abc, effective Mordell, Vojta and more, found heavily using Claude; only Lean statements released so far",
+   "url": "https://x.com/__alpoge__/status/2130080183470411888",
+   "handle": "@__alpoge__",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Alpöge says he and an unnamed colleague, working heavily with Claude, found one new definition that yields abc over number fields, effective Roth and Mordell, Vojta, effective Zilber-Pink and a new proof of ERH. Only a tarball of Lean theorem statements is out; the proofs are promised soon, so nothing can be checked yet.",
+   "kind": "other",
+   "evidence": "claim",
+   "links": [
+    "http://alpo.ge/statements_only.tar.gz"
+   ],
+   "vendor": "Anthropic (Levent Alpöge)",
+   "posted_at": "2026-12-07T23:21:05Z",
+   "metrics": {
+    "likes": 9456,
+    "reposts": 1327,
+    "quotes": 875,
+    "replies": 653,
+    "views": 1546661
+   },
+   "confirmed_by": [
+    "@askalphaxiv"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Statements only: posters who opened the Lean files report every proof is still a sorry, and there is no paper or independent check yet; alpo.ge returned HTTP 500 when fetched.",
+    "source": "https://x.com/i/status/2130120957910032816"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies and quotes on the @askalphaxiv repost split between awe and calls to wait for proofs; the substantive ones note that only theorem statements are public and some repliers dispute his earlier GRH claim; no one reports verifying anything.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "BenchFlow releases Feynman-0 Flash, an Apache-2.0 GLM-5.3-Flash LoRA trained with RL on under 200 physics tasks that lifts science, math and coding scores",
+   "url": "https://x.com/xdotli/status/2130067430261371068",
+   "handle": "@xdotli",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Feynman-0 Flash is a 320B GLM-5.3-Flash post-train from about 200 calibrated physics tasks and 3 days of RL. BenchFlow reports a 163% mean lift over the base, plus gains on math, biology and coding benchmarks it never trained on. Weights are on Hugging Face under Apache-2.0 behind manual-approval gating, with an arXiv paper.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/benchflow/Feynman-0-Flash",
+    "https://arxiv.org/abs/2612.07814",
+    "https://benchflow.ai/feynman"
+   ],
+   "vendor": "BenchFlow",
+   "posted_at": "2026-12-07T22:30:24Z",
+   "metrics": {
+    "likes": 363,
+    "reposts": 49,
+    "quotes": 10,
+    "replies": 34,
+    "views": 15766
+   },
+   "confirmed_by": [
+    "@sgl_project"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers ask for base-vs-tuned scores on held-out domains to back the generalization claim; the author confirmed the training task set is not open source.",
+    "source": "https://x.com/i/status/2130112621915570305"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly congratulations plus specific questions about the held-out split and cost versus GPT 5.6 Sol; one replier notes the merged bf16 release is 642.7 GB while the LoRA adapter alone is 14.6 GB; others wait for GGUF.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 68,
+    "shows": "An animated chart explainer: benchmark bars against frontier and open models, model size versus other science-RL models, lift over GLM-5.3-Flash, a planning trace, the task and audit pipeline, and physics-only training transferring to math and coding.",
+    "worth_watching": false,
+    "why": "A clean chart reel, but every number in it is in the paper and model card; no live run is shown.",
+    "learn": [
+     "Lift over the base is reported as a 163% mean, with the largest gains on FrontierPhysics and Terminal-Bench-Science",
+     "7 of 202 tasks were dropped for leakage and the audit found 0 reward hacks",
+     "Training only on physics still improved math and coding scores"
+    ],
+    "audience": "Researchers working on RL post-training for science agents.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130067411085017088/img/QiViw6zZWJKuoDW9.jpg"
+   }
+  },
+  {
+   "title": "Ant Digital open-sources LingDT-Decision-Fast-1.0, a non-autoregressive decision and extraction model on Ling-3.0-tiny for agent routing",
+   "url": "https://x.com/AntLingAGI/status/2130124438154977742",
+   "handle": "@AntLingAGI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A small MoE decision model for agents that does information extraction and single-choice routing without token-by-token generation. Ant reports a 66.65% macro average on 10 extraction benchmarks, 85.56% on 15 single-choice sets and up to 2.83x the throughput of its 4B predecessor.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/antdigital-ai/LingDT-Decision-Fast-1.0"
+   ],
+   "vendor": "Ant Digital",
+   "posted_at": "2026-12-08T02:16:56Z",
+   "metrics": {
+    "likes": 59,
+    "reposts": 7,
+    "quotes": 2,
+    "replies": 1,
+    "views": 1678
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Benchmarks are self-reported against a chosen set of 9 models, and the Hugging Face repo shows no license tag.",
+    "source": null
+   }
+  },
+  {
+   "title": "T3 Code 0.1.15 adds easier Claude, Codex and Antigravity setup, uses the agy CLI by default, cuts RAM and CPU use and auto-connects to your machines",
+   "url": "https://x.com/theo/status/2130140976459219361",
+   "handle": "@theo",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The open-source agent GUI now onboards Claude, Codex and Antigravity more simply, defaults Antigravity to the local agy CLI, loads threads faster with scroll-back paging, lets you pin environments and auto-connects to your own machines through T3 Connect, with lower memory and CPU use on desktop and server.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/pingdotgg/t3code"
+   ],
+   "vendor": "T3 (Ping Labs)",
+   "posted_at": "2026-12-08T03:22:39Z",
+   "metrics": {
+    "likes": 109,
+    "reposts": 0,
+    "quotes": 2,
+    "replies": 19,
+    "views": 4263
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Vulkan backend PR for Strata runs Inkling on AMD, Intel, Apple Silicon and NVIDIA under Linux; an RX 9070 hits 496 tok/s across 4 slots",
+   "url": "https://x.com/JoshuaSWarren/status/2130082947097124879",
+   "handle": "@JoshuaSWarren",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A pending pull request adds a Vulkan backend to the Strata local inference engine so one Linux build can run Inkling on four GPU vendors. The author's write-up reports 496 tok/s aggregate on an RX 9070 over 4 parallel slots at 1K context.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://joshuawarren.com/blog/strata-4gpu-linux-vulkan/"
+   ],
+   "vendor": "Strata (community PR by Joshua Warren)",
+   "posted_at": "2026-12-07T23:32:04Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 849
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Unmerged PR with numbers from the author's own machines only.",
+    "source": null
+   }
+  },
+  {
+   "title": "Omarchy blind test: Qwen4 35B-A3B outscores Inkling 2 Mini on local builds (7.5 vs 6.6) and becomes the second pick for 64 GB machines",
+   "url": "https://x.com/OmarchyUpdates/status/2130090000075407793",
+   "handle": "@OmarchyUpdates",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Each model built themes, plugins, apps and games with Omarchy's make skills and two blind judges scored them. Qwen4 averaged 7.5 to Inkling 2 Mini's 6.6, but dropping one untouched starter template ties them, so Inkling keeps the top spot. Qwen4 replaces Qwen3.8 27B as second pick and writes 67.6 vs 54.2 tok/s on a DGX Spark.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/omacom/omarchy-local-ai/pull/202"
+   ],
+   "vendor": "Omarchy",
+   "posted_at": "2026-12-08T00:00:05Z",
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 4,
+    "views": 504
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Eight builds per model and two judges; the gap hinges on one failed game.",
+    "source": null
+   }
+  },
+  {
+   "title": "Home fleet serves Kimi K3.1 Pro with roles split across 4 M5 Ultra Mac Studios and 14 DGX Sparks at 59.8 tok/s decode",
+   "url": "https://x.com/Kurcide/status/2130083558727540881",
+   "handle": "@Kurcide",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Four 512 GB M5 Ultras hold the weights while 14 DGX Sparks handle vision, compaction, prompt cache and drafting. The builder reports 59.8 tok/s decode and a 136K-token context resumed in 1.81 s, bit-exact.",
+   "kind": "demo",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "independent builder",
+   "posted_at": "2026-12-07T23:34:30Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 11,
+    "views": 5574
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A 14-second clip and numbers with no write-up or code.",
+    "source": null
+   }
+  },
+  {
+   "title": "MSI EdgeMesa N AI+ puts NVIDIA's GB10 in a 64 GB Windows 11 mini PC at $4,399, $100 under a 128 GB DGX Spark",
+   "url": "https://x.com/wei_wang/status/2130139309105631627",
+   "handle": "@wei_wang",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The first RTX Spark box sells on MSI's US store with the same GB10 GPU and 273 GB/s bandwidth as DGX Spark but half the memory, Windows 11 Pro and only 10 GbE instead of the twin QSFP ports used for two-box TP=2. A 44 GB Qwen4-35B NVFP4 fits with under 20 GB left; Mia AI Lab says single-Spark recipes will carry over.",
+   "kind": "other",
+   "evidence": "artifact",
+   "links": [
+    "https://us-store.msi.com/EdgeMesa-N-AI-X-006US",
+    "https://www.nvidia.com/en-us/products/workstations/dgx-spark/"
+   ],
+   "vendor": "MSI / NVIDIA",
+   "posted_at": "2026-12-08T03:16:02Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 45
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Sourcegraph Deep Search answers questions about any line in a diff as inline review comments",
+   "url": "https://x.com/Sourcegraph/status/2130092379227275717",
+   "handle": "@Sourcegraph",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "In a diff you can select one or more lines, ask Deep Search a question (optionally with an image) and get the answer posted as a comment under those lines, with the change and surrounding context passed along automatically.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://sourcegraph.com/changelog/deep-search-diff-comments"
+   ],
+   "vendor": "Sourcegraph",
+   "posted_at": "2026-12-08T00:09:33Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 2,
+    "views": 422
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Ethan Mollick publishes a gallery of the same drowned-city shader prompt across 86 models as a visual progress benchmark",
+   "url": "https://x.com/emollick/status/2130107378624504318",
+   "handle": "@emollick",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "One fixed prompt, a procedurally generated shader of a drowned neogothic city, run on 86 models over several years, shown side by side so you can see code-generation quality change by model and date.",
+   "kind": "eval",
+   "evidence": "artifact",
+   "links": [
+    "https://the-drowned-city.netlify.app/"
+   ],
+   "vendor": "Ethan Mollick",
+   "posted_at": "2026-12-08T01:09:09Z",
+   "metrics": {
+    "likes": 78,
+    "reposts": 4,
+    "quotes": 3,
+    "replies": 47,
+    "views": 9893
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A single prompt judged by eye, not a scored benchmark.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "One get_users_bookmarks call (20 newest) at about 03:28Z: all 20 ids already in /workspace/x-ai-bookmarks/ (seen_ids, kept or discarded), so no new saves. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 98,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached 22:42Z, before since 23:23Z, so every list member is covered. Kept from list: T3 Code 0.1.15, Strata Vulkan PR, Omarchy blind test, Kimi K3.1 Pro home fleet (via @MiaAI_lab quote), MSI EdgeMesa (via @wei_wang), Feynman-0 Flash (via @sgl_project quote).",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 23:23Z returned 5, 16, 25 and 3 posts. Group 3 hit the 25 cap: its next page returned 0 and one end_time-bounded gap search for 23:23Z to 23:59Z returned 1 already-seen post, so all groups are covered.",
+ "discovery_note": "2 discovery reads: a stack security search (MIOU, HashiCorp CI and actions-cool already handled; new npm malware MAL-2026-21579) and a release-link search (mostly small self-promoted repos: olho, receipts, fast-anything, Paperclip; nothing kept). 1 extra read found the primary @__alpoge__ post behind the @askalphaxiv abc repost; 1 read checked @Thomas_Woodside for California bill text.",
+ "deep_reads": 2,
+ "deep_read_note": "abc claim: 25 top replies plus 22 quote posts on the @askalphaxiv repost (4,102 likes), and a source search across 25 posts. Feynman-0 Flash: 25 replies. Copilot CLI harness leaderboard (satyanadella, 535 likes) was hydrated but is already covered from Dec 4, so it was not deep-read.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read items re-read in the hydrate call (likes now): Codex Capture 4052, Beam 2 1081, Ark 1064, Live imitation 506, Grok Bot Pages 2944, Atomic Chat 916, Gemini SSD caching 4158, FrontierExperiment 1311. All still up; no removals or new pushback seen.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 23:23Z returned 0 posts. No trigger.",
+ "videos": 1,
+ "video_note": "Feynman-0 Flash clip (68.5 s) downloaded to /workspace/magpie-videos/ and reviewed from 12 sampled frames (no audio transcript). Sourcegraph 10.3 s, Kimi home fleet 13.6 s and the Mollick gallery 59.3 s are under 60 s.",
+ "skipped_note": "Skipped: two California AI bills (ASSURE Act AB 1 and Keeping Human Control of AI Act) because bill text was not yet public when posted and leginfo.legislature.ca.gov returned a Cloudflare bot check, so no document link; recheck next sweep as a possible constraint. Also skipped: @OfficialLoganK neon-banana teaser GIF (6,868 likes, no content), @antigravity context-window toggle (covered Dec 6), satyanadella Copilot CLI leaderboard (covered Dec 4), vLLM day-0 Ling-3.2-flash and Vidu S3 on ModelScope (covered), MoLT explainer by @TheTuringPost (no paper link found on arXiv), @sudoingX 220 tok/s 'internally' (claim with no detail), @PrimeIntellect private network GIF (no write-up), @mitchellh Rex Server policy controls (future version), event and meetup posts, Nvidia/Jensen Huang news and politics reposts.",
+ "bus_posted": false,
+ "bus_posts": [],
+ "bus_note": "No new verified CVE or tool break touching the stack this window. The npm malware package is verified (OSV MAL-2026-21579) but nothing suggests the fleet uses it, so it is forwarded only, not posted.",
+ "repos_for_gh_testing": 2,
+ "repos_for_gh_testing_list": [
+  {
+   "url": "https://github.com/omacom/omarchy-local-ai",
+   "why": "PR 202 carries the Omarchy blind test that moves Qwen4 35B-A3B to second pick on 64 GB machines; csdesktop boots Omarchy. MIT, org-owned, 61 stars."
+  },
+  {
+   "url": "https://github.com/pingdotgg/t3code",
+   "why": "T3 Code 0.1.15 agent GUI drives Claude, Codex and Antigravity and auto-connects to your machines; MIT, org-owned, about 92.6k stars. Worth a SAFE check before trying it on the Mini."
+  }
+ ],
+ "follow_candidates": 0,
+ "follows_note": "No browser, so no follows (follow_mode browser). Central day Dec 7 already has 3 of 3 recommendations (week Dec 7 to 13: 3 of 15), so none added. Watch for later: @xdotli (BenchFlow, Feynman-0 Flash; not on roster), @Kurcide (home Kimi fleet; not on roster).",
+ "security_forwarded": [
+  {
+   "url": "https://osv.dev/vulnerability/MAL-2026-21579",
+   "matched": "always_forward supply chain (npm): malicious code in every published version of @selfpentest/webpack-plugin (GHSA malware feed, first public Dec 7); no fixed version; remove it and rotate secrets on any machine that installed it. Not in stack.json; not known on any fleet machine."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/i/status/2130092118127341687",
+   "reason": "HashiCorp CI bot-account breach recirculating; already verified (HCSEC-2026-64) and forwarded in the 2026-12-07T19:24Z sweep."
+  },
+  {
+   "url": "https://x.com/i/status/2130122979115950207",
+   "reason": "MIOU fake local MCP server campaign recirculating; already forwarded Dec 3 and followed up Dec 5."
+  },
+  {
+   "url": "https://x.com/i/status/2130135951523655939",
+   "reason": "actions-cool GitHub Actions compromise from May 2026; already logged in the 2026-12-07T23:23Z sweep."
+  },
+  {
+   "url": "https://x.com/i/status/2130128243697295705",
+   "reason": "DoorDash breach of 273.9M emails, reportedly AI-assisted; consumer data breach, no fleet component."
+  },
+  {
+   "url": "https://x.com/i/status/2130082754620506444",
+   "reason": "Opinion that MCP directories should require sandbox test credentials; no vulnerability."
+  }
+ ]
+}

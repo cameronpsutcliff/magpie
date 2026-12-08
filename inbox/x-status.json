@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-07T23:33:00Z",
+  "updated_at": "2026-12-08T03:38:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 82,
+  "calls_used_today": 19,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-07T23:23:00Z",
-    "items": 18,
-    "queries": 15,
-    "deep_reads": 6,
+    "ran_at": "2026-12-08T03:25:00Z",
+    "items": 10,
+    "queries": 11,
+    "deep_reads": 2,
     "rechecks": 8,
-    "flagged": 13,
+    "flagged": 8,
     "saved_in": 0,
     "saved_kept": 0,
     "videos": 1,
-    "security_forwarded": 4,
-    "list_posts_read": 188,
-    "list_pages": 2,
-    "bus_posts": 1,
+    "security_forwarded": 1,
+    "list_posts_read": 98,
+    "list_pages": 1,
+    "bus_posts": 0,
     "bus_pending": 0
   },
   "roster": {
@@ -135,9 +135,13 @@
     "Sweep 23:22Z: no new saves (bookmarks diffed against seen_ids.json). MCP Inspector 2.18.0 / 1.0.8 security release (GHSA-2mr9-588x-f57x) listed under security_forwarded as agent tooling; Inspector is not in stack.json, so no bus post. Follows skipped, no browser.",
     "Sweep 03:23Z (Dec 7 UTC, Dec 6 21:00 CT run): the 19:28 CT bookmark sync captured 3 saves after the 23:22Z sweep, so the sweep vetted them from the archive and used 1 bookmarks read only to cover 01:28Z to 03:19Z (nothing new). MFlashKV was posted at 16:07Z, before since, but first reached the roster through quotes in this window, so it is delivered now. The Fleet stack section still says forward to Bouncer while runs use the Mini bus; this run did both (security_forwarded list plus 1 bus post). stack.json has no NVIDIA driver version for cs-spark or csdesktop; adding a verified driver version would make driver bulletins easy to triage.",
     "Roster review 2026-12-07 (Monday, no Sunday drafts): 2 X reads (timelines for @yufan_zhuang and @jyangballin). Owner saves: no off-roster author with 2+ kept saves in 30 days. Promoted to active (14 days, 2+ sweep items): @GoogleAIStudio, @simonw, @vllm_project, @sgl_project, @LiteLLM, @OpenRouter, @lmsysorg. No retirements: @yufan_zhuang last qualifying 2026-11-03 and @jyangballin 2026-12-03 re-checked. @JensenHuang (owner_requested) has no qualifying post since 2026-09-03, flagged only. @bcherny, @_catwu and @trq212 (owner_requested trials) reach 45 days on 2026-12-08, flag only. No new candidates added; no new source leads. Pruned 5 sweep files.",
-    "Sweep 11:24Z (Mon 05:17 CT run): no new saves (bookmarks diffed against seen_ids.json; archive unchanged since 19:28 CT). The list needed 2 pages overnight (97 posts reached only 04:08Z). get_lists_posts returns referenced posts under includes.posts (not includes.tweets) when expansions uses referenced_posts. search_posts_all returns at most 25 per call, so a 25-result OR group needs paging. No bus post: every stack-matching lead was a recirculation already handled. Fireworks breach recaps keep resurfacing; it is the Oct incident behind the Cursor Claude Code extension tampering handled Nov 24. Follows skipped, no browser."
+    "Sweep 11:24Z (Mon 05:17 CT run): no new saves (bookmarks diffed against seen_ids.json; archive unchanged since 19:28 CT). The list needed 2 pages overnight (97 posts reached only 04:08Z). get_lists_posts returns referenced posts under includes.posts (not includes.tweets) when expansions uses referenced_posts. search_posts_all returns at most 25 per call, so a 25-result OR group needs paging. No bus post: every stack-matching lead was a recirculation already handled. Fireworks breach recaps keep resurfacing; it is the Oct incident behind the Cursor Claude Code extension tampering handled Nov 24. Follows skipped, no browser.",
+    "Sweep 03:25Z (Dec 8 UTC): calls_used_today restarted at 19 for the new UTC day (X showed 983 of 1000 shared reads left). The built-in search_posts_all returns only id, text, created_at and metrics (no author or entities) even when post.fields and expansions are requested, so one get_posts_by_ids hydrate call per sweep is needed for handles and links. California bill text (AB 1 ASSURE Act, Becker's Keeping Human Control of AI Act) could not be read: leginfo.legislature.ca.gov serves a Cloudflare bot check to curl, so constraint items from it need a browser or another official mirror."
   ],
-  "errors": [],
+  "errors": [
+    "leginfo.legislature.ca.gov returned a Cloudflare bot check (HTTP 403) for AB 1; no constraint item written.",
+    "alpo.ge/statements_only.tar.gz returned HTTP 500 on a HEAD request; link kept as posted."
+  ],
   "follows_today": 3,
   "last_roster_review": {
     "date": "2026-12-06",
