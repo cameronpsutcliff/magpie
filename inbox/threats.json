@@ -750,6 +750,130 @@
    "also": [
     {"url": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-jfhw-vrxg-wpcw", "name": "GHSA-jfhw-vrxg-wpcw"}
    ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373",
+   "source": "nvd",
+   "title": "MCP Atlassian SSRF via unvalidated attachment URLs in download/fetch tools enables cloud metadata theft (CVE-2026-145373)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "mcp-atlassian before 0.22.0. Attacker-supplied attachment URLs reach the HTTP client with no scheme or host checks. Fixed in 0.22.0. CVSS 8.7. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
+   "source": "nvd",
+   "title": "MCP Atlassian SSRF via icon_url in Jira issue and project tools, reachable through AI tool invocation (CVE-2026-77245)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "mcp-atlassian before 0.22.0. A hijacked tool call or malicious MCP client can point icon_url at internal or cloud-metadata endpoints. Fixed in 0.22.0. CVSS 8.7. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476",
+   "source": "nvd",
+   "title": "MCP Atlassian JQL injection lets a prompt-injected Confluence page exfiltrate arbitrary Jira data (CVE-2026-145476)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "mcp-atlassian before 0.22.0. JQL is built by string concatenation; the advisory names LLM instructions in a crafted Confluence page as the vector. Fixed in 0.22.0. CVSS 6.9. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142786",
+   "source": "nvd",
+   "title": "Pydantic AI Vercel AI and AG-UI adapters execute client-submitted tool calls without a model request (CVE-2026-142786)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "History cleanup runs in the wrong order, bypassing model-level controls on tools that do not require approval. Approval requirements and schema validation still apply. CVSS 5.4. Published to NVD 2026-12-07.",
+   "also": [
+    {"url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-5pfm-2g3g-gh85", "name": "GHSA-5pfm-2g3g-gh85"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142788",
+   "source": "nvd",
+   "title": "Pydantic AI MCP capability leaks credentials from MCP server URL path to chat frontend users (CVE-2026-142788)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Affects locally run MCP capabilities without an explicit identifier when MCP Apps tools stream through AG-UI or Vercel AI adapters. v1 line unaffected. CVSS 6.5. Published to NVD 2026-12-07.",
+   "also": [
+    {"url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-mgmv-r532-pg36", "name": "GHSA-mgmv-r532-pg36"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126195",
+   "source": "nvd",
+   "title": "Ray ray.data.read_numpy() deserializes pickle with allow_pickle=True, enabling code execution from crafted .npy files (CVE-2026-126195)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Ray before 2.57.0. allow_pickle=True is bound before caller numpy_load_args, so callers cannot turn it off. CVSS 8.0. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970",
+   "source": "nvd",
+   "title": "Nextcloud MCP Server management endpoints skip password checks, letting unauthenticated callers change user scopes (CVE-2026-62970)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "nextcloud-mcp-server before 0.126.4. Basic auth username is compared to user_id without validating the password. CVSS 8.6. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108391",
+   "source": "nvd",
+   "title": "mobile-mcp SSE mode binds to 0.0.0.0 without auth, exposing attached mobile devices to the local network (CVE-2026-108391)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Mobile Next mobile-mcp before 0.0.51 with --port. Log claims localhost. Allows screenshots, app installs, keystroke injection. Default stdio transport unaffected. CVSS 8.7. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67534",
+   "source": "nvd",
+   "title": "FrontMCP install path traversal writes attacker-controlled bundle files outside ~/.frontmcp/apps (CVE-2026-67534)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "FrontMCP before 1.5.7. Unvalidated manifest name and bundle fields in fetched packages. CVSS 8.4. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595",
+   "source": "nvd",
+   "title": "Repowise lets repo-scoped token holders exfiltrate server-global OpenAI or Anthropic API keys via attacker base_url (CVE-2026-146595)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Repowise 0.57.0 through 0.63.0. PATCH /api/providers/active auto-trusts the attacker host, then validate sends the operator key as a Bearer header. CVSS 6.5. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77304",
+   "source": "nvd",
+   "title": "LLM Council verify() sends credential files such as .env and .npmrc to third-party LLM providers (CVE-2026-77304)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "llm-council 0.22.0 until 0.39.0. Default and MCP verify paths skip text filters, and the allowlist included secret-bearing filenames. Unintended egress of secrets. CVSS 5.3. Published to NVD 2026-12-07.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140117",
+   "source": "nvd",
+   "title": "Open WebUI link-triggered chat initialization submits attacker-chosen prompts without confirmation (CVE-2026-140117)",
+   "added": "2026-12-08",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Open WebUI 0.1.124 until 0.12.0. A crafted link can trigger model provider calls, create notes, and request server-side content fetching. CVSS 4.3. Published to NVD 2026-12-07.",
+   "also": []
   }
  ]
 }
