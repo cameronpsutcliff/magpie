@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-08T19:45:00Z",
+  "updated_at": "2026-12-08T23:30:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 84,
+  "calls_used_today": 104,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-08T19:36:00Z",
-    "items": 28,
-    "queries": 13,
-    "deep_reads": 10,
+    "ran_at": "2026-12-08T23:17:00Z",
+    "items": 24,
+    "queries": 11,
+    "deep_reads": 8,
     "rechecks": 8,
-    "flagged": 9,
+    "flagged": 4,
     "saved_in": 0,
     "saved_kept": 0,
-    "videos": 0,
-    "security_forwarded": 2,
-    "list_posts_read": 197,
+    "videos": 2,
+    "security_forwarded": 6,
+    "list_posts_read": 182,
     "list_pages": 2,
-    "bus_posts": 0,
+    "bus_posts": 1,
     "bus_pending": 0
   },
   "roster": {
@@ -139,7 +139,10 @@
     "Sweep 03:25Z (Dec 8 UTC): calls_used_today restarted at 19 for the new UTC day (X showed 983 of 1000 shared reads left). The built-in search_posts_all returns only id, text, created_at and metrics (no author or entities) even when post.fields and expansions are requested, so one get_posts_by_ids hydrate call per sweep is needed for handles and links. California bill text (AB 1 ASSURE Act, Becker's Keeping Human Control of AI Act) could not be read: leginfo.legislature.ca.gov serves a Cloudflare bot check to curl, so constraint items from it need a browser or another official mirror.",
     "Roster review 2026-12-08 (Tuesday, no Sunday drafts): 7 X reads (6 batched searches over candidates and owner_saves trials, 1 batched users lookup) and 6 list writes. Owner saves: no new off-roster author with 2+ kept saves in 30 days; @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael unchanged, still fail the screen. Added 5 trials (roster_review) and to the List: @atomic_chat_hq, @lasse_ai, @jasontitus, @RyanLeeMiniMax, @jullerino. Skipped @Kurcide (self-promotion of his FlashAlign repo and a referral code, off-topic posts) and @petruspennanen (only 1 roster confirmer). @build is the renamed @cursor_ai (same X id 1695890961094909952, owner_requested trial), so not added; its last_qualifying_post refreshed to 2026-12-07. Promoted to active (14+ days, 2+ sweep items): @RisingSayak, @GoogleLabs. Retired @OrcaRouter (owner_saves trial): drifted into promotion (pricing, payments, integrations, abliterated-weight drops); removed from the List. Flags only (owner_requested, not retired): @bcherny (status active in roster, not trial), @_catwu and @trq212 reach 45 days today with no recorded qualifying post; @JensenHuang no qualifying post since 2026-09-03. @yufan_zhuang (last qualifying 2026-11-03, 35 days) and @jyangballin (2026-12-03) are inside 45 days. Re-screened owner_saves trials: @superalesha still mixes first-hand capability work with preachy all-caps AI policy and politics posts, flagged, kept; @MiaAI_lab and @Tailscale pass. Source leads added: Artificial Analysis articles, LMSYS Org blog, Black Forest Labs blog, Joshua Warren field notes. last_qualifying_post refreshed for 29 accounts. Pruned 5 sweep files dated 2026-11-23.",
     "Sweep 11:20Z (Dec 8 UTC): the list needed 2 pages again overnight (98 posts reached only 04:57Z). Job 1 step 8 and Fleet stack still say forward security leads to Bouncer, while the owner's 2026-11-23 X Recon layout sends verified stack CVEs to the Mini event bus and routes nothing to Bouncer; this run listed leads under security_forwarded and prepared bus bodies only for the parent. Consider aligning the prompt text with the bus routing. No new saves (20 newest bookmarks all in seen_ids).",
-    "Sweep 19:36Z (Dec 8 UTC): the first security query form (quoted phrases plus an unquoted two-word term inside a long OR group, sort relevancy) returned 0 results with no error; a simpler form returned 25, so keep security queries short. Weight Space Labs Theta (13:00Z, 3.4k likes) was missed by the 15:22Z sweep because it only reached the list as a later repost; it was added here although it predates since. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; this run listed leads under security_forwarded and bus-posted nothing (no verified fleet match). The deep-read cap of 10 left Magenta RealTime 3 and Notion Custom Blocks unread."
+    "Sweep 19:36Z (Dec 8 UTC): the first security query form (quoted phrases plus an unquoted two-word term inside a long OR group, sort relevancy) returned 0 results with no error; a simpler form returned 25, so keep security queries short. Weight Space Labs Theta (13:00Z, 3.4k likes) was missed by the 15:22Z sweep because it only reached the list as a later repost; it was added here although it predates since. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; this run listed leads under security_forwarded and bus-posted nothing (no verified fleet match). The deep-read cap of 10 left Magenta RealTime 3 and Notion Custom Blocks unread.",
+    "Sweep 23:17Z: Anthropic's Dec 8 cryptanalysis Usage Policy change is a company restricting access on its own (citing the Dec 2 government advisory context, not complying with a rule). Kept as kind constraint with issuer Anthropic and jurisdiction 'Anthropic (company policy)'; the Constraints section could say whether voluntary lab usage-policy restrictions count.",
+    "Sweep 23:17Z: bus posts are framed for CVEs and tool breaks; Hermes Agent v1.0.0 (stack.json component) changes defaults (dashboard.sessions to gateway) and removes plugin modules, and the Mini is on v0.23.1, so it went to the bus as kind task. The prompt has no section on the Mini event bus; consider adding the lane, kinds and the bar for a task post.",
+    "Sweep 23:17Z: hydrate (get_posts_by_ids) often returns entities without unwound_url for t.co links; primary links were resolved with a plain HTTP redirect check (no X read)."
   ],
   "errors": [],
   "follows_today": 3,
@@ -165,7 +168,7 @@
   "horizon_triggered": [],
   "calls_day": "2026-12-08",
   "roster_review_calls": 7,
-  "follows_note": "2026-12-08 19:36Z sweep: no browser, follows skipped (follow_mode browser); Central day Dec 8 already 3 of 3, week Dec 7 to 13 6 of 15; no new recommendations.",
+  "follows_note": "2026-12-08 23:17Z sweep: no browser, follows skipped (follow_mode browser); Central day Dec 8 already 3 of 3, week Dec 7 to 13 6 of 15; no candidates or new recommendations.",
   "roster_review": {
     "ran_at": "2026-12-08T10:42:00Z",
     "reads_used": 7,
@@ -192,5 +195,5 @@
     "notes": "Owner saves: no new off-roster author with 2+ kept saves in 30 days. Skipped @Kurcide (self-promotion, off-topic) and @petruspennanen (1 roster confirmer). Source leads added: 4. Pruned 5 sweep files dated 2026-11-23. List member count 161 (157 before, +5 added, -1 removed)."
   },
   "follows_skipped": "2026-12-07T23:23Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 7: 3 of 3 used; week Dec 7 to 13: 3 of 15).",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-08: 03:25Z sweep 19 + roster review 7 = 26. + 11:20Z sweep 16 (2 list pages, 4 roster OR searches + 1 window rerun, security, discovery, horizon, bookmarks, hydrate 34 with 8 rechecks, 1 article lookup, 2 reply searches) = 42 of 450. Shared account reads left after the article lookup: 963 of 1000 today. + 15:22Z sweep 16 (2 list pages, 4 roster OR searches, 1 rejected rerun + 1 id-bounded rerun, security, discovery, bookmarks, hydrate 29 with 8 rechecks, horizon, 2 reply searches) = 58 of 450. Shared account reads left: about 949 of 1000 today. + 19:36Z sweep 26 (2 list pages, 4 roster OR searches + 3 end_time reruns, 2 security, 1 discovery, 1 release follow-up, horizon, bookmarks, hydrate 51 with 8 rechecks, 10 reply searches) = 84 of 450. Shared account reads left: about 937 of 1000 today."
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-08: 03:25Z sweep 19 + roster review 7 = 26. + 11:20Z sweep 16 (2 list pages, 4 roster OR searches + 1 window rerun, security, discovery, horizon, bookmarks, hydrate 34 with 8 rechecks, 1 article lookup, 2 reply searches) = 42 of 450. Shared account reads left after the article lookup: 963 of 1000 today. + 15:22Z sweep 16 (2 list pages, 4 roster OR searches, 1 rejected rerun + 1 id-bounded rerun, security, discovery, bookmarks, hydrate 29 with 8 rechecks, horizon, 2 reply searches) = 58 of 450. Shared account reads left: about 949 of 1000 today. + 19:36Z sweep 26 (2 list pages, 4 roster OR searches + 3 end_time reruns, 2 security, 1 discovery, 1 release follow-up, horizon, bookmarks, hydrate 51 with 8 rechecks, 10 reply searches) = 84 of 450. Shared account reads left: about 937 of 1000 today. + 23:17Z sweep 20 (2 list pages, 4 roster OR searches, bookmarks, security, release discovery, horizon, hydrate 37 with 8 rechecks, 8 reply searches, 1 video-variant lookup) = 104 of 450. Shared account reads left after the security search: 919 of 1000 today."
 }

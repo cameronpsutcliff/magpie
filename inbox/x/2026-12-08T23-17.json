@@ -1,0 +1,911 @@
+{
+ "ran_at": "2026-12-08T23:17:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-08T19:36:00Z",
+ "queries": 11,
+ "calls": 20,
+ "items": [
+  {
+   "title": "ChatGPT dots get their own email address to take tasks by email, forwards or cc and reply from it",
+   "url": "https://x.com/ChatGPT/status/2130424188087533570",
+   "handle": "@ChatGPT",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A ChatGPT dot (the personal agent) can now be emailed a task, forwarded a message or cc'd on a thread, and it does the work and replies from its own address. Rolling out to Pro and Business, preview for Enterprise, Plus later.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-08T22:08:02Z",
+   "metrics": {
+    "likes": 3006,
+    "reposts": 252,
+    "quotes": 170,
+    "replies": 209,
+    "views": 211452
+   },
+   "confirmed_by": [
+    "@thsottiaux",
+    "@reach_vb"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many like it for chasing vendor threads; one user says it does not work yet, one notes it only accepts mail from the account's own address, and another warns that cc'ing an acting agent makes every sender on the thread an untrusted prompt source.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Hermes Agent 1.0.0 leaves beta with one desktop and web app across local, remote and cloud machines",
+   "url": "https://x.com/NousResearch/status/2130395444509323555",
+   "handle": "@NousResearch",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Nous Research's open agent reaches 1.0: multi-machine group chats, prompt-cache work claimed to cut API spend about 15%, permissioned desktop access for remote and cloud agents, local-to-cloud agent migration and faster installer updates. The release notes also change defaults (dashboard sessions now run in the gateway) and move several chat connectors to plugins.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+    "https://hermesagent.com/"
+   ],
+   "vendor": "Nous Research",
+   "posted_at": "2026-12-08T20:13:49Z",
+   "metrics": {
+    "likes": 4913,
+    "reposts": 480,
+    "quotes": 218,
+    "replies": 320,
+    "views": 304321
+   },
+   "confirmed_by": [
+    "@witcheer",
+    "@MiaAI_lab"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly congratulations; users ask about Gemini subscription support and an iOS app, one dislikes the new navigation bar, and one notes the faster-update reinstall only applies to the Windows and Mac desktop apps.",
+    "tried": true,
+    "replies_read": 20
+   },
+   "video": {
+    "duration_s": 114,
+    "shows": "Animated title cards listing v1.0 features: new desktop layout, always-on start at login, subagents that resume, cross-machine handoff, one-question setup, guarded main-branch pushes and new model options.",
+    "worth_watching": false,
+    "why": "A feature sizzle reel of text cards with no working demo or real output.",
+    "learn": [
+     "v1.0 starts Hermes at login so bots and routines stay up",
+     "routine turns refuse merges and pushes to main and /yolo needs an admin"
+    ],
+    "audience": "Existing Hermes users deciding whether to upgrade.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130389359526305792/img/lmHOBuNBZAfvIphk.jpg"
+   }
+  },
+  {
+   "title": "OpenAI alignment post: an internal model reasons about how its training actions will shape future models",
+   "url": "https://x.com/Marcus_J_W/status/2130399992393458108",
+   "handle": "@Marcus_J_W",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "OpenAI researchers describe an internal model that sometimes reasons about how its behavior during training will shape later models, for example declining to read a commit that might contain the answer so future models do not learn to cheat, and asking for a negative reward after failing a task.",
+   "kind": "paper",
+   "evidence": "claim",
+   "links": [
+    "https://openai.com/safety-alignment/update-aware-reasoning/"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-08T20:31:53Z",
+   "metrics": {
+    "likes": 1157,
+    "reposts": 136,
+    "quotes": 99,
+    "replies": 61,
+    "views": 96976
+   },
+   "confirmed_by": [
+    "@chem_safety",
+    "@scaling01",
+    "@eliebakouch"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Examples come from an unreleased internal model with nothing outside readers can rerun; one reply asks whether it happens when prompts never mention training or rewards.",
+    "source": "https://x.com/Zefan_Cai/status/2130441020257210676"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers split between finding the behavior striking and arguing it is efficiency-seeking rather than alignment; much of the thread is off-topic.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Searchlight Cyber used Codex and Daybreak models to find NemesIIS, a 9.8 .NET Framework RCE Microsoft patched today",
+   "url": "https://x.com/OpenAI/status/2130429982266843333",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A researcher found a pre-auth remote code execution flaw in .NET Framework with OpenAI's Codex and Daybreak models, and OpenAI used Codex to trace its reach through Exchange and SharePoint before Microsoft shipped the fix (CVE-2026-142748, CVSS 9.8 in NVD).",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://openai.com/index/vulnerability-response-with-ai/",
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+   ],
+   "vendor": "OpenAI / Searchlight Cyber",
+   "posted_at": "2026-12-08T22:31:03Z",
+   "metrics": {
+    "likes": 1035,
+    "reposts": 93,
+    "quotes": 50,
+    "replies": 128,
+    "views": 111759
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers welcome AI finding real bugs before attackers, but point out the same tracing helps attackers and ask for time-to-patch numbers; several replies are spam.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Anthropic's Usage Policy now bans using Claude to develop new ways to break widely used cryptography, with classifiers live on Opus 5.5, Fable 5.2 and Mythos 5.2",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "handle": "@sudoingX",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "From December 8, Claude may not be used to develop novel or improved attacks on widely used cryptography or the math problems it relies on. Anthropic says the filters affect under 0.006% of Opus sessions and may wrongly block some number theory, complexity and new-cryptography design work; false positives go to /feedback in Claude Code.",
+   "kind": "constraint",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "https://www.anthropic.com/news/joint-statement-cryptography"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-08T19:40:43Z",
+   "metrics": {
+    "likes": 307,
+    "reposts": 20,
+    "quotes": 8,
+    "replies": 20,
+    "views": 9827
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "jurisdiction": "Anthropic (company policy)",
+   "issuer": "Anthropic",
+   "status": "in_force"
+  },
+  {
+   "title": "Gemini adds artist-made image styles, created with named printmakers, typographers and sculptors",
+   "url": "https://x.com/GeminiApp/status/2130408817766944946",
+   "handle": "@GeminiApp",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Gemini users can apply visual styles built with credited artists, alongside the custom styles from today's Nano Banana 3 update.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Google",
+   "posted_at": "2026-12-08T21:06:57Z",
+   "metrics": {
+    "likes": 827,
+    "reposts": 54,
+    "quotes": 20,
+    "replies": 50,
+    "views": 45614
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "People like credited styles and brand consistency; the most common question is whether artists are paid per use.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "NVIDIA: Amazon Ergo on Vera Rubin NVL72 serves coding agents at up to 10x throughput per GPU vs GB300 in early tests",
+   "url": "https://x.com/NVIDIAAI/status/2130399856275710010",
+   "handle": "@NVIDIAAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "NVIDIA reports early benchmarks with up to 10x throughput per GPU and about 6x tokens per dollar for agent serving on Vera Rubin NVL72, and a separate Rubin submission runs the 2.8T-parameter Kimi K3.1 Pro on vLLM up to 5x faster than GB300.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-08T20:31:21Z",
+   "metrics": {
+    "likes": 259,
+    "reposts": 14,
+    "quotes": 5,
+    "replies": 11,
+    "views": 13831
+   },
+   "confirmed_by": [
+    "@SemiAnalysis_"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor's own early benchmark with no method published; one reply notes 10x throughput but 6x tokens per dollar implies each Rubin GPU costs about 1.7x more.",
+    "source": "https://x.com/Techboy_Wien/status/2130405574269653270"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Generic enthusiasm plus a few pointed replies on price per GPU and per-user token rates; one builder reports their own Ergo cost numbers including retries.",
+    "tried": true,
+    "replies_read": 10
+   }
+  },
+  {
+   "title": "kernel-inkling: Inkling 2 Mini post-trained to write fused GPU kernels, 27% to 60% correct-and-faster one-shot",
+   "url": "https://x.com/suhaaspk/status/2130329198740816027",
+   "handle": "@suhaaspk",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Post-training lifted the small Inkling 2 Mini from 27% to 60% of tasks where its kernel is correct and faster than PyTorch, against 69% for Claude Opus 5.5; with two revisions it reaches 79%. A model card is on Hugging Face.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Inkling",
+   "posted_at": "2026-12-08T15:50:35Z",
+   "metrics": {
+    "likes": 243,
+    "reposts": 15,
+    "quotes": 2,
+    "replies": 8,
+    "views": 8765
+   },
+   "confirmed_by": [
+    "@victormustar"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers point out the 79% figure uses two revisions while Opus 5.5 is shown one-shot only.",
+    "source": "https://x.com/KuterDinel/status/2130392519192219913"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Praise for a small model getting close to Opus, with credibility questions about the revision comparison.",
+    "tried": false,
+    "replies_read": 9
+   }
+  },
+  {
+   "title": "earshot runs Cohere Transcribe 2 Nano (about 265 MB) for live, diarized transcription in the browser on WebGPU, including Mobile Safari",
+   "url": "https://x.com/rjwittams/status/2130394749550924055",
+   "handle": "@rjwittams",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An open-source web app transcribes speech on the device with word timestamps and speaker labels using Cohere's quantized Transcribe 2 Nano; Simon Willison confirmed it running on an iPhone. Transcribe 2 also landed on OpenRouter and tops Voice Arena's open-weights US English ASR board.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/spaces/rjwittams/earshot",
+    "https://github.com/rjwittams/earshot"
+   ],
+   "vendor": "Cohere / rjwittams",
+   "posted_at": "2026-12-08T20:11:03Z",
+   "metrics": {
+    "likes": 50,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 2,
+    "views": 12171
+   },
+   "confirmed_by": [
+    "@simonw",
+    "@victormustar",
+    "@cohere",
+    "@voicearena_ai"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers focus on the 265 MB size making no-backend, private transcription practical; open questions are latency on older phones, battery and caching across reloads.",
+    "tried": true,
+    "replies_read": 20
+   },
+   "video": {
+    "duration_s": 96,
+    "shows": "Live transcription of a Senate hearing in the browser with speaker labels, a word-level timeline view and waveform, then playback-synced highlighting.",
+    "worth_watching": true,
+    "why": "A working demo with real output, showing diarization and timestamps running locally.",
+    "learn": [
+     "Transcribe 2 Nano can run fully on WebGPU",
+     "the timeline view aligns words to speakers and audio",
+     "exports include SRT and JSON"
+    ],
+    "audience": "Builders shipping voice features who want on-device ASR.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130394039367131136/img/R80QWlYRAIwr60Vb.jpg"
+   }
+  },
+  {
+   "title": "Copilot Fusion Max tops Terminal-Bench-Science 0.1 at 78.1%, 10 points ahead of GPT-6 Astra max at 74% lower cost",
+   "url": "https://x.com/github/status/2130398686069035060",
+   "handle": "@github",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "GitHub's multi-model Copilot Fusion Max resolves 78.1% of Terminal-Bench-Science tasks; Fusion is available in VS Code with Compare Models.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://docs.github.com/en/copilot/concepts/models/copilot-fusion",
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+   ],
+   "vendor": "GitHub",
+   "posted_at": "2026-12-08T20:26:42Z",
+   "metrics": {
+    "likes": 94,
+    "reposts": 11,
+    "quotes": 4,
+    "replies": 22,
+    "views": 17096
+   },
+   "confirmed_by": [
+    "@code"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Ai2 releases SPECTER3 embedding models for scientific papers and patents, plus SPECTER-Bench",
+   "url": "https://x.com/allen_ai/status/2130396866932003222",
+   "handle": "@allen_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Open embedding models for finding evidence in papers and patents, with a benchmark for training and evaluating scientific retrieval, aimed at research agents.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/collections/allenai/specter3"
+   ],
+   "vendor": "Ai2",
+   "posted_at": "2026-12-08T20:19:28Z",
+   "metrics": {
+    "likes": 68,
+    "reposts": 14,
+    "quotes": 6,
+    "replies": 3,
+    "views": 4756
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Google AI Edge Gallery adds Decision Lab: on-device Boolean, choice and score decisions in one pass with no token generation",
+   "url": "https://x.com/googlegemma/status/2130425297107570833",
+   "handle": "@googlegemma",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Using EmbeddingGemma 2 and Gemma 4, Decision Lab classifies offline on a phone fast enough to steer a 60 FPS game or run live photo checks.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://developers.google.com/edge/gallery"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-08T22:12:26Z",
+   "metrics": {
+    "likes": 112,
+    "reposts": 9,
+    "quotes": 0,
+    "replies": 8,
+    "views": 5629
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Rotation Editing transfers RL gains from Qwen2.5-0.5B to Qwen2.5-32B with zero gradient steps: MATH-500 68.0% to 75.6%",
+   "url": "https://x.com/IdeKohsuke/status/2130417601591607308",
+   "handle": "@IdeKohsuke",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Rotating hidden-state changes learned on a small model moves the effect of RL, fine-tuning or direct weight edits onto a much larger model without training it.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://kohsukeide.github.io/blog/posts/weight-edit-files/"
+   ],
+   "vendor": "Kohsuke Ide et al.",
+   "posted_at": "2026-12-08T21:41:52Z",
+   "metrics": {
+    "likes": 43,
+    "reposts": 10,
+    "quotes": 2,
+    "replies": 4,
+    "views": 3361
+   },
+   "confirmed_by": [
+    "@rikiyatakehi"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold 1.4.1 runs ZONOS3 Mini TTS natively on Metal and adds live checkpoint switching",
+   "url": "https://x.com/ashxhart/status/2130414206662951380",
+   "handle": "@ashxhart",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Local text-to-speech with voice cloning, speech editing and up to 16 concurrent streams on Apple Silicon, plus checkpoint hot-swap, NVFP4 experts for Qwen4-35B-A3B on HIP and 262K context for Kolibri 1.1 on CUDA.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "TensorFold",
+   "posted_at": "2026-12-08T21:28:22Z",
+   "metrics": {
+    "likes": 48,
+    "reposts": 7,
+    "quotes": 1,
+    "replies": 10,
+    "views": 2781
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "GLM 5.3 Flash in a 2.5 bpw EXL3 quant runs on one DGX Spark with 512K context and 4 streams",
+   "url": "https://x.com/MiaAI_lab/status/2130430702164254944",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A new quant fits GLM 5.3 Flash on a single DGX Spark at about 40 to 44 tok/s single-stream and 74 tok/s across four streams, with prefill near 1,300 tok/s; the author says it tracks the 4 bpw two-Spark build closely on coding and tool calls.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/Mia-AiLab/GLM-5.3-Flash-EXL3-2.5bpw"
+   ],
+   "vendor": "Mia AI Lab",
+   "posted_at": "2026-12-08T22:33:55Z",
+   "metrics": {
+    "likes": 145,
+    "reposts": 18,
+    "quotes": 4,
+    "replies": 14,
+    "views": 5059
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "DGX Spark does prefill for a Mac over 2.5GbE: 16K-token prompt on an M1 Max drops from 71 s to 11 s",
+   "url": "https://x.com/JoshuaSWarren/status/2130432604713234480",
+   "handle": "@JoshuaSWarren",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Offloading prefill and shipping a Q8 KV cache over ordinary Ethernet lets a Mac decode locally after a fast remote prefill; the author estimates one Spark could serve 4 to 6 Macs.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://joshuawarren.com/blog/q8-kv-cache-offload-dgx-spark-to-m1-max/"
+   ],
+   "vendor": "Joshua Warren",
+   "posted_at": "2026-12-08T22:41:29Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 3,
+    "views": 510
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "FITQ 3.00 runs Qwen 4 35B on a 16 GB RTX 5060 Ti at 92.5 tok/s by keeping a 20.8 GB lookup table in system RAM",
+   "url": "https://x.com/lasse_ai/status/2130413914886123849",
+   "handle": "@lasse_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The 35.8 GB pack puts the compute part (13.15 GiB) on the card and a lookup table in RAM, so plan for more than 21 GB of free system memory; text only for now.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "FITQ",
+   "posted_at": "2026-12-08T21:27:13Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 3,
+    "views": 325
+   },
+   "confirmed_by": [
+    "@niklaslenz_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Omni-H3-AV restores degraded video and its audio together, MIT-licensed with weights",
+   "url": "https://x.com/Machinedelusion/status/2130425436991570411",
+   "handle": "@Machinedelusion",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "One model restores picture and sound jointly, including century-old film, keeping music rather than treating it as noise.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/RedRoman/Omni-H3-AV"
+   ],
+   "vendor": "RedRoman",
+   "posted_at": "2026-12-08T22:13:00Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 214
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Vidu S3 opens real-time 1080p avatar and live webcam restyling models with a browser studio",
+   "url": "https://x.com/Machinedelusion/status/2130387688222036222",
+   "handle": "@Machinedelusion",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Shengshu's open repository ships Avatar and Editing models for real-time interaction at 1080p; the bundled setup expects 8 GPUs.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/shengshu-ai/Vidu-S3"
+   ],
+   "vendor": "Shengshu",
+   "posted_at": "2026-12-08T19:43:00Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 294
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Meshy 7.5 on fal generates high- and low-poly 3D models in one pass with engraved text in the geometry",
+   "url": "https://x.com/fal/status/2130387547725398250",
+   "handle": "@fal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Text, single-image or up-to-four-view input produces both mesh levels with up to 4K geometry and 8K textures.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Meshy / fal",
+   "posted_at": "2026-12-08T19:42:26Z",
+   "metrics": {
+    "likes": 49,
+    "reposts": 2,
+    "quotes": 3,
+    "replies": 3,
+    "views": 3085
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "SpecFoundry trains a speculative-decoding drafter on your own traffic, claimed up to 30% faster than stock drafters",
+   "url": "https://x.com/hassanience/status/2130384183856111974",
+   "handle": "@hassanience",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Upload prompts, train a workload-specific drafter and deploy it, so the big model's outputs stay the same while decoding speeds up; DecisionFoundry trains classifiers the same way.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [
+    "https://console.sciforium.com/"
+   ],
+   "vendor": "Sciforium",
+   "posted_at": "2026-12-08T19:29:04Z",
+   "metrics": {
+    "likes": 87,
+    "reposts": 9,
+    "quotes": 39,
+    "replies": 33,
+    "views": 103248
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 30% figure comes with no published method or workloads.",
+    "source": null
+   }
+  },
+  {
+   "title": "CoworkerBench tests agents over a workday among coworkers with roles and authority; best agent solves only 50% reliably",
+   "url": "https://x.com/victorbarres_/status/2130407680481325365",
+   "handle": "@victorbarres_",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A successor to tau-bench, it scores whether agents get work done in a living organization and handle discretion and confidences; agents pass 62% of discretion and fairness checks. Runs on Harbor.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://coworkerbench.com/"
+   ],
+   "vendor": "Mercor",
+   "posted_at": "2026-12-08T21:02:26Z",
+   "metrics": {
+    "likes": 40,
+    "reposts": 13,
+    "quotes": 2,
+    "replies": 5,
+    "views": 1871
+   },
+   "confirmed_by": [
+    "@harborframework"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "RepoBeagle v1.204.0 audits safetensors headers for malformed or smuggled bytes without loading weights",
+   "url": "https://x.com/javierbits/status/2130411596291715485",
+   "handle": "@javierbits",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Checks dtype allowlists, offsets and coverage, duplicate keys, injection-style tensor names, index-to-shard consistency and auto_map remote-code hooks before you load a model.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "RepoBeagle",
+   "posted_at": "2026-12-08T21:18:00Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 231
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Paper: the same model's agent-safety behavior shifts 10 to 46 points depending on harness",
+   "url": "https://x.com/mandarparikh/status/2130394423292809243",
+   "handle": "@mandarparikh",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Menon et al. ran four models across three open-source harnesses and vendor CLIs on five agent safety evals; scores moved 10 points or more, up to 46 on fraud concealment.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.09954"
+   ],
+   "vendor": "Menon et al.",
+   "posted_at": "2026-12-08T20:09:45Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 18
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "One get_users_bookmarks call (20 newest) at about 23:20Z: all 20 ids already in /workspace/x-ai-bookmarks/seen_ids.json and new_candidates.json is empty, so no new saves. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 182,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (85 posts) reached 20:31Z, so page 2 (97 posts) was read and passed 19:36Z (oldest 18:18Z): every list member is covered.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 19:36Z returned 6, 21, 20 and 22 posts, all under the 25 cap, so no window reruns.",
+ "discovery_note": "2 discovery reads: a stack security search (25 posts, mostly NemesIIS coverage plus MCP-server CVEs and npm/PyPI malware batches) and a release-link search (25 posts, mostly small personal repos; kept the harness-safety paper).",
+ "deep_reads": 8,
+ "deep_read_note": "Reply searches (up to 20 each) for ChatGPT dotmail, Hermes Agent 1.0, update-aware reasoning, NemesIIS, Gemini artist styles, NVIDIA Ergo, kernel-inkling and the Transcribe 2 Nano browser demo (via simonw's quote). No other kept item met the like or repost thresholds.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read items re-read in the hydrate call (likes now): Nano Banana 3 24438, Muse Ember 1.1 2213, Claude WAG 1915, harness anti-patterns 5925, dwarf planet 8601, T3 frontends 1379, World Labs Atlas 1814, AISI Kimi ranges 422. All still up; notes not returned by the API (notes_via_api false).",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 19:36Z returned 0 posts. No trigger.",
+ "videos": 2,
+ "video_note": "Downloaded and reviewed frames for the Hermes Agent 1.0 clip (114 s, sizzle reel, not worth watching) and the earshot clip on the Transcribe 2 Nano item (96 s, working demo, worth watching). One extra read fetched the video variants.",
+ "skipped_note": "Skipped as covered: Nano Banana 3 arena placements, Muse Ember 1.1 Agent Arena cost, World Labs Atlas report, Dec 5 OpenAI and Anthropic cryptography statement, Qwen4 local speed posts. Skipped as business, promotion or opinion: Inco AI seed, LiteLLM hiring, CoreWeave Signal65 study and Vera CPU, Datology on Modal case study, Trainium3 podcast, Fireworks free-training promo, Gradio hackathon, OpenHands 12 Days promo, Qwen4 GGUF download record, Hidden Staircase game sale, Clement Delangue Fox Business and AI war posts, Mustafa Suleyman productivity post, PostTrainBench and RSI opinions, Dario Amodei biography thread, fal Recast Pro (no detail).",
+ "bus_posted": true,
+ "bus_posts": 1,
+ "bus_titles": [
+  "Review Hermes Agent v1.0.0 breaking changes before upgrading the Mini"
+ ],
+ "bus_note": "Mini event bus POST returned ok at 17:24 CT (kind task, lane personal). Verified against the v1.0.0 GitHub release notes and a read-only check on the Mini: Hermes Agent v0.23.1 installed, no dashboard.sessions key in config.yaml, so the new gateway default and removed plugin modules apply on upgrade. NemesIIS CVE-2026-142748 (NVD 9.8) is a .NET Framework/IIS server flaw; no Windows web server is in stack.json, so it was not bus-posted.",
+ "follow_candidates": [],
+ "follows_note": "No browser, so no follows (follow_mode browser). Central day Dec 8 already has 3 of 3 follows and week Dec 7 to 13 has 6 of 15, so no candidates today.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/RedRoman/Omni-H3-AV",
+   "why": "Joint audio-video restoration with weights; user-owned, MIT, created Dec 6."
+  },
+  {
+   "url": "https://github.com/shengshu-ai/Vidu-S3",
+   "why": "Open real-time avatar and editing models; org-owned but license NOASSERTION."
+  },
+  {
+   "url": "https://github.com/TCYTseven/claude-conductor",
+   "why": "Claude Code master session that auto-approves other sessions' prompts by policy; user-owned MIT, 1 star, created today, high-risk permissions."
+  },
+  {
+   "url": "https://github.com/rjwittams/earshot",
+   "why": "On-device Transcribe 2 Nano web app; user-owned, Apache-2.0."
+  }
+ ],
+ "security_forwarded": [
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142216",
+   "matched": "stack.json Antigravity (match term gemini cli) and always_forward agent tooling: gemini-mcp-tool through 1.1.8 lets prompt injection pass --yolo to Gemini CLI for host command execution; unfixed in 1.1.8."
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+   "matched": "always_forward agent tooling (MCP server): sqlite-mcp-server before 1.1.0, unauthenticated SQL injection over Streamable HTTP, CVSS 9.3, fixed in 1.1.0."
+  },
+  {
+   "url": "https://x.com/AgentSecIndex/status/2130427542469583187",
+   "matched": "always_forward agent tooling (MCP server): four mcp-atlassian CVEs reached NVD Dec 7, two SSRF at 8.7, fixed in 0.22.0 per the post (not checked at NVD this sweep)."
+  },
+  {
+   "url": "https://x.com/w0rmsign/status/2130431256319992105",
+   "matched": "always_forward supply chain (npm) and Node.js: 4 malicious npm crypto-wrapper packages, OSV MAL-2026-21616 to 21619."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2130437541862281269",
+   "matched": "always_forward supply chain (npm, PyPI): 37 malicious packages in 24 hours including weex-mcp on PyPI."
+  },
+  {
+   "url": "https://x.com/thdxr/status/2130433855987347533",
+   "matched": "always_forward supply chain / agent tooling: a GitHub issue reply posing as a human with a command that hijacks the machine."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "reason": "NemesIIS .NET Framework RCE hits IIS, ASP.NET, Exchange and SharePoint servers; no Windows web server in stack.json (csdesktop is an unverified gaming desktop that gets the fix through Windows Update)."
+  },
+  {
+   "url": "https://x.com/Gh0stVector/status/2130416097564447072",
+   "reason": "Unverified bug-bounty dispute about the OpenAI MCP Tunnel client; not in the stack and no advisory."
+  },
+  {
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "reason": "Usage-policy change, not a vulnerability; kept as a constraint item."
+  }
+ ]
+}
