@@ -2,6 +2,148 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-08",
+   "headline": "Stream experts from disk, free GPUs for training, transcribe speech locally, and more",
+   "events": 457,
+   "sources": 655,
+   "enriched": true,
+   "top": [
+    {
+     "id": "f4defdeb32a0",
+     "title": "Cohere releases open Transcribe 2.0 and Nano speech models",
+     "impact": 4,
+     "vendor": "Cohere",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-08-f4defdeb32a0"
+    },
+    {
+     "id": "2c2182ee293c",
+     "title": "OpenCLI turns websites and logged-in Chrome into agent CLIs",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-08-2c2182ee293c"
+    },
+    {
+     "id": "5ace919b5250",
+     "title": "llama.cpp streams MoE experts directly from disk to GPU",
+     "impact": 5,
+     "vendor": "llama.cpp",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-08-5ace919b5250"
+    },
+    {
+     "id": "5c0109bee018",
+     "title": "vLLM sleep mode leaves 3 MiB for colocated RL",
+     "impact": 5,
+     "vendor": "vLLM",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-08-5c0109bee018"
+    },
+    {
+     "id": "c731d743448c",
+     "title": "Unsloth grafts Qwen4-35B MTP update for faster GGUF decoding",
+     "impact": 3,
+     "vendor": "Unsloth",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-08-c731d743448c"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Research",
+    "AWS",
+    "Qwen",
+    "Google",
+    "Anthropic"
+   ],
+   "topics": {
+    "models": 167,
+    "agents": 146,
+    "coding": 129,
+    "multimodal": 99,
+    "infra": 68,
+    "evals": 47,
+    "mcp": 46,
+    "local": 45,
+    "memory": 36,
+    "research": 35,
+    "reverse": 22,
+    "security": 21,
+    "robotics": 13
+   },
+   "kinds": {
+    "social": 73,
+    "video": 73,
+    "newsletter": 59,
+    "blog": 52,
+    "repo": 42,
+    "changelog": 42,
+    "paper": 40,
+    "model": 29,
+    "community": 28,
+    "space": 19
+   },
+   "constraints": [],
+   "threats": [
+    {
+     "id": "thr-2026-12-08-ray-data-numpy-reader-enables-arbitrary-pickle",
+     "title": "Ray Data numpy reader enables arbitrary pickle code execution",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-mobile-next-mcp-server-exposes-attached-devices",
+     "title": "Mobile Next MCP server exposes attached devices over network",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-frontmcp-package-installer-vulnerable-to-path-traversal",
+     "title": "FrontMCP package installer vulnerable to path traversal file overwrite",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-nextcloud-mcp-server-management-endpoints-skip-password",
+     "title": "Nextcloud MCP Server management endpoints skip password validation",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-pydantic-ai-mcp-capability-leaks-server-url",
+     "title": "Pydantic AI MCP capability leaks server URL credentials",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-pydantic-ai-adapters-execute-client-tool-calls",
+     "title": "Pydantic AI adapters execute client tool calls without model",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-repowise-leaks-server-global-llm-api-keys",
+     "title": "Repowise leaks server-global LLM API keys to token holders",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-mcp-atlassian-vulnerable-to-jql-injection-data",
+     "title": "MCP Atlassian vulnerable to JQL injection data exfiltration",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-llm-council-sends-committed-credential-files-to",
+     "title": "LLM Council sends committed credential files to LLM providers",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-08-open-webui-links-trigger-unconfirmed-prompts-and",
+     "title": "Open WebUI links trigger unconfirmed prompts and server fetches",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "headline": "Offloading KV cache to SSD, streaming MoEs locally, steering multiplayer agents, and more",
    "events": 279,
@@ -6544,5 +6686,5 @@
    }
   }
  ],
- "latest": "2026-12-07"
+ "latest": "2026-12-08"
 }
