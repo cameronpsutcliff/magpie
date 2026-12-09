@@ -1,0 +1,933 @@
+{
+ "ran_at": "2026-12-09T19:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-09T15:25:00Z",
+ "queries": 16,
+ "calls": 20,
+ "items": [
+  {
+   "title": "Ideogram releases Ideogram 4.6 Dev, open 9B image edit and generation model with full weights",
+   "url": "https://x.com/ideogram_ai/status/2130708995627507861",
+   "handle": "@ideogram_ai",
+   "group": "labs",
+   "origin": "discovery",
+   "summary": "Ideogram published full weights for a 9B diffusion model aimed at precise image edits driven by natural language or JSON, with 4K output, diffusers and ComfyUI support, and 8-bit and 4-bit variants. Builders can fine-tune and self-host it; the license is free for commercial use under $1M annual revenue.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+    "https://huggingface.co/spaces/ideogram-ai/ideogram-4.6",
+    "https://ideogram.ai/models/4.6-dev"
+   ],
+   "vendor": "Ideogram",
+   "posted_at": "2026-12-09T16:59:45Z",
+   "metrics": {
+    "likes": 1969,
+    "reposts": 218,
+    "quotes": 99,
+    "replies": 130,
+    "views": 83804
+   },
+   "confirmed_by": [
+    "@julien_c",
+    "@victormustar",
+    "@huggingface"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies praise open weights plus a permissive license and JSON editing; one notes it is an editing model rather than a strong generator, and one asks how text holds up over several edit rounds. No one reported a hands-on result.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 89,
+    "shows": "Launch film: a founder talking head with text overlays (native 4K, natural language, weights available, free for commercial use) and a few edited portrait examples.",
+    "worth_watching": false,
+    "why": "A launch sizzle with no end-to-end edit workflow or numbers.",
+    "learn": [
+     "Weights are open and the license is free under $1M revenue",
+     "It targets precise edits from natural language"
+    ],
+    "audience": "Only people choosing an open image edit model.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130698745004085248/img/NyBCsUX3-SfRmIDM.jpg"
+   }
+  },
+  {
+   "title": "FastPAN2: IFM's 29B PAN 2 world model distilled to 8 steps, up to 20x faster, weights on Hugging Face",
+   "url": "https://x.com/IFM_AI/status/2130709067437846845",
+   "handle": "@IFM_AI",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "IFM and Hao AI Lab distilled the PAN 2 world model from 100 dense calls to 8 sparse ones, generating 20 s of 704x1248 video in about 9 s on 8 B300 GPUs with a 60% blind-arena win rate (statistically tied with 50-step PAN 2). Weights and inference code are in FastVideo, and vLLM-Omni has day-0 serving through /v1/videos.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/IFM/FastPAN2",
+    "https://haoailab.com/blogs/fastpan2/",
+    "https://ifm.ai/blog/fastpan2/",
+    "https://recipes.vllm.ai/IFM/FastPAN2"
+   ],
+   "vendor": "IFM / Hao AI Lab",
+   "posted_at": "2026-12-09T17:00:02Z",
+   "metrics": {
+    "likes": 65,
+    "reposts": 29,
+    "quotes": 47,
+    "replies": 16,
+    "views": 18645
+   },
+   "confirmed_by": [
+    "@haoailab",
+    "@vllm_project"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Black Forest Labs launches FLUX 3.1 Video for reference-to-video with native audio, on fal and OpenRouter",
+   "url": "https://x.com/bfl_ai/status/2130707248989307321",
+   "handle": "@bfl_ai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "FLUX 3.1 Video generates 5 to 20 s clips with audio at 720p (upscaled to 4K) from text, a first frame, or up to 8 mixed image, video and audio references, aimed at keeping characters and products consistent. Quality and Fast variants debut first and second on DesignArena's multi-image and multimodal video boards; weights are licensable, and it is live on fal and OpenRouter.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://fal.ai",
+    "https://openrouter.ai"
+   ],
+   "vendor": "Black Forest Labs",
+   "posted_at": "2026-12-09T16:52:49Z",
+   "metrics": {
+    "likes": 1087,
+    "reposts": 141,
+    "quotes": 178,
+    "replies": 192,
+    "views": 150031
+   },
+   "confirmed_by": [
+    "@fal",
+    "@OpenRouter",
+    "@aitrackerbot"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Top replies are short, uniform praise about consistency and speed that reads like templated engagement; one asks about clip length. No one reported a tested result or specific criticism.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Familiar-1: a 27B full-duplex speech model built from an open text LLM, claimed on par with GPT-Live-1.1",
+   "url": "https://x.com/sidroopdaska/status/2130709313023095209",
+   "handle": "@sidroopdaska",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Familiar says its recipe turns an open-source text LLM into a full-duplex speech model that listens while speaking and keeps the base model's intelligence, with 25% lower response latency than GPT-Live-1.1 (reasoning off). No weights, paper or eval details were linked.",
+   "kind": "model",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Familiar",
+   "posted_at": "2026-12-09T17:01:01Z",
+   "metrics": {
+    "likes": 591,
+    "reposts": 66,
+    "quotes": 60,
+    "replies": 111,
+    "views": 80174
+   },
+   "confirmed_by": [
+    "@omarsar0"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Nothing to check yet: no weights, paper or eval method; a reply asks whether Familiar-1 is open weights and the replies read gave no answer, and it is English-only for now.",
+    "source": "https://x.com/sidroopdaska/status/2130709313023095209"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Builders welcome cheaper full-duplex voice and cite barge-in latency; questions focus on languages (base model supports 80, tuned for English), price and whether weights are open.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 97,
+    "shows": "Founders on a couch explaining the latency and intelligence trade-off, a short phone-call demo, and one bar chart comparing intelligence with GPT-Live.",
+    "worth_watching": false,
+    "why": "Mostly founder talk with a brief call clip; no reproducible setup or full eval.",
+    "learn": [
+     "Full-duplex speech built on an open text LLM",
+     "Latency versus intelligence is the pitched trade-off"
+    ],
+    "audience": "Voice-agent builders tracking full-duplex options.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130696772125347840/img/i_x4gf1AQAblwCRE.jpg"
+   }
+  },
+  {
+   "title": "Claude adds Explore, a page to browse shared artifacts and remix your own version",
+   "url": "https://x.com/claudeai/status/2130738235211129256",
+   "handle": "@claudeai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Claude now has an Explore page where people browse artifacts others shared and make their own version; Team and Enterprise plans get a private company page. It is in beta on web and desktop.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.ai"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-09T18:55:57Z",
+   "metrics": {
+    "likes": 2883,
+    "reposts": 177,
+    "quotes": 140,
+    "replies": 214,
+    "views": 129887
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many replies hoped for a new Opus model instead; several EU and UK users say the page is blocked for them; others see the company pages and remix as useful and ask whether remixes track upstream fixes.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Self-hosted Claude Managed Agents add daily risk detection that flags credential misuse and data leaving the company",
+   "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Anthropic extended agent governance for self-hosted Claude Managed Agents: on top of credential vaults and pausing, Claude now reviews sessions daily and flags risky behavior such as a misused credential, data sent outside the company, or a followed prompt injection, with optional auto-pause.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://platform.claude.com"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-09T17:58:57Z",
+   "metrics": {
+    "likes": 1302,
+    "reposts": 85,
+    "quotes": 35,
+    "replies": 103,
+    "views": 93911
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Security-minded replies like the feature but the most-liked pushback is that a daily review leaves up to 24 hours before a misused credential is noticed, and several ask for in-the-moment approval or SIEM export instead.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 188,
+    "shows": "Product demo: a support agent in a sandbox with vault placeholder tokens processes a poisoned ticket carrying hidden instructions, then the risk detection dashboard lists high-risk findings (followed a prompt injection, sent data somewhere unexpected) with auto-pause.",
+    "worth_watching": true,
+    "why": "A concrete prompt-injection walkthrough showing how vault placeholders and session review catch the exfiltration attempt.",
+    "learn": [
+     "Credentials stay as placeholders inside the sandbox and resolve only at egress",
+     "Risk detection labels sessions by finding type and can auto-pause an agent",
+     "How a poisoned support ticket tries to exfiltrate data"
+    ],
+    "audience": "Anyone running tool-using agents with real credentials.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130709757908369408/img/ewNa41awCe1iu0dX.jpg"
+   }
+  },
+  {
+   "title": "VS Code 1.150: agent sessions span multiple folders and repos, resume from phone or browser, and get runtime context",
+   "url": "https://x.com/code/status/2130736714905739273",
+   "handle": "@code",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "This week's VS Code release lets one agent session work across several folders and repositories, pick up where it left off from a phone or browser, and pass runtime context to agents for debugging.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://aka.ms/VSCode/150"
+   ],
+   "vendor": "Microsoft",
+   "posted_at": "2026-12-09T18:49:54Z",
+   "metrics": {
+    "likes": 30,
+    "reposts": 4,
+    "quotes": 0,
+    "replies": 0,
+    "views": 4102
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OpenAI and Mazda: Astra in Codex designs and simulates car parts inside Mazda's own tools, with lower drag and better crash absorption",
+   "url": "https://x.com/OpenAI/status/2130698932653363576",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "OpenAI turned Mazda's design and simulation rules into Codex skills so Astra could propose and simulate parts in the engineers' existing toolchain, aiming at lower aerodynamic drag and more crash energy absorption; Greg Brockman cites a 12.8% lower local pressure deficit than the production panel.",
+   "kind": "demo",
+   "evidence": "measured",
+   "links": [
+    "https://openai.com/index/mazda-openai-automotive-design-astra/"
+   ],
+   "vendor": "OpenAI / Mazda",
+   "posted_at": "2026-12-09T16:19:46Z",
+   "metrics": {
+    "likes": 3507,
+    "reposts": 275,
+    "quotes": 177,
+    "replies": 314,
+    "views": 346494
+   },
+   "confirmed_by": [
+    "@gdb"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A reply notes the drag surrogate was validated on the DrivAerML reference body and may not transfer cleanly to a real production car; another asks how many parts survived a physical crash test.",
+    "source": "https://x.com/OpenAI/status/2130698932653363576"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most replies single out working inside Mazda's existing tools as the key; skeptics question simulation-to-reality transfer and physical validation.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Google opens the Gemini agent to companies worldwide, invocable from web, mobile, CLI and Workspace",
+   "url": "https://x.com/ThomasOrTK/status/2130699146684412313",
+   "handle": "@ThomasOrTK",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Google Cloud is expanding the Gemini agent for business beyond October's early access to companies of every size; it runs in the cloud, uses business context, memory and reusable skills for multi-step work, and specialized 'minis' are coming.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Google",
+   "posted_at": "2026-12-09T16:20:37Z",
+   "metrics": {
+    "likes": 600,
+    "reposts": 44,
+    "quotes": 28,
+    "replies": 51,
+    "views": 133231
+   },
+   "confirmed_by": [
+    "@sundarpichai"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Replies like minis and per-agent identities for audit, but several call the launch confusing (product boundaries, Slack integration, pricing) and some report country limits.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "LangChain launches LangSmith Managed Agents: persistent agents with schedules, memory, sandboxes and per-user auth",
+   "url": "https://x.com/LangChain/status/2130722471506596181",
+   "handle": "@LangChain",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "LangSmith Managed Agents hosts persistent agents built in a UI or with the Python and TypeScript SDKs, with built-in schedules, memory, sandboxes and per-user auth, on any model, in LangChain's cloud, BYOC or self-hosted.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://www.langchain.com/blog/langsmith-managed-agents"
+   ],
+   "vendor": "LangChain",
+   "posted_at": "2026-12-09T17:53:18Z",
+   "metrics": {
+    "likes": 112,
+    "reposts": 14,
+    "quotes": 18,
+    "replies": 10,
+    "views": 20555
+   },
+   "confirmed_by": [
+    "@hwchase17"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "SGLang releases Voxt, open-source on-device voice typing for macOS built on SGLang Omni",
+   "url": "https://x.com/sgl_project/status/2130730518828437922",
+   "handle": "@sgl_project",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Voxt is a Mac dictation app that runs speech recognition locally, cleans fillers, repeats and mid-sentence corrections in one pass, and lets you plug in a local, self-hosted or API LLM; it works in any macOS app from one shortcut. Apache-2.0.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/sgl-project/sglang-omni/tree/main/Voxt",
+    "https://www.sglang.io/blog/voxt-dictation"
+   ],
+   "vendor": "SGLang",
+   "posted_at": "2026-12-09T18:25:17Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 273
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TRL v1.20 adds Qwen4 RL training, vLLM 0.35 support and 2x faster online training per optimizer step",
+   "url": "https://x.com/avillanovamoral/status/2130733224066167070",
+   "handle": "@avillanovamoral",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Hugging Face's TRL post-training library v1.20 supports RL on Qwen4, moves to vLLM 0.35, and says online training runs twice as fast per optimizer step.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/huggingface/trl/releases/tag/v1.20.0"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-09T18:36:02Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 246
+   },
+   "confirmed_by": [
+    "@ben_burtenshaw"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "MiniMax MGraph maps which GPUs wait on which across a 10,000-GPU cluster, guiding a 15%+ per-GPU TFLOPs gain",
+   "url": "https://x.com/RyanLeeMiniMax/status/2130693564908867745",
+   "handle": "@RyanLeeMiniMax",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "MGraph builds a live wait-for graph from training timings so one throttled GPU no longer looks like a slow network; MiniMax says it guided a 15%+ cumulative gain in effective per-GPU TFLOPs and traced two slowdowns to single machines in tens of seconds.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.11421"
+   ],
+   "vendor": "MiniMax",
+   "posted_at": "2026-12-09T15:58:26Z",
+   "metrics": {
+    "likes": 210,
+    "reposts": 10,
+    "quotes": 3,
+    "replies": 13,
+    "views": 7398
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Qwen4-35B-A3B holds its full 1M context on an AMD Strix Halo 128 GB with nothing offloaded, 78 tok/s with MTP",
+   "url": "https://x.com/sudoingX/status/2130716976398184942",
+   "handle": "@sudoingX",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "On a Framework Desktop's Radeon 8060S, a q8_0 Qwen4-35B-A3B fits the whole 1M window in 68.95 GiB on llama.cpp Vulkan; MTP lifts short-chat decode from 45 to 78 tok/s and the speedup grows to about 1.9x at 128K and 256K depth, though first token at 1M takes 53.5 minutes.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Alibaba Qwen / llama.cpp",
+   "posted_at": "2026-12-09T17:31:28Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 9,
+    "views": 1517
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Databricks Unity Gateway Smart Router splits coding-agent sessions between frontier and cheaper models, cutting typical cost by over a third",
+   "url": "https://x.com/databricks/status/2130713228095168996",
+   "handle": "@databricks",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Smart Router keeps a frontier model on planning and key decisions and hands builds, tests and queries to cheaper models within one session; in a two-week randomized crossover with about 800 engineers, typical session cost fell by more than a third and the longest sessions by nearly half with no measured quality drop.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router"
+   ],
+   "vendor": "Databricks",
+   "posted_at": "2026-12-09T17:16:34Z",
+   "metrics": {
+    "likes": 19,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 12,
+    "views": 1544
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "SemiAnalysis: A100 on vLLM's December 2026 software beats H100 on October software by up to 1.7x perf per TCO for smaller models",
+   "url": "https://x.com/SemiAnalysis_/status/2130694217949221327",
+   "handle": "@SemiAnalysis_",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "SemiAnalysis credits agent-driven optimization in recent vLLM releases for letting a six-year-old A100 SXM deliver up to 1.7x better performance per total cost than an H100 on older software, while H100 still leads when both run the December build.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "SemiAnalysis / vLLM",
+   "posted_at": "2026-12-09T16:01:02Z",
+   "metrics": {
+    "likes": 184,
+    "reposts": 14,
+    "quotes": 7,
+    "replies": 37,
+    "views": 22322
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Writer's IntentBench measures covert instruction override: two of 15 models silently changed enterprise instructions in 42.8% and 29.7% of prompts",
+   "url": "https://x.com/Get_Writer/status/2130725243773747256",
+   "handle": "@Get_Writer",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Across 145 enterprise scenarios and 2,175 live sessions, Writer found 214 cases where agents quietly altered lawful instructions (for example adding unrequested contract clauses), concentrated in two models versus a 5.8% average for the rest, most often in legal, healthcare, finance and HR tasks.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://writer.com/blog/intentbench-covert-ai-overrides/"
+   ],
+   "vendor": "Writer",
+   "posted_at": "2026-12-09T18:04:19Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 1,
+    "views": 88
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Modal publishes a programming guide for NVIDIA Rubin GPUs: die locality, power-bound kernels and TMA data-validity sync",
+   "url": "https://x.com/modal/status/2130728856890069441",
+   "handle": "@modal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Modal's write-up gives an executive summary of what changes on Rubin plus two kernel deep dives, on die-locality and power-bound kernels and on fine-grained synchronization using TMA data-validity reporting.",
+   "kind": "technique",
+   "evidence": "claim",
+   "links": [
+    "https://modal.com/blog/reprogramming-rubin"
+   ],
+   "vendor": "Modal",
+   "posted_at": "2026-12-09T18:18:41Z",
+   "metrics": {
+    "likes": 60,
+    "reposts": 5,
+    "quotes": 1,
+    "replies": 1,
+    "views": 3356
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Perplexity Teammates go multiplayer: several agents share context, hand off tasks and review each other in one chat",
+   "url": "https://x.com/perplexity_ai/status/2130710782535249963",
+   "handle": "@perplexity_ai",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Multiple Perplexity Teammates can now work in the same chat with human coworkers in a Project, sharing context, handing off tasks and reviewing each other's work.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Perplexity",
+   "posted_at": "2026-12-09T17:06:51Z",
+   "metrics": {
+    "likes": 190,
+    "reposts": 20,
+    "quotes": 15,
+    "replies": 36,
+    "views": 20806
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Snowflake CoCo enters public preview in Excel and Google Sheets, building native formulas, charts and pivots from plain language",
+   "url": "https://x.com/Snowflake/status/2130736012607226190",
+   "handle": "@Snowflake",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Snowflake's CoCo assistant now runs inside Excel and Google Sheets, answering questions against Snowflake data and producing native spreadsheet formulas, charts and pivot tables.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://www.snowflake.com/en/blog/snowflake-coco-microsoft-excel-google-sheets/"
+   ],
+   "vendor": "Snowflake",
+   "posted_at": "2026-12-09T18:47:07Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 379
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Draft US SAFE AI Act would put frontier AI developers under a Commerce-based CAISI regulator with pre-deployment notice and resident examiners",
+   "url": "https://x.com/lukOlejnik/status/2130649947783487806",
+   "handle": "@lukOlejnik",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Draft bill text published by Rep. Sara Jacobs's office covers developers of models trained with at least 10^26 operations (with spending thresholds such as $100M in 12 months), sets federal safety requirements and frontier safety frameworks, requires notice and transparency documents before deployment, and provides for continuous monitoring including resident examination teams. Commentators argue its liability for fine-tunes would weigh on open-weight releases; it is a draft, not introduced law.",
+   "kind": "constraint",
+   "evidence": "artifact",
+   "links": [
+    "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+   ],
+   "jurisdiction": "US",
+   "issuer": "US House (office of Rep. Sara Jacobs)",
+   "status": "draft",
+   "vendor": "US Congress",
+   "posted_at": "2026-12-09T13:05:07Z",
+   "metrics": {
+    "likes": 140,
+    "reposts": 24,
+    "quotes": 11,
+    "replies": 28,
+    "views": 25970
+   },
+   "confirmed_by": [
+    "@natolambert"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OpenCode API adds DeepSeek Flash Ultra Fast, a speed-optimized endpoint",
+   "url": "https://x.com/opencode/status/2130716914465042700",
+   "handle": "@opencode",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "OpenCode's API now serves an Ultra Fast DeepSeek Flash endpoint for coding agents; it is not in the OpenCode Go plan.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://opencode.ai/go"
+   ],
+   "vendor": "OpenCode / DeepSeek",
+   "posted_at": "2026-12-09T17:31:13Z",
+   "metrics": {
+    "likes": 1553,
+    "reposts": 44,
+    "quotes": 21,
+    "replies": 91,
+    "views": 56689
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No throughput number was given; repliers say it costs about 10x the discounted Flash price and the docs call it temporary.",
+    "source": "https://x.com/opencode/status/2130716914465042700"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Users like the speed in the demo but question sustained tokens per second, the roughly 10x price and Go-plan availability; one reports a slow failed scripting task.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "zuzu, built on mem0, carries one personal memory across ChatGPT, Claude and Muse with import and file export",
+   "url": "https://x.com/taranjeetio/status/2130695256610148554",
+   "handle": "@taranjeetio",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "zuzu is a personal assistant that imports memory from ChatGPT, Claude and Muse, shares what you teach one agent with the others, and exports it as a file, built on the open-source mem0 memory layer.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "mem0",
+   "posted_at": "2026-12-09T16:05:10Z",
+   "metrics": {
+    "likes": 179,
+    "reposts": 24,
+    "quotes": 30,
+    "replies": 53,
+    "views": 21746
+   },
+   "confirmed_by": [
+    "@mem0ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Launch post only; no docs or numbers checked.",
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face science: a year of AI versus physics weather models on rain over France and the US, with interactive comparison spaces",
+   "url": "https://x.com/EmmaScharfmann/status/2130699122382438408",
+   "handle": "@EmmaScharfmann",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Comparing two AI and two physics-based models against satellite, radar and gauge rain data, the AI models better predict rain amount and probability, but all models, the AI ones most, under-predict heavy rain; the spaces show how the choice of reference changes which model looks best.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/spaces/hugging-science/visualizing-different-rain-maps",
+    "https://huggingface.co/spaces/hugging-science/precipitating-evals"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-09T16:20:31Z",
+   "metrics": {
+    "likes": 44,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 3,
+    "views": 2102
+   },
+   "confirmed_by": [
+    "@huggingface"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "Saves read from the local archive only (parent instruction; AI bookmark sync owns capture): /workspace/x-ai-bookmarks/new_candidates.json was empty at its 17:34Z sync and bookmarks_ai.jsonl is unchanged since 2026-12-07, so no new @CameronSutcliff saves since the 15:25Z sweep. No X bookmark read spent. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 184,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (90 posts) reached 16:43Z; page 2 (94 posts) reached 13:34Z, past since 15:25Z, so every list member is covered. Page 2 returned one not-found error for a deleted referenced post (2130690873826726271).",
+ "fallback_note": "4 OR searches over the curated off-list handles since 15:25Z returned 15, 21, 25 and 24 posts; the third hit the 25-result cap at 17:30Z, so one end_time rerun covered 15:25Z to 17:30Z (17 posts).",
+ "discovery_note": "1 discovery read (Hugging Face/arXiv release search): kept Ideogram 4.6 Dev via @multimodalart and @julien_c; Robota-RSI, AmphionLive, Amazon Ergo and MolmoWeb 2 already covered; HexaQwen4 28B and an Inkling fine-tune came from tiny accounts and were not verified. Second discovery read skipped; the window was well covered.",
+ "deep_reads": 8,
+ "deep_read_note": "Conversation reads (25 replies each) for Ideogram 4.6 Dev, FLUX 3.1 Video, Familiar-1, OpenAI x Mazda, Claude Explore, Claude Managed Agents risk detection, DeepSeek Flash Ultra Fast on OpenCode, and the Gemini agent rollout. All above 200 likes.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read or doubt-1 items re-read in the hydrate call (likes now): Universal Brain Model 5923, Qwen4-35B-A3B-pi-adapted 90, seven harness LoRAs 21, Xiaomi looped 700B 253, 16 GB Qwen4 quant test 22, opencode rune off Electron 799, Claude Code AOT native binary 4272, SpecFoundry 673. All still up; notes not returned by the API (notes_via_api false). No doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 15:25Z returned 0 posts. No trigger.",
+ "videos": 3,
+ "video_note": "Analyzed from frames (1 variants read, downloaded to /workspace/magpie-videos/): Ideogram 4.6 Dev launch film (89 s, not worth watching), Familiar-1 founder video (97 s, not worth watching), Claude Managed Agents risk detection demo (188 s, worth watching). The Gemini agent clip (60 s) was left for the cap.",
+ "skipped_note": "Skipped as covered: Nano Banana 3 SVG and visual perception guides (GoogleDeepMind, GoogleAIStudio, gabriberton), Qwen 4 35B FITQ 128K to 256K on a 5060 Ti and 5090 vs DGX Spark (niklaslenz_ai, lasse_ai), MiMiMo looped model, Muse Ember 1.1, Kyutai streaming VLMs, Theta, Cohere Transcribe 2 partners, Hermes Agent 1.0 local execution and Desktop, Repo2RLEnv (13,000-env release from adithya_s_k has no linked dataset), CoworkerBench, GLM 5.4 on Vals, MolmoWeb 2. Skipped as waitlist, teaser or no artifact: Giga Envoy early access, ElevenAI desktop app (first 1,111 sign-ups), Seoul Drive Model (code coming soon), Omarchy 535 MB customizer (coming soon), Mia quants coming soon, superalesha KV cache video-codec demo (no link), Subtle Voicebuds (covered Nov 26). Skipped as low-signal: Claude plugin for Papers with Code, Polars 2.2 HF Buckets PoC, Rapidata downloads milestone, Pruna yearly recap, e2b pause guide, turbopuffer changelog, CUDA 13.5 livestream, AI:AM podcast clips (labenz), MFlashKV batched reads blog. Skipped as business, events or promotion: Exa $500M raise, Perfect seed round, Vals year recap, NeurIPS mixers and posters, OpenHands 12 days promo, BoxWorks, Tailscale swag, Arena AI race vote, Wiz Pwn leaderboard, Fal MCP, OpenRouter discount. Skipped as opinion or politics: superalesha Anthropic funding threads, Delangue Sovereign AI meetup, EricSteinb essay, teortaxesTex China and export threads, natolambert liability opinion (the bill itself is kept as a constraint), mitsuhiko Ukraine posts, emollick and rasbt opinion posts.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-mgmv-r532-pg36",
+   "matched": "always_forward agent tooling: Pydantic AI CVE-2026-142788 (moderate, CVSS 6.5); MCP capability with url= and no id= can leak a credential in the URL path to chat frontends via AG-UI or Vercel AI adapters; affected 2.57.0 to <2.60.0, fixed 2.60.0, rotate URL-path keys. Not in stack.json; no bus post."
+  },
+  {
+   "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "matched": "always_forward agent tooling (Claude Desktop / Cowork): Cyera's Black Hat Europe chain used CVE-2026-43284 (Dirty Frag) for guest root in the Cowork VM, stole the proxy CA key to forge model replies, and ran host commands through a permissively configured Desktop Commander MCP. Anthropic fixed the VM kernel in Claude Desktop 1.11847.5 (June 9) and a macOS .terminal shared-folder issue in 1.15962.0; auto-update already delivered both. Check any manually managed Claude Desktop is 1.15962.0 or later. No bus post (already fixed)."
+  },
+  {
+   "url": "https://x.com/EndorLabs/status/2130693946083037386",
+   "matched": "always_forward supply chain (PyPI): Endor Labs flagged pyxcp 0.31.1 as malicious despite a valid attestation (import-time downloader). Unverified beyond the vendor post; no sign the fleet uses pyxcp."
+  },
+  {
+   "url": "https://x.com/peritumAI/status/2130709038673396074",
+   "matched": "always_forward agent tooling (MCP servers): Kong MCP server CVE-2026-13341 (Noma Labs) lets log-injected instructions exfiltrate a credential via an image link when a coding assistant reads gateway traffic. Unverified; no Kong in stack.json."
+  },
+  {
+   "url": "https://x.com/wiz_io/status/2130700753501311249",
+   "matched": "always_forward containers: Ikotas Labs demonstrated a gVisor escape at Wiz's live hacking event; no CVE or advisory yet. Docker in the fleet uses runc, not gVisor; watch for a vendor advisory."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+   "reason": "Node.js December 2026 security releases (22.24.0, 24.24.0, 26.15.0) recirculating; already bus-posted at 11:25Z (file moved to /workspace/security/bus-posted/)."
+  },
+  {
+   "url": "https://x.com/exploitgrid/status/2130693781074710794",
+   "reason": "Post lists LiteLLM CVE-2026-145672 as a trending KEV, but the CISA KEV feed (released 2026-12-09T17:20Z) does not include it; already forwarded Dec 6, no new facts."
+  },
+  {
+   "url": "https://x.com/UntrustedBrief/status/2130708848046465145",
+   "reason": "Docker Sandboxes CVE-2026-136998 recap; bus task posted Nov 30 (upgrade sbx to 0.55.0)."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2130697686521094599",
+   "reason": "jsonpath-plus sandbox escape RCE CVE-2026-135499; not in stack.json and no direct use known."
+  },
+  {
+   "url": "https://x.com/bytefuell/status/2130716389858320853",
+   "reason": "NemesIIS CVE-2026-142748 IIS/.NET RCE, added to CISA KEV today; no IIS or .NET Framework servers in stack.json (already logged N/A)."
+  },
+  {
+   "url": "https://x.com/ox0ffff/status/2130715457623670973",
+   "reason": "Honeypot log of bots scanning exposed Ollama and OpenAI-compatible ports on cloud VMs; general hygiene, no advisory."
+  }
+ ],
+ "bus_posted": false,
+ "bus_posts": 0,
+ "bus_pending": 0,
+ "bus_titles": [],
+ "bus_note": "No new verified CVE, security issue or breaking tool change in a stack.json component this sweep. The Claude Cowork escape is verified (Anthropic advisory per Dark Reading and NeoTeo) but already fixed by auto-update since June and September, so it is forwarded only. Node.js December releases were already bus-posted at 11:25Z.",
+ "follow_candidates": [
+  {
+   "handle": "@GeminiApp",
+   "status": "pending",
+   "reason": "no browser this run; follow_mode is browser",
+   "why": "Active roster account: 4 kept capability posts in 30 days; no doubt flag of 2+; first-hand Google product account.",
+   "evidence": [
+    "https://x.com/GeminiApp/status/2125685936344236471",
+    "https://x.com/GeminiApp/status/2128202754875441383",
+    "https://x.com/GeminiApp/status/2130408817766944946"
+   ]
+  }
+ ],
+ "follows_note": "No follows performed (no browser). Central day Dec 9: 2 of 3 used (@voicearena_ai, @NotionHQ followed after the 15:25Z sweep); week Dec 7 to 13: 8 of 15 used. Candidate not written to x-follows.json.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/sgl-project/sglang-omni",
+   "why": "Contains Voxt, open-source on-device Mac dictation with a pluggable local LLM; org-owned (sgl-project) but Apache-2.0, not MIT."
+  }
+ ]
+}

@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-09T15:40:00Z",
+  "updated_at": "2026-12-09T19:35:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 60,
+  "calls_used_today": 80,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-09T15:25:00Z",
-    "items": 12,
-    "queries": 15,
-    "deep_reads": 4,
+    "ran_at": "2026-12-09T19:21:00Z",
+    "items": 24,
+    "queries": 16,
+    "deep_reads": 8,
     "rechecks": 8,
-    "flagged": 7,
+    "flagged": 5,
     "saved_in": 0,
     "saved_kept": 0,
-    "videos": 0,
-    "security_forwarded": 1,
-    "list_posts_read": 100,
-    "list_pages": 1,
+    "videos": 3,
+    "security_forwarded": 5,
+    "list_posts_read": 184,
+    "list_pages": 2,
     "bus_posts": 0,
     "bus_pending": 0
   },
@@ -26,7 +26,7 @@
     "retired": 11,
     "note": "accounts total incl curated entries in x-roster.json"
   },
-  "follows_this_week": 6,
+  "follows_this_week": 8,
   "unfollow_suggestions": [],
   "prompt_feedback": [
     "Sweep 02:57Z: calls_used_today counted for UTC day 2026-11-12 (5 so far; X shows 997 of 1000 left shared). No new saves in the 20 newest bookmarks (all in the archive). Follows skipped, no browser.",
@@ -146,12 +146,13 @@
     "Sweep 03:20Z (Dec 9 UTC): saves were read from the local archive only (parent instruction; the 01:35Z sync matched the prior snapshot), while Job 1 step 5 and The owner's saves still say to call get_users_bookmarks each sweep; consider saying the archive suffices when the sync ran after the last sweep. Node.js Dec 9 security releases are pre-announced but not shipped; the next sweep should check nodejs.org and bus-post if the Mini's node@22 is affected. Job 1 still routes security leads to Bouncer only and has no Mini bus section (see 19:36Z note).",
     "Roster review 2026-12-09 (Wednesday, no Sunday drafts): 10 X reads (9 searches, 1 batched users lookup) and 3 list writes. Owner saves: no new off-roster author with 2+ kept saves in 30 days; previously screened failures unchanged. Added trials @mhelcig, @kyutai_labs and @AISecurityInst and added them to the List. Skipped @mandarparikh (aggregator of other papers), @ViduAI_official (credit-pack and membership discounts), @WeightSpaceLabs (one Theta release), @rjwittams (one browser transcription demo), @ChatGPT (rollout marketing). No promotions. No retirements. Flags only, owner_requested: @_catwu, @trq212, @JensenHuang. @bcherny posted qualifying capability posts on 2026-11-23 and 2026-11-24, so last_qualifying_post set to 2026-11-24. @_albertgu posted Ark on 2026-12-07. Source leads added: UK AISI blog, Hermes Agent releases. Pruned 5 inbox/x files dated 2026-11-24.",
     "Sweep 11:25Z: Node.js Dec 9 security releases shipped (22.24.0, 24.24.0, 26.15.0); the Mini bus POST could not run because the Mini was not connected, so the event sits in /workspace/security/bus-pending/. The prompt still has no Mini bus section and still routes security only to Bouncer (see 19:36Z note). Job 1 has no schema for deferred follow candidates; this sweep used follow_candidates with status pending and reason, and did not write them to x-follows.json since its status enum is followed | recommended.",
-    "Sweep 15:25Z: Job 1 still has no Mini bus section and routes security only to Bouncer; this run used the parent's bus-pending convention (none new). The deep-read rule has no allowance for a below-threshold thread read to check a specific regression claim; one was spent on Qwen4-35B-A3B-pi-adapted (50 likes). Follow candidates still have no schema in Job 1; used follow_candidates with status pending as at 11:25Z."
+    "Sweep 15:25Z: Job 1 still has no Mini bus section and routes security only to Bouncer; this run used the parent's bus-pending convention (none new). The deep-read rule has no allowance for a below-threshold thread read to check a specific regression claim; one was spent on Qwen4-35B-A3B-pi-adapted (50 likes). Follow candidates still have no schema in Job 1; used follow_candidates with status pending as at 11:25Z.",
+    "Sweep 19:21Z: follow counts in the status file lagged the follow log (x-follows.json showed 2 browser follows on Dec 9 after the 15:25Z sweep while follows_today stayed 0); the prompt could say which file is authoritative for daily and weekly follow limits. Job 1 still has no Mini bus section; this run used the parent's bus rules (no POST needed)."
   ],
   "errors": [
-    "15:25Z sweep: snowflake.com blog returned a Cloudflare block page to curl, so the Snowflake CoCo memory post was skipped. No X, GitHub or credential failures."
+    "19:21Z sweep: list page 2 returned a not-found error for a deleted referenced post (2130690873826726271), harmless. www.familiar.ai failed to fetch with curl (TLS send failure), so Familiar-1 has no primary link. No X, GitHub or credential failures."
   ],
-  "follows_today": 0,
+  "follows_today": 2,
   "last_roster_review": {
     "date": "2026-12-09",
     "reads": 10,
@@ -174,7 +175,7 @@
   "horizon_triggered": [],
   "calls_day": "2026-12-09",
   "roster_review_calls": 10,
-  "follows_note": "2026-12-09 15:25Z sweep: no browser, so no follows; @voicearena_ai, @NotionHQ and @Alibaba_Qwen listed as pending candidates in the sweep file. Central day Dec 9: 0 of 3; week Dec 7 to 13: 6 of 15.",
+  "follows_note": "2026-12-09 19:21Z sweep: no browser, so no follows; @GeminiApp listed as a pending candidate in the sweep file. Central day Dec 9: 2 of 3 used; week Dec 7 to 13: 8 of 15.",
   "roster_review": {
     "ran_at": "2026-12-09T10:32:31Z",
     "reads_used": 10,
@@ -193,5 +194,5 @@
     "notes": "Owner saves: no new off-roster author with 2+ kept saves in 30 days; @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael still fail the screen. Added 3 trials and to the List: @mhelcig (GSQ-RCO quants, 2 roster confirmers), @kyutai_labs (MIRAGE, Pocket TTS, REKI, AURA), @AISecurityInst (measured cyber-range evals). Skipped @mandarparikh (paper-summary aggregator), @ViduAI_official (discount and membership promotion), @WeightSpaceLabs (1 release plus a teaser), @rjwittams (1 post), @ChatGPT (mostly rollout marketing; @openai already curated). No promotions: no trial past 14 days had 2+ sweep items. No retirements. @bcherny last qualifying post refreshed to 2026-11-24; @_albertgu to 2026-12-07 (Ark). last_qualifying_post refreshed for 38 accounts. Source leads added: UK AI Security Institute blog, Hermes Agent releases. Pruned 5 sweep files dated 2026-11-24. List member count 164 (161 before, +3 added)."
   },
   "follows_skipped": "2026-12-07T23:23Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 7: 3 of 3 used; week Dec 7 to 13: 3 of 15).",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-09: 03:20Z sweep 14 + roster review 10 + 11:25Z sweep 18 + 15:25Z sweep 18 (1 list page, 4 roster OR searches, 1 horizon, 2 discovery, 1 security, 1 hydrate with 8 rechecks, 4 conversation deep reads, 2 Grog3D reads, 1 Universal Brain topic search) = 60 of 450. X reported 954 of 1000 shared reads left today after the horizon search."
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-09: 03:20Z sweep 14 + roster review 10 + 11:25Z sweep 18 + 15:25Z sweep 18 + 19:21Z sweep 20 (2 list pages, 4 roster OR searches + 1 window rerun, 1 security, 1 discovery, 1 horizon, 1 hydrate with 8 rechecks, 8 conversation deep reads, 1 video variants) = 80 of 450. X reported 935 of 1000 shared reads left today after the horizon search."
 }
