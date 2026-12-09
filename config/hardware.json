@@ -24,5 +24,68 @@
     {"device": "dgx-spark", "date": "2026-10-20", "kind": "list", "price": 6950, "url": "https://marketplace.nvidia.com/en-us/enterprise/personal-ai-supercomputers/dgx-spark/", "by": "magpie"},
     {"device": "mac-studio-m5-max", "date": "2026-10-20", "kind": "list", "price": 2499, "url": "https://www.apple.com/shop/buy-mac/mac-studio", "by": "magpie", "note": "Buy from $2499"},
     {"device": "mac-studio-m5-ultra", "date": "2026-10-20", "kind": "list", "price": 5499, "url": "https://www.apple.com/shop/buy-mac/mac-studio", "by": "magpie", "note": "Buy from $5499"}
+  ],
+  "fleet_profiles": [
+    {
+      "id": "pi5-hailo-10h",
+      "label": "Pi 5 + Hailo-10H Edge",
+      "hardware": "Raspberry Pi 5 (16 GB) + Hailo-10H AI HAT+ 2 (40 TOPS NPU)",
+      "memory_gb": 16,
+      "usable_memory_gb": 6.0,
+      "bandwidth_gbs": 34,
+      "npu_tops": 40,
+      "accelerators": ["cpu", "hailo-10h"],
+      "categories": ["edge_local", "vision", "audio_voice"],
+      "role": "Always-on witness and low-power edge inference",
+      "current_models": [
+        {"id": "yolov11m-hailo", "name": "YOLOv11m (Hailo-10H HEF)", "category": "vision", "baseline_score": 68.0},
+        {"id": "lfm3-1-7b", "name": "Liquid LFM3 1.7B", "category": "edge_local", "baseline_score": 52.0}
+      ]
+    },
+    {
+      "id": "mac-mini-32gb",
+      "label": "Mac Mini (32 GB Hub)",
+      "hardware": "Apple Silicon Mac Mini, 32 GB unified memory (24/7 hub, conservative RAM budget)",
+      "memory_gb": 32,
+      "usable_memory_gb": 10.0,
+      "bandwidth_gbs": 120,
+      "npu_tops": null,
+      "accelerators": ["metal", "cpu"],
+      "categories": ["embeddings_rag", "edge_local", "audio_voice"],
+      "role": "24/7 hub for embeddings, transcription, and lightweight local tasks without swap pressure",
+      "current_models": [
+        {"id": "nomic-embed-text", "name": "Nomic Embed Text v1.5", "category": "embeddings_rag", "baseline_score": 66.0},
+        {"id": "qwen3-embedding-4b", "name": "Qwen3-Embedding 4B", "category": "embeddings_rag", "baseline_score": 82.0}
+      ]
+    },
+    {
+      "id": "dgx-spark-128gb",
+      "label": "DGX Spark (128 GB)",
+      "hardware": "NVIDIA GB10 DGX Spark, 128 GB unified memory, 273 GB/s",
+      "memory_gb": 128,
+      "usable_memory_gb": 96.0,
+      "bandwidth_gbs": 273,
+      "npu_tops": null,
+      "accelerators": ["cuda", "cpu"],
+      "categories": ["reasoning_chat", "coding_agents", "vision", "embeddings_rag", "edge_local"],
+      "role": "Primary local compute workstation running resident vLLM + Ollama services",
+      "current_models": [
+        {"id": "nemotron-3-5-lightning", "name": "Nemotron 3.5 Lightning (30B A3B NVFP4)", "category": "reasoning_chat", "baseline_score": 44.0},
+        {"id": "qwen3-embedding-4b", "name": "Qwen3-Embedding 4B", "category": "embeddings_rag", "baseline_score": 82.0}
+      ]
+    },
+    {
+      "id": "mac-studio-256gb",
+      "label": "Mac Studio (256 GB Incoming)",
+      "hardware": "Apple M5 Ultra Mac Studio, 256 GB unified memory, 1200 GB/s",
+      "memory_gb": 256,
+      "usable_memory_gb": 200.0,
+      "bandwidth_gbs": 1200,
+      "npu_tops": null,
+      "accelerators": ["metal", "cpu"],
+      "categories": ["reasoning_chat", "coding_agents", "vision", "image_gen", "audio_voice", "video_gen", "embeddings_rag"],
+      "role": "Incoming flagship local-model powerhouse for large open-weight MoE and dense models",
+      "current_models": []
+    }
   ]
 }

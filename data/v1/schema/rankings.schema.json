@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.cameronsutcliff.com/magpie-data/schema/rankings.schema.json",
+  "title": "Magpie canonical model rankings (magpie.rankings/1)",
+  "description": "Deterministic S-A-B-C-D-F model rankings combining Artificial Analysis benchmarks, Magpie editions, X scout sweeps, public hardware floors, and fleet advisor callouts.",
+  "type": "object",
+  "required": [
+    "schema",
+    "updated",
+    "generated_at",
+    "sources",
+    "tiers",
+    "tier_cutoffs",
+    "categories",
+    "models",
+    "fleet_advisor",
+    "methodology"
+  ],
+  "properties": {
+    "schema": {
+      "const": "magpie.rankings/1"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sources": {
+      "type": "object",
+      "required": ["aa_model_count", "x_sweeps_scanned", "editions_scanned"],
+      "properties": {
+        "aa_fetched_at": {"type": ["string", "null"]},
+        "aa_model_count": {"type": "integer", "minimum": 0},
+        "x_sweeps_scanned": {"type": "integer", "minimum": 0},
+        "editions_scanned": {"type": "integer", "minimum": 0}
+      }
+    },
+    "tiers": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {"enum": ["S", "A", "B", "C", "D", "F"]}
+    },
+    "tier_cutoffs": {
+      "type": "object"
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+          "label": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "models": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "creator",
+          "tier",
+          "overall_score",
+          "categories",
+          "category_scores",
+          "category_tiers",
+          "deployment",
+          "local_capable",
+          "open_weights",
+          "free_tier",
+          "license",
+          "pricing_summary",
+          "hardware",
+          "justification",
+          "evidence_links"
+        ],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+          "name": {"type": "string", "minLength": 1},
+          "creator": {"type": "string", "minLength": 1},
+          "tier": {"enum": ["S", "A", "B", "C", "D", "F"]},
+          "overall_score": {"type": "number", "minimum": 0, "maximum": 100},
+          "categories": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string"}
+          },
+          "category_scores": {"type": "object"},
+          "category_tiers": {"type": "object"},
+          "deployment": {"enum": ["local", "frontier_api"]},
+          "local_capable": {"type": "boolean"},
+          "open_weights": {"type": "boolean"},
+          "free_tier": {"type": "boolean"},
+          "license": {"type": "string", "minLength": 1},
+          "pricing_summary": {"type": "string", "minLength": 1},
+          "price_1m_input": {"type": ["number", "null"]},
+          "price_1m_output": {"type": ["number", "null"]},
+          "tps": {"type": ["number", "null"]},
+          "ttft_s": {"type": ["number", "null"]},
+          "params_b": {"type": ["number", "null"]},
+          "active_params_b": {"type": ["number", "null"]},
+          "accelerators": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "hardware": {
+            "type": "object",
+            "required": ["tier_id", "min_ram_gb", "estimated_gb", "badge"],
+            "properties": {
+              "tier_id": {"type": "string", "minLength": 1},
+              "min_ram_gb": {"type": ["integer", "null"]},
+              "estimated_gb": {"type": ["number", "null"]},
+              "badge": {"type": "string", "minLength": 1}
+            }
+          },
+          "release_date": {"type": ["string", "null"]},
+          "is_new": {"type": "boolean"},
+          "justification": {"type": "string", "minLength": 1},
+          "doubt_level": {"type": "integer", "minimum": 0, "maximum": 3},
+          "doubt_note": {"type": ["string", "null"]},
+          "magpie_mentions": {"type": "integer", "minimum": 0},
+          "x_mentions": {"type": "integer", "minimum": 0},
+          "quant_variants_collapsed": {"type": "integer", "minimum": 0},
+          "evidence_links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["kind", "label", "url"],
+              "properties": {
+                "kind": {"enum": ["benchmark", "magpie", "x", "element"]},
+                "label": {"type": "string", "minLength": 1},
+                "url": {"type": "string", "minLength": 1},
+                "date": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "fleet_advisor": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "hardware", "usable_memory_gb", "current_models", "upgrades"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "label": {"type": "string", "minLength": 1},
+          "hardware": {"type": "string"},
+          "memory_gb": {"type": ["number", "null"]},
+          "usable_memory_gb": {"type": "number", "minimum": 0},
+          "bandwidth_gbs": {"type": ["number", "null"]},
+          "npu_tops": {"type": ["number", "null"]},
+          "role": {"type": "string"},
+          "current_models": {"type": "array"},
+          "upgrades": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["model_id", "model_name", "tier", "category", "action", "candidate_score", "score_delta", "estimated_gb", "estimated_tps", "reason"],
+              "properties": {
+                "model_id": {"type": "string"},
+                "model_name": {"type": "string"},
+                "tier": {"enum": ["S", "A", "B", "C", "D", "F"]},
+                "category": {"type": "string"},
+                "action": {"enum": ["swap", "add"]},
+                "replaces": {"type": ["string", "null"]},
+                "candidate_score": {"type": "number"},
+                "score_delta": {"type": "number"},
+                "estimated_gb": {"type": "number"},
+                "estimated_tps": {"type": "integer"},
+                "reason": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "methodology": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

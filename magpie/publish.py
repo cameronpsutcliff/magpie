@@ -184,6 +184,7 @@ def publish_day(day: dict, events: list[dict], top_events: list[dict], *, force:
         print(f"threats register not updated: {type(ex).__name__}: {str(ex)[:160]}", file=sys.stderr)
     refresh_elements(date)
     refresh_views(date)
+    refresh_rankings(date)
     write_feed()
     print(f"published {date}: {len(events)} events, top {len(top_events)}, {day['run']['seconds']}s", file=sys.stderr)
     return True
@@ -196,6 +197,15 @@ def refresh_views(date: str | None = None) -> None:
         refresh(DATA, [date] if date else None)
     except (Exception, SystemExit) as ex:  # views.refresh never raises; this covers its import
         print(f"views not updated: {type(ex).__name__}: {str(ex)[:160]}", file=sys.stderr)
+
+
+def refresh_rankings(date: str | None = None) -> None:
+    """Rewrite data/v1/rankings.json from AA benchmarks, editions, and X sweeps. Never fails."""
+    try:
+        from .rankings import refresh
+        refresh(DATA, STATE, as_of=date)
+    except (Exception, SystemExit) as ex:
+        print(f"rankings not updated: {type(ex).__name__}: {str(ex)[:160]}", file=sys.stderr)
 
 
 def refresh_elements(date: str | None = None) -> None:
