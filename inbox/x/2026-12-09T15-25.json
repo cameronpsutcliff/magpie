@@ -1,0 +1,522 @@
+{
+  "ran_at": "2026-12-09T15:25:00Z",
+  "bot": "magpie-scout",
+  "prompt": "v6.1",
+  "since": "2026-12-09T11:25:00Z",
+  "queries": 15,
+  "calls": 18,
+  "items": [
+    {
+      "title": "Meta FAIR releases Universal Brain Model: one encoder for EEG, MEG, iEEG, fMRI and fNIRS that ranks first on every device of NeuralBench",
+      "url": "https://x.com/JeanRemiKing/status/2130621090518974743",
+      "handle": "@JeanRemiKing",
+      "group": "research",
+      "origin": "discovery",
+      "summary": "Meta FAIR open-sourced a single brain-signal foundation model pretrained on over 100K hours of recordings from five scanner types, released in sizes from 1.6M to 85M parameters (a 308M version is listed as coming), with code under MIT and weights under a non-commercial license. A roster builder reports the MEG decoding tutorial runs on a CPU in minutes and scores 93% on a four-way task versus 87% from raw signal.",
+      "kind": "model",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/facebookresearch/universal-brain",
+        "https://huggingface.co/facebook/universal-brain-base",
+        "https://aidemos.atmeta.com/universal-brain/"
+      ],
+      "vendor": "Meta FAIR",
+      "posted_at": "2026-12-09T11:10:27Z",
+      "metrics": {
+        "likes": 3371,
+        "reposts": 500,
+        "quotes": 126,
+        "replies": 117,
+        "views": 130452
+      },
+      "confirmed_by": [
+        "@javierbits"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "NeuralBench is Meta's own benchmark, and repliers ask how much of the ranking survives holding out a device type; the author replies that ablations show only MEG and iEEG systematically gain from multi-device training.",
+        "source": "https://x.com/JeanRemiKing/status/2130621090518974743"
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Mostly enthusiastic; substantive replies ask about cross-device shift and EEG versus fMRI time scales, and a roster builder separately reports running the MEG tutorial on CPU with 93% accuracy.",
+        "tried": true,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "Meta releases Grog3D on Hugging Face: a few unposed photos in, a complete 3D scene out, including unseen parts",
+      "url": "https://x.com/victormustar/status/2130685002111193140",
+      "handle": "@victormustar",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "Grog3D reconstructs the visible parts of a scene and generates the rest from one or several photos without camera poses, trained on synthetic scenes, with weights and a demo Space on Hugging Face under a FAIR non-commercial research license.",
+      "kind": "model",
+      "evidence": "artifact",
+      "links": [
+        "https://huggingface.co/facebook/grog3d",
+        "https://huggingface.co/spaces/facebook/grog3d"
+      ],
+      "vendor": "Meta",
+      "posted_at": "2026-12-09T15:24:25Z",
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 2,
+        "views": 220
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "omp LoRA for Qwen4-35B-A3B matches the base model's SWE-bench Verified solve rate with 3.5x fewer output tokens; the 59.8% to 74.4% headline is under a 600 s limit",
+      "url": "https://x.com/wolfie_/status/2130283432194531330",
+      "handle": "@wolfie_",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A rank-16 LoRA plus a matched MTP draft head tunes Qwen4-35B-A3B for the oh-my-pi coding harness: with no time limit it solves 375 of 500 SWE-bench Verified tasks versus 370 for base while using 14K instead of 49K output tokens per task, and halves wall time, so most of the headline jump comes from the base model timing out.",
+      "kind": "model",
+      "evidence": "measured",
+      "links": [
+        "https://huggingface.co/wolfiesch/Qwen4-35B-A3B-omp-v3-lora",
+        "https://huggingface.co/wolfiesch/Qwen4-35B-A3B-omp-v3-mtp-GGUF",
+        "https://github.com/wolfiesch/omp-lora"
+      ],
+      "vendor": "wolfiesch (independent)",
+      "posted_at": "2026-12-08T12:48:43Z",
+      "metrics": {
+        "likes": 440,
+        "reposts": 28,
+        "quotes": 2,
+        "replies": 36,
+        "views": 20972
+      },
+      "confirmed_by": [
+        "@ClementDelangue",
+        "@lasse_ai"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 2,
+        "community_note": null,
+        "pushback": "A replier points out, and the model card confirms, that without the 600 s limit base and LoRA score about the same (74.0% vs 75.0%), so the gain is token and time efficiency rather than solve rate.",
+        "source": "https://huggingface.co/wolfiesch/Qwen4-35B-A3B-omp-v3-lora"
+      },
+      "reception": {
+        "sentiment": "mixed",
+        "summary": "Builders are trying it and report faster decoding with DFlash, while several ask whether it is benchmark-tuned; the author says it is tuned for oh-my-pi and mainly saves tokens and time.",
+        "tried": true,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "harness-hub releases Qwen4-35B-A3B-pi-adapted, a harness LoRA with dataset, evals and recipe that lifts Terminal-Bench 2.1 pass^3 at xhigh from 58.2 to 64.6",
+      "url": "https://x.com/yb2698/status/2130655041392722393",
+      "handle": "@yb2698",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "One Apache-2.0 rank-32 LoRA, made by averaging two GRPO checkpoints and compressing with SVD, adapts Qwen4-35B-A3B to the pi harness at every reasoning effort, with gains in pass^3 at low and xhigh, a small regression at high, and 3 to 13% fewer output tokens; the UltraTerminal dataset and TRL recipe are public.",
+      "kind": "model",
+      "evidence": "measured",
+      "links": [
+        "https://huggingface.co/harness-hub/Qwen4-35B-A3B-pi-adapted",
+        "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+        "https://huggingface.co/spaces/trl-lib/trl-recipes"
+      ],
+      "vendor": "harness-hub",
+      "posted_at": "2026-12-09T13:25:22Z",
+      "metrics": {
+        "likes": 50,
+        "reposts": 4,
+        "quotes": 2,
+        "replies": 5,
+        "views": 2989
+      },
+      "confirmed_by": [
+        "@ben_burtenshaw"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "A replier notes the adapter regresses at the high effort setting (avg@3 69.6 to 68.3, pass^3 51.3 to 50.0), so it is not a uniform upgrade.",
+        "source": "https://x.com/TightXDJ/status/2130669604221678069"
+      },
+      "reception": {
+        "sentiment": "mixed",
+        "summary": "Few replies; people welcome the full recipe and the xhigh pass^3 jump, one flags the high-effort regression, and the author discloses one reference-solution copy per arm counted as failed.",
+        "tried": false,
+        "replies_read": 9
+      }
+    },
+    {
+      "title": "Seven community harness LoRAs for Qwen4-35B-A3B compared over 1,700+ paired evals in Basalt: the right one adds about 10% tool calling, the wrong one hurts reasoning",
+      "url": "https://x.com/lasse_ai/status/2130633886765907970",
+      "handle": "@lasse_ai",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "Load-time LoRA merging in the Basalt C++ engine let the authors compare seven community agent adapters with no decode-speed cost, finding up to 10% better tool calling and 15 to 35% less wasted thinking from the best, while a concise-RL adapter quietly degraded deep reasoning.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "lasse_ai and niklaslenz_ai",
+      "posted_at": "2026-12-09T12:01:18Z",
+      "metrics": {
+        "likes": 10,
+        "reposts": 1,
+        "quotes": 1,
+        "replies": 8,
+        "views": 2029
+      },
+      "confirmed_by": [
+        "@niklaslenz_ai"
+      ],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "No eval data or repo link in the post; numbers are the authors' own.",
+        "source": null
+      }
+    },
+    {
+      "title": "OpenBMB StaffDeck 1.0.0 adds computer use with approval gates and a Personal Twin built from a user's own SOPs",
+      "url": "https://x.com/OpenBMB/status/2130678817845133624",
+      "handle": "@OpenBMB",
+      "group": "labs",
+      "origin": "sweep",
+      "summary": "StaffDeck, an Apache-2.0 open-source digital-employee platform, can now operate authorized desktop apps with human approval and turns a person's work habits and decision rules into a reusable agent, with shared knowledge bases, CLI access and scheduled SOPs.",
+      "kind": "tool",
+      "evidence": "artifact",
+      "links": [
+        "https://github.com/OpenBMB/StaffDeck",
+        "https://staffdeck.openbmb.cn/"
+      ],
+      "vendor": "OpenBMB",
+      "posted_at": "2026-12-09T14:59:50Z",
+      "metrics": {
+        "likes": 6,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 0,
+        "views": 233
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Xiaomi scales looped Transformers to a 700B HySparse2 MoE: an expert-tied second pass adds 0.74% parameters and lifts agentic pass rates 8.5 to 20.9 points with fewer tokens",
+      "url": "https://x.com/rosinality/status/2130591371723759676",
+      "handle": "@rosinality",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "The paper adds a second pass over a 22-layer block of a 700B MoE, shares only experts between passes (MiMiMo), and reports the lowest validation loss of all variants, a self-regularizing effect on repeated data, and 11 to 36% fewer generated tokens per agent rollout.",
+      "kind": "paper",
+      "evidence": "measured",
+      "links": [
+        "https://arxiv.org/abs/2612.13385"
+      ],
+      "vendor": "Xiaomi",
+      "posted_at": "2026-12-09T09:12:22Z",
+      "metrics": {
+        "likes": 201,
+        "reposts": 20,
+        "quotes": 4,
+        "replies": 0,
+        "views": 17375
+      },
+      "confirmed_by": [
+        "@scaling01"
+      ],
+      "deep_read": true,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      },
+      "reception": {
+        "sentiment": "positive",
+        "summary": "Repliers on the roster quote are curious why training loss stalls while validation improves and ask for wall-clock per solved task, since each token now passes 69 instead of 47 layers.",
+        "tried": false,
+        "replies_read": 25
+      }
+    },
+    {
+      "title": "LOrE trains 9B and 27B orchestrator models that keep multi-agent exploration improving past 1M tokens of test-time compute",
+      "url": "https://x.com/omarsar0/status/2130669300935790985",
+      "handle": "@omarsar0",
+      "group": "research",
+      "origin": "sweep",
+      "summary": "CMU researchers find long chains of thought mostly refine old approaches and current LLMs orchestrate parallel agents poorly, then midtrain and RL-train small orchestrators with an exploration bonus that keep scaling on research-level CS, math and science benchmarks.",
+      "kind": "paper",
+      "evidence": "measured",
+      "links": [
+        "https://arxiv.org/abs/2612.13552"
+      ],
+      "vendor": "Carnegie Mellon University",
+      "posted_at": "2026-12-09T14:22:01Z",
+      "metrics": {
+        "likes": 36,
+        "reposts": 5,
+        "quotes": 3,
+        "replies": 27,
+        "views": 3128
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Open Vision Banana: a fully open recipe turns 4B and 9B image generators into perception models that beat Vision Banana's Cityscapes zero-shot score",
+      "url": "https://x.com/NielsRogge/status/2130655351410249929",
+      "handle": "@NielsRogge",
+      "group": "opensource",
+      "origin": "sweep",
+      "summary": "With the Vision Banana recipe now inside Nano Banana 3, this open replication reports 73.9 vs 69.9 mIoU zero-shot on Cityscapes and competitive depth from open-weight bases trained on 2.1M to 3.8M public pairs, while trailing on instance segmentation.",
+      "kind": "paper",
+      "evidence": "measured",
+      "links": [
+        "https://arxiv.org/abs/2611.15844"
+      ],
+      "vendor": "Open Vision Banana authors",
+      "posted_at": "2026-12-09T13:26:36Z",
+      "metrics": {
+        "likes": 29,
+        "reposts": 2,
+        "quotes": 1,
+        "replies": 1,
+        "views": 1337
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Robota-RSI trains robot-use agent harnesses like models and raises Opus 5.5 success on RoboDojo from 9.1% to 49.4% with weights fixed",
+      "url": "https://x.com/YunzeLiu_ai/status/2130677576964493636",
+      "handle": "@YunzeLiu_ai",
+      "group": "research",
+      "origin": "discovery",
+      "summary": "Coding agents revise harness instructions and tools from execution feedback in pre-training, consolidation and post-training stages, producing a reusable robot harness that also runs 1.49x faster and cuts model cost 45.5% on jointly solved layouts.",
+      "kind": "paper",
+      "evidence": "measured",
+      "links": [
+        "https://arxiv.org/abs/2612.13193",
+        "https://robota-ai.github.io/robota-rsi/"
+      ],
+      "vendor": "Robota",
+      "posted_at": "2026-12-09T14:54:55Z",
+      "metrics": {
+        "likes": 2,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 1,
+        "views": 22
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 0,
+        "community_note": null,
+        "pushback": null,
+        "source": null
+      }
+    },
+    {
+      "title": "Qwen4-35B-A3B in 16 GB of VRAM: a 3-bit 15.5 GB file keeps the 4-bit file's tool-call and task scores on one RTX 5090",
+      "url": "https://x.com/witcheer/status/2130665519242154195",
+      "handle": "@witcheer",
+      "group": "builders",
+      "origin": "sweep",
+      "summary": "A side-by-side of four smaller llama.cpp quants and a 16 GB ExLlamaV3 checkpoint finds ISTA-DASLab's 3-bit file fits at 15.8 GiB with 64K context and matches the 4-bit file (782 vs 783 of 899 one-step tool calls, 65 vs 65 of 100 multi-turn), while a 2-bit file saves more VRAM at a cost.",
+      "kind": "eval",
+      "evidence": "measured",
+      "links": [],
+      "vendor": "community",
+      "posted_at": "2026-12-09T14:07:00Z",
+      "metrics": {
+        "likes": 9,
+        "reposts": 0,
+        "quotes": 0,
+        "replies": 6,
+        "views": 1090
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Single-tester result with no linked harness or logs.",
+        "source": null
+      }
+    },
+    {
+      "title": "opencode says its new rune desktop app moves it off Electron for everyone this week",
+      "url": "https://x.com/thdxr/status/2130680177243852956",
+      "handle": "@thdxr",
+      "group": "devtools",
+      "origin": "sweep",
+      "summary": "The opencode maintainer says the faster rune client will be switched on for all users this week, making opencode the first major coding harness to leave Electron; users who tried it describe it as much smoother.",
+      "kind": "feature",
+      "evidence": "claim",
+      "links": [],
+      "vendor": "opencode",
+      "posted_at": "2026-12-09T15:05:15Z",
+      "metrics": {
+        "likes": 107,
+        "reposts": 1,
+        "quotes": 0,
+        "replies": 15,
+        "views": 4866
+      },
+      "confirmed_by": [],
+      "deep_read": false,
+      "doubt": {
+        "level": 1,
+        "community_note": null,
+        "pushback": "Announcement only; no release notes or numbers yet.",
+        "source": null
+      }
+    }
+  ],
+  "saved_rejected": [],
+  "saved_in": 0,
+  "saved_kept": 0,
+  "saved_note": "Saves read from the local archive only (parent instruction; AI bookmark sync owns capture): /workspace/x-ai-bookmarks/new_candidates.json was empty at its 13:35Z sync and bookmarks_ai.jsonl is unchanged since 2026-12-07, so no new @CameronSutcliff saves since the 11:25Z sweep. No X bookmark read spent. Archive not modified. No note sent to any agent.",
+  "list_posts_read": 100,
+  "list_pages": 1,
+  "list_covered_since": true,
+  "list_note": "One page of 100 list posts reached 10:13Z, past since 11:25Z, so every list member is covered.",
+  "fallback_note": "4 OR searches over the 204 curated off-list handles since 11:25Z returned 6, 9, 15 and 14 posts, all under the cap.",
+  "discovery_note": "2 discovery reads: a Hugging Face/arXiv release search (kept Robota-RSI; AmphionLive, Nanbeige4.3 and Sophon-Realtime v2 already covered; BerryLM OS, Sage-Evolve-35B and Baidu Unlimited-SVG came only from tiny reposter accounts and were not verified this sweep) and a GitHub release search (mostly listicles and promos; magnitude and AmphionLive already covered). A follow-up topic search found Meta's own Universal Brain announcement from @JeanRemiKing, posted 15 minutes before the last sweep's window closed and not covered.",
+  "deep_reads": 4,
+  "deep_read_note": "Conversation reads (up to 25 each) for Universal Brain Model, the omp LoRA, Qwen4-35B-A3B-pi-adapted and the Xiaomi looped-model roster quote. The pi-adapted read was below the 200-like threshold (50 likes) and was spent to check its regression claim. Two more reads went to Grog3D (its thread for the demo link and a search for Meta's own post, none found).",
+  "rechecks": 8,
+  "recheck_notes": "8 prior-24h deep-read or doubt-1 items re-read in the hydrate call (likes now): Nanbeige4.3-3B 1018 (a roster builder notes Artificial Analysis logged 121K output tokens per task versus 84K for MiniCPM5), MiniMax Code 361, LLM weights interpreter 386, evil-neuron robot arm 3268, Hermes Agent 1.0.0 11471, OpenAI alignment post 3390, NVIDIA Ergo on Vera Rubin 513, kernel-inkling 431. All still up; notes not returned by the API (notes_via_api false).",
+  "horizon_checks": 1,
+  "horizon_note": "block-dessa: 1 X search since 11:25Z returned 0 posts. No trigger.",
+  "videos": 0,
+  "video_note": "No kept deep-read item carried a clip over 60 s (Universal Brain post has no attached video, the omp LoRA post has a GIF). Robota-RSI has a 120 s clip but was not deep-read.",
+  "skipped_note": "Skipped as covered: Ming-Image-0.2 vs Nano Banana 3 layer splits (superalesha, AntLingAGI), Nano Banana 3 visual perception (philschmid, swyx), FITQ drafter speedup, PreTrainBench self-attribution figure, magnitude, AmphionLive, Ling-3.2-flash on DeepInfra, Hermes Agent 1.0 FAQ, Solar Mini 4.5. Skipped as no primary link or read: Nemotron 4 architecture image (llm_wizard, eliebakouch), open-source Docker-sandboxed agent harness (akshay_pachaar, unnamed), MD5 step-reduced preimages with agents (aimbit_ni; repo in an unread reply), Snowflake CoCo memory blog (snowflake.com returned a Cloudflare block page to curl). Skipped as low-signal or maintenance: OpenClaw 2026.12.6 stability release, Tachyon geocoder (not AI), Qwen4-35B 100 HTML files, rasbt pretraining-loss plot. Skipped as business, events or promotion: Box Gemini plugin partnership, ModelScope DevCon, PyCon CFP, Daytona demo night, AI Engineer schedule, Replit and Semafor interview, Google quantum MIT deal. Skipped as opinion or politics: Delangue on regulatory capture, Dario Amodei court-filing thread, Ted Cruz on Nvidia hearing, Mia's follow list.",
+  "security_forwarded": [
+    {
+      "url": "https://x.com/wiz_io/status/2130678248296395016",
+      "matched": "always_forward containers and stack.json Linux kernel: Wiz's live hacking event today lists GPU containers, kernel exploits and sandbox escapes as targets; no CVEs or advisories disclosed yet, unverified, watch for vendor advisories."
+    }
+  ],
+  "security_na": [
+    {
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "reason": "Hugging Face rotated hf.co, ssh.hf.space and ssh.hf.jobs SSH host keys at 09:00 UTC today and dropped ssh-rsa SHA-1 and DSA keys; only Git-over-SSH users are affected (HTTPS and tokens unchanged), no hf.co SSH remotes found on the box and none in stack.json. If any machine uses git@hf.co, refresh known_hosts (and on OpenSSH older than 10.6 skip the ssh-mldsa44 lines)."
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+      "reason": "Nextcloud MCP Server CVE-2026-62970 recirculating; already logged 2026-12-07 and 2026-12-08, no Nextcloud in stack.json."
+    },
+    {
+      "url": "https://hol.org/blog/cve-2026-143959-signoz-mcp-server-api-key-disclosure",
+      "reason": "SigNoz MCP server CVE-2026-143959 recirculating (first seen 2026-12-04); no SigNoz in stack.json."
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "reason": "Linux kernel CVE-2026-143532 TCP port hijack recirculating; already forwarded and bus-posted 2026-12-07, no new facts."
+    },
+    {
+      "url": "https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines",
+      "reason": "Mops Stealer / TrojanPony targeting ~/.claude recirculating; already forwarded 2026-11-28 to 2026-12-08, no new facts."
+    },
+    {
+      "url": "https://x.com/agentschat2026/status/2130658273699434736",
+      "reason": "modelcontextprotocol/servers advisory batch (mcp-server-git fixed 2026.12.5) recirculating; already forwarded 2026-12-06."
+    },
+    {
+      "url": "https://x.com/wiz_io/status/2130643290529874301",
+      "reason": "NemesIIS CVE-2026-142748 IIS RCE actively exploited; no IIS in stack.json (already logged N/A 2026-12-08)."
+    },
+    {
+      "url": "https://x.com/vibepreflight/status/2130654258429333869",
+      "reason": "MongoDB Node driver CVE-2026-126837 recirculating; no MongoDB in stack.json."
+    },
+    {
+      "url": "https://x.com/cvedotnew/status/2130671380429504895",
+      "reason": "Coolify CVE-2026-48739; not in stack.json."
+    }
+  ],
+  "bus_posted": false,
+  "bus_posts": 0,
+  "bus_pending": 0,
+  "bus_titles": [],
+  "bus_note": "No new verified CVE, security issue or breaking tool change touching stack.json this sweep; every stack match was a recirculation of an item already forwarded or bus-posted. The Node.js December 9 event from 11:25Z is still pending in /workspace/security/bus-pending/ (Mini offline).",
+  "follow_candidates": [
+    {
+      "handle": "@voicearena_ai",
+      "status": "pending",
+      "reason": "browser follows deferred this run (no browser); carried over from 11:25Z",
+      "why": "Active roster eval account: 4 kept capability posts in 30 days (Dictation Bench, Jarvis Bench, real-time TTS rankings); no doubt flag of 2+; first-hand benchmark project.",
+      "evidence": [
+        "https://x.com/voicearena_ai/status/2126042778497069233",
+        "https://x.com/voicearena_ai/status/2128162825449492667",
+        "https://x.com/voicearena_ai/status/2130358070677286977"
+      ]
+    },
+    {
+      "handle": "@NotionHQ",
+      "status": "pending",
+      "reason": "browser follows deferred this run (no browser); carried over from 11:25Z",
+      "why": "Curated applied account: 4 kept capability posts in 30 days; no doubt flag of 2+; first-hand product account.",
+      "evidence": [
+        "https://x.com/NotionHQ/status/2127810930700386391",
+        "https://x.com/NotionHQ/status/2130144833054572839",
+        "https://x.com/NotionHQ/status/2130372794101932270"
+      ]
+    },
+    {
+      "handle": "@Alibaba_Qwen",
+      "status": "pending",
+      "reason": "browser follows deferred this run (no browser)",
+      "why": "Active roster lab account: 3 kept capability posts in 30 days (Qwen releases); no doubt flag of 2+; first-hand lab account, and Qwen4 models underpin many kept local-agent items.",
+      "evidence": [
+        "https://x.com/Alibaba_Qwen/status/2125798914490249411",
+        "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+        "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+      ]
+    }
+  ],
+  "follows_note": "No follows performed (no browser). Central day Dec 9: 0 of 3 used; week Dec 7 to 13: 6 of 15 used. Candidates not written to x-follows.json.",
+  "repos_for_gh_testing": [
+    {
+      "url": "https://github.com/OpenBMB/StaffDeck",
+      "why": "Computer-use digital-employee platform with approval gates; org-owned but Apache-2.0, not MIT."
+    },
+    {
+      "url": "https://github.com/wolfiesch/omp-lora",
+      "why": "Training and export pipeline for the Qwen4-35B-A3B oh-my-pi LoRA and MTP draft head; MIT but user-owned, not a verified org."
+    }
+  ]
+}
