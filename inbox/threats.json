@@ -874,6 +874,182 @@
    "official": true,
    "note": "Open WebUI 0.1.124 until 0.12.0. A crafted link can trigger model provider calls, create notes, and request server-side content fetching. CVSS 4.3. Published to NVD 2026-12-07.",
    "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129311",
+   "source": "NVD",
+   "title": "Enclave AI agent JavaScript sandbox escape in default config reaches host Function constructor (CVE-2026-129311, CVSS 10.0)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Affects agentfront/enclave before 2.19.0 at every security level; membrane proxied host functions directly. Same batch also fixed CVE-2026-103934, CVE-2026-85282 and CVE-2026-85283 (all CVSS 10.0 host escapes via callTool promise chains and sanitizeValue array proxies). Upgrade to 2.19.0.",
+   "also": [
+    {"url": "https://github.com/agentfront/enclave/releases/tag/v2.19.0", "name": "Enclave v2.19.0 release"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103934",
+   "source": "NVD",
+   "title": "Enclave sandbox escape via runtime-computed property names and secure proxy depth limit returning raw host objects (CVE-2026-103934, CVSS 10.0)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Fixed in Enclave 2.15.1. Script walks Function.prototype.bind past depth 10 from callTool's promise to get an unwrapped host function.",
+   "also": [
+    {"url": "https://github.com/agentfront/enclave/security/advisories/GHSA-r2vf-x7cg-3g52", "name": "GHSA-r2vf-x7cg-3g52"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132567",
+   "source": "NVD",
+   "title": "GitHub Copilot uncontrolled search path element allows local code execution (CVE-2026-132567)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Microsoft December 2026 Patch Tuesday, CVSS 7.8. MSRC gives few details; check the update guide for affected Copilot clients.",
+   "also": [
+    {"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132567", "name": "MSRC CVE-2026-132567"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131669",
+   "source": "NVD",
+   "title": "M365 Copilot improper authorization allows local elevation of privilege (CVE-2026-131669)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Microsoft December 2026 Patch Tuesday, CVSS 7.8.",
+   "also": [
+    {"url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-131669", "name": "MSRC CVE-2026-131669"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144411",
+   "source": "NVD",
+   "title": "Nous Research Hermes Agent lets any allowed messaging sender add /goal gate commands run with shell=True on the gateway (CVE-2026-144411)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Releases 2026.8.13 to 2026.9.7; default config with allow_admin_from unset gave all allowed users slash-command access, and the command persisted across goal turns. CVSS 7.2.",
+   "also": [
+    {"url": "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-8hwc-9vw4-p6q9", "name": "GHSA-8hwc-9vw4-p6q9"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+   "source": "NVD",
+   "title": "SQLite MCP Server create_table allows stacked SQL from unauthenticated Streamable HTTP clients (CVE-2026-77631, CVSS 9.3)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "isaacgounton/sqlite-mcp-server before 1.1.0 checked only the CREATE TABLE prefix, not multiple statements.",
+   "also": [
+    {"url": "https://github.com/isaacgounton/sqlite-mcp-server/releases/tag/v1.1.0", "name": "sqlite-mcp-server v1.1.0"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77625",
+   "source": "NVD",
+   "title": "auth-fetch-mcp SSRF guard skips redirect targets, letting prompt-injected agents reach loopback and cloud metadata (CVE-2026-77625)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Before 3.0.3, auth_fetch and download_media followed redirects without validation even with AUTH_FETCH_ALLOW_PRIVATE off. CVSS 7.7.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68556",
+   "source": "NVD",
+   "title": "Turbo EA MCP OAuth server accepts arbitrary client_id and redirect_uri, leaking SSO auth codes for token theft (CVE-2026-68556)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Before 1.64.4, with --profile mcp and SSO; attacker also controls PKCE challenge so the stolen code redeems. CVSS 8.1.",
+   "also": [
+    {"url": "https://github.com/vincentmakes/turbo-ea/releases/tag/v1.64.4", "name": "Turbo EA v1.64.4"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146405",
+   "source": "NVD",
+   "title": "Local Operator AI agent hub edit endpoint reads arbitrary files for unauthenticated clients and feeds them into the model prompt (CVE-2026-146405)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Fixed in 0.47.5. CVSS 7.5.",
+   "also": [
+    {"url": "https://github.com/damianvtran/local-operator/security/advisories/GHSA-3xjw-9qpc-53mh", "name": "GHSA-3xjw-9qpc-53mh"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147571",
+   "source": "NVD",
+   "title": "llm-d-router P/D sidecar SSRF because --enable-ssrf-protection defaults to false (CVE-2026-147571)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Versions 0.4.0 through 1.1.0; x-llm-d-prefiller-host-port header redirects decode pod requests to internal services. CVSS 7.2. Enable SSRF protection explicitly.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147437",
+   "source": "NVD",
+   "title": "KServe model agent path traversal lets a storageUri bucket overwrite other models' files in the shared volume (CVE-2026-147437)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "KServe through 0.21.0; crafted object keys with .. segments in GCS and S3 download paths. Model tampering risk. CVSS 6.5.",
+   "also": [
+    {"url": "https://github.com/kserve/kserve/pull/5714", "name": "kserve PR 5714"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132266",
+   "source": "NVD",
+   "title": "AutoGPT Slack adapter sends the bot bearer token to attacker-chosen attachment URLs (CVE-2026-132266)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "AutoGPT platform 0.6.67 until 0.11.3. Nine other AutoGPT CVEs published the same day (SSRF blocklist bypass, OAuth callback, AgentExecutorBlock). CVSS 7.7.",
+   "also": [
+    {"url": "https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.11.3", "name": "AutoGPT platform v0.11.3"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477",
+   "source": "NVD",
+   "title": "MCP Atlassian stores agent-written Confluence content unsanitized, enabling stored XSS via an AI agent session (CVE-2026-145477)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Fixed in mcp-atlassian 0.22.0, alongside the SSRF and JQL injection issues already in the inbox. CVSS 6.9.",
+   "also": [
+    {"url": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-6rrj-86cw-gg9j", "name": "GHSA-6rrj-86cw-gg9j"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146661",
+   "source": "NVD",
+   "title": "chessimg2pos loads PyTorch checkpoints with weights_only=False, enabling pickle code execution from a crafted .pt file (CVE-2026-146661)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Fixed in 0.2.1. Small package but a clean example of the torch.load pickle pattern. CVSS 7.8.",
+   "also": [
+    {"url": "https://github.com/mdicio/chessimg2pos/issues/2", "name": "chessimg2pos issue 2"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298",
+   "source": "NVD",
+   "title": "mcp-searxng leaks credentials embedded in SEARXNG_URL through stderr and MCP logging notifications (CVE-2026-129298)",
+   "added": "2026-12-09",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Fixed in 1.12.0. CVSS 5.5.",
+   "also": [
+    {"url": "https://github.com/ihor-sokoliuk/mcp-searxng/security/advisories/GHSA-hjwh-xvfw-qrwj", "name": "GHSA-hjwh-xvfw-qrwj"}
+   ]
   }
  ]
 }
