@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-09T19:35:00Z",
+  "updated_at": "2026-12-09T23:30:00Z",
   "job": "sweep",
   "prompt": "v6.1",
-  "calls_used_today": 80,
+  "calls_used_today": 100,
   "notes_via_api": false,
   "last_sweep": {
-    "ran_at": "2026-12-09T19:21:00Z",
-    "items": 24,
-    "queries": 16,
+    "ran_at": "2026-12-09T23:24:00Z",
+    "items": 25,
+    "queries": 11,
     "deep_reads": 8,
     "rechecks": 8,
-    "flagged": 5,
-    "saved_in": 0,
-    "saved_kept": 0,
-    "videos": 3,
-    "security_forwarded": 5,
-    "list_posts_read": 184,
+    "flagged": 8,
+    "saved_in": 2,
+    "saved_kept": 1,
+    "videos": 0,
+    "security_forwarded": 3,
+    "list_posts_read": 182,
     "list_pages": 2,
     "bus_posts": 0,
     "bus_pending": 0
@@ -147,10 +147,11 @@
     "Roster review 2026-12-09 (Wednesday, no Sunday drafts): 10 X reads (9 searches, 1 batched users lookup) and 3 list writes. Owner saves: no new off-roster author with 2+ kept saves in 30 days; previously screened failures unchanged. Added trials @mhelcig, @kyutai_labs and @AISecurityInst and added them to the List. Skipped @mandarparikh (aggregator of other papers), @ViduAI_official (credit-pack and membership discounts), @WeightSpaceLabs (one Theta release), @rjwittams (one browser transcription demo), @ChatGPT (rollout marketing). No promotions. No retirements. Flags only, owner_requested: @_catwu, @trq212, @JensenHuang. @bcherny posted qualifying capability posts on 2026-11-23 and 2026-11-24, so last_qualifying_post set to 2026-11-24. @_albertgu posted Ark on 2026-12-07. Source leads added: UK AISI blog, Hermes Agent releases. Pruned 5 inbox/x files dated 2026-11-24.",
     "Sweep 11:25Z: Node.js Dec 9 security releases shipped (22.24.0, 24.24.0, 26.15.0); the Mini bus POST could not run because the Mini was not connected, so the event sits in /workspace/security/bus-pending/. The prompt still has no Mini bus section and still routes security only to Bouncer (see 19:36Z note). Job 1 has no schema for deferred follow candidates; this sweep used follow_candidates with status pending and reason, and did not write them to x-follows.json since its status enum is followed | recommended.",
     "Sweep 15:25Z: Job 1 still has no Mini bus section and routes security only to Bouncer; this run used the parent's bus-pending convention (none new). The deep-read rule has no allowance for a below-threshold thread read to check a specific regression claim; one was spent on Qwen4-35B-A3B-pi-adapted (50 likes). Follow candidates still have no schema in Job 1; used follow_candidates with status pending as at 11:25Z.",
-    "Sweep 19:21Z: follow counts in the status file lagged the follow log (x-follows.json showed 2 browser follows on Dec 9 after the 15:25Z sweep while follows_today stayed 0); the prompt could say which file is authoritative for daily and weekly follow limits. Job 1 still has no Mini bus section; this run used the parent's bus rules (no POST needed)."
+    "Sweep 19:21Z: follow counts in the status file lagged the follow log (x-follows.json showed 2 browser follows on Dec 9 after the 15:25Z sweep while follows_today stayed 0); the prompt could say which file is authoritative for daily and weekly follow limits. Job 1 still has no Mini bus section; this run used the parent's bus rules (no POST needed).",
+    "Sweep 23:24Z: the search min_likes operator appears to be ignored by search_posts_all (a min_likes:50 discovery query returned zero-like posts), so discovery searches return mostly tiny accounts; consider a different discovery method. The prompt still routes security leads to Bouncer via security_forwarded while the parent run instructions send verified stack items to the Mini event bus; both were followed (forwarded list kept, no bus post needed this sweep)."
   ],
   "errors": [
-    "19:21Z sweep: list page 2 returned a not-found error for a deleted referenced post (2130690873826726271), harmless. www.familiar.ai failed to fetch with curl (TLS send failure), so Familiar-1 has no primary link. No X, GitHub or credential failures."
+    "23:24Z sweep: list page 1 returned a not-found error for a deleted referenced post (2130792106222641352), harmless. tensorfold.dev returned an empty reply to curl, so TensorFold 1.4.2 notes come from the post only. No X, GitHub or credential failures."
   ],
   "follows_today": 2,
   "last_roster_review": {
@@ -193,6 +194,6 @@
     "sunday_drafts": false,
     "notes": "Owner saves: no new off-roster author with 2+ kept saves in 30 days; @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael still fail the screen. Added 3 trials and to the List: @mhelcig (GSQ-RCO quants, 2 roster confirmers), @kyutai_labs (MIRAGE, Pocket TTS, REKI, AURA), @AISecurityInst (measured cyber-range evals). Skipped @mandarparikh (paper-summary aggregator), @ViduAI_official (discount and membership promotion), @WeightSpaceLabs (1 release plus a teaser), @rjwittams (1 post), @ChatGPT (mostly rollout marketing; @openai already curated). No promotions: no trial past 14 days had 2+ sweep items. No retirements. @bcherny last qualifying post refreshed to 2026-11-24; @_albertgu to 2026-12-07 (Ark). last_qualifying_post refreshed for 38 accounts. Source leads added: UK AI Security Institute blog, Hermes Agent releases. Pruned 5 sweep files dated 2026-11-24. List member count 164 (161 before, +3 added)."
   },
-  "follows_skipped": "2026-12-07T23:23Z sweep: no follows (no browser, follow_mode browser); no new recommendations (Central day Dec 7: 3 of 3 used; week Dec 7 to 13: 3 of 15).",
-  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-09: 03:20Z sweep 14 + roster review 10 + 11:25Z sweep 18 + 15:25Z sweep 18 + 19:21Z sweep 20 (2 list pages, 4 roster OR searches + 1 window rerun, 1 security, 1 discovery, 1 horizon, 1 hydrate with 8 rechecks, 8 conversation deep reads, 1 video variants) = 80 of 450. X reported 935 of 1000 shared reads left today after the horizon search."
+  "follows_skipped": "2026-12-09T23:24Z sweep: no follows (no browser, follow_mode browser); @GeminiApp still pending for the browser (Central day Dec 9: 2 of 3 used; week Dec 7 to 13: 8 of 15).",
+  "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-09: 03:20Z sweep 14 + roster review 10 + 11:25Z sweep 18 + 15:25Z sweep 18 + 19:21Z sweep 20 + 23:24Z sweep 20 (2 list pages, 4 roster OR searches + 2 window reruns, 1 hydrate with 8 rechecks, 8 conversation deep reads, 1 horizon, 1 discovery, 1 security) = 100 of 450. X reported 909 of 1000 shared reads left today after the horizon search."
 }
