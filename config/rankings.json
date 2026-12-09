@@ -267,6 +267,7 @@
       "params_b": 230,
       "active_params_b": 21,
       "categories": ["reasoning_chat", "coding_agents"],
+      "install_hint": "vllm serve deepseek-ai/DeepSeek-V4.1-Flash",
       "aliases": ["deepseek v4.1 flash", "deepseek-v4-1-flash"]
     },
     "deepseek-v4-pro": {
@@ -291,6 +292,7 @@
       "params_b": 123,
       "active_params_b": 123,
       "categories": ["reasoning_chat", "coding_agents", "vision"],
+      "install_hint": "vllm serve mistralai/Mistral-Large-4",
       "aliases": ["mistral large 4", "mistral-large-4"]
     },
     "qwen4-35b-a3b": {
@@ -303,6 +305,7 @@
       "params_b": 35,
       "active_params_b": 3,
       "categories": ["reasoning_chat", "coding_agents", "vision", "edge_local"],
+      "install_hint": "vllm serve Qwen/Qwen4-35B-A3B (or ollama pull qwen4:35b)",
       "aliases": ["qwen4-35b-a3b", "qwen4 35b a3b", "qwen/qwen4-35b-a3b", "qwen 4 35b"]
     },
     "qwen3-8-27b": {
@@ -327,6 +330,7 @@
       "params_b": 24,
       "active_params_b": 24,
       "categories": ["reasoning_chat", "coding_agents", "edge_local"],
+      "install_hint": "huggingface-cli download thinkingmachines/Inkling-2-Small",
       "aliases": ["inkling 2 small", "inkling-2-small"]
     },
     "inkling-2-mini": {
@@ -339,6 +343,7 @@
       "params_b": 8,
       "active_params_b": 8,
       "categories": ["reasoning_chat", "coding_agents", "edge_local"],
+      "install_hint": "huggingface-cli download thinkingmachines/Inkling-2-Mini",
       "aliases": ["inkling 2 mini", "inkling-2-mini", "thinkingmachines/inkling-2-mini"]
     },
     "solar-mini-4-5": {
@@ -605,6 +610,7 @@
       "benchmark_basis": "Top open-weight image fidelity and prompt adherence",
       "pricing_summary": "Open weights (local free)",
       "url": "https://huggingface.co/black-forest-labs",
+      "install_hint": "huggingface-cli download black-forest-labs/FLUX.2-dev",
       "aliases": ["flux.2", "flux 2 dev", "flux-2-dev"]
     },
     {
@@ -725,6 +731,7 @@
       "benchmark_basis": "Fast local video generation with native audio sync",
       "pricing_summary": "Open weights (local free)",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "install_hint": "huggingface-cli download Lightricks/LTX-2.5",
       "aliases": ["ltx-2.5", "lightricks/ltx-2.5", "ltx-2-5"]
     },
     {
@@ -825,6 +832,7 @@
       "benchmark_basis": "2B multilingual STT overtaking Whisper large-v3",
       "pricing_summary": "Open weights (Apache-2.0)",
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "install_hint": "huggingface-cli download CohereLabs/cohere-transcribe-2.0",
       "aliases": ["cohere transcribe 2.0", "coherelabs/cohere-transcribe-2.0", "cohere-transcribe-2-0"]
     },
     {
@@ -845,6 +853,7 @@
       "benchmark_basis": "MIT expressive voice cloning and zero-shot TTS",
       "pricing_summary": "Open weights (MIT)",
       "url": "https://github.com/resemble-ai/chatterbox",
+      "install_hint": "pip install chatterbox-tts",
       "aliases": ["chatterbox", "chatterbox-tts"]
     },
     {
@@ -905,6 +914,7 @@
       "benchmark_basis": "MTEB Multilingual leader among open embeddings",
       "pricing_summary": "Open weights (Apache-2.0)",
       "url": "https://huggingface.co/Qwen/Qwen3-Embedding-8B",
+      "install_hint": "ollama pull qwen3-embedding:8b",
       "aliases": ["qwen3-embedding-8b", "qwen3 embedding 8b"]
     },
     {
@@ -1025,6 +1035,7 @@
       "benchmark_basis": "3B looped-Transformer reasoning model leading sub-4B weights",
       "pricing_summary": "Open weights (Apache-2.0)",
       "url": "https://huggingface.co/nanbeige/nanbeige4.3-3b",
+      "install_hint": "huggingface-cli download nanbeige/nanbeige4.3-3b",
       "aliases": ["nanbeige4.3-3b", "nanbeige/nanbeige4.3-3b", "nanbeige4-3-3b"]
     },
     {

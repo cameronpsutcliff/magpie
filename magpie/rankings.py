@@ -540,6 +540,7 @@ def evaluate_fleet(
                 baseline_by_cat[cat] = entry
 
         swaps: list[dict[str, Any]] = []
+        tests: list[dict[str, Any]] = []
         adds_by_cat: dict[str, dict[str, Any]] = {}
         for m in models:
             if not m.get("local_capable"):
@@ -560,8 +561,9 @@ def evaluate_fleet(
             active_b = m.get("active_params_b") or m.get("params_b")
             active_gb = (float(active_b) * GB_PER_B_4BIT) if isinstance(active_b, (int, float)) and active_b > 0 else float(est_gb)
             est_tps = max(1, round(bw / max(0.5, active_gb)))
+            cat_label = dict(CATEGORIES).get(primary_cat or "", primary_cat or "")
 
-            # Check swap against an existing baseline whose primary modality matches directly.
+            # Check swap or test_alongside against an existing baseline whose primary modality matches directly.
             matched_swap_cat = next((c for c in shared_cats if c in baseline_by_cat and c == primary_cat), None)
             if matched_swap_cat:
                 baseline = baseline_by_cat[matched_swap_cat]
@@ -569,25 +571,54 @@ def evaluate_fleet(
                 base_score = float(baseline["effective_score"])
                 delta = round(cand_score - base_score, 1)
                 if delta >= 5.0:
-                    swaps.append(
-                        {
-                            "model_id": m["id"],
-                            "model_name": m["name"],
-                            "tier": (m.get("category_tiers") or {}).get(matched_swap_cat, m["tier"]),
-                            "category": matched_swap_cat,
-                            "category_label": dict(CATEGORIES).get(matched_swap_cat, matched_swap_cat),
-                            "action": "swap",
-                            "replaces": baseline["name"],
-                            "candidate_score": round(cand_score, 1),
-                            "score_delta": delta,
-                            "estimated_gb": float(est_gb),
-                            "estimated_tps": est_tps,
-                            "reason": (
-                                f"{m['name']} ({cand_score:.1f}) outperforms {baseline['name']} "
-                                f"({base_score:.1f}) by +{delta:.1f} pts within {usable:g} GB usable RAM."
-                            ),
-                        }
-                    )
+                    is_pinned = bool(baseline.get("pinned"))
+                    slot_name = str(baseline.get("slot") or dict(CATEGORIES).get(matched_swap_cat, matched_swap_cat))
+                    if is_pinned:
+                        tests.append(
+                            {
+                                "model_id": m["id"],
+                                "model_name": m["name"],
+                                "tier": (m.get("category_tiers") or {}).get(matched_swap_cat, m["tier"]),
+                                "category": matched_swap_cat,
+                                "category_label": dict(CATEGORIES).get(matched_swap_cat, matched_swap_cat),
+                                "action": "test",
+                                "posture": "test_alongside",
+                                "slot": slot_name,
+                                "install_hint": m.get("install_hint"),
+                                "replaces": baseline["name"],
+                                "candidate_score": round(cand_score, 1),
+                                "score_delta": delta,
+                                "estimated_gb": float(est_gb),
+                                "estimated_tps": est_tps,
+                                "reason": (
+                                    f"Test alongside pinned {baseline['name']} for deeper jobs "
+                                    f"({cand_score:.1f} vs {base_score:.1f}, {est_gb:g} GB of {usable:g} GB usable, ~{est_tps} tok/s)."
+                                ),
+                            }
+                        )
+                    else:
+                        swaps.append(
+                            {
+                                "model_id": m["id"],
+                                "model_name": m["name"],
+                                "tier": (m.get("category_tiers") or {}).get(matched_swap_cat, m["tier"]),
+                                "category": matched_swap_cat,
+                                "category_label": dict(CATEGORIES).get(matched_swap_cat, matched_swap_cat),
+                                "action": "swap",
+                                "posture": "swap",
+                                "slot": slot_name,
+                                "install_hint": m.get("install_hint"),
+                                "replaces": baseline["name"],
+                                "candidate_score": round(cand_score, 1),
+                                "score_delta": delta,
+                                "estimated_gb": float(est_gb),
+                                "estimated_tps": est_tps,
+                                "reason": (
+                                    f"{m['name']} ({cand_score:.1f}) outperforms {baseline['name']} "
+                                    f"({base_score:.1f}) by +{delta:.1f} pts within {usable:g} GB usable RAM."
+                                ),
+                            }
+                        )
                 continue
 
             # Otherwise consider adding to an unallocated primary category on this node.
@@ -601,16 +632,18 @@ def evaluate_fleet(
                     "model_name": m["name"],
                     "tier": (m.get("category_tiers") or {}).get(primary_cat, m["tier"]),
                     "category": primary_cat,
-                    "category_label": dict(CATEGORIES).get(primary_cat, primary_cat),
+                    "category_label": cat_label,
                     "action": "add",
+                    "posture": "unlock",
+                    "slot": cat_label,
+                    "install_hint": m.get("install_hint"),
                     "replaces": None,
                     "candidate_score": round(cand_score, 1),
                     "score_delta": round(cand_score, 1),
                     "estimated_gb": float(est_gb),
                     "estimated_tps": est_tps,
                     "reason": (
-                        f"Fits comfortably ({est_gb:g} GB of {usable:g} GB usable) at ~{est_tps} tok/s "
-                        f"for {dict(CATEGORIES).get(primary_cat, primary_cat)}."
+                        f"Unlocks {cat_label} ({est_gb:g} GB of {usable:g} GB usable) at ~{est_tps} tok/s."
                     ),
                 }
                 prev = adds_by_cat.get(primary_cat)
@@ -618,8 +651,9 @@ def evaluate_fleet(
                     adds_by_cat[primary_cat] = item
 
         swaps.sort(key=lambda u: (-u["score_delta"], -u["candidate_score"], u["estimated_gb"], u["model_name"]))
+        tests.sort(key=lambda u: (-u["score_delta"], -u["candidate_score"], u["estimated_gb"], u["model_name"]))
         adds = sorted(adds_by_cat.values(), key=lambda u: (-u["candidate_score"], -u["estimated_gb"], u["model_name"]))
-        upgrades = (swaps + adds)[:3]
+        upgrades = (swaps + tests + adds)[:4]
         advice_list.append(
             {
                 "id": pid,
@@ -781,6 +815,7 @@ def build_rankings(
                 "active_params_b": float(active_params_b) if isinstance(active_params_b, (int, float)) else None,
                 "accelerators": accels,
                 "hardware": hw,
+                "install_hint": meta.get("install_hint"),
                 "release_date": row.get("release_date"),
                 "is_new": _is_recent(row.get("release_date"), ref, days=21),
                 "justification": just,
@@ -868,6 +903,7 @@ def build_rankings(
                 "active_params_b": entry.get("active_params_b"),
                 "accelerators": accels,
                 "hardware": hw,
+                "install_hint": entry.get("install_hint"),
                 "release_date": entry.get("release_date"),
                 "is_new": _is_recent(entry.get("release_date"), ref, days=21),
                 "justification": just,

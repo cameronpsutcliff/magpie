@@ -38,8 +38,8 @@
       "categories": ["edge_local", "vision", "audio_voice"],
       "role": "Always-on witness and low-power edge inference",
       "current_models": [
-        {"id": "yolov11m-hailo", "name": "YOLOv11m (Hailo-10H HEF)", "category": "vision", "baseline_score": 68.0},
-        {"id": "lfm3-1-7b", "name": "Liquid LFM3 1.7B", "category": "edge_local", "baseline_score": 52.0}
+        {"id": "yolov11m-hailo", "name": "YOLOv11m (Hailo-10H HEF)", "category": "vision", "baseline_score": 68.0, "slot": "Edge NPU vision", "pinned": true, "pin_note": "Compiled Hailo-10H HEF running real-time vision"},
+        {"id": "lfm3-1-7b", "name": "Liquid LFM3 1.7B", "category": "edge_local", "baseline_score": 52.0, "slot": "Edge text SLM", "pinned": false}
       ]
     },
     {
@@ -54,8 +54,8 @@
       "categories": ["embeddings_rag", "edge_local", "audio_voice"],
       "role": "24/7 hub for embeddings, transcription, and lightweight local tasks without swap pressure",
       "current_models": [
-        {"id": "nomic-embed-text", "name": "Nomic Embed Text v1.5", "category": "embeddings_rag", "baseline_score": 66.0},
-        {"id": "qwen3-embedding-4b", "name": "Qwen3-Embedding 4B", "category": "embeddings_rag", "baseline_score": 82.0}
+        {"id": "nomic-embed-text", "name": "Nomic Embed Text v1.5", "category": "embeddings_rag", "baseline_score": 66.0, "slot": "Fleet 768-d embeddings", "pinned": true, "pin_note": "Shared Chroma 768-d index compatibility"},
+        {"id": "qwen3-embedding-4b", "name": "Qwen3-Embedding 4B", "category": "embeddings_rag", "baseline_score": 82.0, "slot": "Local RAG embeddings", "pinned": false}
       ]
     },
     {
@@ -70,8 +70,8 @@
       "categories": ["reasoning_chat", "coding_agents", "vision", "embeddings_rag", "edge_local"],
       "role": "Primary local compute workstation running resident vLLM + Ollama services",
       "current_models": [
-        {"id": "nemotron-3-5-lightning", "name": "Nemotron 3.5 Lightning (30B A3B NVFP4)", "category": "reasoning_chat", "baseline_score": 44.0},
-        {"id": "qwen3-embedding-4b", "name": "Qwen3-Embedding 4B", "category": "embeddings_rag", "baseline_score": 82.0}
+        {"id": "nemotron-3-5-lightning", "name": "Nemotron 3.5 Lightning (30B A3B NVFP4)", "category": "reasoning_chat", "baseline_score": 44.0, "slot": "Fast resident worker (vLLM + dspark)", "pinned": true, "pin_note": "Pinned for high-throughput speculative decode at 0.35 GPU util and 131k context"},
+        {"id": "qwen3-embedding-4b", "name": "Qwen3-Embedding 4B", "category": "embeddings_rag", "baseline_score": 82.0, "slot": "Local RAG embeddings", "pinned": false}
       ]
     },
     {

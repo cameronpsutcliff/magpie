@@ -279,13 +279,25 @@ class TestRankingsDeterministic(unittest.TestCase):
         for small_id in ("pi5-hailo-10h", "mac-mini-32gb"):
             for up in by_id[small_id]["upgrades"]:
                 self.assertLessEqual(up["estimated_gb"], by_id[small_id]["usable_memory_gb"])
-        # DGX Spark (96 GB) sees Qwen4 35B A3B as a swap over Nemotron 3.5 Lightning (and never 145.5 GB DeepSeek).
-        spark_ids = [u["model_id"] for u in by_id["dgx-spark-128gb"]["upgrades"]]
-        self.assertIn("qwen4-35b-a3b", spark_ids)
-        self.assertNotIn("deepseek-v4-1-flash", spark_ids)
-        # Mac Studio (200 GB usable) can fit 145.5 GB DeepSeek V4.1 Flash.
-        studio_ids = [u["model_id"] for u in by_id["mac-studio-256gb"]["upgrades"]]
-        self.assertIn("deepseek-v4-1-flash", studio_ids)
+        # DGX Spark (96 GB) sees Qwen4 35B A3B as test_alongside pinned Nemotron 3.5 Lightning (and never 145.5 GB DeepSeek).
+        spark_ups = {u["model_id"]: u for u in by_id["dgx-spark-128gb"]["upgrades"]}
+        self.assertIn("qwen4-35b-a3b", spark_ups)
+        self.assertEqual(spark_ups["qwen4-35b-a3b"]["posture"], "test_alongside")
+        self.assertEqual(spark_ups["qwen4-35b-a3b"]["action"], "test")
+        self.assertNotIn("deepseek-v4-1-flash", spark_ups)
+        # Pi 5 sees Nanbeige4.3 3B as an unpinned swap over Liquid LFM3 1.7B.
+        pi_ups = {u["model_id"]: u for u in by_id["pi5-hailo-10h"]["upgrades"]}
+        self.assertEqual(pi_ups["nanbeige4-3-3b"]["posture"], "swap")
+        self.assertEqual(pi_ups["nanbeige4-3-3b"]["action"], "swap")
+        # Mac Studio (200 GB usable) sees DeepSeek V4.1 Flash as unlock.
+        studio_ups = {u["model_id"]: u for u in by_id["mac-studio-256gb"]["upgrades"]}
+        self.assertIn("deepseek-v4-1-flash", studio_ups)
+        self.assertEqual(studio_ups["deepseek-v4-1-flash"]["posture"], "unlock")
+        self.assertEqual(studio_ups["deepseek-v4-1-flash"]["action"], "add")
+        # Cloud models never appear in fleet upgrades.
+        for node in advice:
+            for up in node["upgrades"]:
+                self.assertIn(up["posture"], ("unlock", "test_alongside", "swap"))
 
     def test_published_rankings_schema_scrub_and_no_emdash(self) -> None:
         rankings_path = ROOT / "data/v1/rankings.json"
