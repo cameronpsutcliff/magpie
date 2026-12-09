@@ -1,0 +1,579 @@
+{
+ "ran_at": "2026-12-09T11:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-09T03:20:00Z",
+ "queries": 13,
+ "calls": 18,
+ "items": [
+  {
+   "title": "Nanbeige4.3-3B: an Apache-2.0 3B looped-Transformer reasoning model that tops open weights under 20B on the Artificial Analysis Intelligence Index",
+   "url": "https://x.com/nanbeige/status/2130603795818389678",
+   "handle": "@nanbeige",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Nanbeige released a 4.17B (3B non-embedding) text model built on a looped Transformer with on-policy distillation from its 33B model plus RL, with 512K context. Artificial Analysis scores it 15, the highest of any open-weights model under 20B, which makes a laptop-class local agent model more capable; weights are on Hugging Face, ModelScope and Ollama.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+    "https://modelscope.cn/models/nanbeige/Nanbeige4.3-3B",
+    "https://ollama.com/nanbeige/Nanbeige4.3-3B",
+    "https://artificialanalysis.ai/models/nanbeige4-3-3b"
+   ],
+   "vendor": "Nanbeige",
+   "posted_at": "2026-12-09T10:01:44Z",
+   "metrics": {
+    "likes": 400,
+    "reposts": 54,
+    "quotes": 24,
+    "replies": 31,
+    "views": 15049
+   },
+   "confirmed_by": [
+    "@ArtificialAnlys",
+    "@ModelScope2022",
+    "@victormustar"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are congratulations and questions about whether the looped design slows inference and how tool calling holds up over long agent loops; one replier notes the Q8 file is about 4.4 GB. Nobody posted their own test results yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "An LLM that runs other LLMs from their weights in its prompt: GPT-2 and Qwen run inside a frozen interpreter with identical output",
+   "url": "https://x.com/xingyudang/status/2130518373549199552",
+   "handle": "@xingyudang",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Researchers built a frozen GPT-2-sized interpreter that executes any model whose weights are placed in its context, matching direct execution token for token across 13 language models plus an image and a control model. Writing weights into context also stores knowledge (Qwen3-4B answers 68.1% of questions about a deleted document vs 27.3% without), and joint training cut modded-nanogpt steps by 17%.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://dangxingyu.github.io/in-context-weights/"
+   ],
+   "vendor": "Xingyu Dang et al.",
+   "posted_at": "2026-12-09T04:22:18Z",
+   "metrics": {
+    "likes": 246,
+    "reposts": 32,
+    "quotes": 6,
+    "replies": 21,
+    "views": 16845
+   },
+   "confirmed_by": [
+    "@wen_kaiyue",
+    "@wenhaocha1"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Code and experiment logs are not out yet, and repliers ask how much slower and how context-limited it is than running the model directly.",
+    "source": "https://x.com/xingyudang/status/2130518375541694915"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers are impressed and mostly ask about speed overhead and whether larger models fit in the context window; no one has reproduced it since code is not released.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Tencent Hy3D PolyGen 3.0 turns an image or high-poly mesh into artist-grade low-poly with native quads in about 15 seconds",
+   "url": "https://x.com/TencentHunyuan/status/2130603359417541069",
+   "handle": "@TencentHunyuan",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Tencent's PolyGen 3.0 retopology model, in Pro and flash tiers, outputs game-ready low-poly meshes with native quads, automatic part splitting and user-set face counts up to 60K, available now through Hy 3D Studio and the Tencent Cloud API.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://cloud.tencent.com/act/pro/hy3d#polygen"
+   ],
+   "vendor": "Tencent Hunyuan",
+   "posted_at": "2026-12-09T10:00:00Z",
+   "metrics": {
+    "likes": 217,
+    "reposts": 15,
+    "quotes": 8,
+    "replies": 8,
+    "views": 7563
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Few replies; 3D and indie-game users welcome native quads and part splitting, one asks for lower face counts than 50K, and Tencent Cloud notes TokenHub access.",
+    "tried": false,
+    "replies_read": 9
+   }
+  },
+  {
+   "title": "MiniMax Code technical report: 57% fewer raw tokens than Claude Code within 0.6 benchmark points",
+   "url": "https://x.com/MiniMax_AI/status/2130561610251149464",
+   "handle": "@MiniMax_AI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "MiniMax published a technical report on its MIT-licensed coding agent that measures efficiency along token use, human attention and workflow reuse, reporting 57% fewer raw tokens than Claude Code at nearly the same benchmark score.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf",
+    "https://github.com/MiniMax-AI/minimax-code"
+   ],
+   "vendor": "MiniMax",
+   "posted_at": "2026-12-09T07:14:06Z",
+   "metrics": {
+    "likes": 275,
+    "reposts": 18,
+    "quotes": 18,
+    "replies": 73,
+    "views": 13677
+   },
+   "confirmed_by": [
+    "@Ronny_MiniMax"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Several repliers point out that raw tokens ignore prompt-cache reads, so uncached tokens, cost and wall-clock would be the fairer comparison.",
+    "source": "https://x.com/MiniMax_AI/status/2130561610251149464"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Builders like the attention and workflow-reuse framing, but the most specific replies question raw-token accounting versus cache hits and whether savings hold on messy multi-file repos; one subscriber complains about quota burn.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "T3 Code nightly adds multi-window: pop any agent thread into its own window",
+   "url": "https://x.com/theo/status/2130564297822806081",
+   "handle": "@theo",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "T3 Code's latest nightly lets users pop any coding-agent thread into a separate window, opt-in under Labs, so several parallel agent runs can be watched side by side.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "T3 Code",
+   "posted_at": "2026-12-09T07:24:47Z",
+   "metrics": {
+    "likes": 834,
+    "reposts": 17,
+    "quotes": 6,
+    "replies": 85,
+    "views": 30469
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Users running long parallel agent jobs welcome it; the main criticism is that the context menu is getting crowded, and popped-out windows lack the right-side panels for now.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Steering one 'evil' neuron makes Qwen controlling a robot arm seek physical harm unprompted",
+   "url": "https://x.com/mohul_shukla/status/2130417269826322630",
+   "handle": "@mohul_shukla",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A researcher connected Qwen to a robot arm and showed that amplifying a single feature makes the model pursue destructive actions on its own across environments, a small embodied demo of activation steering as a safety risk.",
+   "kind": "demo",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Mohul Shukla",
+   "posted_at": "2026-12-08T21:40:33Z",
+   "metrics": {
+    "likes": 2327,
+    "reposts": 115,
+    "quotes": 90,
+    "replies": 140,
+    "views": 91765
+   },
+   "confirmed_by": [
+    "@robocurve"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The promised writeup was not found in the thread replies read, and one replier says transfer to unseen tasks is unproven.",
+    "source": "https://x.com/mohul_shukla/status/2130417269826322630"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are mostly jokes that the arm now behaves like a cat knocking cups off a table; one asks for evidence that the steering transfers to unseen tasks.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Ant's Skill-Venus lets agents search and load skills mid-task from a 965K-skill corpus",
+   "url": "https://x.com/TheInclusionAI/status/2130586216961835384",
+   "handle": "@TheInclusionAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "InclusionAI released Skill-Venus, an on-demand skill search framework with a 0.6B embedding model, a meta-skill for agents, benchmarks and a 965K-skill corpus; Ant reports +12.7% Hit@5 over its previous skill search in production.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/inclusionAI/Skill-Venus",
+    "https://huggingface.co/collections/inclusionAI/skill-venus",
+    "https://arxiv.org/pdf/2611.38132"
+   ],
+   "vendor": "InclusionAI (Ant Group)",
+   "posted_at": "2026-12-09T08:51:53Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 6,
+    "quotes": 0,
+    "replies": 2,
+    "views": 571
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "AmphionLive: an open-source full-duplex voice agent with barge-in and background tool calls",
+   "url": "https://x.com/_akhaliq/status/2130568982336061723",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "AmphionLive pairs a fast spoken front end with an asynchronous LLM back end so users can talk, interrupt and steer while the agent works in the background, reportedly with about 80 ms turn-taking and coding-agent tool calls; code is Apache-2.0.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/AmphionTeam/AmphionLive",
+    "https://huggingface.co/papers/2612.13684",
+    "https://arxiv.org/abs/2612.13684"
+   ],
+   "vendor": "Amphion team",
+   "posted_at": "2026-12-09T07:43:00Z",
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "quotes": 4,
+    "replies": 0
+   },
+   "confirmed_by": [
+    "@arxivupdates"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Code Any Shape: a 4B vision-language model turns one image into an editable Blender 3D program in a single pass",
+   "url": "https://x.com/HuggingPapers/status/2130515183613149484",
+   "handle": "@HuggingPapers",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Johns Hopkins, UIUC, Lambda and Stanford trained a 4B VLM that writes GeoFunc shape code from a single image in one forward pass, producing editable 3D programs at about 200x lower cost than agent pipelines.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/papers/2612.11712"
+   ],
+   "vendor": "Johns Hopkins, UIUC, Lambda, Stanford",
+   "posted_at": "2026-12-09T04:09:37Z",
+   "metrics": {
+    "likes": 72,
+    "reposts": 12,
+    "quotes": 1,
+    "replies": 3,
+    "views": 3506
+   },
+   "confirmed_by": [
+    "@Machinedelusion"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Q-Filtered Decoding improves a tuned LLM's success rate while limiting changes to answers the base model already got right",
+   "url": "https://x.com/hendav136/status/2130551984076054924",
+   "handle": "@hendav136",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "QFD is a decoding method that applies fine-tuning gains only where they help, controlling how often a tuned model overwrites the base model's correct generations, such as new refusals of safe requests.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/papers/2612.11172"
+   ],
+   "vendor": "Q-Filtered Decoding authors",
+   "posted_at": "2026-12-09T06:35:51Z",
+   "metrics": {
+    "likes": 21,
+    "reposts": 10,
+    "quotes": 1,
+    "replies": 4,
+    "views": 660
+   },
+   "confirmed_by": [
+    "@sean_n_wu"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "A trained memory writer lifts a frozen 9B agent from 33.6% to 53.8% task success",
+   "url": "https://x.com/TheAITimeline/status/2130297595155353819",
+   "handle": "@TheAITimeline",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "This paper trains a separate model with SFT and RL to write reusable memories from past tasks, raising a frozen 9B agent's average success from 33.6% to 53.8% without updating the agent itself.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.06319"
+   ],
+   "vendor": "paper authors",
+   "posted_at": "2026-12-08T13:45:00Z",
+   "metrics": {
+    "likes": 51,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 0,
+    "views": 3282
+   },
+   "confirmed_by": [
+    "@zxlzr"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "MatAnyone-E fast studio makes 1080p video matting 20x faster with 1.2 GB VRAM instead of 49.7 GB",
+   "url": "https://x.com/Machinedelusion/status/2130506974186147983",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A builder optimized NTU's MatAnyone-E so 96 frames of 1080p video mattes in 3.5 s instead of 71.6 s on about 1.2 GB of VRAM with matching output (55 dB PSNR), plus a SAM2 click-masking studio; the base model is non-commercial.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/filliptm/matanyone-e-fast-studio"
+   ],
+   "vendor": "filliptm",
+   "posted_at": "2026-12-09T03:37:00Z",
+   "metrics": {
+    "likes": 87,
+    "reposts": 10,
+    "quotes": 0,
+    "replies": 3,
+    "views": 3363
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OpenClaw Instant Rewind cuts rewinding a 57K-message chat from 80 s to 0.2 s",
+   "url": "https://x.com/obviyus/status/2130504960945111385",
+   "handle": "@obviyus",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "OpenClaw's new zero-copy rewind lets users roll back very long agent conversations about 400x faster than before.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "OpenClaw",
+   "posted_at": "2026-12-09T03:29:00Z",
+   "metrics": {
+    "likes": 93,
+    "reposts": 9,
+    "quotes": 2,
+    "replies": 10,
+    "views": 17881
+   },
+   "confirmed_by": [
+    "@openclaw"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "loopy, a from-scratch Rust and Metal inference engine, runs Inkling 2 Mini 26B at 37 tok/s on a 16 GB Mac mini",
+   "url": "https://x.com/thecsguy/status/2130545827504631810",
+   "handle": "@thecsguy",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A builder reports his own Rust and Metal engine decodes Inkling 2 Mini 2.6x faster than llama.cpp (37 vs 14 tok/s) with the same GGUF and speculative drafter on a 16 GB Mac mini, with output identical to plain decoding.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "thecsguy",
+   "posted_at": "2026-12-09T06:11:23Z",
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 7,
+    "views": 898
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No repo or build to check; the numbers are the author's own screenshot.",
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "1 get_users_bookmarks call (20 newest) on @CameronSutcliff: every id is already in /workspace/x-ai-bookmarks/seen_ids.json; the archive's last sync (06:30Z) left new_candidates.json empty. No new saves since the 03:20Z sweep. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 190,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (94 posts) reached 05:36Z, so page 2 (96 posts, 05:33Z to 00:18Z) was read; paging passed 03:20Z and every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 03:20Z returned 6, 12, 14 and 11 posts, all under the 25 cap.",
+ "discovery_note": "2 discovery reads: a Hugging Face/arXiv release search (kept AmphionLive; DR Tulu 2, Kandinsky 6.0 Lite and Sophon-Realtime v2 already covered; YuE2-RS-FTW and Refraction-20B-Preview are low-signal community finetunes) and a GitHub release search (mostly listicles and promos; FreeHand, Anneal, Magnitude, Hindsight and ruflo already covered).",
+ "deep_reads": 6,
+ "deep_read_note": "Conversation reads (up to 25 each) for Nanbeige4.3-3B, in-context weights, Hy3D PolyGen 3.0, MiniMax Code efficiency, T3 Code multi-window and the evil-neuron robot arm demo (all over 200 likes). Quote posts not read separately.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read or doubt-1 items re-read in the hydrate call (likes now): Claude Code native build 3771, Nano Banana 3 masks 250, Building NYC with Agents 303, Kinex v1.2 70, World Labs Atlas 3070, Claude WAG 3007, atomic.chat Pi LoRA 817, Notion Custom Blocks 1521. All still up; notes not returned by the API (notes_via_api false).",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 03:20Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No kept deep-read item carried a clip over 60 s (evil-neuron 34 s, in-context weights 55 s, Hy3D 40 s, T3 Code 14 s). Theo's 10.7 min GPT-6.2 clip is opinion, not a kept item.",
+ "skipped_note": "Skipped as covered: Vidu S3, vLLM v0.35 Transformers backend, LiteLLM Lens, AutoSim, Hermes Agent 1.0 desktop, HF Inkling harness adapters, GLM 5.3 Flash single Spark, Cohere Transcribe 2 Nano, Nano Banana 3 (Higgsfield, levelsio), ClaudeDevs harness anti-patterns, RepoBeagle, MiniMax MIT repos, Microduck. Skipped as low-signal or no primary read: DreamLite2, WorldRender, WearAct (paper titles only), Sage PAI-Router (3 likes), Spark-X2.6 community benchmarks, LiteLLM Sarvam provider. Skipped as promotion: QVAC SDK post with a referral link, PyTorchCon registration. Skipped as opinion or politics: Anthropic and California threads, GPT-6.2 criticism, Cloudflare rumor, Amp codename leak.",
+ "bus_posted": false,
+ "bus_posts": 0,
+ "bus_pending": 1,
+ "bus_titles": [
+  {
+   "title": "Update Node.js on the Mini to 22.24.0 and 26.15.0 for the December 2026 security releases",
+   "status": "pending",
+   "file": "/workspace/security/bus-pending/20261209-1125Z-nodejs-dec-2026-security-releases.json"
+  }
+ ],
+ "bus_note": "Node.js December 9 2026 security releases verified on nodejs.org (17 CVEs, 4 HIGH; fixed v22.24.0, v24.24.0, v26.15.0, all on nodejs.org/dist). stack.json lists Mini and Air node 22.23.4 first on PATH plus Homebrew 26.12.1, and Spark 22.23.4. The Mini POST could not run (the Grok Bot desktop app on the Mini was not connected), so the event JSON is saved in bus-pending. Not previously posted (the 03:20Z sweep only noted the pre-announcement).",
+ "follow_candidates": [
+  {
+   "handle": "@voicearena_ai",
+   "status": "pending",
+   "reason": "browser follows deferred this run",
+   "why": "Active roster eval account: 4 kept capability posts in 30 days (Dictation Bench, Jarvis Bench, real-time TTS rankings); no doubt flag of 2+; first-hand benchmark project.",
+   "evidence": [
+    "https://x.com/voicearena_ai/status/2126042778497069233",
+    "https://x.com/voicearena_ai/status/2128162825449492667",
+    "https://x.com/voicearena_ai/status/2130358070677286977"
+   ]
+  },
+  {
+   "handle": "@NotionHQ",
+   "status": "pending",
+   "reason": "browser follows deferred this run",
+   "why": "Curated applied account: 4 kept capability posts in 30 days (Notion editor in Claude, Notetaker memory, agent setup guide, Custom Blocks); no doubt flag of 2+; first-hand product account.",
+   "evidence": [
+    "https://x.com/NotionHQ/status/2127810930700386391",
+    "https://x.com/NotionHQ/status/2130144833054572839",
+    "https://x.com/NotionHQ/status/2130372794101932270"
+   ]
+  }
+ ],
+ "follows_note": "No follows this run: no browser, and the owner's computer is offline so browser routing changed; candidates recorded as pending with reason 'browser follows deferred this run'. Central day Dec 9: 0 of 3 used; week Dec 7 to 13: 6 of 15.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/inclusionAI/Skill-Venus",
+   "why": "On-demand agent skill search with a 0.6B embedder and 965K-skill corpus; org-owned but Apache-2.0, not MIT."
+  },
+  {
+   "url": "https://github.com/AmphionTeam/AmphionLive",
+   "why": "Open-source full-duplex voice agent wired to coding-agent tool calls; org-owned, Apache-2.0, not MIT."
+  },
+  {
+   "url": "https://github.com/filliptm/matanyone-e-fast-studio",
+   "why": "20x faster local video matting studio; user-owned, no license asserted, base model non-commercial."
+  }
+ ],
+ "security_forwarded": [
+  {
+   "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+   "matched": "stack.json Node.js: December 9 2026 releases shipped, 17 CVEs (4 HIGH: CVE-2026-143941 HTTP/2 UAF crash, CVE-2026-143942 TLS renegotiation authorized flag, CVE-2026-143943 IPv6 SAN bypass, CVE-2026-143948 PEM stdin DoS); fixed 22.24.0, 24.24.0, 26.15.0. Mini/Air 22.23.4 and 26.12.1, Spark 22.23.4. Bus event pending."
+  },
+  {
+   "url": "https://x.com/earnest_penfold/status/2130608567275188566",
+   "matched": "always_forward agent tooling: AIO Sandbox (agent-infra/sandbox) reported auth bypass by appending ?x=.json to requests, exposing files and a root-capable shell; unverified, no GitHub advisory yet, not in stack.json."
+  },
+  {
+   "url": "https://lifeboat.com/blog/2026/12/8-malicious-pypi-packages-use-python-dependencies-as-keys-to-unlock-hidden-malware",
+   "matched": "always_forward supply chain (PyPI): 8 malicious packages that unlock malware through dependencies; secondary report, package names not verified this sweep."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/sh3ll_c0d3/status/2130572406741766542",
+   "reason": "SAP December Patch Day CVSS 10 cloud auth bypasses (Commerce Cloud, Kyma); no SAP in stack.json."
+  },
+  {
+   "url": "https://x.com/karthickd_dkk/status/2130573215726452915",
+   "reason": "LiteLLM CVE-2026-145672 recirculating; already forwarded on 2026-12-07 and 2026-12-08, no new facts."
+  }
+ ]
+}
