@@ -151,7 +151,12 @@
     "Sweep 23:24Z: the search min_likes operator appears to be ignored by search_posts_all (a min_likes:50 discovery query returned zero-like posts), so discovery searches return mostly tiny accounts; consider a different discovery method. The prompt still routes security leads to Bouncer via security_forwarded while the parent run instructions send verified stack items to the Mini event bus; both were followed (forwarded list kept, no bus post needed this sweep)."
   ],
   "errors": [
-    "23:24Z sweep: list page 1 returned a not-found error for a deleted referenced post (2130792106222641352), harmless. tensorfold.dev returned an empty reply to curl, so TensorFold 1.4.2 notes come from the post only. No X, GitHub or credential failures."
+    "23:24Z sweep: list page 1 returned a not-found error for a deleted referenced post (2130792106222641352), harmless. tensorfold.dev returned an empty reply to curl, so TensorFold 1.4.2 notes come from the post only. No X, GitHub or credential failures.",
+    {
+      "at": "2026-12-09T23:40:00Z",
+      "what": "browser_follow_blocked",
+      "detail": "2026-12-09T23:40Z: browser follow of @GeminiApp stopped. X redirected to x.com/account/access ('Let's confirm you are a human', phone QR scan) and account/settings returned 403 code 326 'account is temporarily locked'. No follow made; follows stopped for the day per prompt. Owner must clear the @sutcliffcc verification on his phone."
+    }
   ],
   "follows_today": 2,
   "last_roster_review": {
@@ -176,7 +181,7 @@
   "horizon_triggered": [],
   "calls_day": "2026-12-09",
   "roster_review_calls": 10,
-  "follows_note": "2026-12-09 19:21Z sweep: no browser, so no follows; @GeminiApp listed as a pending candidate in the sweep file. Central day Dec 9: 2 of 3 used; week Dec 7 to 13: 8 of 15.",
+  "follows_note": "2026-12-09T23:40Z: browser follow of @GeminiApp stopped. X redirected to x.com/account/access ('Let's confirm you are a human', phone QR scan) and account/settings returned 403 code 326 'account is temporarily locked'. No follow made; follows stopped for the day per prompt. Owner must clear the @sutcliffcc verification on his phone. Central day Dec 9: 2 of 3 used; week Dec 7 to 13: 8 of 15.",
   "roster_review": {
     "ran_at": "2026-12-09T10:32:31Z",
     "reads_used": 10,
@@ -194,6 +199,6 @@
     "sunday_drafts": false,
     "notes": "Owner saves: no new off-roster author with 2+ kept saves in 30 days; @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael still fail the screen. Added 3 trials and to the List: @mhelcig (GSQ-RCO quants, 2 roster confirmers), @kyutai_labs (MIRAGE, Pocket TTS, REKI, AURA), @AISecurityInst (measured cyber-range evals). Skipped @mandarparikh (paper-summary aggregator), @ViduAI_official (discount and membership promotion), @WeightSpaceLabs (1 release plus a teaser), @rjwittams (1 post), @ChatGPT (mostly rollout marketing; @openai already curated). No promotions: no trial past 14 days had 2+ sweep items. No retirements. @bcherny last qualifying post refreshed to 2026-11-24; @_albertgu to 2026-12-07 (Ark). last_qualifying_post refreshed for 38 accounts. Source leads added: UK AI Security Institute blog, Hermes Agent releases. Pruned 5 sweep files dated 2026-11-24. List member count 164 (161 before, +3 added)."
   },
-  "follows_skipped": "2026-12-09T23:24Z sweep: no follows (no browser, follow_mode browser); @GeminiApp still pending for the browser (Central day Dec 9: 2 of 3 used; week Dec 7 to 13: 8 of 15).",
+  "follows_skipped": "2026-12-09T23:40Z: browser follow of @GeminiApp stopped. X redirected to x.com/account/access ('Let's confirm you are a human', phone QR scan) and account/settings returned 403 code 326 'account is temporarily locked'. No follow made; follows stopped for the day per prompt. Owner must clear the @sutcliffcc verification on his phone.",
   "calls_note": "calls_used_today is the Magpie share for UTC day 2026-12-09: 03:20Z sweep 14 + roster review 10 + 11:25Z sweep 18 + 15:25Z sweep 18 + 19:21Z sweep 20 + 23:24Z sweep 20 (2 list pages, 4 roster OR searches + 2 window reruns, 1 hydrate with 8 rechecks, 8 conversation deep reads, 1 horizon, 1 discovery, 1 security) = 100 of 450. X reported 909 of 1000 shared reads left today after the horizon search."
 }
