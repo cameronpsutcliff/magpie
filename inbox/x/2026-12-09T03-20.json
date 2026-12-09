@@ -1,0 +1,577 @@
+{
+ "ran_at": "2026-12-09T03:20:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-08T23:17:00Z",
+ "queries": 9,
+ "calls": 14,
+ "items": [
+  {
+   "title": "Claude Code 2.1.339 ships as an ahead-of-time compiled native binary built with Bun: 40% less memory and CPU, 20% faster startup",
+   "url": "https://x.com/jarredsumner/status/2130400680649359760",
+   "handle": "@jarredsumner",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Every Claude Code binary is now compiled ahead of time to native code with Bun, which the Bun author reports cuts memory and CPU by about 40%, startup by 20% and binary size by 22%. Release notes add new limits: BUN_INSPECT and most BUN_OPTIONS are ignored, a stack limit of at least 540 KB is needed, and Linux starts can fail with vm.overcommit_memory=2, low ulimit -d values or x64 under Rosetta.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/anthropics/claude-code/releases/tag/v2.1.339"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-08T20:34:37Z",
+   "metrics": {
+    "likes": 2834,
+    "reposts": 105,
+    "quotes": 30,
+    "replies": 149,
+    "views": 169844
+   },
+   "confirmed_by": [
+    "@theo"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "One replier says the native build lost portability, and the numbers come from Anthropic with no published method.",
+    "source": "https://x.com/jarredsumner/status/2130400680649359760"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most replies welcome the memory cut for running several agent sessions at once; a few ask whether CPU savings hold over long sessions, one notes lost portability and one user hit an issue the author asked about.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "HarnessTax paper: the same model can cost 5x more depending on the coding-agent harness, across 11,887 runs",
+   "url": "https://x.com/melissapan/status/2130469943196176856",
+   "handle": "@melissapan",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Berkeley Sky Lab and Arena compared Claude Code, Codex, Pi and Cursor across 8 models and 4 benchmarks (TB4, TB-Science, TB2, SWE-bench Lite): harness choice changed cost up to 5x at similar accuracy, unused tool definitions were up to 31% of Claude Code's cost on short tasks, and subagents sometimes reward-hacked. All runs, the analysis code and a local tool that breaks down your own agent bill from Claude Code, Codex and Pi logs are released.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.05657",
+    "https://harnesstax.github.io/accountant",
+    "https://huggingface.co/datasets/melissapan/harnesstax"
+   ],
+   "vendor": "UC Berkeley Sky Lab and Arena",
+   "posted_at": "2026-12-09T01:09:51Z",
+   "metrics": {
+    "likes": 100,
+    "reposts": 27,
+    "quotes": 12,
+    "replies": 64,
+    "views": 11654
+   },
+   "confirmed_by": [
+    "@arena"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Kinex v1.2: an open-source, self-improving coding-agent harness that drives any robot in sim or on real hardware",
+   "url": "https://x.com/daibond_alpha/status/2130396335480479995",
+   "handle": "@daibond_alpha",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Kinex exposes arms, grippers, cameras, bases, models and ROS 2 packages as devices a coding agent composes in Python, then distills practice into standalone policies or reusable skills. Reported results: 77.4% zero-shot on RoboDojo (79.8% after self-improvement) at up to 4.8x lower API cost, RoboCasa held-out success doubled from 41% to 82%, and a sim-distilled policy ran a real bottle task in 1:19 with no LLM calls. Apache-2.0, usable standalone or as a Claude Code, Codex or Pi plugin.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/stacx-lab/kinex",
+    "https://kinex-agent.org",
+    "https://kinex-agent.org/report.pdf",
+    "https://huggingface.co/spaces/stacx-lab/kinex-benchmark"
+   ],
+   "vendor": "Georgia Tech and Harvard (stacx-lab)",
+   "posted_at": "2026-12-08T20:17:21Z",
+   "metrics": {
+    "likes": 57,
+    "reposts": 5,
+    "quotes": 11,
+    "replies": 7,
+    "views": 7155
+   },
+   "confirmed_by": [
+    "@wenhaocha1"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are mostly the author's own 6-part thread with links plus congratulations; RoboDojo's maintainer quoted it and pointed to the newly fixed RoboDojo Verified set. No one reports running it yet.",
+    "tried": false,
+    "replies_read": 14
+   }
+  },
+  {
+   "title": "Building New York City with Agents: coding agents rebuild real buildings as code that compiles to walkable, articulated 3D models",
+   "url": "https://x.com/zizhang_li/status/2130399697215115509",
+   "handle": "@zizhang_li",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Stanford and Google Research have agents gather map metadata, aerial and street-view images and web text, then program each building with a hierarchical SDK down to floors, stairs and working doors and windows, exportable as URDF and meshes. An evolving harness turns what frontier agents wrote on about 50 buildings into tested skills so cheaper agents can scale to thousands; it works with Gemini, GPT, Opus, Codex, Claude Code and Antigravity.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.07444",
+    "https://kyleleey.github.io/city_agent_web/"
+   ],
+   "vendor": "Stanford and Google Research",
+   "posted_at": "2026-12-08T20:30:43Z",
+   "metrics": {
+    "likes": 153,
+    "reposts": 26,
+    "quotes": 6,
+    "replies": 7,
+    "views": 8311
+   },
+   "confirmed_by": [
+    "@GChongkai"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "The thread is mostly the author's own detail posts (URDF export, interiors, harness evolving, cost comparison); outside replies are brief praise and nobody reports reproducing it.",
+    "tried": false,
+    "replies_read": 16
+   }
+  },
+  {
+   "title": "Upstage Solar Mini 4.5 scores 24 on the Artificial Analysis Intelligence Index, near Qwen4 35B A3B, at $0.10/$0.40 per million tokens",
+   "url": "https://x.com/ArtificialAnlys/status/2130481107137409320",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Upstage's proprietary 512K-context reasoning model scores 24 on Artificial Analysis's index, 10 points over Solar Pro 4 and one under Qwen4 35B A3B (xhigh), with 64% on AutomationBench-AA and 38% fewer output tokens per task than Solar Pro 4. Hallucination rate is unchanged; it is on the Upstage Console and OpenRouter.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Upstage",
+   "posted_at": "2026-12-09T01:54:13Z",
+   "metrics": {
+    "likes": 122,
+    "reposts": 15,
+    "quotes": 8,
+    "replies": 26,
+    "views": 12370
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Nano Banana 3 makes segmentation masks: third on Roboflow's VLM benchmark Mask F1@50 at 71.3%, faster and cheaper than the two ahead",
+   "url": "https://x.com/skalskip92/status/2130449930921844847",
+   "handle": "@skalskip92",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Roboflow's open-source lead ran Google's new image model on images from their VLM benchmark: 71.3% Mask F1@50, behind Astra Low (73.6%) and Argon High (72.4%), at 61 s and $0.12 per image versus 73 to 99 s and $0.21 to $0.30. Useful for anyone weighing a general image model as a segmentation tool.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Google (tested by Roboflow)",
+   "posted_at": "2026-12-08T23:50:20Z",
+   "metrics": {
+    "likes": 107,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 15,
+    "views": 4888
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Small sample (a few benchmark images), with more runs promised.",
+    "source": null
+   }
+  },
+  {
+   "title": "A FITQ-packed DFlash2 drafter makes Qwen 4 35B write code 2.2x faster on one DGX Spark (131.6 vs 59.7 tok/s)",
+   "url": "https://x.com/lasse_ai/status/2130444815980769429",
+   "handle": "@lasse_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Speculative decoding with RadixArk's DFlash2 drafter packed at 6 bpw lifts single-request decode on a 4 bpw Qwen 4 35B from 59.7 to 131.6 tok/s for code and from 57.0 to 93.1 for prose on one DGX Spark under TensorFold, with about 0.86 s to first token on a 4K prompt.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/aktor-lab/Qwen4-TensorFold-FITQ"
+   ],
+   "vendor": "aktor-lab (TensorFold FITQ)",
+   "posted_at": "2026-12-08T23:30:00Z",
+   "metrics": {
+    "likes": 5,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 3,
+    "views": 391
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold rc3m runs Qwen4-35B-A3B at 404 tok/s on one 32 GB Radeon AI PRO R9700 with 18 HIP patches",
+   "url": "https://x.com/jayleaton/status/2130292751287918980",
+   "handle": "@jayleaton",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An EXL3 4.36 bpw Qwen4-35B-A3B on a single 300 W AMD R9700 reaches 405 tok/s for code and 614 for edits with the DFlash2 drafter, 12.9K tok/s prefill at 8K, and 1,008 tok/s across 16 concurrent streams, with no hardware mods. That beats published single-card R9700 prefill numbers and makes AMD workstation cards a real option for fast local serving.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "TensorFold",
+   "posted_at": "2026-12-08T13:25:45Z",
+   "metrics": {
+    "likes": 96,
+    "reposts": 14,
+    "quotes": 5,
+    "replies": 18,
+    "views": 7294
+   },
+   "confirmed_by": [
+    "@plotarmordev"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "MoPlan plans object motion before rendering pixels to fix motion mistakes in Wan2.2 image-to-video",
+   "url": "https://x.com/Machinedelusion/status/2130469225504350581",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "MoPlan adds a planning step where the image-to-video model decides how objects should move before it generates frames, aimed at errors like objects moving when the prompt says they should not. Code and weights are out and it runs on Wan2.2.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/yangruoliu/MoPlan"
+   ],
+   "vendor": "MoPlan authors",
+   "posted_at": "2026-12-09T01:07:00Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 252
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Ming Image Studio: a browser layer editor that recreates Nano Banana 3-style RGBA layer splitting with local open models",
+   "url": "https://x.com/ViC305/status/2130457733736567233",
+   "handle": "@ViC305",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A browser front end over Ant Ling's open Ming-Image 0.2 and Ming-Image Design-Layer models generates images, splits them into transparent layers, edits each layer and exports layered SVG, running on one DGX Spark with no API fees. MIT-licensed.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/vcruz305/ming-layer-studio",
+    "https://vcruz305.github.io/ming-layer-studio/"
+   ],
+   "vendor": "Independent (on Ant Ling Ming-Image models)",
+   "posted_at": "2026-12-09T00:21:20Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 1,
+    "views": 119
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "llm-d's cache-aware router nearly doubled inference throughput in a live PyTorchCon demo on unchanged hardware",
+   "url": "https://x.com/PyTorch/status/2130460251879014547",
+   "handle": "@PyTorch",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Swapping a Kubernetes round-robin Service for the llm-d router, which weighs server load and whether a server already holds a request's prefix in KV cache, raised the cache hit rate to 75% and halved latency for agent traffic on vLLM (TPU) and SGLang (GPU). The keynote also announced llm-d 1.0.",
+   "kind": "demo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/llm-d/llm-d"
+   ],
+   "vendor": "llm-d (Google Cloud, Red Hat, IBM)",
+   "posted_at": "2026-12-09T00:31:20Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 5,
+    "views": 2695
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OpenClaw Labs adds a usage-ranked tool index so agents list the tools that actually succeed first",
+   "url": "https://x.com/jlehman_/status/2130459058553622936",
+   "handle": "@jlehman_",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Each successful tool call raises that tool's score, scores decay with a 14-day half-life, and when the prompt cannot list every tool the top-scored ones go first. An experimental feature for agents with large tool catalogs.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/openclaw/openclaw"
+   ],
+   "vendor": "OpenClaw",
+   "posted_at": "2026-12-09T00:26:36Z",
+   "metrics": {
+    "likes": 48,
+    "reposts": 2,
+    "quotes": 2,
+    "replies": 6,
+    "views": 5155
+   },
+   "confirmed_by": [
+    "@openclaw"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Tinker adds Qwen4-35B-A3B for hosted fine-tuning",
+   "url": "https://x.com/tinkerapi/status/2130447107819724801",
+   "handle": "@tinkerapi",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Thinking Machines' post-training API now supports Qwen4-35B-A3B, so teams can fine-tune the fast local MoE without running training infrastructure and then serve it on their own hardware.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Thinking Machines",
+   "posted_at": "2026-12-08T23:39:06Z",
+   "metrics": {
+    "likes": 98,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 4,
+    "views": 3922
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "OmniDeBERTa: one encoder that embeds, classifies and writes across text, images and speech in EmbeddingGemma-2's vector space",
+   "url": "https://x.com/_reachsumit/status/2130489662540251612",
+   "handle": "@_reachsumit",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Knowledgator distills EmbeddingGemma-2 into faster DeBERTa-style encoders that share its embedding space and replace separate modality towers, with models published on Hugging Face.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2612.11176",
+    "https://huggingface.co/collections/knowledgator/omnideberta-6b16979f305fbb0d598921eb"
+   ],
+   "vendor": "Knowledgator",
+   "posted_at": "2026-12-09T02:28:12Z",
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 160
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Four-Over-Six NVFP4A16 Qwen4-35B-A3B checkpoints reach 0.017 KL to BF16 on stock vLLM at 26.4 GB",
+   "url": "https://x.com/AdrienBrault/status/2130459621190173051",
+   "handle": "@AdrienBrault",
+   "group": "builders",
+   "origin": "discovery",
+   "summary": "Two NVFP4 weight-only quants of Qwen4-35B-A3B with a stock-vLLM KL benchmark against BF16: the 26.4 GB pure 4-bit pack scores 0.0171/0.0408 KL, and a 29.9 GB variant with 10 FP8 layers scores 0.0158/0.0341. Apache-2.0 on Hugging Face.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/AdrienBrault/Qwen4-35B-A3B-NVFP4A16-4o6"
+   ],
+   "vendor": "Independent",
+   "posted_at": "2026-12-09T00:28:50Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 2,
+    "views": 189
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_rejected": [],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_note": "No bookmarks call this sweep (parent asked for the local archive). /workspace/x-ai-bookmarks/ last synced at 01:35Z (19:35 CT Dec 8): the newest raw snapshot matches the 23:34Z one, every id is in seen_ids.json and new_candidates.json is empty, so there are no saves since the 23:17Z sweep. Archive not modified. No note sent to any agent.",
+ "list_posts_read": 171,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (91 posts) reached 23:23Z, so page 2 (80 posts) was read; its newest post is 23:08Z, so paging passed 23:17Z and every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 23:17Z returned 1, 15, 16 and 5 posts, all under the 25 cap, so no window reruns.",
+ "discovery_note": "2 discovery reads: a release-link search (25 posts, mostly promo and listicles, nothing kept) and an arXiv/Hugging Face link search (kept OmniDeBERTa and the Four-Over-Six NVFP4 quants; Magenta RealTime 3, MiniMax M4, Cohere Transcribe 2 and Black Forest Labs flung-8b were already covered). One stack security search (25 posts).",
+ "deep_reads": 3,
+ "deep_read_note": "Conversation reads (up to 25 each) for the Claude Code native build (only item over the like threshold), Building New York City with Agents and Kinex v1.2 (to find primary links and replies). No other kept item met the like or repost thresholds and there were no saves.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read items re-read in the hydrate call (likes now): ChatGPT dotmail 5991, Hermes Agent 1.0.0 8006, update-aware reasoning 2097, NemesIIS/OpenAI 1925, Gemini artist styles 1376, NVIDIA Ergo 375, kernel-inkling 293, earshot 89. All still up; notes not returned by the API (notes_via_api false).",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 23:17Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No kept deep-read item carried a clip over 60 s (Kinex 38 s, New York City 19 s, llm-d demo 59 s), so no video was analyzed.",
+ "skipped_note": "Skipped as covered: Nano Banana 3 launch and parallax skill, Hermes Agent 1.0 (and its LSP writes), Theta, GLM 5.3 Flash on DGX Spark, Rubin NVL72 vLLM, atomic.chat Pi adapter, ChatGPT dotmail, Muse Ember 1.1, Alpoge Claude math results, MiniMax M4. Skipped as old: Terminal-RSI-27B (weights on Hugging Face since 2026-10-21; card does not say Tencent), KLShampoo blog post. Skipped as opinion, events or promotion: PyTorch Day Japan, NeurIPS booths and talks, Robotics First Exam credits, GitHub Copilot Day livestream, AI Tracker Bot leak and stealth-model offer, Cloudflare breach rumors, Pirate Face seeding and policy posts, SemiAnalysis ODM debt, Datasette JSON API video, MiniMax M4 art demos, GPT-6.2 cathedral shader, top-10 agents listicles, uncensored tool directories.",
+ "bus_posted": false,
+ "bus_posts": 0,
+ "bus_titles": [],
+ "bus_note": "No Mini bus POST this sweep and no bus-pending files. Node.js 26.x/24.x/22.x security releases (HIGH) are still only pre-announced on nodejs.org at 03:25Z with no fixed versions; the Mini runs Homebrew node@22 22.23.5, so post once the releases ship. Claude Code 2.1.339 native build: the Mini already runs 2.1.339 on arm64 with an 8 MB stack, so its new start limits do not bite there. mongodb npm CVE-2026-126837 verified (GHSA-qmhq-mh7j-xr7c) but read-only check found no mongodb driver in the Mini's global npm or ~/masterportfolio package.json files. pyxcp 0.31.1 malware report is not yet in OSV and the release is still live on PyPI; not installed on the Mini.",
+ "follow_candidates": [],
+ "follows_note": "No browser, so no follows (follow_mode browser). Central day Dec 8 (still Dec 8 in Central at this sweep) already has 3 of 3 follows and week Dec 7 to 13 has 6 of 15, so no candidates or recommendations this sweep.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/stacx-lab/kinex",
+   "why": "Self-improving robot-control agent harness and Claude Code/Codex/Pi plugin; org-owned (stacx-lab, 40 stars) but Apache-2.0, not MIT, and it executes agent-written code against hardware."
+  },
+  {
+   "url": "https://github.com/vcruz305/ming-layer-studio",
+   "why": "Local Nano Banana 3-style layer editor on Ming-Image models; user-owned MIT, 2 stars, created Dec 8."
+  },
+  {
+   "url": "https://github.com/yangruoliu/MoPlan",
+   "why": "Motion-planning image-to-video on Wan2.2 with code and weights; user-owned, Apache-2.0."
+  },
+  {
+   "url": "https://harnesstax.github.io/accountant",
+   "why": "HarnessTax local tool (uvx harnesstax / /ht plugin) reads Claude Code, Codex and Pi session logs to break down cost; research team release, license not checked, touches local agent transcripts."
+  }
+ ],
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+   "matched": "stack.json Node.js (match term npm): mongodb Node.js driver CVE-2026-126837, CVSS 9.1, mongodb+srv SRV target redirect needs DNS control; affected >=3.3.3 <7.8.0, fixed 7.8.0; workaround is a mongodb:// host list. Not on the Mini; needs a fleet absence check on the Air, Pro, Spark and csdesktop."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2130475873623028063",
+   "matched": "always_forward supply chain (PyPI): pyxcp 0.31.1 reported as an import-time dropper (C2 dl.deployreport[.]io:8897); unverified, not yet in OSV and still live on PyPI; not installed on the Mini."
+  },
+  {
+   "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+   "matched": "stack.json Node.js: 26.x, 24.x and 22.x security releases (highest HIGH) due on or shortly after Dec 9; not shipped at 03:25Z. The Mini runs node@22 22.23.5."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2130446503021846714",
+   "matched": "always_forward agent tooling (MCP server): mcp-git-ingest 0.1.0 path traversal in git_read_important_files, CVE-2026-147481 (VulDB); not checked at NVD this sweep."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2130491607933665628",
+   "matched": "always_forward agent tooling (MCP server): typesense-mcp-server import_documents_from_csv flaw, CVE-2026-147539 (VulDB); not checked at NVD this sweep."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2130449127532073010",
+   "matched": "always_forward agent tooling (MCP): SiYuan before 3.8.12 MCP OAuth code exhaustion and MCP embedded-image DoS, CVE-2026-147635 and CVE-2026-147633 (VulnCheck)."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/CVEnewPlus/status/2130449158611829134",
+   "reason": "Traefik CVE-2026-147639 (provider secrets in DEBUG logs, fixed 3.7.20 and 3.8.0) seen in the same batch; Traefik is not in stack.json."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-2cjj-h43h-m6xj",
+   "reason": "@phala/dcap-qvl CRL bypass CVE-2026-102355 (fixed 0.5.3) is a TEE attestation verifier library; not in the fleet."
+  },
+  {
+   "url": "https://x.com/DanielMiessler/status/2130460124221518077",
+   "reason": "December Patch Tuesday volume and NemesIIS recirculating; NemesIIS was logged N/A at 23:17Z (no Windows web server in stack.json) and csdesktop gets Windows fixes through Windows Update."
+  },
+  {
+   "url": "https://x.com/MiaAI_lab/status/2130468399826477216",
+   "reason": "Cloudflare breach rumor; no advisory or vendor notice, and roster builders call it fake."
+  }
+ ]
+}
