@@ -1,0 +1,562 @@
+{
+ "ran_at": "2026-12-10T11:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-10T03:21:00Z",
+ "queries": 7,
+ "calls": 15,
+ "items": [
+  {
+   "title": "Qwen-SVG writes images, motion and speech as one SVG code representation, with audio as cosine coefficients decoded in the browser",
+   "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+   "handle": "@Alibaba_Qwen",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Qwen's first model that generates vision, text layout, motion and audio all as executable code: shapes as paths, text as text elements, motion as transforms and sound as cosine coefficients, so outputs stay readable and editable. The release is a tech report and README only, with no weights, inference code or API yet.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/QwenLM/Qwen-SVG",
+    "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+    "https://qwen.ai/blog?id=qwen-svg"
+   ],
+   "vendor": "Qwen (Alibaba)",
+   "posted_at": "2026-12-10T10:21:11Z",
+   "metrics": {
+    "likes": 1688,
+    "reposts": 205,
+    "quotes": 104,
+    "replies": 97,
+    "views": 54045
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers point out there are no weights, no API and no inference code, and that the tech report does not describe the architecture; the GitHub repo holds only the PDF and READMEs.",
+    "source": "https://x.com/sanothic/status/2130984186710503591"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most replies like editable, diffable media and ask about text scripts and token cost for audio; a minority note nothing can be run yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Liquid AI publishes the LFM3 technical report: six 2B-class models on a new tri-hybrid backbone across text, vision, audio and omni",
+   "url": "https://x.com/liquidai/status/2130896739628716464",
+   "handle": "@liquidai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "An 88-page report on the LFM3 family: a new tri-hybrid architecture, in-house vision encoder and audio codec (LiquidCodec), pre- and post-training recipes for agentic use, and decision models, covering six variants across four modalities. Useful for anyone building small on-device models.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.00514"
+   ],
+   "vendor": "Liquid AI",
+   "posted_at": "2026-12-10T05:25:47Z",
+   "metrics": {
+    "likes": 774,
+    "reposts": 108,
+    "quotes": 24,
+    "replies": 44,
+    "views": 1607844
+   },
+   "confirmed_by": [
+    "@maximelabonne",
+    "@helloiamleonie"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies welcome a full report for edge models and ask about larger Omni or MoE variants and training data release; no one reports a reproduction yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "MiniMax collects its M4 report week: arXiv papers and code for agentic RL training, SSD KV-cache offload, long-context attention and a finance-review benchmark",
+   "url": "https://x.com/RyanLeeMiniMax/status/2130954333504287100",
+   "handle": "@RyanLeeMiniMax",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "One index of the MiniMax-M4 stack: the M4 model paper, Forge V2 cluster-scale agentic RL, MGraph training system, MFlashKV (KV cache co-designed with storage, MIT code), MSA2 long-context attention (MIT code), Finance Last Exam benchmark and the MiniMax Code harness report delivered earlier. It shows how a lab trains and serves a frontier model under compute limits.",
+   "kind": "paper",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/pdf/2612.11484",
+    "https://huggingface.co/blog/MiniMaxAI/forge-v2",
+    "https://github.com/MiniMax-AI/MFlashKV",
+    "https://arxiv.org/pdf/2612.09588",
+    "https://github.com/MiniMax-AI/MSA/",
+    "https://arxiv.org/abs/2612.07395",
+    "https://github.com/MiniMax-AI/Finance-Last-Exam",
+    "https://arxiv.org/abs/2612.10511"
+   ],
+   "vendor": "MiniMax",
+   "posted_at": "2026-12-10T09:14:38Z",
+   "metrics": {
+    "likes": 210,
+    "reposts": 26,
+    "quotes": 3,
+    "replies": 11,
+    "views": 4572
+   },
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers single out the SSD KV-cache offload and Forge V2 RL writeups and ask how reward hacking is controlled; no reproductions.",
+    "tried": false,
+    "replies_read": 14
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "dllm.cpp: an MIT inference engine for diffusion LLMs runs Clover-35B-A3B at about 194 tok/s on a Mac mini with CUDA and Metal",
+   "url": "https://x.com/DiffuSpace_Labs/status/2130916216357470471",
+   "handle": "@DiffuSpace_Labs",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "DiffuSpace released a local engine for block-diffusion language models with self-speculative decoding and no separate draft model, plus GGUF weights for Clover-35B-A3B Preview. Reported 2.57x faster decoding than Clover's own autoregressive mode, and 172.7 tok/s on a Mac mini M5 Pro and 148.0 tok/s on one DGX Spark across 15-turn agent replays.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/DiffuSpace/dllm.cpp",
+    "https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview-GGUF"
+   ],
+   "vendor": "DiffuSpace",
+   "posted_at": "2026-12-10T06:43:11Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 4,
+    "quotes": 1,
+    "replies": 5,
+    "views": 4942
+   },
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Speed numbers are self-reported by a young lab and the repo is new with few stars; the post's GitHub link is malformed (dllm.cppGGUF).",
+    "source": null
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Shanghai AI Lab releases Sage-Evolve-35B, a MoE model post-trained by autonomous research agents in a diagnose, build-data, train and validate loop",
+   "url": "https://x.com/sageai_official/status/2130905997782999334",
+   "handle": "@sageai_official",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Open weights (MIT on Hugging Face) and the Sage Evolve framework for automated post-training, where agents map capability gaps, construct data, train and validate against isolated black-box evals. A concrete open example of agent-driven model improvement.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/internlm/Sage-Evolve-35B",
+    "https://github.com/InternLM/Sage-Evolve"
+   ],
+   "vendor": "Shanghai AI Laboratory (InternLM)",
+   "posted_at": "2026-12-10T06:02:34Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 0,
+    "views": 1002
+   },
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No independent results yet; the framework repo carries no clear license (NOASSERTION) although the weights are MIT.",
+    "source": null
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "HumanTalk: an open 12B model that rewrites AI-sounding Chinese into natural prose, with data, beating frontier models in a 100-passage blind eval",
+   "url": "https://x.com/zxlzr/status/2130955061367025998",
+   "handle": "@zxlzr",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "ZJU NLP released an Apache-2.0 12B editing model plus training dataset, aimed at academic papers, docs, marketing and blogs. In the authors' blind evaluation on 100 held-out passages it was preferred over Claude Opus 5.5, GPT-6.1 Sol and DeepSeek-V4.1-Flash using a minimal prompt.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/zjunlp/HumanTalk",
+    "https://huggingface.co/zjunlp/HumanTalk",
+    "https://huggingface.co/datasets/zjunlp/HumanTalk-data"
+   ],
+   "vendor": "ZJU NLP (zjunlp)",
+   "posted_at": "2026-12-10T09:17:32Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 6,
+    "quotes": 0,
+    "replies": 1,
+    "views": 321
+   },
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The blind eval was run by the authors on 100 passages; no outside replication yet.",
+    "source": null
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Revelio edits images and video by regenerating only the tokens an edit touches, on FLUX.2 klein, Kontext and LTX-2.5",
+   "url": "https://x.com/Machinedelusion/status/2130869362102026569",
+   "handle": "@Machinedelusion",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Code for the paper 'Fantastic Tokens and Where to Edit Them': it predicts which tokens an edit will change, regenerates just those and copies the rest from the input, which keeps unedited regions exact and speeds editing. Works with existing open image and video models.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/chih-hao-lin/revelio"
+   ],
+   "vendor": "Chih-Hao Lin et al.",
+   "posted_at": "2026-12-10T03:37:00Z",
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 782
+   },
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Five Qwen4-35B coding LoRAs on 240 unseen private tasks: three score below the base model, omp-v3 adds 17.5 coding points with 30% fewer tokens",
+   "url": "https://x.com/lasse_ai/status/2130971982405485030",
+   "handle": "@lasse_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Aktor Lab ran popular community adapters through a private deterministic suite (coding, reasoning, calibration, long context, tool use, no LLM judge). The public benchmark favorite fell apart on real work, while wolfiesch omp-v3 and harness-hub's Hermes adapter came out best, the latter now serving on a DGX Spark with no speed cost.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/wolfiesch/Qwen4-35B-A3B-omp-v3-lora",
+    "https://huggingface.co/harness-hub/Qwen4-35B-A3B-hermes-adapted-xhigh-preview"
+   ],
+   "vendor": "Aktor Lab",
+   "posted_at": "2026-12-10T10:24:46Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 2,
+    "views": 202
+   },
+   "confirmed_by": [
+    "@niklaslenz_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 240-task suite is private, so results cannot be reproduced outside the lab.",
+    "source": null
+   }
+  },
+  {
+   "title": "SGLang serves Ideogram 4.6 Dev losslessly at 1.79 s per 1024px edit on one H200 versus 3.10 s for the reference, 5.26 s on an RTX 5090",
+   "url": "https://x.com/sgl_project/status/2130874104886722561",
+   "handle": "@sgl_project",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "SGLang added Ideogram 4.6 Dev image editing with cookbook recipes for B200, H200 and RTX 5090, about 1.7x faster than the reference pipeline. It makes a local open image-edit studio practical on a single consumer GPU.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://docs.sglang.io/cookbook/diffusion/Ideogram/Ideogram4"
+   ],
+   "vendor": "SGLang",
+   "posted_at": "2026-12-10T03:55:50Z",
+   "metrics": {
+    "likes": 40,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 7,
+    "views": 1890
+   },
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "TurboTime LoRA for Ideogram 4.6 Dev does image edits in 2 steps",
+   "url": "https://x.com/_akhaliq/status/2130912416246685843",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A distillation LoRA on Hugging Face that cuts Ideogram 4.6 Dev editing to two sampling steps, with a demo clip. Faster local edits for anyone already running the open model.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/akhaliq/Ideogram-4.6-dev-TurboTime"
+   ],
+   "vendor": "Hugging Face (akhaliq)",
+   "posted_at": "2026-12-10T06:28:05Z",
+   "metrics": {
+    "likes": 58,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 12,
+    "views": 8361
+   },
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No quality comparison against the full-step model is given.",
+    "source": null
+   },
+   "confirmed_by": []
+  },
+  {
+   "title": "Browser Use eval: Muse Ember 1.1 matches DeepSeek Flash and beats GPT-6 Luna by 5 points at about a fifth of the cost",
+   "url": "https://x.com/browser_use/status/2130894255925391442",
+   "handle": "@browser_use",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Browser Use reports Meta's efficient-tier Muse Ember 1.1 sets a new cost-quality frontier on its browser-agent benchmark, about 10% above Ember 1.0. Relevant for anyone choosing a cheap model for web agents.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [],
+   "vendor": "Browser Use",
+   "posted_at": "2026-12-10T05:15:55Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 1952
+   },
+   "confirmed_by": [
+    "@gregpr07"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Numbers come in a chart with no linked method or task list.",
+    "source": null
+   }
+  },
+  {
+   "title": "Strata sweep of 13 Qwen4-35B-A3B quants on an RTX 5090: 40 to 92% faster single-stream decode and 2,309 tok/s at batch 32 with exact output",
+   "url": "https://x.com/BlasczykZachary/status/2130910363361137131",
+   "handle": "@BlasczykZachary",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A contributor's benchmark for Strata PR 9141 reports 1,114 tok/s on JSON and 479 tok/s on code single-stream (2.1x llama.cpp with MTP) and 3.73x the main branch at batch 32, checked for zero output drift. Points to large local speedups for the most-run open coding model.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Strata",
+   "posted_at": "2026-12-10T06:19:55Z",
+   "metrics": {
+    "likes": 21,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 11,
+    "views": 5466
+   },
+   "confirmed_by": [
+    "@coldniko"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-reported by a PR author; no public results file linked.",
+    "source": null
+   }
+  },
+  {
+   "title": "Google's Nano Banana 3 image model adds SVG editable layers, transparent backgrounds and up to 8K output at the Nano Banana 2.1 price",
+   "url": "https://x.com/OfficialLoganK/status/2130348107565293715",
+   "handle": "@OfficialLoganK",
+   "group": "labs",
+   "origin": "saved",
+   "summary": "Gemini's new image model generates editable layers, true transparency, consistent multi-turn edits, color and font control and native 1K or 2K with upscaling to 8K, priced the same as before. Builders get production-ready assets such as sprite sheets and logos without manual cleanup.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-08T17:05:43Z",
+   "metrics": {
+    "likes": 14514,
+    "reposts": 719,
+    "quotes": 363,
+    "replies": 664,
+    "views": 1395723
+   },
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Quote posts praise editable layers over raw image quality and note third-party apps already wired it in; one recurring complaint is not knowing where to use new Google models.",
+    "tried": true,
+    "replies_read": 14
+   },
+   "confirmed_by": []
+  }
+ ],
+ "saved_in": 2,
+ "saved_kept": 2,
+ "saved_note": "Two saves captured by the AI bookmark sync at 03:30Z, after the 03:21Z sweep: both Nano Banana 3 launch posts by @OfficialLoganK (Dec 8). Merged into one kept item. The model was already delivered on Dec 8 from another account's post. Read from /workspace/x-ai-bookmarks/ only; no bookmark API read; archive not modified; no note sent to any agent.",
+ "saved_rejected": [],
+ "list_posts_read": 184,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (90 posts) reached 06:17Z, so page 2 (94 posts) was read and reached 00:00Z, past since 03:21Z. Every list member is covered. Page 1 was read twice because the first copy was saved truncated (1 extra read).",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 03:21Z returned 10, 14, 6 and 18 posts, all under one page.",
+ "discovery_note": "1 release discovery read (GitHub, Hugging Face or arXiv links) surfaced dllm.cpp again plus TritFabric (MIT FPGA ternary engine, 1 like, skipped as too thin). 1 security read (see security fields).",
+ "deep_reads": 4,
+ "deep_read_note": "Conversation reads for Qwen-SVG (25 replies), LFM3 report (25) and the MiniMax M4 index (14); quote posts for the saved Nano Banana 3 post (14, mostly reposts).",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read or doubt-1 items re-read in the hydrate call (likes now): TRACE Act post 3024, gdb GPT-6.2 Cyber router 1056, OpenAI energy and water report 22376, Google AI Ultra pilot 4699, Hex cleanup tagger 1879, fofrAI Nano Banana 3 sprite prompt 5534, OpenCode DeepSeek Flash Ultra Fast 3057, Familiar-1 1957. All still up; notes not returned by the API. No doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 03:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No eligible clip: the deep-read and saved posts carry photos or no media. Clips on non-deep-read items (Mistral Clipstral 72 s, TurboTime 68 s, SGLang Ideogram 67 s) are outside the video rule.",
+ "skipped_note": "Skipped as covered: TRACE Act and SAFE AI Act reactions (Dec 9 to 10, incl. @superalesha, @MiaAI_lab, @ClementDelangue), Claude Explore and Profiles (Dec 9), Ideogram 4.6 Dev launch, Muse Ember 1.1 launch, Ark paper (Dec 7), TensorFold 1.4.2 (Dec 9), Hermes Agent community posts, GLM 5.3 Flash on DGX Spark (Mia). Skipped as old or not a capability: Mistral Clipstral retail demo (released Nov 30), BFL acquires mimic robotics (business), DeepSeek IPO valuation, branzino stealth model attribution (aitrackerbot, rumor), OpenAI pricing-page key removals (rumor), Mia GLM 5.3 Flash installer (coming soon), ChatGPT Custom GPT retirement (product sunset, not an official constraint), events, meetups and hackathons.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+   "matched": "stack.json LiteLLM (Spark, Mini). High: Gemini managed agents routes let any key holder proxy to arbitrary hosts; fixed 1.108.25 / 1.112.2. Surfaced via https://x.com/wiz_io/status/2130981021277684056. Bus-posted."
+  },
+  {
+   "url": "https://github.com/NousResearch/hermes-agent/security/advisories/GHSA-rfch-f32v-386j",
+   "matched": "stack.json Hermes agent (Mini venv). Medium: plugin enable-gate bypass, <= 0.23.3, fixed 0.23.4. Not bus-posted: medium, and the Mini gateway was retired Nov 20."
+  },
+  {
+   "url": "https://x.com/dailycve/status/2130876025135632384",
+   "matched": "stack.json Hermes agent: claimed critical RCE / sandbox escape, CVE pending. Unverified: no matching advisory on NousResearch/hermes-agent as of 11:25Z."
+  },
+  {
+   "url": "https://x.com/cvedotnow/status/2130931253637448088",
+   "matched": "always_forward agent tooling: CircleCI MCP Server CVE-2026-95858 auth bypass, fixed 0.19.2 (new number, distinct from CVE-2026-95856)."
+  },
+  {
+   "url": "https://x.com/neocode24/status/2130968831560761559",
+   "matched": "always_forward agent tooling: Pluto Security audit reports 100+ MCP server flaws (39 CVEs), over half DNS rebinding against local MCP servers."
+  },
+  {
+   "url": "https://x.com/abel_aguzmans/status/2130977749716365788",
+   "matched": "always_forward agent tooling: air-sdk MCP extract_content path traversal CVE-2026-147570, up to 0.4.1."
+  },
+  {
+   "url": "https://x.com/Faseel_infosec/status/2130973445638758764",
+   "matched": "always_forward agent tooling: CloudBees MCP plugin CVE-2026-148504 missing permission check."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/tonyklose1984/status/2130900384046530907",
+   "reason": "TeamViewer CVE-2026-125690 (Dec 7); TeamViewer is not in stack.json."
+  },
+  {
+   "url": "https://x.com/striga_ai/status/2130963902590575054",
+   "reason": "Apache httpd HTTP/2 RCE CVE-2026-137827, fixed 2.4.72; no Apache httpd in the fleet inventory."
+  },
+  {
+   "url": "https://x.com/lihangtiandada/status/2130921366161695131",
+   "reason": "Open WebUI 0.14.0 security fixes; Open WebUI is not in stack.json."
+  },
+  {
+   "url": "https://x.com/cvedotnew/status/2130955990828806466",
+   "reason": "LM Studio MCP schema RCE CVE-2026-133995 recirculating; already forwarded Dec 9."
+  },
+  {
+   "url": "https://x.com/pbssubhash/status/2130905625571795122",
+   "reason": "Kong MCP LogLurking CVE-2026-13341 recirculating; already logged, Kong not in the fleet."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2130917300341821811",
+   "reason": "Hermes CVE-2026-144411 recap; already bus-posted Dec 9."
+  },
+  {
+   "url": "https://x.com/SocketSecurity/status/2130908427606270052",
+   "reason": "OpenJS and Eclipse warning about the Sorona bug bounty platform; disclosure-process issue, no vulnerable component."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2130895900251664848",
+   "reason": "JPCERT/CC notes on AI resource abuse (Bedrock billing, LLM relays); general advisory already logged Dec 9."
+  }
+ ],
+ "bus_posted": true,
+ "bus_posts": 1,
+ "bus_pending": 0,
+ "bus_titles": [
+  "Check LiteLLM proxy versions on Spark and Mini for GHSA-mr5r-2ffj-28wp (Gemini managed agents SSRF)"
+ ],
+ "bus_note": "POSTed to the Mini event bus (lane personal, kind cve) at 5:23 AM CT; response ok true, immediate runner triggered.",
+ "follow_candidates": [
+  {
+   "handle": "@liquidai",
+   "status": "recommended",
+   "why": "Curated lab account with 4 kept capability posts in 30 days (LFM3 report today), no doubt flag of 2+, first-hand.",
+   "evidence": [
+    "https://x.com/liquidai/status/2130896739628716464",
+    "https://x.com/liquidai/status/2128187513508597762",
+    "https://x.com/liquidai/status/2127559635133448194"
+   ]
+  }
+ ],
+ "follows_note": "No browser this run, so no follows. @liquidai recommended; @GeminiApp still pending from Dec 9 (already logged as recommended). @sutcliffcc verification wall from Dec 9 23:40Z may still need the owner.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/DiffuSpace/dllm.cpp",
+   "why": "Local diffusion-LLM engine with Mac mini and DGX Spark numbers; MIT but a new, small, unverified org."
+  },
+  {
+   "url": "https://github.com/InternLM/Sage-Evolve",
+   "why": "Agent-driven post-training framework behind Sage-Evolve-35B; license NOASSERTION."
+  },
+  {
+   "url": "https://github.com/chih-hao-lin/revelio",
+   "why": "Sparse-token image and video editing for FLUX.2 and LTX-2.5; Apache-2.0, individual owner."
+  }
+ ]
+}
