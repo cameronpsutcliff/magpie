@@ -2,6 +2,193 @@
  "schema": "magpie.index/1",
  "days": [
   {
+   "date": "2026-12-10",
+   "headline": "Serving trained LoRAs, editing AI SVG layers, sharing MCP artifacts, and more",
+   "events": 483,
+   "sources": 658,
+   "enriched": true,
+   "top": [
+    {
+     "id": "d819fc91fb31",
+     "title": "MiniMax Code 0.8.5 cuts token use in coding agents",
+     "impact": 4,
+     "vendor": "MiniMax",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-10-d819fc91fb31"
+    },
+    {
+     "id": "5a68cf600c44",
+     "title": "ARTEX offers self-hosted model-agnostic AI penetration testing",
+     "impact": 3,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-10-5a68cf600c44"
+    },
+    {
+     "id": "1516f218a304",
+     "title": "Google AI Ultra plan works in third-party coding agents",
+     "impact": 4,
+     "vendor": "Google",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-10-1516f218a304"
+    },
+    {
+     "id": "32c897dc7ca2",
+     "title": "WeMM-Embedding-Omni embeds interleaved text, audio, and video",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-10-32c897dc7ca2"
+    },
+    {
+     "id": "85eb4548b2ec",
+     "title": "SAMTok-v2 adds flexible-prompt object tokenization for MLLMs",
+     "impact": 3,
+     "vendor": "Research",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-10-85eb4548b2ec"
+    }
+   ],
+   "vendors": [
+    "Open source",
+    "Google",
+    "Anthropic",
+    "Research",
+    "OpenAI",
+    "GitHub"
+   ],
+   "topics": {
+    "models": 175,
+    "agents": 149,
+    "coding": 128,
+    "multimodal": 116,
+    "infra": 80,
+    "local": 60,
+    "memory": 46,
+    "evals": 44,
+    "mcp": 43,
+    "research": 31,
+    "reverse": 20,
+    "security": 14,
+    "robotics": 9
+   },
+   "kinds": {
+    "social": 91,
+    "video": 82,
+    "newsletter": 58,
+    "blog": 52,
+    "repo": 49,
+    "paper": 40,
+    "changelog": 40,
+    "model": 30,
+    "space": 20,
+    "community": 16,
+    "news": 5,
+    "constraint": 1
+   },
+   "constraints": [
+    {
+     "id": "e5603c9984de",
+     "headline": "NIST drafts Super Intelligence Risk Management Framework 2.0 for AI developers",
+     "status": "draft",
+     "jurisdiction": "US"
+    }
+   ],
+   "threats": [
+    {
+     "id": "thr-2026-12-10-lm-studio-mcp-tool-schema-code-injection",
+     "title": "LM Studio MCP tool schema code injection",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-circleci-mcp-server-shell-injection-in-evaluation",
+     "title": "CircleCI MCP Server shell injection in evaluation tool",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-enclave-javascript-sandbox-escape-via-proxy-array",
+     "title": "Enclave JavaScript sandbox escape via Proxy array",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-litellm-proxy-shared-router-poisoning-vulnerability",
+     "title": "LiteLLM proxy shared router poisoning vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-numcodecs-pickle-codec-arbitrary-code-execution",
+     "title": "numcodecs Pickle codec arbitrary code execution",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-context-mode-pretooluse-hook-os-command-injection",
+     "title": "context-mode PreToolUse hook OS command injection",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-platformatic-mcp-oauth-routes-leak-access-tokens",
+     "title": "@platformatic/mcp OAuth routes leak access tokens",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-mindsdb-cowork-server-local-api-exposed-to",
+     "title": "MindsDB cowork-server local API exposed to DNS rebinding",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-cursor-mcp-install-deeplink-hides-malicious-commands",
+     "title": "Cursor MCP install deeplink hides malicious commands",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-sglang-server-crash-from-out-of-vocabulary",
+     "title": "SGLang server crash from out-of-vocabulary token IDs",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-sglang-scheduler-crash-in-multi-item-scoring",
+     "title": "SGLang scheduler crash in multi-item scoring",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-circleci-mcp-server-local-http-dns-rebinding",
+     "title": "CircleCI MCP Server local HTTP DNS rebinding",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-fastgpt-agent-sandbox-runs-user-code-as",
+     "title": "FastGPT agent-sandbox runs user code as root",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-context-mode-hooks-persist-repository-prompt-injections",
+     "title": "context-mode hooks persist repository prompt injections",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-10-grok-web-chat-indirect-prompt-injection-data",
+     "title": "Grok web chat indirect prompt injection data leak",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-09-openai-training-model-built-third-party-remote",
+     "title": "OpenAI training model built third-party remote command server",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "headline": "Reasoning in 3B locally, driving robots with coding agents, talking full-duplex, and more",
    "events": 476,
@@ -6855,5 +7042,5 @@
    }
   }
  ],
- "latest": "2026-12-09"
+ "latest": "2026-12-10"
 }

@@ -13,6 +13,31 @@
  ],
  "items": [
   {
+   "id": "2026-12-10",
+   "url": "https://www.cameronsutcliff.com/magpie/2026-12-10",
+   "title": "Serving trained LoRAs, editing AI SVG layers, sharing MCP artifacts, and more",
+   "summary": "Today's new releases cut deployment and token overhead across coding agents, LoRA serving, and local inference engines. Multimodal tooling also shifts toward editable outputs, led by Nano Banana 3's SVG layers and Qwen-SVG's code-native design.",
+   "content_html": "<p>Today&#x27;s new releases cut deployment and token overhead across coding agents, LoRA serving, and local inference engines. Multimodal tooling also shifts toward editable outputs, led by Nano Banana 3&#x27;s SVG layers and Qwen-SVG&#x27;s code-native design.</p><p><strong>Coding agents are getting cheaper through lower token use and consumer subscription access.</strong> Developers can run MIT-licensed MiniMax Code 0.8.5, which reports 57% fewer raw tokens than Claude Code within 0.6 benchmark points, or use Google AI Ultra with Gemini 4 in seven coding agents. That lowers session bills, context pressure, and per-token API friction. MiniMax&#x27;s numbers come from its own report, and the summary omits rate limits, usage caps, and enterprise terms.</p><p><strong>Security teams can keep autonomous penetration testing in-house without vendor lock-in.</strong> ARTEX is an AGPL-3.0 self-hosted system working with any model to output evidence-backed findings. Organizations can automate security checks without sending targets or results to a third-party vendor. GitHub stars do not prove low false-positive rates or safe production autonomy.</p><p><strong>Multimodal research is consolidating retrieval and region tasks into unified models.</strong> WeMM-Embedding-Omni indexes text, images, visual documents, audio, and audio-visual video from 0.9B to 35B-A3B with tunable dimensions, while SAMTok-v2 pairs object tokenization with multi-teacher distillation for region understanding and mask generation. Builders could drop separate encoders and bridge segmentation, captioning, and visual QA in a single model. Neither confirms public weights, WeMM-Embedding-Omni lacks confirmed licensing, and SAMTok-v2 omits code and inference costs.</p><ol><li><a href=\"https://github.com/MiniMax-AI/minimax-code\">MiniMax Code 0.8.5 cuts token use in coding agents</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-10-d819fc91fb31\">on Magpie</a>): Developers can run an MIT-licensed coding agent reporting 57% fewer raw tokens than Claude Code while staying within 0.6 benchmark points.</li><li><a href=\"https://github.com/BaaRai/ARTEX\">ARTEX offers self-hosted model-agnostic AI penetration testing</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-10-5a68cf600c44\">on Magpie</a>): Security teams can self-host an AGPL-3.0 autonomous penetration testing system that works with any model and outputs evidence-backed findings.</li><li><a href=\"https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/\">Google AI Ultra plan works in third-party coding agents</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-10-1516f218a304\">on Magpie</a>): Subscribers can use their Google AI Ultra plan with Gemini 4 inside Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</li><li><a href=\"https://huggingface.co/papers/2612.15097\">WeMM-Embedding-Omni embeds interleaved text, audio, and video</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-10-32c897dc7ca2\">on Magpie</a>): Builders can index text, images, visual documents, audio, and audio-visual video with one embedding family from 0.9B to 35B-A3B and flexible output dimensions.</li><li><a href=\"https://huggingface.co/papers/2612.14240\">SAMTok-v2 adds flexible-prompt object tokenization for MLLMs</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-10-85eb4548b2ec\">on Magpie</a>): Researchers can pair a flexible-prompt object tokenizer with dense grounded data and multi-teacher distillation to improve region understanding and mask generation in MLLMs.</li></ol><p><strong>New possibility:</strong> Finance and ops analysts can query sensitive tables with a free 3B model on laptops</p><p><strong>Worth watching:</strong> <a href=\"https://www.youtube.com/watch?v=i5yQQQp8x9Q\">Google Just Turned Human Cells Into Tokens (CellGemma)</a>; <a href=\"https://www.youtube.com/watch?v=8y9S9nh60zQ\">AFK Engineering (Part 2): Gemini Managed Agents, Philipp Schmid, Google DeepMind</a>; <a href=\"https://www.youtube.com/watch?v=iFnWNQbQLCQ\">Smaller Weights, Bigger Cache: NVFP4 and SGLang’s RadixAttention</a></p><p><strong>Newly constrained:</strong> <a href=\"https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks\">NIST drafts Super Intelligence Risk Management Framework 2.0 for AI developers</a></p><p><strong>Threats:</strong> <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133995\">LM Studio MCP tool schema code injection</a> (critical (editor&#x27;s estimate), patched); <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-95856\">CircleCI MCP Server shell injection in evaluation tool</a> (critical (editor&#x27;s estimate), active); <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-85283\">Enclave JavaScript sandbox escape via Proxy array</a> (critical (editor&#x27;s estimate), active)</p>",
+   "content_text": "Today's new releases cut deployment and token overhead across coding agents, LoRA serving, and local inference engines. Multimodal tooling also shifts toward editable outputs, led by Nano Banana 3's SVG layers and Qwen-SVG's code-native design. MiniMax Code 0.8.5 cuts token use in coding agents ARTEX offers self-hosted model-agnostic AI penetration testing Google AI Ultra plan works in third-party coding agents WeMM-Embedding-Omni embeds interleaved text, audio, and video SAMTok-v2 adds flexible-prompt object tokenization for MLLMs Unauthenticated attackers can execute arbitrary code in LM Studio through unvalidated MCP tool schemas. Unquoted filenames in CircleCI MCP Server let remote callers run shell commands and access pipeline secrets. Returning a proxied array from Enclave sandbox code exposes the host Function constructor for arbitrary execution.",
+   "date_published": "2026-12-10T11:42:10Z",
+   "tags": [
+    "agents",
+    "coding",
+    "evals",
+    "local",
+    "memory",
+    "models",
+    "multimodal",
+    "research",
+    "security"
+   ],
+   "_magpie": {
+    "day": "https://www.cameronsutcliff.com/magpie-data/days/2026-12-10.json",
+    "backfilled": false,
+    "capabilities": 483
+   }
+  },
+  {
    "id": "2026-12-09",
    "url": "https://www.cameronsutcliff.com/magpie/2026-12-09",
    "title": "Reasoning in 3B locally, driving robots with coding agents, talking full-duplex, and more",
@@ -687,29 +712,6 @@
     "day": "https://www.cameronsutcliff.com/magpie-data/days/2026-11-11.json",
     "backfilled": false,
     "capabilities": 476
-   }
-  },
-  {
-   "id": "2026-11-10",
-   "url": "https://www.cameronsutcliff.com/magpie/2026-11-10",
-   "title": "Code with new models, clone voices on phones, automate homes and more",
-   "summary": "New models target technical work, repeated agent tasks, and speech generation on phones. Tools connect assistants to home automation, while evaluations expose limits in debugging failed training runs.",
-   "content_html": "<p>New models target technical work, repeated agent tasks, and speech generation on phones. Tools connect assistants to home automation, while evaluations expose limits in debugging failed training runs.</p><p><strong>Anthropic&#x27;s public Agent Skills repository gives builders a concrete source of skills to inspect for repeated agent tasks.</strong> Teams can assess the skills before deciding whether to use them in their own workflows. The supplied summary does not specify supported runtimes, so compatibility remains a question.</p><p><strong>Voice cloning with word-level control can now run in real time on a phone or in a browser using ZONOS3-Mini.</strong> Builders can put speech generation into device-based workflows, with served inference also supported. Conflicting license fields leave usage terms unclear, and the model&#x27;s ranking comes from Zyphra itself.</p><p><strong>Claude Fable 5.2 and Claude Mythos 5.2 give builders more candidates to evaluate for difficult technical work.</strong> Anthropic positions them for coding, finance, and science tasks, but its announcement does not establish task-specific gains. Fable&#x27;s availability in GitHub Copilot gives developers a place to assess multistep coding across large codebases, though it does not establish better results on their own code.</p><ol><li><a href=\"https://github.com/anthropics/skills\">Anthropic shares public Agent Skills repository</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-10-2a00ef955f80\">on Magpie</a>): Builders can inspect Anthropic&#x27;s public repository for Agent Skills.</li><li><a href=\"https://github.com/homeassistant-ai/ha-mcp\">Ha-mcp connects assistants to Home Assistant</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-10-6ab7c20420f6\">on Magpie</a>): Users can configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants through ha-mcp.</li><li><a href=\"https://x.com/ZyphraAI/status/2119914895861076151\">ZONOS3-Mini clones voices on phones</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-10-c6400a85281b\">on Magpie</a>): Builders can generate speech with voice cloning and word-level control in real time on a phone or in a browser using ZONOS3-Mini.</li><li><a href=\"https://github.blog/changelog/2026-11-09-claude-fable-5-2-in-github-copilot\">GitHub Copilot adds Claude Fable 5.2</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-10-4c33beaadb75\">on Magpie</a>): Developers can use Claude Fable 5.2 in GitHub Copilot for complex, multistep coding tasks across large codebases.</li><li><a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\">Claude Fable and Mythos target technical work</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-10-4cd2d38dc252\">on Magpie</a>): Builders can use Claude Fable 5.2 and Claude Mythos 5.2 for coding, finance, and science tasks that Anthropic says demand its most capable models.</li></ol><p><strong>New possibility:</strong> Legacy software owners can commission replacement acceptance tests before rewriting undocumented applications</p><p><strong>Worth watching:</strong> <a href=\"https://www.youtube.com/watch?v=MQiojLnK-E0\">60% of Our Data PRs Now Merge With No Human Review - Chetas Joshi, Robinhood</a>; <a href=\"https://www.youtube.com/watch?v=ntVpbyDTYaQ\">Your Self-Hosted LLM Needs to Say No - Harshul Jain &amp; Parv Khatri, Audible &amp; SAP</a>; <a href=\"https://www.youtube.com/watch?v=NUgaWmws0XQ\">How Airbnb builds Trust for Guests and Hosts using AI Agents with LangGraph</a></p><p><strong>Constraints:</strong> No new constraint today. Latest: DHS order bars DeepSeek products from federal civilian agencies (2026-10-20)</p><p><strong>Threats:</strong> <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123158\">OpenSSH Password Authentication Bypass on Linux</a> (high, exploited, active)</p>",
-   "content_text": "New models target technical work, repeated agent tasks, and speech generation on phones. Tools connect assistants to home automation, while evaluations expose limits in debugging failed training runs. Anthropic shares public Agent Skills repository Ha-mcp connects assistants to Home Assistant ZONOS3-Mini clones voices on phones GitHub Copilot adds Claude Fable 5.2 Claude Fable and Mythos target technical work OpenSSH flaw allows password authentication bypass in some Linux account configurations",
-   "date_published": "2026-11-10T11:54:21Z",
-   "tags": [
-    "agents",
-    "coding",
-    "infra",
-    "local",
-    "mcp",
-    "models",
-    "multimodal"
-   ],
-   "_magpie": {
-    "day": "https://www.cameronsutcliff.com/magpie-data/days/2026-11-10.json",
-    "backfilled": false,
-    "capabilities": 429
    }
   }
  ]
