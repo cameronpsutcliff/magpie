@@ -1,0 +1,589 @@
+{
+ "ran_at": "2026-12-10T15:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-10T11:25:00Z",
+ "queries": 7,
+ "calls": 15,
+ "items": [
+  {
+   "title": "Google DeepMind releases AlphaFold Kinome: 150M+ kinase signaling predictions for six species in the AlphaFold Database, plus an Antigravity science skill",
+   "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+   "handle": "@GoogleDeepMind",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A model built on AlphaFold 3 that predicts which kinase phosphorylates which site by modeling the kinase, the full-length target protein and cofactors together in 3D. With EMBL-EBI, over 150 million predictions with confidence scores are now in the AlphaFold Database, and an AlphaFold Kinome skill lets Antigravity agents join signaling data with other biology data. DeepMind reports it beats wet-lab peptide screens and sequence models on unseen human sites and found yeast targets confirmed in living cells.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "https://antigravity.google/use-cases/science"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-10T14:01:59Z",
+   "metrics": {
+    "likes": 1877,
+    "reposts": 259,
+    "quotes": 98,
+    "replies": 138,
+    "views": 66908
+   },
+   "confirmed_by": [
+    "@osanseviero"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies welcome moving from static structures to signaling networks and ask about calibration in new tissue or disease contexts; one notes the preprint concedes part of the yeast gain comes from the smaller candidate pool. Nobody reports using the database yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Weight Space Labs Theta: open 200M, 1B and 3B models that embed, reconstruct and optimize neural network weights",
+   "url": "https://x.com/WeightSpaceLabs/status/2130286280332505465",
+   "handle": "@WeightSpaceLabs",
+   "group": "research",
+   "origin": "saved",
+   "summary": "Theta tokenizes every neuron into 256-weight tokens (170B weight tokens from 50,000 Hugging Face models) and maps networks into one latent space. In the launch material, refining in latent space recovers 67.4% versus 76.3% for the original network on a reconstruction test, and optimizing in Theta's latents reaches a CIFAR-10 target in 2.8x fewer steps than Adam. Weights are MIT on Hugging Face; already delivered Dec 8.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://weightspacelabs.ai/theta",
+    "https://huggingface.co/weightspacelabs/theta-3B",
+    "https://huggingface.co/weightspacelabs/theta-1B",
+    "https://huggingface.co/weightspacelabs/theta-200M"
+   ],
+   "vendor": "Weight Space Labs",
+   "posted_at": "2026-12-08T13:00:02Z",
+   "metrics": {
+    "likes": 9193,
+    "reposts": 1195,
+    "quotes": 533,
+    "replies": 243,
+    "views": 1170085
+   },
+   "confirmed_by": [
+    "@ClementDelangue"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": "One reply points to the thread's own caveat that Theta v1 is early and ImageNet ViT reconstruction still fails, so the 2.8x CIFAR-10 result is a small-network test.",
+    "source": "https://x.com/WeightSpaceLabs/status/2130286280332505465"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly people asking Grok to explain it and speculating about uses (faster training, compression, custom task networks); one reader stresses the thread's own limits. Nobody reports running it.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 75,
+    "shows": "Animated explainer of the method and results: neuron tokenization, a map of 50,000 networks clustered by modality, encode-decode-refine accuracy charts, and latent-space training curves against Adam.",
+    "worth_watching": true,
+    "why": "A dense 75 s walk-through of what the model does with the actual numbers, useful before opening the paper or weights.",
+    "learn": [
+     "How weights are tokenized into 256-weight neuron tokens",
+     "Reconstruction accuracy before and after latent refinement",
+     "Latent-space optimization reaching a CIFAR-10 target in 2.8x fewer steps than Adam"
+    ],
+    "audience": "ML researchers interested in weight-space learning, model merging or compression.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130272626006265857/img/KsZauB8BhQlDonW-.jpg"
+   }
+  },
+  {
+   "title": "Enclave launches Enclave Bot, a security agent that watches for new vulnerabilities and messages the code owner with exposure, proof and a fix",
+   "url": "https://x.com/EnclaveAI/status/2130709065995264131",
+   "handle": "@EnclaveAI",
+   "group": "applied",
+   "origin": "saved",
+   "summary": "A chat-based security agent that checks whether a new threat affects your codebase, finds who owns the affected code and sends them the risk, evidence and a proposed fix, or a one-line all-clear when you are not exposed. It is a hosted commercial product with no public numbers or open code.",
+   "kind": "tool",
+   "evidence": "claim",
+   "links": [
+    "https://enclave.ai/bot"
+   ],
+   "vendor": "Enclave",
+   "posted_at": "2026-12-09T17:00:02Z",
+   "metrics": {
+    "likes": 484,
+    "reposts": 52,
+    "quotes": 111,
+    "replies": 151,
+    "views": 435874
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No benchmarks, detection rates or public access details; replies are mostly generic praise and one user says it is too expensive compared with their own scripts.",
+    "source": "https://x.com/EnclaveAI/status/2130709065995264131"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are short congratulations, many from AI-styled accounts; one builder says the 'not affected' one-liner is the most useful feature, another calls it overpriced versus scripts. Nobody reports trying it.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 86,
+    "shows": "Brand film mixing news footage with brief glimpses of Slack-style and phone notifications from the bot reporting a vulnerability and a fix.",
+    "worth_watching": false,
+    "why": "A sizzle reel; the product UI appears only for a few seconds and no real run is shown.",
+    "learn": [
+     "The bot reports in chat and on mobile",
+     "It sends a one-line message when a threat does not apply"
+    ],
+    "audience": "Security leads evaluating agent products; skip otherwise.",
+    "thumbnail": "https://pbs.twimg.com/amplify_video_thumb/2130688080210223105/img/4iyvsQINPVF_UJl6.jpg"
+   }
+  },
+  {
+   "title": "ImagineArt demo: Nano Banana 3 predicts metric depth and normals from one photo, turned into a triangle mesh rendered in three.js",
+   "url": "https://x.com/ImagineArt_X/status/2130684796959391889",
+   "handle": "@ImagineArt_X",
+   "group": "applied",
+   "origin": "saved",
+   "summary": "A 35 s test showing a single photo turned into a 3D scene by asking Nano Banana 3 for metric depth and surface normals, back-projecting to a point cloud and meshing it. It shows a new use of the image model's geometry outputs, but no code or numbers are shared.",
+   "kind": "demo",
+   "evidence": "claim",
+   "links": [
+    "https://x.com/ImagineArt_X/status/2130684796959391889"
+   ],
+   "vendor": "ImagineArt (on Google Nano Banana 3)",
+   "posted_at": "2026-12-09T15:23:36Z",
+   "metrics": {
+    "likes": 294,
+    "reposts": 23,
+    "quotes": 2,
+    "replies": 16,
+    "views": 15953
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers note one view only yields a front shell with guessed backs, so the illusion breaks when the camera moves far and the mesh is not watertight; the demo uses a clean corridor photo.",
+    "source": "https://x.com/ImagineArt_X/status/2130684796959391889"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Enthusiasm plus pointed questions about gaps when rotating, messy real photos and whether single-view depth counts as 3D; nobody reports reproducing it.",
+    "tried": false,
+    "replies_read": 17
+   }
+  },
+  {
+   "title": "Amazon's 1.1T Ergo in EXL3: a 435 GB quant made on one rented B300, and a 2.5 bpw build running across four DGX Sparks",
+   "url": "https://x.com/plotarmordev/status/2131045020623086026",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "HawkBearPig published EXL3 quants that shrink Amazon's open 1.1T Ergo from 626 GB to 435 GB, reported closer to full precision than Amazon's official quant and run through the dgpp runtime. Mia separately shows a 2.5 bpw Ergo quant serving on four DGX Sparks, with the recipe promised but not yet published.",
+   "kind": "technique",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/HawkBearPig/ergo-exl3"
+   ],
+   "vendor": "HawkBearPig (community)",
+   "posted_at": "2026-12-10T15:15:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 91
+   },
+   "confirmed_by": [
+    "@MiaAI_lab"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Fidelity claims are self-reported and Mia's 4x Spark recipe is not out yet.",
+    "source": "https://x.com/MiaAI_lab/status/2131042233293967562"
+   }
+  },
+  {
+   "title": "Mia-AiLab EXL3 v2 quants: Qwen4-35B-A3B at 4 bpw for 24 GB GPUs (0.0148 KL, 96.4% top-1 agreement) and a smaller GLM-5.3-Flash 4 bpw",
+   "url": "https://x.com/MiaAI_lab/status/2131021455953408262",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "New v2 EXL3 builds on Hugging Face fit Qwen4-35B-A3B on a single 24 GB card with published KL and top-1 agreement against the full model, and update the GLM-5.3-Flash 4 bpw quant to a smaller, faster version.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-v2-24GB",
+    "https://huggingface.co/Mia-AiLab/GLM-5.3-Flash-EXL3-v2-4bpw"
+   ],
+   "vendor": "Mia-AiLab",
+   "posted_at": "2026-12-10T13:41:22Z",
+   "metrics": {
+    "likes": 96,
+    "reposts": 5,
+    "quotes": 1,
+    "replies": 15,
+    "views": 5199
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold runs Qwen4-35B-A3B on an M5 Ultra at 262K context: about 250 tok/s prose and 400 tok/s thinking, 900 tok/s at 16 streams",
+   "url": "https://x.com/ashxhart/status/2130990288357224771",
+   "handle": "@ashxhart",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A 4.60-bit TensorFold quant (21.7 GB, +0.15% perplexity versus BF16) fuses MTP and the DFlash2 drafter into one Metal 4 command buffer with adaptive verify width, keeping output byte-exact. Single-stream speeds of 250 to 400 tok/s at full 262K context put a 35B MoE at interactive speed on one Mac.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/TensorFold/Qwen4-35B-A3B-TFQ-4.60"
+   ],
+   "vendor": "TensorFold",
+   "posted_at": "2026-12-10T11:37:31Z",
+   "metrics": {
+    "likes": 101,
+    "reposts": 11,
+    "quotes": 0,
+    "replies": 11,
+    "views": 5446
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "AktorLab FITQ recipes: Qwen 4 35B at 126.7 tok/s on a 16 GB RTX 5060 Ti, and a suffix drafter reaching 2,648 tok/s on code already in context",
+   "url": "https://x.com/niklaslenz_ai/status/2131022370387165501",
+   "handle": "@niklaslenz_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The 4.00 bpw FITQ pack with the DFlash2 drafter writes code at 126.7 tok/s on an RTX 5060 Ti 16 GB versus 170.6 on a DGX Spark, at 13% of the Spark's price. A new copy-paste (suffix) drafter verifies spans already present in the prompt, so code edits jump from about 630 to over 2,600 tok/s on an RTX 5090; both are in the public recipes.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/aktor-lab/Qwen4-TensorFold-FITQ"
+   ],
+   "vendor": "AktorLab",
+   "posted_at": "2026-12-10T13:45:00Z",
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 13,
+    "views": 2146
+   },
+   "confirmed_by": [
+    "@lasse_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 2,648 tok/s peak applies only to text copied from context; the authors say normal chat speed is far lower.",
+    "source": "https://x.com/lasse_ai/status/2131028296104063319"
+   }
+  },
+  {
+   "title": "Meta FAIR's compression_bench asks agents to write the smallest WebAssembly program that reproduces 10 real files byte for byte",
+   "url": "https://x.com/bwasti/status/2131041195790926168",
+   "handle": "@bwasti",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "An open, MIT-licensed benchmark in the spirit of the Hutter Prize: agents must losslessly compress Wikipedia text, Qwen weights, audio and video into a WASM decoder. Early runs show heavy test-time compute still falls short of the best human solutions on Wikipedia.",
+   "kind": "eval",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/facebookresearch/compression_bench"
+   ],
+   "vendor": "Meta FAIR / MSL",
+   "posted_at": "2026-12-10T14:59:48Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "quotes": 2,
+    "replies": 1,
+    "views": 622
+   },
+   "confirmed_by": [
+    "@KLieret"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "RoboColosseum adds bimanual SO-101 arms: GPT-6.2 Astra leads at 22% success while three other models sit at 3% after 146 attempts",
+   "url": "https://x.com/RoboColosseum/status/2131041640727163015",
+   "handle": "@RoboColosseum",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "The real-robot arena now tests two-arm tasks on open-source LeRobot SO-101 hardware with pairwise human judging; in the first three days only 11 of 146 attempts fully succeeded, 8 of them by GPT-6.2 Astra. Results and every run are public, and 10,000 free evaluation hours are offered to researchers.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://robocolosseum.ai/leaderboard?robot=bi_so101",
+    "https://robocolosseum.ai/evals?robot=bi_so101"
+   ],
+   "vendor": "RoboColosseum",
+   "posted_at": "2026-12-10T15:01:34Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 1,
+    "views": 219
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Three days and 146 attempts is a small sample for ranking models.",
+    "source": null
+   }
+  },
+  {
+   "title": "Hi3D v3.0 Flash image-to-3D is live on fal with PBR textures, target face counts and GLB, OBJ, STL, FBX, USDZ or 3MF export",
+   "url": "https://x.com/fal/status/2131004338478653458",
+   "handle": "@fal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Hitem3D's faster v3.0 model turns a single image into a textured or geometry-only mesh through the fal API, with a chosen polygon budget and print- and AR-ready formats.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://fal.ai/models/hitem3d/hi3d/v3.0/image-to-3d"
+   ],
+   "vendor": "Hitem3D on fal",
+   "posted_at": "2026-12-10T12:33:21Z",
+   "metrics": {
+    "likes": 45,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 10,
+    "views": 3560
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "UK AI Security Institute publishes first technical best practices for frontier developers: risk documentation, monitoring and R&D automation transparency",
+   "url": "https://x.com/AISecurityInst/status/2130996240745926703",
+   "handle": "@AISecurityInst",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Three voluntary documents, drafted with input from Anthropic, Google DeepMind, Meta, OpenAI and METR, set out testable safety claims and evidence for reviewing high-stakes training runs, monitoring AI systems acting against developer intent, and measuring how much AI research is automated. They are discussion drafts, not binding rules.",
+   "kind": "other",
+   "evidence": "artifact",
+   "links": [
+    "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+    "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e162c7ab68174a9b1_Technical_Best_Practice_for_Risk_Documentation_of_High_Stakes_Frontier_AI_Activities.pdf",
+    "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e7d6b797ca98761b3_Technical_Best_Practice_for_Monitoring_of_Frontier_AI_Systems.pdf",
+    "https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6b1a8f3e77a06ee974ed4f01_Technical_Best_Practice_for_Transparency_into_AI_RD_Automation.pdf"
+   ],
+   "vendor": "UK AI Security Institute",
+   "posted_at": "2026-12-10T12:01:10Z",
+   "metrics": {
+    "likes": 92,
+    "reposts": 24,
+    "quotes": 8,
+    "replies": 6,
+    "views": 5708
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 7,
+ "saved_kept": 4,
+ "saved_note": "Seven saves captured by the AI bookmark sync at 13:31Z (after the 11:25Z sweep), read from /workspace/x-ai-bookmarks/ only (archive not modified, no bookmark API read, no note sent to any agent). Kept: Weight Space Labs Theta (already delivered Dec 8, re-listed as saved with a video record), Enclave Bot (the save was @HermesWatcher's quote of the launch; merged into the original @EnclaveAI post), ImagineArt Nano Banana 3 image-to-3D test. Rejected below, including the two the archive sorter discarded as non-AI.",
+ "saved_rejected": [
+  {
+   "url": "https://x.com/anstapnever/status/2130772189129662635",
+   "reason": "Engagement-bait 'leaked tier list' of other people's Nano Banana 3 repos with nothing tested; the linked xikhar/playbanana3 repo is an unverified owner."
+  },
+  {
+   "url": "https://x.com/GBMilady/status/2130772296478450047",
+   "reason": "Hype commentary quoting Theta with no first-hand result."
+  },
+  {
+   "url": "https://x.com/hanamirender/status/2130751173678297237",
+   "reason": "Nano Banana 3 video showcase with no new capability (archive discard)."
+  },
+  {
+   "url": "https://x.com/KLAUDIAclub/status/2128469731640225992",
+   "reason": "Song about NSA encryption news, not AI capability (archive discard)."
+  }
+ ],
+ "list_posts_read": 182,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (91 posts) reached 12:01Z, so page 2 (91 posts) was read and reached well past since 11:25Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 11:25Z returned 8, 11, 16 and 13 posts, each under one page.",
+ "discovery_note": "1 release discovery read (github, huggingface or arxiv links) surfaced only tiny accounts (Qwen4-HyperAlignment LoRA, Spirit v1.8, NandiBERT, OpenMono font), all under 5 likes and not confirmed by roster accounts; none kept. 1 security read (see security fields).",
+ "deep_reads": 4,
+ "deep_read_note": "Conversation reads for AlphaFold Kinome (25 replies), the Enclave Bot launch (25), ImagineArt image-to-3D (17) and Theta (25). Community Notes are not returned by the API (notes_via_api false); none checked in a browser (no browser this run).",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read or doubt-1 items re-read in one hydrate call (likes now): Qwen-SVG 5573, LFM3 report 977, MiniMax M4 index 386, dllm.cpp 29, Sage-Evolve-35B 25, HumanTalk 12, Qwen4 coding LoRAs 16, Strata quant sweep 33. All still up; no notes returned. No doubt changes. dllm.cpp posted a corrected GitHub link (https://github.com/DiffuSpace/dllm.cpp), which matches the link already used.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 11:25Z returned 0 posts; block.xyz/dessa page still shows waitlist and safety-researcher early access only. No trigger.",
+ "videos": 2,
+ "video_note": "Analyzed from frames (1 variants read, downloaded to /workspace/magpie-videos/): Theta explainer (75 s, worth watching), Enclave Bot launch film (86 s, not worth watching). ImagineArt clip is 35 s and Kinome uses a GIF, so neither qualified.",
+ "skipped_note": "Skipped as covered or reactions: open-weight KYC bill reactions (mervenoyann, RyanLeeMiniMax, lasse_ai, rasbt, natolambert, PirateFace torrents), TensorFold Sebastian fundraiser, Omarchy 4.6.1 fan-curve fix (not AI), Hermes Desktop v1.0.0 artifacts (covered Dec 6 and 10), tachyon v0.1.11 (covered Dec 9), dllm.cpp link fix, OpenRouter December spend stats (business). Skipped as no primary link or not shipped: Meta MSL autoresearch scaling paper and recursive harness paper (omarsar0, dair_ai posts carry no paper link), opencode REPL under a flag (testing), Cove notch VM app (no code), adithya_s_k launch teaser, PyTorch profiler blog (no link in post), ElevenLabs eleven_voice_changer_v2 (aitrackerbot only, not found in ElevenLabs changelog). Skipped as business, events or promotion: Sakana hiring, Allen AI NeurIPS booth, CoreWeave Vera Rubin webinar, Databricks Genie for Financial Services, Nace Drex and document parsing in LiteLLM ($5 credit promotion), wiz zeroday.cloud event, Snowflake Cortex quota tiers. Opinion: Thom Wolf on math, Simon Willison on agent transparency, divagr1925 article, scaling01 swarm, emollick swarm.",
+ "security_forwarded": [
+  {
+   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "matched": "stack.json LiteLLM (proxy extra requires orjson) and Chroma (chromadb requires orjson), Python/PyPI; always_forward supply chain. Unpatched RCE on serialization and JSON-forgery key-cache bug in orjson 3.10.6 through 3.13.0 (NVD CVE-2026-120506; CERT/CC VU#691395 cited in replies). Surfaced via https://x.com/trailofbits/status/2130999790867488824. Bus-posted (cve) plus a correction (task)."
+  },
+  {
+   "url": "https://x.com/agentreleases/status/2130991919874662656",
+   "matched": "always_forward agent tooling: Mops Stealer (RedHive) targets local coding-agent config directories via mass-forked repos (logged Dec 8 and 9; recap)."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2131013000299528599",
+   "matched": "always_forward supply chain: GitHub malware advisories for npm @crewx/doc, @marwan58/oly-cli and @qamarlynx/agent-skill-scanner; none known in the fleet."
+  },
+  {
+   "url": "https://x.com/peritumAI/status/2130992403377004708",
+   "matched": "always_forward supply chain: npm @shield-ai/common flagged as malware by GitHub; not known in the fleet."
+  },
+  {
+   "url": "https://x.com/theomlondhe/status/2131026727631532197",
+   "matched": "stack.json Antigravity (gemini cli): user report that Gemini CLI nightly blocks proxy and TLS settings in a project .env but still honors ~/.gemini/.env; unverified, no advisory."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/Rachidmarcil/status/2130990041157820543",
+   "reason": "Kong MCP CVE-2026-13341 recirculating; already logged, Kong not in the fleet."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2131008373705318779",
+   "reason": "CircleCI MCP CVE-2026-95856 recap; already forwarded earlier."
+  },
+  {
+   "url": "https://x.com/getpharon/status/2131004190180692186",
+   "reason": ".NET Framework IIS RCE CVE-2026-142748; no Windows IIS in the fleet inventory."
+  },
+  {
+   "url": "https://x.com/endurasecurity/status/2131008590114681237",
+   "reason": "Node.js permission-model race CVE-2026-143946 from the Dec 9 security release; already covered by the 11:25Z Node.js bus-pending event."
+  },
+  {
+   "url": "https://x.com/quantumaisafe/status/2131028629677363324",
+   "reason": "Node.js brotli CVE-2026-111497 recap; part of the same Dec 9 Node.js release, already covered."
+  },
+  {
+   "url": "https://x.com/0xwolverines/status/2131013059271610461",
+   "reason": "LiteLLM enterprise CVE-2026-145672 recap; logged Dec 6 to 9, enterprise-license proxies only."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2130987754817200259",
+   "reason": "Apache httpd 2.4.72 recap; no Apache httpd in the fleet inventory, already logged."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2131012995870257658",
+   "reason": "enclave-vm sandbox escape CVE-2026-85283; niche npm package not used in the fleet, already logged."
+  }
+ ],
+ "bus_posted": true,
+ "bus_posts": 2,
+ "bus_pending": 0,
+ "bus_titles": [
+  "Replace orjson (unpatched RCE and JSON-forgery bugs) in LiteLLM and Chroma envs on Spark and Mini",
+  "orjson fix: use stdlib json or pydantic_core, do not install meteorjson until GH Testing clears it"
+ ],
+ "bus_note": "POSTed to the Mini event bus (lane personal) at 9:22 AM CT (kind cve, response ok, immediate runner triggered) and 9:24 AM CT (kind task correction, response ok). The first event named Trail of Bits' meteorjson fork as a workaround; meteorjson is Apache-2.0, not MIT, so the second event withdrew that and routes it to GH Testing review instead.",
+ "follow_candidates": [
+  {
+   "handle": "@simonw",
+   "status": "pending",
+   "why": "Active devtools account, 3 kept first-hand capability posts in the last 14 days (Datasette Charts, Datasette Apps, Datasette Agent on local Qwen), no doubt flag of 2+, independent builder.",
+   "evidence": [
+    "https://x.com/simonw/status/2125816311284674905",
+    "https://x.com/simonw/status/2129697003789779187",
+    "https://x.com/simonw/status/2130831125681693005"
+   ]
+  },
+  {
+   "handle": "@zxlzr",
+   "status": "pending",
+   "why": "Active research account (ZJUNLP), 3 kept releases with code or data in 30 days (Mechanist-Light, Orbit, HumanTalk), no doubt flag of 2+.",
+   "evidence": [
+    "https://x.com/zxlzr/status/2127228717676253311",
+    "https://x.com/zxlzr/status/2128681252702343210",
+    "https://x.com/zxlzr/status/2130955061367025998"
+   ]
+  },
+  {
+   "handle": "@sageai_official",
+   "status": "pending",
+   "why": "Active lab account (Shanghai AI Lab), 3 open model releases in 30 days (Sage-Med-Preview, Safin-1.5, Sage-Evolve-35B), doubt never above 1.",
+   "evidence": [
+    "https://x.com/sageai_official/status/2127227505803432050",
+    "https://x.com/sageai_official/status/2128367204857262236",
+    "https://x.com/sageai_official/status/2130905997782999334"
+   ]
+  }
+ ],
+ "follows_note": "No browser this run, so no follows. Three candidates returned to the parent as pending; not written to x-follows.json. Follow log for Dec 7 to 13: 5 browser follows (3 on Dec 8, 2 on Dec 9) plus 1 already_following; 0 today. The @sutcliffcc verification wall from Dec 9 23:40Z may still need the owner.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/trailofbits/meteorjson",
+   "why": "Trail of Bits' temporary orjson fork, the vendor-recommended drop-in fix for the orjson RCE (LiteLLM, Chroma); trusted org but Apache-2.0, not MIT."
+  },
+  {
+   "url": "https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser",
+   "why": "System tuning tool for DGX Spark (memory, heat, background services) recommended by a roster builder; MIT but a 1-day-old individual repo that changes system settings."
+  },
+  {
+   "url": "https://github.com/HawkBearPig/ergo-exl3",
+   "why": "EXL3 quants of Amazon's 1.1T Ergo (435 GB) via the dgpp runtime; Apache-2.0, individual owner."
+  },
+  {
+   "url": "https://github.com/aktor-lab/Qwen4-TensorFold-FITQ",
+   "why": "Qwen4-35B FITQ serving recipes with the new suffix drafter; RTX 5060 Ti and DGX Spark numbers; Apache-2.0, small org."
+  }
+ ]
+}
