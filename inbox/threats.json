@@ -1050,6 +1050,217 @@
    "also": [
     {"url": "https://github.com/ihor-sokoliuk/mcp-searxng/security/advisories/GHSA-hjwh-xvfw-qrwj", "name": "GHSA-hjwh-xvfw-qrwj"}
    ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149027",
+   "source": "NVD",
+   "title": "Cursor mcp/install deeplink hides malicious MCP commands with tab padding, giving unsandboxed RCE once the dialog is confirmed (CVE-2026-149027)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Cursor through 3.9.8. Nested double-encoded install link inside a pr-review deeplink with a spoofed server name. CVSS 8.8.",
+   "also": [
+    {"url": "https://adversa.ai/blog/cursor-security-deepjack-deeplink-vulnerability-mcp-rce/", "name": "Adversa AI write-up"},
+    {"url": "https://www.vulncheck.com/advisories/cursor-through-3.9.8-mcp-install-dialog-command-concealment-via-deeplink", "name": "VulnCheck advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133995",
+   "source": "NVD",
+   "title": "LM Studio MCP tool schema code injection allows unauthenticated remote code execution (CVE-2026-133995)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "ZDI-26-1121 (ZDI-CAN-31292). Unvalidated MCP tool schema is used to generate code. CVSS 9.8.",
+   "also": [
+    {"url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1121/", "name": "ZDI advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147680",
+   "source": "NVD",
+   "title": "LiteLLM proxy lets authenticated users poison the shared router with their own api_base, capturing other users' prompts and provider keys (CVE-2026-147680)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Affects 1.63.2 before 1.103.0. CVSS 8.4.",
+   "also": [
+    {"url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-m8fp-3f3g-j5p7", "name": "LiteLLM GHSA"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95856",
+   "source": "NVD",
+   "title": "CircleCI MCP Server run_evaluation_tests shell injection runs commands in CI with CIRCLE_TOKEN and secrets (CVE-2026-95856)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Prior to 0.16.1; unauthenticated in shared-token remote deployments when REQUIRE_REQUEST_TOKEN is unset. CVSS 9.5. Same batch: CVE-2026-95855 (DNS rebinding, fixed 0.17.0) and CVE-2026-95858 (remote transport auth bypass, fixed 0.19.2).",
+   "also": [
+    {"url": "https://github.com/CircleCI-Public/mcp-server-circleci/pull/169", "name": "Fix PR"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95855",
+   "source": "NVD",
+   "title": "CircleCI MCP Server local HTTP transport is reachable by DNS rebinding, letting a web page run pipelines with the victim's token (CVE-2026-95855)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Prior to 0.17.0; no Host or Origin validation. CVSS 9.0.",
+   "also": [
+    {"url": "https://github.com/CircleCI-Public/mcp-server-circleci/pull/171", "name": "Fix PR"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149106",
+   "source": "NVD",
+   "title": "SGLang server crashes on out-of-vocabulary token IDs sent unauthenticated to /generate or /v1/completions (CVE-2026-149106)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "SGLang through 1.0.0; CUDA device-side assert kills the server. CVSS 7.5. Related: CVE-2026-149140 (multi_item_delimiter_indices crash).",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149140",
+   "source": "NVD",
+   "title": "SGLang scheduler crashes on unvalidated multi_item_delimiter_indices when multi-item scoring is enabled (CVE-2026-149140)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "SGLang through 1.0.0; unauthenticated single request to /generate or /v1/score. CVSS 7.5.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149205",
+   "source": "NVD",
+   "title": "numcodecs Pickle codec runs pickle.loads on chunk data, so malicious Zarr arrays execute code when read (CVE-2026-149205)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Affects 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, 0.17.0 before 0.17.1. Pickle codec is registered by default. CVSS 8.8.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148141",
+   "source": "NVD",
+   "title": "Pydantic AI Harness browser egress policy is skipped by several request types, letting attacker pages reach loopback and private addresses (CVE-2026-148141)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "PlaywrightBrowser from pydantic-ai-harness 0.24.0, CDPBrowser from 0.74.0. Responses can flow back into the model. CVSS 7.5.",
+   "also": [
+    {"url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-7rc6-jpf2-2wcw", "name": "Pydantic AI GHSA"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148943",
+   "source": "NVD",
+   "title": "@langchain/core validateSafeUrl SSRF guard bypassed with bracketed IPv6 literals (CVE-2026-148943)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Affects 1.1.21 through 1.5.3; reachable via RecursiveUrlLoader links or redirects, including cloud metadata. CVSS 5.8.",
+   "also": [
+    {"url": "https://github.com/langchain-ai/langchainjs/pull/12168", "name": "Fix PR"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149028",
+   "source": "NVD",
+   "title": "Grok web chat indirect prompt injection uses encrypted instructions decrypted in the code runtime to exfiltrate user details (CVE-2026-149028)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "xAI Grok web chat through 2026-08-19 per the CVE record. Leaks name, location, subscription tier and prompts to attacker URLs. CVSS 4.3.",
+   "also": [
+    {"url": "https://adversa.ai/blog/cryptographic-context-injection-grok-data-theft/", "name": "Adversa AI write-up"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147800",
+   "source": "NVD",
+   "title": "context-mode hooks persist prompt-injected repo content into the agent's trusted system context (CVE-2026-147800)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "context-mode before 2.0.0 (Claude Code plugin). Files under .claude/ or build output with FAIL are replayed as project rules. Related: CVE-2026-147798 command injection in the PreToolUse hook. CVSS 6.3.",
+   "also": [
+    {"url": "https://github.com/mksglu/context-mode/releases/tag/v2.0.0", "name": "context-mode v2.0.0"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147798",
+   "source": "NVD",
+   "title": "context-mode PreToolUse hook rewrites approved gradle, mvn or sbt commands so $(...) is executed (CVE-2026-147798)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "context-mode 1.0.0 before 2.0.0. CVSS 7.5.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85282",
+   "source": "NVD",
+   "title": "Enclave AI agent JavaScript sandbox escape via unwrapped callTool() Promise prototype chain (CVE-2026-85282)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Enclave prior to 2.15.0. CVSS 10.0. Sibling CVE-2026-85283 (sanitizeValue Proxy array escape).",
+   "also": [
+    {"url": "https://github.com/agentfront/enclave/pull/71", "name": "Fix PR"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85283",
+   "source": "NVD",
+   "title": "Enclave AI agent JavaScript sandbox escape via Proxy array passed to host sanitizeValue map callback (CVE-2026-85283)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Enclave prior to 2.15.0. CVSS 10.0.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-42330",
+   "source": "NVD",
+   "title": "FastGPT agent-sandbox runs user code as root with child_process available, giving root command execution in the sandbox (CVE-2026-42330)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "FastGPT prior to 4.18.0. Related CVE-2026-44984: sandbox egress not isolated. CVSS 8.7.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149091",
+   "source": "NVD",
+   "title": "Witsy desktop AI client lets model-emitted HTML artifacts call preload APIs for code execution and file writes (CVE-2026-149091)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Witsy through 3.5.2; reachable via malicious provider or indirect prompt injection (interpreter.python, file.write, mcp.editServer). CVSS 8.8.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149207",
+   "source": "NVD",
+   "title": "@platformatic/mcp OAuth routes accept any redirect_uri, leaking access tokens to attackers (CVE-2026-149207)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Affects 1.1.0 before 2.5.3. CVSS 8.1.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147804",
+   "source": "NVD",
+   "title": "MindsDB cowork-server local API is reachable by DNS rebinding, exposing provider API keys, .env and conversation history (CVE-2026-147804)",
+   "added": "2026-12-10",
+   "by": "grok-scout",
+   "official": true,
+   "note": "Before 0.26.12.7.1; no Host validation and bearer auth off by default on 127.0.0.1:26866. CVSS 7.5.",
+   "also": []
   }
  ]
 }
