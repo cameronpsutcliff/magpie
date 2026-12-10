@@ -1,0 +1,619 @@
+{
+ "ran_at": "2026-12-10T23:30:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-10T19:21:00Z",
+ "queries": 13,
+ "calls": 29,
+ "items": [
+  {
+   "title": "OpenAI: GPT-6.2 Astra writes its own cryo-EM analysis software and turns raw microscope images into a 3D protein map in hours, with a new 100-task CryoAnalysisBench",
+   "url": "https://x.com/OpenAI/status/2131129311134650805",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "OpenAI reports GPT-6.2 Astra built its own pipeline to reconstruct 3D protein density maps from raw cryo-electron microscopy data, work that usually takes weeks. It also introduced CryoAnalysisBench with Ligo Biosciences, 100 tasks from map reconstruction to atomic model building, to measure how well models help structural biologists.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-10T20:49:56Z",
+   "metrics": {
+    "likes": 3350,
+    "reposts": 315,
+    "quotes": 126,
+    "replies": 262,
+    "views": 242481
+   },
+   "confirmed_by": [
+    "@reach_vb",
+    "@thsottiaux"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies welcome a science result over media demos and single out the model writing its own analysis tools; no structural biologist reports reproducing it, and many replies are off-topic or ask for the next model.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Steelman Labs releases Dexter-1 0.8B, an Apache-2.0 open-weight computer and browser use model that predicts mouse actions and runs locally",
+   "url": "https://x.com/SteelmanLabs/status/2131104407936815426",
+   "handle": "@SteelmanLabs",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Dexter-1 is a 0.8B vision-language-action model, fine-tuned from H Company's Holo-3.1-0.8B, that maps screenshots straight to mouse actions so it can act as a fast local executor under a larger planner. Steelman reports 92.1% on HardBench at 120 s per task when paired with Sol 6.2, level with Claude Fable 5.2 and over 3x faster.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+   ],
+   "vendor": "Steelman Labs",
+   "posted_at": "2026-12-10T19:10:59Z",
+   "metrics": {
+    "likes": 1301,
+    "reposts": 111,
+    "quotes": 21,
+    "replies": 47,
+    "views": 51557
+   },
+   "confirmed_by": [
+    "@superalesha"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The 92.1% HardBench figure is the vendor's own run with a separate planner model; no independent score yet.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "One replier ported it to Windows and calls it impressive on real tasks; others ask how it handles popups, layout shifts and 3D games, and the team posted the weights link in replies.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Nous Research releases Proof Finder, a Hermes Agent plugin for Lean 4 theorem proving, counterexample search and multi-kernel verification, with ten papers on open problems",
+   "url": "https://x.com/NousResearch/status/2131143940719903039",
+   "handle": "@NousResearch",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Proof Finder lets Hermes Agent run parallel research rounds, have a second model attack each proof, hunt counterexamples and formalize surviving arguments in Lean 4. Nous submitted the Lean proofs to the Palomar public re-verification registry and published ten papers, including a deterministic sub-exponential factoring algorithm under GRH.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/NousResearch/math-and-science"
+   ],
+   "vendor": "Nous Research",
+   "posted_at": "2026-12-10T21:48:04Z",
+   "metrics": {
+    "likes": 1037,
+    "reposts": 98,
+    "quotes": 27,
+    "replies": 47,
+    "views": 41011
+   },
+   "confirmed_by": [
+    "@Teknium",
+    "@witcheer"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A reply thread argues that a green Lean kernel check can still hide vacuous formalizations (True wrappers, non-effective bounds), so each statement needs a human read.",
+    "source": "https://x.com/NousResearch/status/2131143940719903039"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Short praise from most repliers; the one substantive thread warns about specification gaming in AI-written Lean proofs. No one reports running the plugin yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Exa 3.1 search: new embeddings, an objective parameter that steers searches, and Lite at 134 ms median latency (down 67%)",
+   "url": "https://x.com/ExaAILabs/status/2131107548212478254",
+   "handle": "@ExaAILabs",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Exa's API now uses new embeddings for quality and domain authority and adds an objective parameter that cuts searches per agent task. Lite median latency falls to 134 ms and Auto to 843 ms from 1,378 ms, with no code changes for API users.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://exa.ai/blog/exa-3-1"
+   ],
+   "vendor": "Exa",
+   "posted_at": "2026-12-10T19:23:28Z",
+   "metrics": {
+    "likes": 489,
+    "reposts": 52,
+    "quotes": 16,
+    "replies": 17,
+    "views": 21820
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are cheers and note that fewer searches per task means cheaper agents; no one posts their own latency numbers.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Artificial Analysis launches AA-CalendarBench: 13 executive-workday calendar and inbox scenarios scored pass^5; GPT-6.2 Astra and three Claude models lead at 84.6%",
+   "url": "https://x.com/ArtificialAnlys/status/2131112781185466700",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Each scenario starts with double-bookings that the model must resolve from email, CRM data, notes and other calendars, using tools modeled on the Google Calendar and Gmail MCP servers inside the open-source Stirrup harness. Scoring counts only scenarios passed in all five runs, which exposes consistency gaps: GPT-6 Luna ranges 28 to 71% across runs while Claude Fable 5.2 holds 91%.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-10T19:44:15Z",
+   "metrics": {
+    "likes": 213,
+    "reposts": 18,
+    "quotes": 8,
+    "replies": 31,
+    "views": 22017
+   },
+   "confirmed_by": [
+    "@adarshsolanki"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers back pass^5 as the right metric and point out that Sonnet 5.5 needs about 8x the reasoning tokens to jump from 7.7% to 84.6%; some note 84% still means a bad day one time in six.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Ai2 open-sources RobotDLSS: a one-step diffusion renderer that turns simulator frames into photoreal robot video at 14.5 FPS on one H100, with a 521k-episode re-rendered dataset",
+   "url": "https://x.com/XinyuZhang82004/status/2130863292121776415",
+   "handle": "@XinyuZhang82004",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "RobotDLSS re-renders simulation video using a few reference photos of the real scene so robot policies can train on images that look like real cameras, across different robots and camera setups. Code, weights, the paper and a re-rendered MolmoBot dataset of 521k episodes are public.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/allenai/RobotDLSS",
+    "https://huggingface.co/allenai/RobotDLSS",
+    "https://arxiv.org/abs/2612.14021",
+    "https://huggingface.co/datasets/allenai/RobotDLSS-MolmoSpaces",
+    "https://allenai.github.io/RobotDLSS"
+   ],
+   "vendor": "Ai2 (Allen Institute for AI)",
+   "posted_at": "2026-12-10T03:12:53Z",
+   "metrics": {
+    "likes": 253,
+    "reposts": 25,
+    "quotes": 7,
+    "replies": 11,
+    "views": 16011
+   },
+   "confirmed_by": [
+    "@Machinedelusion",
+    "@jason_lee328"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Researchers praise the open dataset and plan to try it; questions focus on whether it covers camera artifacts like auto-exposure and blur, and on contact physics, which rendering does not fix.",
+    "tried": false,
+    "replies_read": 11
+   }
+  },
+  {
+   "title": "Grok Bot ships an Apple Watch app",
+   "url": "https://x.com/bot/status/2131129663707898296",
+   "handle": "@bot",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Grok Bot's agent is now available on Apple Watch through the latest iOS app update, so users can start and check agent tasks from the wrist.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://apps.apple.com/us/app/grok-bot/id6794501026"
+   ],
+   "vendor": "Grok Bot",
+   "posted_at": "2026-12-10T20:51:20Z",
+   "metrics": {
+    "likes": 5688,
+    "reposts": 429,
+    "quotes": 330,
+    "replies": 492,
+    "views": 297960
+   },
+   "confirmed_by": [
+    "@poteto",
+    "@thecsguy"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies are mostly happy and ask for Wear OS, Galaxy Watch and CarPlay versions, plus whether the watch can follow a task started on a Mac.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Gemini adds 70+ connected apps, including calendar, meeting recaps, home search and medication price comparison, callable with an @ mention",
+   "url": "https://x.com/Google/status/2131115363450417508",
+   "handle": "@Google",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "The Gemini app can now act across more than 70 third-party apps connected in settings or brought into a chat with an @ mention, for tasks like managing calendars, pulling meeting recaps and comparing pharmacy prices.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Google",
+   "posted_at": "2026-12-10T19:54:31Z",
+   "metrics": {
+    "likes": 465,
+    "reposts": 30,
+    "quotes": 13,
+    "replies": 46,
+    "views": 254387
+   },
+   "confirmed_by": [
+    "@GeminiApp"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Several repliers say the new apps are not available in their country.",
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers like the medication-price and meeting-recap connectors but complain about regional availability and ask for Antigravity integration.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Claude Approvals (beta): a policy file decides which PRs Claude may approve and who signs off, with an observe mode to test decisions before enforcing",
+   "url": "https://x.com/ClaudeDevs/status/2131114528100237504",
+   "handle": "@ClaudeDevs",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "On Team and Enterprise plans, teams can write a policy file that sets which pull requests Claude can approve and which owners must sign off, then run it in observe mode against real PRs before turning enforcement on.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-10T19:51:12Z",
+   "metrics": {
+    "likes": 510,
+    "reposts": 18,
+    "quotes": 10,
+    "replies": 52,
+    "views": 74350
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers like observe mode first; one notes from the docs that observe mode is billed and each push can start a Code Review, and several ask what stops Claude from approving changes to the policy file itself.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "vLLM with Dynamo serves Kimi K3.1 Pro at 103.5K tokens/s per GPU on NVIDIA Vera Rubin NVL72, 8x GB300 at 238 tokens/s per user",
+   "url": "https://x.com/vllm_project/status/2131162383217549367",
+   "handle": "@vllm_project",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The vLLM team describes per-phase parallelism, Dynamo context-aware routing, a 2,752 GiB HBM KV pool that holds a 95.5% prefix-cache hit rate, and Rubin-specific decode kernels (1.57x faster batch-1 decode, up to 2.8x MoE layers) measured on SemiAnalysis AgentX.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://vllm.ai/blog/2026-12-10-kimi-k31-pro-vera-rubin"
+   ],
+   "vendor": "vLLM, NVIDIA, Inferact",
+   "posted_at": "2026-12-10T23:01:21Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 3,
+    "views": 655
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Anthropic Institute working paper models recursive self-improvement: AECI at about 186 today exceeds 300 by end of 2028 in 69% of 216 modeled scenarios absent pacing",
+   "url": "https://x.com/scaling01/status/2131156713025982961",
+   "handle": "@scaling01",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Economists writing for the Anthropic Institute fit an R&D growth model to Anthropic's version of the Epoch Capabilities Index, including internal models up to Model 7 at 186.3, and find capabilities speed up in every scenario they run. The authors say the percentages reflect their parameter grid, not probabilities, and test how waiting before using new models for AI research slows the curve.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://www.anthropic.com/research/working-papers/2026-04",
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities"
+   ],
+   "vendor": "Anthropic Institute",
+   "posted_at": "2026-12-10T22:38:50Z",
+   "metrics": {
+    "likes": 288,
+    "reposts": 15,
+    "quotes": 14,
+    "replies": 25,
+    "views": 19261
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Scenario shares depend on the authors' chosen parameter grid and are not forecasts, as the paper itself says.",
+    "source": null
+   }
+  },
+  {
+   "title": "Quail's AI.MAP operator runs an LLM over every row of a dataset at 2.1 to 6.3x the throughput of a naive vLLM baseline",
+   "url": "https://x.com/sh_reya/status/2131152408957075481",
+   "handle": "@sh_reya",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Quail, the open-source AI-SQL inference engine from CMU's Full Stack Data Lab, adds workload-aware scheduling and shared-prefix attention to its map operator, measured on three queries with the same model and GPU as the baseline.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://fsdatalab.github.io/blog/"
+   ],
+   "vendor": "CMU Full Stack Data Lab",
+   "posted_at": "2026-12-10T22:21:43Z",
+   "metrics": {
+    "likes": 37,
+    "reposts": 5,
+    "quotes": 3,
+    "replies": 3,
+    "views": 3381
+   },
+   "confirmed_by": [
+    "@HamelHusain"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Gemini lets users build a custom Nano Banana 3 style from reference images, colors, fonts or a brand site and call it with an @ mention",
+   "url": "https://x.com/GeminiApp/status/2131154399095644408",
+   "handle": "@GeminiApp",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Users can save their own image style in the Gemini app's Library tab and reuse it in any prompt, keeping brand look consistent across Nano Banana 3 generations.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://gemini.google.com/library/styles/create"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-10T22:29:38Z",
+   "metrics": {
+    "likes": 238,
+    "reposts": 19,
+    "quotes": 7,
+    "replies": 17,
+    "views": 16247
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Nemotron 3 Nano Omni FP8 leads open models on cost and throughput in Coactive's MediaPerf video-tagging benchmark, about 7 hours of video per system hour",
+   "url": "https://x.com/NVIDIAAI/status/2131132583287394723",
+   "handle": "@NVIDIAAI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Coactive's third-party MediaPerf benchmark compares models on tagging large video libraries; NVIDIA's small omni model tops the open models tested on cost and throughput.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://coactive.ai/blog/announcing-mediaperf-v2026-09/"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-10T21:02:57Z",
+   "metrics": {
+    "likes": 76,
+    "reposts": 8,
+    "quotes": 0,
+    "replies": 8,
+    "views": 5814
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Vendor summary of a third-party benchmark; only open models are ranked in the claim.",
+    "source": null
+   }
+  },
+  {
+   "title": "TensorFold Android app uses the Hexagon NPU for prompt reading alongside the Adreno GPU: 22.5 tok/s prefill (+100%) and 15 tok/s decode on a Galaxy Fold8",
+   "url": "https://x.com/petruspennanen/status/2131122831689662729",
+   "handle": "@petruspennanen",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The open-source TensorFold Android engine now splits work between the phone's NPU and GPU for fully offline local models, with an APK in release v0.4.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/ThinkOffApp/tensorfold-android/"
+   ],
+   "vendor": "TensorFold community",
+   "posted_at": "2026-12-10T20:24:12Z",
+   "metrics": {
+    "likes": 59,
+    "reposts": 8,
+    "quotes": 1,
+    "replies": 9,
+    "views": 3023
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-device numbers from the developer; no independent runs yet.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 2,
+ "saved_kept": 0,
+ "saved_note": "Two saves captured by the AI bookmark sync at 19:26Z, read from /workspace/x-ai-bookmarks/ only (no bookmark API read, archive not modified, no note to any agent). Both were discarded by the archive sorter as creator showcases.",
+ "saved_rejected": [
+  {
+   "url": "https://x.com/Lars_pragmata/status/2130758689707700643",
+   "reason": "Creator style showcase of video models; no new capability."
+  },
+  {
+   "url": "https://x.com/emberclips_ai/status/2130750764821909543",
+   "reason": "Anime animation showcase; no new capability."
+  }
+ ],
+ "list_posts_read": 188,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (95 posts) reached 20:33Z and page 2 (93) reached 18:08Z, past since 19:21Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 19:21Z returned 10, 18, 25 and 25 posts with next tokens; 4 end_time reruns closed the gaps (0, 0, 5 and 2 posts). 4 more calls failed with 400 invalid-request because until_id cannot be combined with start_time; they still counted against the X quota.",
+ "discovery_note": "2 discovery reads: a url: operator release query returned 0; a RobotDLSS query found the original Ai2 author post (03:12Z), which no earlier sweep had logged, so it is added although it predates since. 1 security read and 1 url read for the Anthropic working paper (0 results).",
+ "deep_reads": 9,
+ "deep_read_note": "Reply reads for OpenAI cryo-EM (25), Dexter-1 (25), Proof Finder (25), Exa 3.1 (25), AA-CalendarBench (25), RobotDLSS (11), Grok Bot Apple Watch (25), Gemini connected apps (25) and Claude Approvals (25). Quote posts not read. Community Notes are not returned by the API (notes_via_api false); none checked in a browser (no browser this run).",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read or doubt-1 items re-read in the same hydrate call (likes now): Claude Duet 17838, Gemini Transcribe 1699, MAI Code 2.1 1357, OCRia-nano-1.5 622, ZAYA1.5 414, Anthropic survey transcripts 2781, Makase 208, Mia RV 1210 279. All still up; no notes returned; no doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 19:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read item had a clip of 60 s or more (OpenAI 16 s, Dexter 24 s, Grok Bot 17 s); RobotDLSS clip length not fetched.",
+ "skipped_note": "Covered earlier: Google AI Ultra in third-party harnesses (Dec 9 23:24Z; theo and OpenClaw follow-ups), Xiaomi looped 700B (Dec 9), Ideogram 4.6 open weights (Dec 9), compression_bench (15:25Z), Cohere Transcribe 2 (Dec 7), Mia-AiLab Qwen4-35B EXL3 v2 quants (15:25Z; the new 12 GB and 16 GB sizes are incremental), ZAYA1.5 and Gemini Transcribe reposts, Claude Duet usage video. Not shipped or no artifact: thdxr deadbolt iPhone app (not released), GLM 5.3 Flash on one RTX PRO 6000 (teaser), shelf-life-of-LLM-findings preprint (no preprint link in post), Roboflow Nano Banana 3 auto-annotation (no link), Nano Banana 3 to 3D tutorial, MiniMax M4 levitation demo, Command Code /goal upgrade (no detail). Minor or not AI: Zed v1.32 performance release, libghostty-vt 1.1, Rex at work pages, Tachyon map shards, Omarchy 4.6.0 updater, ChatGPT and Codex UI cleanup (edbayes), SGLang on CoreWeave preview, LiteLLM Nace parsing provider, uncensored Qwen4 GSQ-RCO quants promo, Pi Radius signup (no detail), OpenClaw Composio connectors. Business, events or promotion: SpaceXSI IDC MarketScape, Lovable podcast, AI Engineer 2027 events, Snowflake year in review, Databricks Genie recap, Box Agents, Baseten audit, Replit PQC post, Warp software factories, Unity Gateway repost, LangChain survey stats, OpenRouter rankings and hires. Opinion or politics: Mustafa Suleyman interview, Dario Amodei 60 Minutes reactions (superalesha, MatthewBerman, Marcus_J_W reposts), open-weights reactions (soumithchintala, amasad T-shirt, javierbits), Google resignation repost, ARC-AGI-4 interview, emollick posts, theo opinion posts, scaling01 commentary beyond the working paper.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
+   "matched": "always_forward agent tooling (MCP server): @circleci/mcp-server-circleci < 0.17.0, CVE-2026-95855 critical, DNS rebinding lets a web page invoke MCP tools with the server-held CircleCI token; fixed in 0.17.0. Not known in the fleet, so no bus post. Surfaced via https://x.com/BreachBeacon/status/2131118956941377925."
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85276",
+   "matched": "stack.json LiteLLM (match term litellm): Braintrust Python SDK 0.2.0 to before 0.28.0 copies LiteLLM call kwargs, including API keys passed as arguments, into Braintrust trace metadata; fixed in 0.28.0, and already-stored traces keep the values. Only matters where braintrust wraps LiteLLM; Braintrust is not in stack.json, so no bus post. Surfaced via https://x.com/CVEnewPlus/status/2131116694915383789."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/infrastack_ai/status/2131154902823125324",
+   "reason": "Zotero MCP server compromise update (0.18.2 on GitHub and GHCR also malicious; unpinned uvx exposed Dec 10 about 17:06 to 20:52 UTC); already forwarded at 19:21Z and not known in the fleet."
+  },
+  {
+   "url": "https://x.com/Joshua_WD/status/2131164364170309668",
+   "reason": "GitLab 19.2+ issue pages embed agent instructions; GitLab is in stack.json checked_not_present."
+  },
+  {
+   "url": "https://github.com/advisories/GHSA-6pr5-9p6v-xxrq",
+   "reason": "Kong Konnect MCP server CVE-2026-13341 is a July 2026 advisory recirculating; Kong not in the fleet."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131116832383770664",
+   "reason": "BuildKit CVE-2026-147362 to 147369 batch; already forwarded at 19:21Z (fixed in BuildKit v0.35.2, untrusted-client risk only)."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131116696282783785",
+   "reason": "tinyhttp CVE-2026-85722 and 85989 (Node.js web framework); not used in the fleet."
+  },
+  {
+   "url": "https://x.com/getpharon/status/2131133780848992357",
+   "reason": "GKE CVE-2026-126533; no GKE in the fleet."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2131162129114017800",
+   "reason": "23 malicious npm and PyPI packages; none are fleet dependencies."
+  },
+  {
+   "url": "https://x.com/threadlinqs/status/2131114840479629780",
+   "reason": "Shai-Hulud 2.0 recap; no new campaign or fleet indicator."
+  },
+  {
+   "url": "https://x.com/Hsbhashbird/status/2131130404207984854",
+   "reason": "Node.js LTS security release recap; already handled by the Dec 9 Node.js bus task."
+  }
+ ],
+ "bus_posted": false,
+ "bus_posts": 0,
+ "bus_pending": 0,
+ "bus_titles": [],
+ "bus_note": "No verified item touched a stack.json component the fleet runs, so nothing went to the Mini event bus.",
+ "follow_candidates": 3,
+ "follows_note": "No browser this run, so no follows. @databricks, @gdb and @PrimeIntellect logged as recommended in x-follows.json. Follow log Dec 7 to 13: 5 browser follows, 0 today.",
+ "repos_for_gh_testing": 3
+}
