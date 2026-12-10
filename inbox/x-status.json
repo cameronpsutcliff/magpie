@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-10T15:25:00Z",
+ "updated_at": "2026-12-10T19:21:00Z",
  "job": "sweep",
  "prompt": "v6.1",
- "calls_used_today": 46,
+ "calls_used_today": 66,
  "notes_via_api": false,
  "last_sweep": {
-  "ran_at": "2026-12-10T15:25:00Z",
-  "items": 12,
-  "queries": 7,
-  "deep_reads": 4,
+  "ran_at": "2026-12-10T19:21:00Z",
+  "items": 19,
+  "queries": 9,
+  "deep_reads": 6,
   "rechecks": 8,
-  "flagged": 6,
-  "saved_in": 7,
-  "saved_kept": 4,
-  "videos": 2,
-  "security_forwarded": 5,
-  "list_posts_read": 182,
-  "list_pages": 2,
-  "bus_posts": 2,
+  "flagged": 7,
+  "saved_in": 3,
+  "saved_kept": 1,
+  "videos": 1,
+  "security_forwarded": 3,
+  "list_posts_read": 204,
+  "list_pages": 3,
+  "bus_posts": 1,
   "bus_pending": 0
  },
  "roster": {
@@ -43,10 +43,11 @@
   "Sweep 03:21Z (Dec 10 UTC): calls_used_today restarted at 16 for the new UTC day. Job 1 still routes security leads only to Bouncer via security_forwarded, while the parent run posts verified stack items to the Mini bus; this sweep did both (Hermes CVE-2026-144411 bus post). stack.json has no glibc entry; glibc local privesc CVE-2026-136270 was logged N/A, but the owner may want a glibc component for the Linux machines (Spark, csdesktop Omarchy, box).",
   "Roster review 2026-12-10: 0 X reads used. Promoted @Marcus_J_W, @thecsguy, @theo (14+ days, 2+ sweep items). Owner_saves candidates not added: @0xCodez and @0xCodila (engagement-bait hype threads), @aibuilderclub_ (aggregator), @alexmichael (promotes own bot), @treg_ai (product promo); @OrcaRouter retired so skipped. No retirements: @_catwu, @trq212 and @JensenHuang have no qualifying post in 45 days but are owner_requested, flagged only. No new source leads. Not Sunday, no drafts.",
   "Sweep 11:25Z (Dec 10 UTC): the list needed 2 pages again (90 posts covered only 06:17Z to 11:17Z overnight). The open-weight KYC bill reaction flooded the list with policy posts; nothing new beyond the TRACE Act and SAFE AI Act items. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; this run bus-posted one (LiteLLM GHSA-mr5r-2ffj-28wp, a Dec 5 repo advisory that no earlier sweep had logged), which suggests a periodic direct check of GitHub advisories for stack.json repos would catch items X never surfaces. stack.json still has no versions for LiteLLM or Hermes.",
-  "Sweep 15:25Z: Trail of Bits' orjson disclosure (unpatched RCE, NVD CVE-2026-120506) was bus-posted because LiteLLM's proxy extra and chromadb require orjson. The vendor workaround is a fork (meteorjson, Apache-2.0), and the parent's rule bars bus posts that tell the fleet to install non-MIT repos; the first post named it, so a correction task followed. The prompt and bus rules could say how to handle vendor-recommended forks of trusted security orgs. stack.json has no entry for transitive Python libraries such as orjson; a per-env pip freeze for the LiteLLM and Chroma envs would let leads like this match directly. Job 1 step 8 still routes security only to Bouncer."
+  "Sweep 15:25Z: Trail of Bits' orjson disclosure (unpatched RCE, NVD CVE-2026-120506) was bus-posted because LiteLLM's proxy extra and chromadb require orjson. The vendor workaround is a fork (meteorjson, Apache-2.0), and the parent's rule bars bus posts that tell the fleet to install non-MIT repos; the first post named it, so a correction task followed. The prompt and bus rules could say how to handle vendor-recommended forks of trusted security orgs. stack.json has no entry for transitive Python libraries such as orjson; a per-env pip freeze for the LiteLLM and Chroma envs would let leads like this match directly. Job 1 step 8 still routes security only to Bouncer.",
+  "Sweep 19:21Z: the list needed a third page for the first time (two pages of 92 and 93 reached only 15:29Z against since 15:25Z), so busy afternoons may need max_results 100 on page 3 or an earlier sweep. Cursor CVE-2026-149027 (deeplink MCP install dialog, no fix yet) went to the Mini bus as kind cve; stack.json lists Cursor CLI only, but the deeplink handler lives in the Cursor desktop app, so a separate Cursor IDE component with versions per machine would make matches like this exact. BuildKit v0.35.2 fixed 9 advisories today; the one HIGH needs untrusted access to the BuildKit API, so it was forwarded but not bus-posted; stack.json could note whether any machine exposes buildkitd. claude.com/changelog now has RSS across Claude apps, Claude Code and the Platform; a source lead for the next roster review. Job 1 step 8 still routes security only to Bouncer and has no Mini bus section."
  ],
  "errors": [
-  "15:25Z sweep: no X, GitHub, bus or credential failures. Community Notes not checked (no browser). Follow candidates not acted on (no browser).",
+  "19:21Z sweep: no X, GitHub, bus or credential failures. Community Notes not checked (no browser). Follow candidates not acted on (no browser).",
   {
    "at": "2026-12-09T23:40:00Z",
    "what": "browser_follow_blocked",
@@ -76,7 +77,7 @@
  "horizon_triggered": [],
  "calls_day": "2026-12-10",
  "roster_review_calls": 10,
- "follows_note": "Central day Dec 10: 0 follows (no browser this run). 15:25Z sweep returned @simonw, @zxlzr and @sageai_official to the parent as pending candidates (not logged). Week Dec 7 to 13 per x-follows.json: 5 browser follows (Dec 8: 3, Dec 9: 2) plus 1 already_following; earlier status text said 8, which counted recommendations. The Dec 9 23:40Z @sutcliffcc verification wall may still need the owner.",
+ "follows_note": "Central day Dec 10: 0 follows (no browser this run). 19:21Z sweep returned @databricks and @gdb as new pending candidates (not logged), plus @simonw, @zxlzr and @sageai_official still pending from 15:25Z. Week Dec 7 to 13 per x-follows.json: 5 browser follows. The Dec 9 23:40Z @sutcliffcc verification wall may still need the owner.",
  "roster_review": {
   "ran_at": "2026-12-09T10:32:31Z",
   "reads_used": 10,

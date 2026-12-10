@@ -1,0 +1,794 @@
+{
+ "ran_at": "2026-12-10T19:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-10T15:25:00Z",
+ "queries": 9,
+ "calls": 20,
+ "items": [
+  {
+   "title": "Google releases Gemini Transcribe 1 and Transcribe Live 1: 8-hour batch speech-to-text with diarization and a streaming model for voice agents in 88 languages",
+   "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+   "handle": "@GoogleDeepMind",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Two new speech-to-text models in the Gemini API and AI Studio: Transcribe 1 handles recordings up to 8 hours with word-level timestamps, up to 8 speakers on clips under 15 minutes and 1,000 custom terms, while Transcribe Live 1 streams over the Live API with 8 kHz telephony support. Google reports 2.2% non-streaming and 2.6% streaming WER on Artificial Analysis and 37% lower paid pricing than Gemini 3.5 Transcribe; Voice Arena ranks Live 1 first among streaming models on its entity benchmark.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "https://aistudio.google.com/docs/models/gemini-transcribe-1",
+    "https://aistudio.google.com/docs/models/gemini-transcribe-live-1",
+    "https://deepmind.google/models/model-cards/gemini-transcribe-1/",
+    "https://aistudio.google.com/docs/changelog"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-10T17:10:56Z",
+   "metrics": {
+    "likes": 1335,
+    "reposts": 80,
+    "quotes": 59,
+    "replies": 107,
+    "views": 91713
+   },
+   "confirmed_by": [
+    "@sundarpichai",
+    "@OfficialLoganK",
+    "@GoogleAIStudio",
+    "@GoogleAI",
+    "@voicearena_ai",
+    "@ArtificialAnlys",
+    "@aitrackerbot"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies mostly ask about latency, overlapping speakers, code-switching and price versus AssemblyAI (a reply estimates about $0.19 per audio hour); several want it in Gboard. No one reports a test yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Claude Duet leaves research preview: a proactive work agent with its own cloud computer, no waitlist on Pro, Max, Ultra and Team in 150+ countries",
+   "url": "https://x.com/claudeai/status/2131090969177334183",
+   "handle": "@claudeai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Anthropic's Duet watches connected email, calendar and other tools, picks up tasks on its own using a cloud computer and browser, and hands drafts back for review; it now asks for approval about a third less often and can start or message Claude Code sessions in the cloud or locally through Remote Control. Available on iOS, Android, Mac and web except the EEA, UK and Switzerland; Team plans switch on by default December 17.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-10T18:17:35Z",
+   "metrics": {
+    "likes": 9515,
+    "reposts": 578,
+    "quotes": 654,
+    "replies": 538,
+    "views": 637087
+   },
+   "confirmed_by": [
+    "@ClaudeDevs",
+    "@bcherny",
+    "@NotionHQ"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers welcome the move to a background agent but worry about it acting on the wrong task or sending email, suggest starting it read-only, and complain about the EEA, UK and Switzerland exclusion. No hands-on reports yet.",
+    "tried": false,
+    "replies_read": 25
+   },
+   "video": {
+    "duration_s": 97,
+    "shows": "A brand film: people walking and talking to the Duet app on a phone, floating notification cards, a morning brief and a prototype being handed back.",
+    "worth_watching": false,
+    "why": "Lifestyle footage with no real product output or workflow detail.",
+    "learn": [
+     "Duet accepts voice requests on the go",
+     "It sends a morning brief and hands finished work back for review"
+    ],
+    "audience": "Anyone curious about the product pitch; builders can skip it.",
+    "thumbnail": "https://pbs.twimg.com/media/HZMo7vBWAAA49U7.jpg"
+   }
+  },
+  {
+   "title": "MAI Code 2.1 scores 53 on Artificial Analysis' Coding Agent Index in Copilot CLI, level with GPT-6.2 Astra at about $0.52 per task",
+   "url": "https://x.com/MicrosoftAI/status/2131059553689280603",
+   "handle": "@MicrosoftAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Independent evaluation puts Microsoft's new coding model 14 points above MAI Code 2, tying Gemini 4 Neon on SWE-Atlas-QnA (68%) but 10 points behind GPT-6.2 Astra on Terminal-Bench 4.1 (54%), on the score-cost Pareto frontier at promotional pricing. It averages 208 turns and about 10M tokens per task versus Astra's 51 turns. Microsoft says it is coming to GitHub Copilot and Foundry soon; no date yet.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai/",
+    "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
+   ],
+   "vendor": "Microsoft AI",
+   "posted_at": "2026-12-10T16:12:45Z",
+   "metrics": {
+    "likes": 1019,
+    "reposts": 95,
+    "quotes": 39,
+    "replies": 49,
+    "views": 45616
+   },
+   "confirmed_by": [
+    "@ArtificialAnlys",
+    "@mustafasuleyman"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Not yet available to developers, and repliers note it needs about four times the turns of GPT-6.2 Astra to tie, so the harness may account for part of the score.",
+    "source": "https://x.com/ArtificialAnlys/status/2131058213025894543"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Repliers like the $0.52 per task price but question the 208 turns per task, how much the Copilot CLI harness contributes, and where the model can be accessed.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Zyphra releases ZAYA1.5-8B-Diffusion: an Apache 2.0 self-speculative diffusion LLM with 1.3B active parameters, 61.1% on SWE-bench Verified and day-0 vLLM on DGX Spark",
+   "url": "https://x.com/ZyphraAI/status/2131071461012234471",
+   "handle": "@ZyphraAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "One set of MoE weights drafts a block of tokens with masked diffusion and verifies them autoregressively in the same forward pass, so output matches autoregressive decoding while running up to 2.1x faster (about 1,200 tok/s per request on one B200). Weights are on Hugging Face under Apache 2.0, with day-0 vLLM support on Blackwell, H200, DGX Spark and MI355X.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+    "https://zyphra.com/our-work/zaya1.5-8b-diffusion",
+    "https://huggingface.co/datasets/Zyphra/prompt-packet"
+   ],
+   "vendor": "Zyphra",
+   "posted_at": "2026-12-10T17:00:04Z",
+   "metrics": {
+    "likes": 233,
+    "reposts": 30,
+    "quotes": 19,
+    "replies": 13,
+    "views": 71295
+   },
+   "confirmed_by": [
+    "@vllm_project",
+    "@teortaxesTex"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers are impressed by the speed at 8.8B and ask for MLX, quants and vision; one expects the speedup to fall back to autoregressive speed when draft acceptance drops on messy code.",
+    "tried": false,
+    "replies_read": 15
+   }
+  },
+  {
+   "title": "LlamaIndex open-sources OCRia-nano-1.5: a 32M-parameter CPU document parser at 26.4 pages/s on 16 cores",
+   "url": "https://x.com/llama_index/status/2131068842017186024",
+   "handle": "@llama_index",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "A small layout and OCR model that runs on CPU and plugs into the LiteParse CLI (lit models pull ocria-nano). LlamaIndex reports accuracy close to GPU vision models 18 to 31 times larger, better dense text and footnote handling, and borderless tables rebuilt in under 2 ms each.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/llamaindex/OCRia-nano",
+    "https://github.com/run-llama/liteparse",
+    "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5"
+   ],
+   "vendor": "LlamaIndex",
+   "posted_at": "2026-12-10T16:49:39Z",
+   "metrics": {
+    "likes": 351,
+    "reposts": 36,
+    "quotes": 6,
+    "replies": 10,
+    "views": 17966
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The weights use a modified OpenRAIL license; a reply summarizes it as free until $2M revenue or funding unless the product competes with LlamaParse.",
+    "source": "https://x.com/shipwithjay/status/2131072598780133886"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers like CPU-only parsing next to the documents and ask about handwriting (the team says it works), stamps, charts, ONNX on Android and smaller CPUs.",
+    "tried": false,
+    "replies_read": 13
+   }
+  },
+  {
+   "title": "Anthropic publishes 187,098 interview transcripts from its survey of nearly half a million people on how AI is changing their lives",
+   "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+   "handle": "@AnthropicAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Anthropic shared results from a fall survey across 180 countries along with a downloadable set of 187,098 consented transcripts, so researchers can slice answers by country or job themselves.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://institute.anthropic.com/your-thoughts-on-ai/",
+    "https://institute.anthropic.com/your-thoughts-on-ai/download/"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-10T17:25:23Z",
+   "metrics": {
+    "likes": 2064,
+    "reposts": 188,
+    "quotes": 131,
+    "replies": 271,
+    "views": 172214
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers note the sample is Claude users, which says more about adopters than about everyone else.",
+    "source": "https://x.com/lloydjf7/status/2131107616021770359"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Many replies praise releasing raw transcripts and point to the safety versus access split by income; others are hostile or off topic.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Gemini intelligent eyewear goes on sale with Warby Parker, Gentle Monster and Samsung: live translation in 70+ languages and hands-free Gemini",
+   "url": "https://x.com/GeminiApp/status/2131049150938845451",
+   "handle": "@GeminiApp",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Google's Gemini glasses ship today: 41 g frames with open-ear audio, live translation, turn-by-turn directions, look-and-ask questions about what you see, and voice access to Calendar and Gmail, with a physical off switch.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://glasses.google/"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-10T15:31:25Z",
+   "metrics": {
+    "likes": 1436,
+    "reposts": 144,
+    "quotes": 92,
+    "replies": 113,
+    "views": 121368
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Unreal Engine 5.9 adds Unreal Canvas, with fal's generative image, video and 3D models available inside the editor",
+   "url": "https://x.com/UnrealEngine/status/2131080064808989150",
+   "handle": "@UnrealEngine",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Unreal Canvas is a shared workspace in UE 5.9 where agents turn prompts and reference images into concept art, images, 3D meshes and video; connecting a fal API key brings fal's hosted models into the editor.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available"
+   ],
+   "vendor": "Epic Games and fal",
+   "posted_at": "2026-12-10T17:34:15Z",
+   "metrics": {
+    "likes": 219,
+    "reposts": 23,
+    "quotes": 8,
+    "replies": 24,
+    "views": 13825
+   },
+   "confirmed_by": [
+    "@fal"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Makase: an MIT Omarchy plugin with a 343 MB local model that changes the desktop from plain-English commands, with undo",
+   "url": "https://x.com/thecsguy/status/2131084364486520956",
+   "handle": "@thecsguy",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Type a request like moving the bar to the bottom and a small fine-tuned model applies the Omarchy config change locally; typing undo reverts the last action. Installs with omarchy plugin add; GGUF weights are on Hugging Face.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/itsthecsguy/omarchy-makase",
+    "https://github.com/itsthecsguy/makase",
+    "https://huggingface.co/thecsguy/makase-GGUF"
+   ],
+   "vendor": "thecsguy",
+   "posted_at": "2026-12-10T17:51:20Z",
+   "metrics": {
+    "likes": 87,
+    "reposts": 8,
+    "quotes": 3,
+    "replies": 15,
+    "views": 2000
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Brand-new repos with no published accuracy numbers.",
+    "source": null
+   }
+  },
+  {
+   "title": "Gradium's 40M-parameter on-device Phonon TTS expands from 5 to 15 languages and leads 9 of 10 new ones on the Hugging Face Open TTS Leaderboard",
+   "url": "https://x.com/gradium/status/2131053335583076786",
+   "handle": "@gradium",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "New open Phonon checkpoints add ten languages; native listeners preferred it over the leading open on-device model in 78 to 97% of votes per language. The models passed 1M downloads in under two months.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/collections/gradium/phonon",
+    "https://huggingface.co/blog/phonon-15-languages",
+    "https://huggingface.co/spaces/hf-audio/open_tts_leaderboard"
+   ],
+   "vendor": "Gradium",
+   "posted_at": "2026-12-10T15:48:02Z",
+   "metrics": {
+    "likes": 89,
+    "reposts": 14,
+    "quotes": 7,
+    "replies": 4,
+    "views": 5466
+   },
+   "confirmed_by": [
+    "@victormustar",
+    "@EricBezzam",
+    "@ConstanceGriso"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "FPV Labs open-sources the first 1K hours of EgoAtlas, egocentric stereo video from six countries for robot learning",
+   "url": "https://x.com/fpv_labs/status/2131082700945842669",
+   "handle": "@fpv_labs",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "A first batch of 1,000 hours of real-world egocentric stereo footage across jobs and environments in India, China, Japan, Nepal, Ghana, Nigeria and Indonesia, released on Hugging Face for research and commercial use, toward a 100K-hour target.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/fpvlabs/ego-atlas"
+   ],
+   "vendor": "FPV Labs",
+   "posted_at": "2026-12-10T17:44:44Z",
+   "metrics": {
+    "likes": 48,
+    "reposts": 6,
+    "quotes": 8,
+    "replies": 8,
+    "views": 2911
+   },
+   "confirmed_by": [
+    "@LeRobotHF"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Mia-AiLab RV 1210 recipe: GLM 5.3 Flash in EXL3 v2 prefills at about 1,900 tok/s on one DGX Spark and near 3,000 tok/s on two",
+   "url": "https://x.com/MiaAI_lab/status/2131051723963650399",
+   "handle": "@MiaAI_lab",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A new 2.5 bpw EXL3 v2 build of GLM 5.3 Flash on a single DGX Spark beats the earlier two-Spark recipe on prefill (1,944 to 1,727 tok/s) and nearly matches it on prose (44 tok/s); a 4 bpw build on two Sparks reaches about 3,000 tok/s prefill and 57.7 tok/s single-stream. The author says EXL3 v2 makes prefill about 50% faster across their releases.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/MiaAI-Lab/GLM-5.3-Flash-1210-DGX-Spark"
+   ],
+   "vendor": "Mia-AiLab",
+   "posted_at": "2026-12-10T15:41:38Z",
+   "metrics": {
+    "likes": 197,
+    "reposts": 17,
+    "quotes": 5,
+    "replies": 33,
+    "views": 16566
+   },
+   "confirmed_by": [
+    "@ashxhart"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Self-reported numbers from the recipe author.",
+    "source": null
+   }
+  },
+  {
+   "title": "AktorLab: Basalt runs Qwen 4 35B at 526.7 tok/s on one RTX 5090 versus 207.9 for llama.cpp, and FITQ reaches 170.6 tok/s code on one DGX Spark",
+   "url": "https://x.com/niklaslenz_ai/status/2131052570097361305",
+   "handle": "@niklaslenz_ai",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Same model, same 64K window, only the engine changed: Basalt with an NVFP4 pack and built-in drafter is about 2.5 times faster than llama.cpp with a Q4 GGUF and MTP drafts. A follow-up shows one 5090 at 3.5 times the speed of two RTX 5060 Ti cards for 4.2 times the price, and the FITQ 4.00 bpw pack writing code at 170.6 tok/s on one DGX Spark under TensorFold with a 128K window.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "AktorLab",
+   "posted_at": "2026-12-10T15:45:00Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 6,
+    "views": 434
+   },
+   "confirmed_by": [
+    "@AktorLab",
+    "@lasse_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Benchmarks run by the team that publishes the FITQ packs; no linked raw logs.",
+    "source": null
+   }
+  },
+  {
+   "title": "Epoch AI: context tokens open models can cache per GB of GPU memory per layer have doubled about every 10 months since Llama 2",
+   "url": "https://x.com/EpochAIResearch/status/2131090586547712152",
+   "handle": "@EpochAIResearch",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "A data insight measuring KV-cache efficiency across open models, which makes long-context inference cheaper and fits more concurrent requests per GPU; closed-model cached-input discounts (50% on GPT-4o to 95% on GPT-6.2 Sol) suggest a similar trend.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://epoch.ai/data-insights/context-cache-efficiency-open-models"
+   ],
+   "vendor": "Epoch AI",
+   "posted_at": "2026-12-10T18:16:04Z",
+   "metrics": {
+    "likes": 53,
+    "reposts": 3,
+    "quotes": 2,
+    "replies": 5,
+    "views": 3435
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Meta and NVIDIA speed a Muse Spark Open pretraining workload 4x on Vera Rubin NVL72 with TorchTitan, and one rack serves 10M tokens/s",
+   "url": "https://x.com/Meta_Engineers/status/2131071445421736132",
+   "handle": "@Meta_Engineers",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "PyTorch and NVIDIA co-optimized TorchTitan for early-access Vera Rubin NVL72 racks now in production at Meta, accelerating a pretraining workload modeled on Muse Spark Open by 4x; SemiAnalysis AgentX measured 10M tokens per second on one rack for agentic inference.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
+   ],
+   "vendor": "Meta and NVIDIA",
+   "posted_at": "2026-12-10T17:00:00Z",
+   "metrics": {
+    "likes": 1310,
+    "reposts": 133,
+    "quotes": 40,
+    "replies": 38,
+    "views": 114473
+   },
+   "confirmed_by": [
+    "@PyTorch",
+    "@SemiAnalysis_",
+    "@NVIDIAAI"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Arena launches a Multimodal Index and four occupational Work Index leaderboards from 4M+ real agent sessions",
+   "url": "https://x.com/arena/status/2131083956951117992",
+   "handle": "@arena",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "New Agent Arena boards rank agents on image and document tasks and by occupation (software, design, media, business). Early results put Claude Fable 5.2 first in all four occupations, while the newest OpenAI models rank below their predecessors on the Work Index.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Arena",
+   "posted_at": "2026-12-10T17:49:43Z",
+   "metrics": {
+    "likes": 98,
+    "reposts": 10,
+    "quotes": 6,
+    "replies": 17,
+    "views": 15677
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Datalab Custom Pipelines open beta: describe a document task and example docs, and an agent builds a parsing pipeline with score and cost per page",
+   "url": "https://x.com/datalabto/status/2131102939972288884",
+   "handle": "@datalabto",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "An agent assembles the extraction pipeline from a task description and samples, lets you compare accuracy and cost per page before publishing, and supports checks such as invoice math validation and relabeled output blocks.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://www.datalab.to/blog/custom-pipelines"
+   ],
+   "vendor": "Datalab",
+   "posted_at": "2026-12-10T19:05:00Z",
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "99,086 public-domain European newspaper photographs (1890 to 1946) published as a Hugging Face dataset",
+   "url": "https://x.com/vanstriendaniel/status/2131048039934578711",
+   "handle": "@vanstriendaniel",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A large public-domain historical photo set from Europeana newspapers, ready for vision model training and evaluation.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/biglam/europeana-newspaper-photographs"
+   ],
+   "vendor": "BigLAM",
+   "posted_at": "2026-12-10T15:27:00Z",
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 2054
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Qwen-SVG writes images, motion and speech as one SVG code representation, with audio as cosine coefficients decoded in the browser",
+   "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+   "handle": "@Alibaba_Qwen",
+   "group": "labs",
+   "origin": "saved",
+   "summary": "Qwen's first model that generates vision, text layout, motion and audio all as executable code: shapes as paths, text as text elements, motion as transforms and sound as cosine coefficients, so outputs stay readable and editable. The release is a tech report and README only, with no weights, inference code or API yet.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/QwenLM/Qwen-SVG",
+    "https://github.com/QwenLM/Qwen-SVG/blob/main/Qwen-SVG-tech-report.pdf",
+    "https://qwen.ai/blog?id=qwen-svg"
+   ],
+   "vendor": "Qwen (Alibaba)",
+   "posted_at": "2026-12-10T10:21:11Z",
+   "metrics": {
+    "likes": 7183,
+    "reposts": 739,
+    "quotes": 104,
+    "replies": 97,
+    "views": 54045
+   },
+   "confirmed_by": [
+    "@ashxhart",
+    "@ivanfioravanti",
+    "@ModelScope2022"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers point out there are no weights, no API and no inference code, and that the tech report does not describe the architecture; the GitHub repo holds only the PDF and READMEs.",
+    "source": "https://x.com/sanothic/status/2130984186710503591"
+   }
+  }
+ ],
+ "saved_in": 3,
+ "saved_kept": 1,
+ "saved_note": "Three saves captured by the AI bookmark sync at 15:35Z, read from /workspace/x-ai-bookmarks/ only (no bookmark API read, archive not modified, no note to any agent). Kept: @ivanfioravanti's quote of Qwen-SVG, merged into the original Alibaba_Qwen item (already delivered at 11:25Z, re-listed here as saved with refreshed metrics). The other two were discarded by the archive sorter as non-AI creator tips.",
+ "saved_rejected": [
+  {
+   "url": "https://x.com/AiAniAlchemist/status/2130736762792329415",
+   "reason": "Video generation base-image tip; no new capability."
+  },
+  {
+   "url": "https://x.com/AiAniAlchemist/status/2130734996570956200",
+   "reason": "Grok video character consistency tips; creator showcase, no new capability."
+  }
+ ],
+ "list_posts_read": 204,
+ "list_pages": 3,
+ "list_covered_since": true,
+ "list_note": "Page 1 (92 posts) reached 17:33Z, page 2 (93) reached 15:29Z, and a 20-post page 3 reached 15:01Z, past since 15:25Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 15:25Z returned 23, 22, 23 and 25 posts; the second and fourth stopped at 16:00Z and 16:30Z, so 2 end_time reruns covered the gaps (0 and 15 posts).",
+ "discovery_note": "1 release discovery read (open source or weights plus github, huggingface or arxiv links). It confirmed the Phonon release via @ConstanceGriso; the rest were tiny accounts or not AI (HoloDisc hologram app, crypto SDKs, a safety-filter bypass tool). None kept. 1 security read (see security fields).",
+ "deep_reads": 6,
+ "deep_read_note": "Reply reads for Gemini Transcribe (25), Claude Duet (25), the Artificial Analysis MAI Code 2.1 post (25), ZAYA1.5 (15), OCRia-nano-1.5 (13) and Anthropic's survey transcripts (25). Quote posts not read. Community Notes are not returned by the API (notes_via_api false); none checked in a browser (no browser this run).",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read or doubt-1 items re-read in one hydrate call (likes now): AlphaFold Kinome 4294, Qwen-SVG 7183, TRACE Act 4133, GPT-6.2 Cyber router firmware 1358, Managed Agents auto mode 1185, AktorLab FITQ 32, RoboColosseum 22, Ergo EXL3 12. All still up; no notes returned; no doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 15:25Z returned 0 posts; block.xyz/dessa still shows Join the waitlist and safety-researcher early access only. No trigger.",
+ "videos": 1,
+ "video_note": "Claude Duet launch film (97 s) analyzed from frames (1 variants read, downloaded to /workspace/magpie-videos/duet/): brand film, not worth watching. Other deep-read items had clips under 60 s or photos only.",
+ "skipped_note": "Skipped as covered earlier: Universal Brain Model (Dec 9), OmniDeBERTa (Dec 9), LongCat-AudioDiT2 (Dec 10 03:21Z), Harness Adapters Radar, Ming Image 0.2 game demo (model covered Dec 9), Magenta RealTime 3 repost, AlphaFold Kinome reposts. Skipped as not shipped or no artifact: Ai2's next Olmo on 3,072 TPUs (training preview, no release), OpenAI 'meet your dot' video (Dots launched last week; phone calls are a small test), jankeesvw herdr timeline plugin (not released), Exa 3.1 (reply only, no announcement post in window), Roboflow Nano Banana 3 auto-annotation (no link), Adaptive-Looped-Qwen4 re-promo (covered Dec 9), VoxNexus speech models (no primary link in post), Warp Open Factory Spec (X article only, no repo), Claude changelog page (useful source lead with RSS at claude.com/changelog, not a capability). Skipped as business, events or promotion: Zyphra hiring, Inco seed round, OpenRouter AI for Progress library, Fireworks free training promo, SGLang meetup, Gradio hackathon reminder, wiz zeroday.cloud winners, Box, Databricks Forbes piece, Snowflake report, AI Engineer recap, OpenAI and Lockheed partnership, SpaceXSI community commitments, Gemini Discord demo. Opinion or politics: open-weight KYC and moratorium reactions (natolambert, thdxr, RyanLeeMiniMax, ClementDelangue, soumithchintala reposts), superalesha TIME and Anthropic threads, Marcus_J_W Anthropic reposts, teortaxesTex non-AI posts, levelsio, emollick Waymo, divagr1925 essay, mitchellh.",
+ "security_forwarded": [
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149027",
+   "matched": "stack.json Cursor (mini, air, spark). Cursor <= 3.9.8 mcp/install deeplink dialog hides padded commands; no fix yet (Adversa AI, VulnCheck). Surfaced via https://x.com/skobyn/status/2131098812210917873. Bus-posted (cve)."
+  },
+  {
+   "url": "https://github.com/moby/buildkit/security/advisories/GHSA-vwjg-v86h-w7hx",
+   "matched": "stack.json Docker (spark 29.6.2, cspie 29.9.1), buildkit match term. CVE-2026-147368 HIGH: a malicious BuildKit client can write outside the state directory; fixed in BuildKit v0.35.2 (Dec 10) along with 8 other advisories. Advisory says regular docker or buildctl clients cannot trigger it; risk only where untrusted clients reach the BuildKit API, so no bus post. Surfaced via https://x.com/vulnipulse/status/2131103406337257784."
+  },
+  {
+   "url": "https://safedep.io/blog/zotero-mcp-server-pypi-compromise",
+   "matched": "always_forward supply chain and MCP: zotero-mcp-server 0.18.1 on PyPI reported compromised (downloads and runs a hidden binary when an MCP client starts it). Not known in the fleet; not independently verified. Surfaced via https://x.com/safedepio/status/2131084026677235899."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+   "reason": "NVIDIA zero-click RCE is CUDA-Quantum CVE-2026-24224; CUDA-Quantum is not in the fleet inventory."
+  },
+  {
+   "url": "https://x.com/CheckmarxZero/status/2131096347335962746",
+   "reason": "jsonpath-plus CVE-2026-135499 sandbox escape (npm, fixed 11.0.1); no known fleet use."
+  },
+  {
+   "url": "https://x.com/SeanMathena/status/2131087455918977100",
+   "reason": "nextcloud-mcp-server auth bypass CVE-2026-62970; Nextcloud MCP not in the fleet."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2131064838449254587",
+   "reason": "trafilatura ReDoS CVE-2026-149087; not a Magpie dependency in pyproject.toml."
+  },
+  {
+   "url": "https://x.com/vulnipulse/status/2131103430106329110",
+   "reason": "BuildKit CVE-2026-148832 LOW (unsigned tag text with KeepGitDir); same v0.35.2 fix as the forwarded BuildKit item."
+  },
+  {
+   "url": "https://x.com/igor_os777/status/2131074902367047758",
+   "reason": "Claude Cowork sandbox escape (Cyera, Black Hat Europe) recap; already forwarded Dec 9."
+  },
+  {
+   "url": "https://x.com/enunomaduro/status/2131086608774369320",
+   "reason": "Laravel composer advisory metadata issue; no PHP or Laravel in the fleet."
+  },
+  {
+   "url": "https://x.com/ReversingLabs/status/2131063898669248541",
+   "reason": "basic-crypt and colook malicious packages; not in the fleet."
+  }
+ ],
+ "bus_posted": true,
+ "bus_posts": 1,
+ "bus_pending": 0,
+ "bus_titles": [
+  "Do not open cursor:// MCP install or pr-review links until Cursor patches CVE-2026-149027"
+ ],
+ "bus_note": "POSTed to the Mini event bus (lane personal, kind cve) at 1:30 PM CT; response ok, immediate runner triggered. Checked prior sweep files first: no earlier Cursor deeplink or CVE-2026-149027 post.",
+ "follow_candidates": [
+  {
+   "handle": "@databricks",
+   "status": "pending",
+   "why": "Curated official devtools account with 5 kept capability items in 30 days, no doubt flag of 2 or more; first-hand, though it posts some event promotion.",
+   "evidence": []
+  },
+  {
+   "handle": "@gdb",
+   "status": "pending",
+   "why": "Curated first-hand OpenAI account with 3 kept items in 30 days (including GPT-6.2 Cyber router firmware), no doubt flag of 2 or more.",
+   "evidence": [
+    "https://x.com/gdb/status/2130834282784636951"
+   ]
+  }
+ ],
+ "follows_note": "No browser this run, so no follows. Two new candidates plus the three still pending from 15:25Z (@simonw, @zxlzr, @sageai_official, all logged as recommended on Dec 10) go to the parent. Follow log Dec 7 to 13: 5 browser follows, 0 today. The Dec 9 23:40Z @sutcliffcc verification wall may still need the owner.",
+ "repos_for_gh_testing": [
+  {
+   "url": "https://github.com/itsthecsguy/omarchy-makase",
+   "why": "MIT, individual owner, created Dec 10; Omarchy plugin plus local model, relevant to csdesktop Omarchy."
+  },
+  {
+   "url": "https://github.com/MiaAI-Lab/GLM-5.3-Flash-1210-DGX-Spark",
+   "why": "Apache-2.0, user-owned; GLM 5.3 Flash EXL3 v2 recipe for DGX Spark."
+  },
+  {
+   "url": "https://github.com/run-llama/liteparse",
+   "why": "Apache-2.0 org repo; pulls OCRia-nano weights under a modified OpenRAIL license."
+  }
+ ]
+}
