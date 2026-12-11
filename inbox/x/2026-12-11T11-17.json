@@ -1,0 +1,327 @@
+{
+ "ran_at": "2026-12-11T11:17:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-11T03:26:00Z",
+ "queries": 10,
+ "calls": 13,
+ "items": [
+  {
+   "title": "World Labs publishes the Atlas technical report: a 14B framewise autoregressive diffusion model that treats 3D reconstruction and world generation as one task",
+   "url": "https://x.com/askalphaxiv/status/2131294101584908524",
+   "handle": "@askalphaxiv",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Atlas generates one posed view at a time conditioned on all prior views, with block-causal attention and KV caching, and reports beating prior methods on most novel view synthesis settings; a depth post-trained Atlas-3D also predicts depth maps and Gaussian splats. Atlas is already available through World Labs apps and APIs, and World Labs says code and weights follow in early 2027.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.12474",
+    "https://www.worldlabs.ai/blog/atlas-paper"
+   ],
+   "vendor": "World Labs",
+   "posted_at": "2026-12-11T07:44:46Z",
+   "metrics": {
+    "likes": 53,
+    "reposts": 3,
+    "quotes": 1,
+    "replies": 2,
+    "views": 2427
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Weights and code are not out yet (planned early 2027), and the paper itself notes Zip-NeRF still wins dense Mip-NeRF 360 LPIPS.",
+    "source": "https://www.worldlabs.ai/blog/atlas-paper"
+   }
+  },
+  {
+   "title": "FM-Pochi-32B: a fully open 32B model (weights, data, code and checkpoints) on Olmo 3.1 32B Think scores 21 of 42 on IMO 2026, above the bronze line",
+   "url": "https://x.com/anshuman1/status/2131278598216782108",
+   "handle": "@anshuman1",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Researchers release a fully open math reasoning model, with training data and intermediate checkpoints alongside the weights, that earned full credit on three IMO 2026 problems under expert grading. It gives researchers a model where the emergence of competition-level math can be studied end to end.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.17241"
+   ],
+   "vendor": "FM-Pochi team",
+   "posted_at": "2026-12-11T06:43:09Z",
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 210
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ZenteiQ releases Dhir 2B and Dhir 5B, Apache 2.0 open-weight models pretrained from scratch on TPUs in India for offline edge use",
+   "url": "https://x.com/pinakinchoudhry/status/2131324368865423583",
+   "handle": "@pinakinchoudhry",
+   "group": "labs",
+   "origin": "discovery",
+   "summary": "A 2B dense model and a 5B mixture-of-experts model with 1.79B active parameters, trained on more than six trillion tokens with a tokenizer covering English and ten Indian languages, aimed at offline industrial and privacy-sensitive deployments. The technical report documents the full JAX training stack.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/collections/zenteiq-ai/dhir",
+    "https://arxiv.org/abs/2612.09052"
+   ],
+   "vendor": "ZenteiQ",
+   "posted_at": "2026-12-11T09:45:02Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "MT-Sidon extracts and restores up to eight speakers individually from one noisy conversation recording",
+   "url": "https://x.com/wataru9871/status/2131277629382938965",
+   "handle": "@wataru9871",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "MT-Sidon extends the Sidon speech restoration model with diarization-guided speaker kernels, producing one clean track per speaker from in-the-wild mono audio. That is the kind of per-speaker data spoken dialogue models need for training.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.16446"
+   ],
+   "vendor": "MT-Sidon authors",
+   "posted_at": "2026-12-11T06:39:18Z",
+   "metrics": {
+    "likes": 44,
+    "reposts": 18,
+    "quotes": 0,
+    "replies": 2,
+    "views": 1908
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Minish Lab releases shimmer-multilingual, a static sparse embedding model for 100+ languages that improves on its blink model and BM25",
+   "url": "https://x.com/thomas_v_dongen/status/2131299274160030106",
+   "handle": "@thomas_v_dongen",
+   "group": "opensource",
+   "origin": "discovery",
+   "summary": "A static sparse embedding model, cheap enough for CPU retrieval, now covers more than 100 languages, with a blog post explaining how the sparse models are built.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/minishlab/shimmer-multilingual",
+    "https://minish.ai/blog/2026-12-11-sparse-models/"
+   ],
+   "vendor": "Minish Lab",
+   "posted_at": "2026-12-11T08:05:19Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 20
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Gains over BM25 are stated without numbers in the post.",
+    "source": null
+   }
+  },
+  {
+   "title": "Roblox and UT Austin open-source MPEG-Diffusion code and weights: video generation that renders the important region at high resolution, up to 4.8x faster",
+   "url": "https://x.com/MennDennis/status/2131237983525441665",
+   "handle": "@MennDennis",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "MPEG-Diffusion picks the high-resolution region itself during generation and renders the rest at low resolution, which the authors report gives up to 4.8x faster video generation at near full-resolution quality. Code and weights are now public under Apache 2.0.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Roblox/MPEG-Diffusion",
+    "https://huggingface.co/Roblox/mpeg-diffusion",
+    "https://dennismenn.github.io/mpeg-diffusion/"
+   ],
+   "vendor": "Roblox",
+   "posted_at": "2026-12-11T04:01:46Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 8
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Neuphonic neudecide: a 43 MB on-device voice-action model that maps speech straight to laptop actions without a GPU",
+   "url": "https://x.com/akshay_pachaar/status/2131319539061449167",
+   "handle": "@akshay_pachaar",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A builder demo drives a laptop entirely by voice using neudecide, a tiny Apache 2.0 model that turns speech into actions on CPU, skipping a transcription plus LLM pipeline.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/neuphonic/neudecide"
+   ],
+   "vendor": "Neuphonic",
+   "posted_at": "2026-12-11T09:25:50Z",
+   "metrics": {
+    "likes": 18,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 7,
+    "views": 2987
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repo dates from October; the post is a demo with no accuracy numbers.",
+    "source": null
+   }
+  },
+  {
+   "title": "DiffSynth-Studio adds inference and training support for Ideogram 4.6 Dev, with a hosted edit demo on ModelScope",
+   "url": "https://x.com/ModelScope2022/status/2131273126550151623",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Ideogram's open 4.6 Dev image model can now be run and fine-tuned through the DiffSynth-Studio framework, and tried in a ModelScope Studio space that edits an uploaded image from a text instruction.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://diffsynth-studio-doc.readthedocs.io/en/latest/Model_Details/Ideogram-4.6.html",
+    "https://modelscope.ai/studios/AI-ModelScope/Ideogram-4.6"
+   ],
+   "vendor": "ModelScope",
+   "posted_at": "2026-12-11T06:21:25Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 763
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 2,
+ "saved_kept": 0,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/0xCodila/status/2079597821511020996",
+   "reason": "Bare X article link from July with no readable content."
+  },
+  {
+   "url": "https://x.com/dhh/status/2131204094530330902",
+   "reason": "Platform lock-in commentary, no AI capability."
+  }
+ ],
+ "saved_note": "Two saves captured by the AI bookmark sync at 05:31Z, read from /workspace/x-ai-bookmarks/ only (no bookmark API read, archive not modified, no note to any agent). Both rejected.",
+ "list_posts_read": 192,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (98 posts) reached only 04:23Z; page 2 (94 posts) reached 23:29Z, past since 03:26Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 03:26Z returned 2, 14, 25 and 2 posts; the capped third group needed one end_time rerun for 03:26Z to 04:58Z (5 posts).",
+ "discovery_note": "2 discovery reads (huggingface.co or arxiv.org release posts; github.com release posts with 50+ likes). Kept FM-Pochi-32B, Dhir, MT-Sidon, shimmer-multilingual and MPEG-Diffusion; the github.com query was mostly listicles, self-promotion and lookalike agent wrappers. 1 security read.",
+ "deep_reads": 1,
+ "deep_read_note": "Replies to @poteto 'software factories as code' (2.5k likes, 25 replies read): repliers treat the QR-code diagram as satire ('Whitespace Quota Agent', 'approves own PR'), no product or link, so it was dropped as a joke. No other new post met the deep-read bar with a capability. Community Notes not returned by the API (notes_via_api false); no browser this run.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h items re-read in the hydrate call (likes then, now): Anthropic Risk Report 1844 to 3595, Antigravity poster layers 328 to 652, TerraBase 205 to 254, Sculta 1010 to 1345, SemiAnalysis InferenceX 80 to 380, DGX Spark read-ahead 6 to 17, scaling01 Anthropic AECI post 288 to 1178, Google Gemini connected apps 465 to 866. No notes returned; no doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 03:26Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read or saved item had a clip of 60 s or more (neudecide demo is 75 s but was not deep-read).",
+ "skipped_note": "Covered earlier or in Magpie: MetroMesh (Magpie Dec 9 via HF papers), Ideogram 4.6 open weights, Gemini Transcribe 1 (philschmid recap), AmphionLive full-duplex, DeepSeek Harness, Makase 4.5x speedup (incremental), GLM 5.3 Flash 1210 recipe update and TensorFold Qwen4 M5 Ultra repost (incremental), Pirate Face torrent list. Not shipped or no artifact: tern file viewers and disassembler (closed beta screenshot), Spark-X2.6-4B offline memory demo, Teknium voice mode teaser. Opinion, politics or business: open-weights KYC and free-speech posts (sudoingX, thepirateface, superalesha, amasad, levelsio), superalesha Nvidia rental claim (testimony, not an official action), Anthropic risk discourse (Thom_Wolf, teortaxesTex, goodside), Sakana Hitachi alliance, Radius business post, ElevenLabs Impact Album, SGLang event recaps. Memes: poteto 'generational prompter' and 'software factories as code'. Not AI: levelsio NOOP WHOOP app.",
+ "security_forwarded": [],
+ "security_na": [
+  {
+   "url": "https://x.com/smart2jp/status/2131278652260368633",
+   "reason": "Axios CVE-2026-149493 (NVD, GHSA-h6pw-cx4v-957x, CVSS 8.3): proxy:false ignored only when Node env-proxy support is enabled; axios is not in stack.json and the fleet is not known to set NODE_USE_ENV_PROXY. Fixed in 1.21.0 and 0.35.0."
+  },
+  {
+   "url": "https://x.com/agentguardsco/status/2131328394373865560",
+   "reason": "Endor Labs Docker Sandboxes key-binding recap (CVE-2026-136998); bus task already posted Nov 30."
+  },
+  {
+   "url": "https://x.com/breachidents/status/2131297686909227282",
+   "reason": "zotero-mcp-server 0.18.1 malicious release recirculating; forwarded Dec 10 19:21Z, not known in the fleet."
+  },
+  {
+   "url": "https://x.com/BreachBeacon/status/2131290795575505379",
+   "reason": "Coolify CVE-2026-48739; Coolify not in the fleet, logged earlier."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2131255072373837852",
+   "reason": "Aerospike Lua UDF sandbox escape CVE-2026-55756; Aerospike not in the fleet."
+  },
+  {
+   "url": "https://x.com/smart2jp/status/2131281266482049169",
+   "reason": "npm wkhtmltopdf CVE-2026-18407; not in the fleet."
+  },
+  {
+   "url": "https://x.com/ShirazMazhar5/status/2131286558724551023",
+   "reason": "Single typosquat npm package node-crypto-validater targeting wallet keys; not a dependency anywhere in the fleet, low reach."
+  },
+  {
+   "url": "https://x.com/vaibhavbalkundi/status/2131268952806302028",
+   "reason": "VerticalExploit benchmark post about agents bypassing security; research claim, no advisory or affected version."
+  }
+ ],
+ "bus_posts": 0,
+ "bus_posted": false,
+ "bus_titles": [],
+ "bus_pending": 0,
+ "bus_note": "No new verified CVE, security issue or breaking tool change touching the fleet since 03:26Z; nothing posted to the Mini bus.",
+ "follow_candidates": 2,
+ "follows_note": "No browser this run, so no follows and nothing written to x-follows.json. @Snowflake (carried from 03:26Z) and @MiaAI_lab qualify and go to the parent. Today (Dec 11 Central) 0 follows; week Dec 7 to 13: 5 browser follows, so 3 left today and 10 this week.",
+ "repos_for_gh_testing": 2
+}
