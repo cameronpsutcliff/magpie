@@ -1,0 +1,270 @@
+{
+ "ran_at": "2026-12-11T15:30:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-11T11:17:00Z",
+ "queries": 8,
+ "calls": 13,
+ "items": [
+  {
+   "title": "Unsloth adds local GGUF fine-tuning: train Qwen4 and other GGUF models on 8 GB of VRAM with SSD and RAM offloading",
+   "url": "https://x.com/UnslothAI/status/2131392441144205573",
+   "handle": "@UnslothAI",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Unsloth can now fine-tune directly on GGUF quantized files (1-bit to BF16) through its GUI and Triton kernels, streaming layers from SSD and system RAM so Qwen4 training fits on an 8 GB consumer GPU. Hobbyists with gaming laptops can train adapters locally instead of renting datacenter cards.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/unslothai/unsloth",
+    "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training",
+    "https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta"
+   ],
+   "vendor": "Unsloth",
+   "posted_at": "2026-12-11T14:15:00Z",
+   "metrics": {
+    "likes": 1005,
+    "reposts": 139,
+    "quotes": 19,
+    "replies": 51,
+    "views": 27594
+   },
+   "confirmed_by": [
+    "@danielhanchen"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": "Repliers note the bottleneck moves to system RAM and SSD speed (the guide assumes 32 GB+ RAM), and very low-bit GGUFs drift further from BF16 during training.",
+    "source": "https://x.com/UnslothAI/status/2131392441144205573"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly enthusiasm about 8 GB cards; substantive replies ask about MoE coverage, Intel GPUs and per-mode speed tables, and point at the guide's own loss table showing Q4 stays close to BF16 while IQ2 drifts.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Google DeepMind introduces CANOS-PST and CANOS-Switch: graph models that relieve power grid congestion in milliseconds",
+   "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+   "handle": "@GoogleDeepMind",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Two physics-constrained models (a graph neural network with an embedded differentiable power-flow solver) pick phase-shifting transformer settings or substation switch states to route power around overloaded lines. In simulations on synthetic US-scale networks, CANOS-PST cut overloads 31% (matching a classical optimizer) and CANOS-Switch 21%, both 2 to 3 orders of magnitude faster.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+   ],
+   "vendor": "Google DeepMind",
+   "posted_at": "2026-12-11T15:00:00Z",
+   "metrics": {
+    "likes": 214,
+    "reposts": 19,
+    "quotes": 12,
+    "replies": 35,
+    "views": 16247
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Results are simulation-only on synthetic networks and ARPA-E competition data, with no code or weights; repliers ask whether it holds on real utility data.",
+    "source": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers like that it uses grid hardware already installed; the few specific questions ask about real utility data, state uncertainty and which operators are testing it. Many replies are generic.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "OpenFace: an MIT-licensed BitTorrent v2 archive and HF_ENDPOINT mirror for open model weights and datasets",
+   "url": "https://x.com/openface_ai/status/2131105029839003772",
+   "handle": "@openface_ai",
+   "group": "opensource",
+   "origin": "saved",
+   "summary": "OpenFace publishes verified .torrent files with HTTP WebSeeds for Hugging Face models and datasets, plus a CLI that works as a drop-in HF_ENDPOINT proxy, a Docker seeder with a storage budget, and a tool that seeds an existing local HF cache. It lets labs and homelabs keep pulling open weights even if a hub goes down or removes them.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/openface-ai/openface",
+    "https://openface.co"
+   ],
+   "vendor": "OpenFace (openface-ai)",
+   "posted_at": "2026-12-10T19:13:27Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Brand-new project (GitHub repo created Dec 10, about 53 stars) from an unverified org, installed via curl piped to sh; nobody reports running it yet.",
+    "source": "https://github.com/openface-ai/openface"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Posts linking it (including from a Hacker News thread) frame it as a cross between Hugging Face, BitTorrent and the Internet Archive, motivated by proposed open-weights limits; no reports of trying it.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "New llama.cpp Vulkan kernels and fusions run Qwen4 35B A3B Q8_0 near 100 tok/s out to 1M context on a Strix Halo desktop",
+   "url": "https://x.com/sudoingX/status/2131384991431192674",
+   "handle": "@sudoingX",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A community developer wrote new Vulkan kernels and fusions in llama.cpp for Qwen4 35B A3B on a 128 GB Framework Desktop (Strix Halo), reporting short-chat decode from 77.6 to 102.9 tok/s and 1M-deep decode from 33.3 to 97.9 tok/s, with the full 1M window on the GPU.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/ggml-org/llama.cpp"
+   ],
+   "vendor": "llama.cpp community (sudoingX)",
+   "posted_at": "2026-12-11T13:45:55Z",
+   "metrics": {
+    "likes": 27,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 9,
+    "views": 1695
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "No pull request or code link yet; the fastest setting (n-max 4) changes some answer words versus stock, while n-max 3 keeps outputs identical at about 83 to 96 tok/s.",
+    "source": "https://x.com/sudoingX/status/2131384991431192674"
+   }
+  },
+  {
+   "title": "Drone photos to a browser-viewable Gaussian splat: 123 photos trained with Brush on a MacBook, compressed to a 73 MB SOG on Hugging Face",
+   "url": "https://x.com/calebfahlgren/status/2131393980290027523",
+   "handle": "@calebfahlgren",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A Hugging Face engineer shows an end-to-end local photogrammetry pipeline: one drone orbit of 123 photos, a Gaussian splat trained in about 50 minutes on a MacBook with the open Brush trainer, then compressed to a 73 MB SOG file anyone can fly through in a browser Space.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/spaces/cfahlgren1/plymouth-3d"
+   ],
+   "vendor": "Hugging Face (Caleb Fahlgren)",
+   "posted_at": "2026-12-11T14:21:00Z",
+   "metrics": {
+    "likes": 17,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 4,
+    "views": 666
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 1,
+ "saved_rejected": [],
+ "saved_note": "One new save captured by the AI bookmark sync at 13:31Z (OpenFace), read from /workspace/x-ai-bookmarks/ only (no bookmark API read, archive not modified, no note to any agent). Kept.",
+ "list_posts_read": 96,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (96 posts) reached 10:53Z, past since 11:17Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 11:17Z returned 12, 12, 11 and 8 posts; none capped.",
+ "discovery_note": "2 discovery reads (huggingface.co or arxiv.org release posts; github.com release posts). min_likes: did not filter (0-like posts returned), so both were mostly noise: ZAYA1.5-8B-Diffusion, SANA-Video 2.5, CellGemma and Qwen4 promos were already covered; nothing new kept. 1 security read.",
+ "deep_reads": 3,
+ "deep_read_note": "Replies read for Unsloth GGUF training (20), DeepMind CANOS (20) and the OpenFace save (20, conversation plus url:openface.co posts). Community Notes not returned by the API (notes_via_api false); no browser this run.",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h doubtful items re-read in one hydrate call (likes now): MAI Code 2.1 1783, OCRia-nano-1.5 1143, Anthropic interview transcripts 3882, Dexter-1 3042, Nous Proof Finder 3244, Anthropic Institute RSI paper 1233, World Labs Atlas 122, neudecide 36. No notes returned; no doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 11:17Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read or saved item had a clip of 60 s or more (calebfahlgren splat clip is 21.6 s; CANOS is an animated GIF).",
+ "skipped_note": "Covered earlier or in Magpie: Code as Pixels (HF papers), Meta FAIR Mini-Frontier-Lab (Dec 6 to 7 sweeps), Ming Image 0.2 (Dec 10; walkthrough is a YouTube link, not opened), ZAYA1.5-8B-Diffusion, GLM 5.3 Flash DGX Spark recipe repost, Qwen 4 recipe star count. Incremental: Hermes Agent v1.0.1 (UI and gateway flag; v1.0.0 changes already sent to the bus Dec 8), Hermes model-slot cost tips, looped Qwen4 35B AIME (author says within noise). No link or artifact: DeepMind Concordia Island agent-town paper (no paper link in the post), rasbt on Anthropic Model 7 looped transformer (commentary). Other _akhaliq paper links (World Action Model, LoopViM, Action Decision Models for Computer Use, instruction-guided animation) left to the HF papers feed. Promotion or events: OpenBMB hardware contest, Daytona demo night, Ai2 Theorizer webinar, Zed office hours, VS Code Spring Boot MCP tutorial, Anthropic podcast, Google weekly recap, NVIDIA GTC sizzle. Opinion, politics or business: superalesha Dario Amodei post, MiaAI_lab and thepirateface open-weights memes, thdxr, dylan522p, theo, badlogicgames, mitchellh HashiCorp comms statement. Not AI: levelsio lifestyle posts, Tomacco simulators, Livepaper.",
+ "security_forwarded": [
+  {
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "matched": "always_forward agent tooling: Microsoft Threat Intelligence (Dec 8) documents a ClickFix fake-CAPTCHA lure on Windows that installs a malicious PDF Viewer browser extension and drives the legitimate OpenCode coding agent with remote prompts to steal cookies and system info, persisted by an hourly PDFViewerMaintenance scheduled task. OpenCode is not in stack.json, so no bus post. Surfaced via https://x.com/stretchcloud/status/2131381739519902152."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/CrippleAI/status/2131389869293211989",
+   "reason": "Enclave agent sandbox CVE-2026-85282 (@enclave-vm/core, sandbox escape into the host Node process); niche package not used in the fleet, same project as the Dec 9 CVE-2026-129310 logged then."
+  },
+  {
+   "url": "https://x.com/nullx2_bot/status/2131362338263728164",
+   "reason": "CircleCI MCP server CVE-2026-95856 recirculating; logged Dec 9 to 10, CircleCI MCP not in the fleet."
+  },
+  {
+   "url": "https://x.com/secopschat/status/2131359396550869213",
+   "reason": "zotero-mcp-server 0.18.1 and 0.18.2 malicious releases recirculating (StepSecurity analysis); forwarded Dec 10 19:21Z, not known in the fleet."
+  },
+  {
+   "url": "https://x.com/ie_webengineer/status/2131376771954348336",
+   "reason": "Braintrust SDK CVE-2026-85273 and 85276 (LiteLLM and Claude Agent SDK keys copied into traces) recirculating; forwarded Dec 10."
+  },
+  {
+   "url": "https://x.com/NerdLevelTech/status/2131352324430016575",
+   "reason": "Node.js Dec 9 security releases (22.24.0, 24.24.0, 26.15.0); bus event already posted (security/bus-posted 20261209-1125Z)."
+  },
+  {
+   "url": "https://x.com/plavecmario3/status/2131380779825480183",
+   "reason": "LM Studio CVEs (fixed 0.4.16 in June) and Cursor CVE-2026-149027 recirculating; LM Studio forwarded Dec 9, Cursor bus task posted Dec 10 19:21Z."
+  },
+  {
+   "url": "https://x.com/thecybersecguru/status/2131373418079564165",
+   "reason": "GitLab issue pages embedding agent instructions recirculating; GitLab is checked_not_present in stack.json."
+  },
+  {
+   "url": "https://x.com/javierbits/status/2131370054851924236",
+   "reason": "GitHub finished reviewing the May internal-repo leak and notified affected users; no advisory or action item for the fleet."
+  },
+  {
+   "url": "https://x.com/mitchellh/status/2131409696053461387",
+   "reason": "HashiCorp ongoing issues statement; the CI bot-account breach (HCSEC-2026-64) was verified and forwarded Dec 7, HashiCorp tools not in stack.json."
+  },
+  {
+   "url": "https://x.com/JeffLiford/status/2131378143575388617",
+   "reason": "Malicious npm @asukaaaa/baileys; WhatsApp library fork not used in the fleet."
+  },
+  {
+   "url": "https://x.com/Johngytdm/status/2131375569459695877",
+   "reason": "IIS ASP.NET Forms auth zero-day CVE-2026-105519; no IIS in the fleet."
+  }
+ ],
+ "bus_posts": 0,
+ "bus_posted": false,
+ "bus_titles": [],
+ "bus_pending": 0,
+ "bus_note": "No new verified CVE, security issue or breaking tool change touching a stack.json component since 11:17Z; nothing posted to the Mini event bus (Mini bus reachable, HTTP 200).",
+ "follow_candidates": 3,
+ "follows_note": "No browser this run, so no follows and nothing new written to x-follows.json (all three already logged as recommended). For the browser as @sutcliffcc, if the account lock is cleared: @UnslothAI and @GoogleDeepMind (curated, signal 5, items this sweep) and @Snowflake (carried). Today (Dec 11 Central) 0 follows; week Dec 7 to 13: 5 follows, so 3 left today and 10 this week.",
+ "repos_for_gh_testing": 1,
+ "gh_testing": [
+  {
+   "url": "https://github.com/openface-ai/openface",
+   "owner": "openface-ai (unverified org)",
+   "license": "MIT",
+   "why": "Owner save; CLI, Docker seeder and HF_ENDPOINT proxy installed via curl piped to sh; repo created 2026-12-10."
+  }
+ ]
+}

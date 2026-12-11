@@ -1,22 +1,22 @@
 {
- "updated_at": "2026-12-11T11:40:00Z",
+ "updated_at": "2026-12-11T15:30:00Z",
  "job": "sweep",
  "prompt": "v6.1",
- "calls_used_today": 52,
+ "calls_used_today": 65,
  "notes_via_api": false,
  "last_sweep": {
-  "ran_at": "2026-12-11T11:17:00Z",
-  "items": 8,
-  "queries": 10,
-  "deep_reads": 1,
+  "ran_at": "2026-12-11T15:30:00Z",
+  "items": 5,
+  "queries": 8,
+  "deep_reads": 3,
   "rechecks": 8,
   "flagged": 3,
-  "saved_in": 2,
-  "saved_kept": 0,
+  "saved_in": 1,
+  "saved_kept": 1,
   "videos": 0,
-  "security_forwarded": 0,
-  "list_posts_read": 192,
-  "list_pages": 2,
+  "security_forwarded": 1,
+  "list_posts_read": 96,
+  "list_pages": 1,
   "bus_posts": 0,
   "bus_pending": 0
  },
@@ -48,7 +48,8 @@
   "Sweep 23:30Z: search_posts_all rejects until_id together with start_time, so gap reruns for capped OR searches must use end_time; the 4 failed calls still counted. The 25-result cap leaves most roster OR searches incomplete on busy afternoons, so each needs a second call; splitting the curated off-list handles into 6 to 8 smaller groups may cost the same and avoid gaps. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; nothing qualified for the bus this run. A Braintrust SDK CVE matched stack.json only through the litellm term; stack.json could list observability SDKs if any machine uses them.",
   "Sweep 03:26Z: roster OR searches that return fewer than 25 posts still carry a next_token; following it (or an end_time rerun) returned 0, so a short page can be treated as complete and the extra call saved. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run posted AI Hulud to the bus as kind task and listed it under security_forwarded.",
   "Roster review: @HermesWatcher (2 owner saves) fails the aggregator/promotion screen; recommend adding to avoid list in config/x-accounts.json.",
-  "Sweep 11:17Z: the list again needed 2 pages overnight (98 posts reached only 04:23Z). calls_used_today 52 counts 19 (03:26Z sweep) + 20 (roster review 10:36Z) + 13 (this sweep); the X read meter reported 970 of 1000 left for the account after this sweep's 12th call, so the shared meter appears to count fewer reads than our tally. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; nothing qualified this run."
+  "Sweep 11:17Z: the list again needed 2 pages overnight (98 posts reached only 04:23Z). calls_used_today 52 counts 19 (03:26Z sweep) + 20 (roster review 10:36Z) + 13 (this sweep); the X read meter reported 970 of 1000 left for the account after this sweep's 12th call, so the shared meter appears to count fewer reads than our tally. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; nothing qualified this run.",
+  "Sweep 15:30Z: min_likes: inside search_posts_all queries did not filter (0-like posts came back), so discovery queries with min_likes act like plain queries; consider dropping that advice or using sort relevancy plus a post-filter. Job 1 step 8 still routes security leads to Bouncer, while the owner's layout sends verified stack CVEs to the Mini bus."
  ],
  "errors": [
   "11:17Z sweep: no X, GitHub, bus or credential failures. Community Notes not checked (no browser). Follow candidates not acted on (no browser).",
@@ -99,5 +100,5 @@
   "notes": "Owner saves: only new 2+ author off roster is @HermesWatcher; screened with 1 read of 20 posts: unofficial release-watch aggregator, engagement polls, hype and promotion, skipped (not addable to avoid, config is read-only). @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_, @alexmichael still fail the screen. No other candidates added. Promoted @MiaAI_lab and @superalesha (14+ days, 2+ sweep items). last_qualifying_post refreshed for 38 accounts. Pruned 5 sweep files older than 14 days."
  },
  "follows_skipped": "2026-12-10T15:27Z: browser check before following @simonw, @zxlzr, @sageai_official redirected to x.com/account/access (Cloudflare bot verification); account/settings still 403 code 326 'temporarily locked'. No follows made; logged as recommended. Owner must unlock @sutcliffcc via X's account-access flow. (Prior: 2026-12-09T23:40Z same lock.)",
- "calls_note": "Magpie share for UTC day 2026-12-11 (counter reset at 00:00Z, as prior sweeps did per UTC day): 03:26Z sweep 19 (1 list page, 4 roster OR searches, 1 next-page and 2 end_time reruns, 2 hydrates with 8 rechecks, 1 security, 2 discovery, 1 horizon, 5 deep reads) = 19 of 450. UTC day 2026-12-10 closed at 95. The X counter showed 988 of 1000 account reads left at 03:32Z."
+ "calls_note": "Magpie share for UTC day 2026-12-11: 52 before this run; 15:30Z sweep 13 (1 list page, 4 roster OR searches, 1 security, 2 discovery, 1 horizon, 1 hydrate with 8 rechecks, 3 deep reads) = 65 of 450."
 }
