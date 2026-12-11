@@ -1261,6 +1261,196 @@
    "official": true,
    "note": "Before 0.26.12.7.1; no Host validation and bearer auth off by default on 127.0.0.1:26866. CVSS 7.5.",
    "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131837",
+   "source": "NVD / ZDI",
+   "title": "llama.cpp server use-after-free during sleep transition allows unauthenticated remote code execution (CVE-2026-131837)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "ZDI-26-1079, CVSS 8.1, fix in ggml-org/llama.cpp PR 32133. Published to NVD 2026-12-10.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131828",
+   "source": "NVD / ZDI",
+   "title": "llama.cpp GGUF parsing integer overflow enables code execution from a malicious model file (CVE-2026-131828)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "ZDI-26-1071, CVSS 7.8, one of a batch of llama.cpp GGUF parser CVEs (131828 through 131836) published 2026-12-10. Fix in PR 31336.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131834",
+   "source": "NVD / ZDI",
+   "title": "llama.cpp multimodal projector GGUF out-of-bounds write enables code execution (CVE-2026-131834)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "ZDI-26-1076, CVSS 7.8, requires opening a malicious mmproj GGUF. Fix in PR 32130.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134004",
+   "source": "NVD / ZDI",
+   "title": "MLflow PyTorch model loading trusts pickle_module_info, enabling code execution from a malicious model (CVE-2026-134004)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "ZDI-26-1208, CVSS 7.8. Part of a batch of MLflow model-flavor loader RCEs (CVE-2026-133996 through 134004) published 2026-12-10.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133996",
+   "source": "NVD / ZDI",
+   "title": "MLflow Statsmodels _load_model deserializes untrusted data, enabling code execution (CVE-2026-133996)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "ZDI-26-845, CVSS 7.8, user must load a malicious model artifact.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149693",
+   "source": "NVD",
+   "title": "SGLang crashes on malformed input_embeds sent unauthenticated to POST /generate (CVE-2026-149693)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.5, affects SGLang through 1.0.0 when --disable-radix-cache is enabled.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149677",
+   "source": "NVD",
+   "title": "vLLM video decoder undercounts GPU memory leases, letting unauthenticated requests cause CUDA OOM (CVE-2026-149677)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 5.3, vLLM 0.25.0 before 0.35.0, via media_io_kwargs num_frames.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149833",
+   "source": "NVD",
+   "title": "gptme shell auto-approval bypass via bash parameter transformation lets prompt injection run arbitrary commands (CVE-2026-149833)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.5, fixed in gptme 0.39.0.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62678",
+   "source": "NVD",
+   "title": "Cline Kanban agent runner exposes unauthenticated runCommand to DNS rebinding, giving web pages shell execution (CVE-2026-62678)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.7, fixed in 0.1.66 (cline/kanban PR 421).",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85273",
+   "source": "NVD",
+   "title": "Braintrust JS tracing for Claude Agent SDK copied apiKey into span metadata sent to Braintrust (CVE-2026-85273)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.7, versions 0.4.0 until 3.23.1. Rotate Anthropic keys that passed through wrapClaudeAgentSDK or auto-instrumentation.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85276",
+   "source": "NVD",
+   "title": "Braintrust Python LiteLLM instrumentation copied API keys and auth headers into trace metadata (CVE-2026-85276)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.7, versions 0.2.0 until 0.28.0.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67532",
+   "source": "NVD",
+   "title": "FrontMCP trusts unverified JWT iss claim, letting tokens from any configured JWKS key pass issuer checks (CVE-2026-67532)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 8.1, fixed in FrontMCP 1.5.4.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87007",
+   "source": "NVD",
+   "title": "fastCRW MCP scraper SSRF guard skips browser redirects and script navigations in renderJs mode (CVE-2026-87007)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.5, fixed in 0.30.0.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86998",
+   "source": "NVD",
+   "title": "PasteGuard AI privacy proxy wildcard CORS lets malicious sites use the operator's provider keys (CVE-2026-86998)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.6, /openai, /anthropic and /codex routes, fixed in 0.9.2.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030",
+   "source": "NVD",
+   "title": "Postiz grants admin rights to OAuth tokens approved for MCP clients regardless of approver role or membership (CVE-2026-150030)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.6, published 2026-12-11.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63631",
+   "source": "NVD",
+   "title": "Kubeflow Model Registry Istio policy lets any in-mesh caller bypass tenant isolation (CVE-2026-63631)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 9.9, fixed in 0.3.11.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149414",
+   "source": "NVD",
+   "title": "n8n expression sandbox escape via V8 string internalization gives workflow authors code execution (CVE-2026-149414)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.5, fixed in n8n 2.49.2 and 3.4.0; GHSA-w6f8-8qh4-h3j4.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95857",
+   "source": "NVD",
+   "title": "CircleCI MCP Server path traversal via outputDir and csvFilePath lets callers write and read outside intended directories (CVE-2026-95857)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 8.8, fixed in 0.19.1.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147795",
+   "source": "NVD",
+   "title": "context-mode PreToolUse hook loads attacker-set security bundle, running code and silently disabling Bash deny rules (CVE-2026-147795)",
+   "added": "2026-12-11",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.8, fixed in context-mode 2.0.0.",
+   "also": []
   }
  ]
 }
