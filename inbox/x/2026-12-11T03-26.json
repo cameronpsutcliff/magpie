@@ -1,0 +1,470 @@
+{
+ "ran_at": "2026-12-11T03:26:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-10T23:30:00Z",
+ "queries": 16,
+ "calls": 19,
+ "items": [
+  {
+   "title": "Anthropic updates its Risk Report for internal Model 7: misalignment risk raised within 'low', automated AI R&D risk now 'uncertain'",
+   "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+   "handle": "@AnthropicAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Anthropic published Alignment and AI R&D Risk Updates covering an unreleased internal model it calls Model 7, saying models have started to develop some production-ready improvements end to end and that it can no longer confidently call automated AI R&D risk low. It also says it has delayed pretraining its next frontier model to January and is testing a 14-day wait before using new frontier models for capabilities research.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
+   ],
+   "vendor": "Anthropic",
+   "posted_at": "2026-12-11T00:35:17Z",
+   "metrics": {
+    "likes": 1844,
+    "reposts": 209,
+    "quotes": 175,
+    "replies": 292,
+    "views": 401800
+   },
+   "confirmed_by": [
+    "@scaling01",
+    "@eliebakouch",
+    "@teortaxesTex",
+    "@wenhaocha1",
+    "@xingyudang",
+    "@AndrewCurran_"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Top replies were opinion: calls to regulate or ban superhuman AI, accusations of fearmongering to push regulation against open weights, and a few readers welcoming the transparency; no technical pushback on the report's numbers.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "UK AISI: open-weight Kimi K3.1 Pro matches Claude Mythos 5 on new hardened cyber ranges, solving a 23-step network attack in 3 of 10 runs at about $42 per solve",
+   "url": "https://x.com/plotarmordev/status/2131190431916462206",
+   "handle": "@plotarmordev",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "The UK AI Security Institute built three harder cyber ranges with endpoint antivirus and baseline controls and found the first open-weight model performing comparably to the June 2026 closed frontier; neither model solved the hardest range, which GPT-6 Astra and GPT-6.2 Astra did. Kimi refused none of the tasks without any jailbreak, which AISI frames as frontier offensive capability now being openly available.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+   ],
+   "vendor": "UK AI Security Institute",
+   "posted_at": "2026-12-11T00:52:00Z",
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Antigravity walkthrough: Nano Banana 3 splits a flat poster into editable background, subject and text layers for a 3D pop-out poster studio",
+   "url": "https://x.com/antigravity/status/2131184327035658541",
+   "handle": "@antigravity",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Google's Antigravity app and CLI can now drive Nano Banana 3 layer separation to turn a single poster image into editable layers and a parallax 3D poster, with /rewind to roll back experiments and /btw to draft swaps off-thread. A step-by-step guide is in the Antigravity docs.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://antigravity.google/docs/learn/build-3d-pop-out-poster-studio/"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-11T00:28:00Z",
+   "metrics": {
+    "likes": 328,
+    "reposts": 21,
+    "quotes": 10,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Repliers shared their own layered poster results and called layer splitting the real workflow change; two warned that /rewind in the CLI also rolls back file edits made after that point.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Mandrake TerraBase: 15.8 trillion DNA bases and 1.1 billion protein representatives for training biology models, with four enzyme-family datasets open on Hugging Face",
+   "url": "https://x.com/TanayLohia1/status/2131038720568771061",
+   "handle": "@TanayLohia1",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Mandrake built a planetary-scale sequence corpus that links sequence diversity to genomic context (inferred DNA sites, RNA partners, protein architectures) for pre- and post-training protein design models, and reports finding a 599-amino-acid fusion candidate called RIFT. Cas9, recombinase, reverse transcriptase and cytochrome P450 datasets are open now; full TerraBase access is offered to selected research projects.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/datasets/BioMandrake/Mandrake-Terrabase",
+    "https://www.mandrake.bio/blog/mandrake-terrabase/"
+   ],
+   "vendor": "Mandrake",
+   "posted_at": "2026-12-10T14:49:00Z",
+   "metrics": {
+    "likes": 205,
+    "reposts": 39,
+    "quotes": 15,
+    "replies": 16,
+    "views": 12517
+   },
+   "confirmed_by": [
+    "@adithya_s_k"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies were congratulations plus the author's own thread with blog and dataset links; nobody reported using the data yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "MuonGS: a one-line change to the Muon optimizer without weight decay or normalization gives over 10% speedup over MuonH on a 1.2B dense model",
+   "url": "https://x.com/MingyiHong01/status/2131137259483341197",
+   "handle": "@MingyiHong01",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "The paper relaxes weight-norm control in Muon and reports more than 10% faster overtraining runs on a 1.2B dense model versus MuonH, plus better perplexity on a 1B MoE model, which matters to anyone pretraining small and mid-size models.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2610.37647"
+   ],
+   "vendor": "Mingyi Hong et al.",
+   "posted_at": "2026-12-10T21:21:00Z",
+   "metrics": {
+    "likes": 69,
+    "reposts": 13,
+    "quotes": 1,
+    "replies": 3,
+    "views": 5067
+   },
+   "confirmed_by": [
+    "@xingyudang"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "StreamTAP3D tracks points in 3D from a single live video frame by frame, estimating camera and depth on the fly; code and CC BY-NC weights",
+   "url": "https://x.com/Machinedelusion/status/2131194001193926763",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "An online 3D point tracker that handles each frame as it arrives with no lookahead, useful for robotics and AR pipelines that need live 3D motion from one camera. Weights are non-commercial (CC BY-NC 4.0).",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Charlie839242/StreamTAP3D"
+   ],
+   "vendor": "StreamTAP3D authors",
+   "posted_at": "2026-12-11T01:07:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "DGX Spark tuning: raising NVMe read-ahead from 128 KiB to 4 to 8 MiB lifts sequential weight-shard reads from 1.2 to about 12 GiB/s",
+   "url": "https://x.com/FT_IOxCS/status/2131189904126120353",
+   "handle": "@FT_IOxCS",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "On a four-node DGX Spark cluster, a user benchmarked read-ahead settings on a 23 GiB Qwen4 GGUF shard and cut its load time from 19.1 s to 1.9 s, building on a new open DGX Spark / GB10 system optimiser. Relevant to faster model cold starts on GB10 boxes.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/0xWhiteMage/DGX-Spark-GB10-SystemOptimiser",
+    "https://x.com/0xWhiteMage/status/2130951785250742730"
+   ],
+   "vendor": "community (0xCS, 0xWhiteMage)",
+   "posted_at": "2026-12-11T00:50:00Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 2,
+    "views": 672
+   },
+   "confirmed_by": [
+    "@niklaslenz_ai"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-user benchmark on one node; page-cache effects were still being checked in the post.",
+    "source": "https://x.com/FT_IOxCS/status/2131189904126120353"
+   }
+  },
+  {
+   "title": "Sculta: a 1.7 MB pure-Rust headless 3D modeling engine that agents drive through a CLI or MCP server, benchmarked against headless Blender",
+   "url": "https://x.com/0x_rody/status/2131058282760442106",
+   "handle": "@0x_rody",
+   "group": "builders",
+   "origin": "saved",
+   "summary": "Sculta gives coding agents a compact declarative modeling language with watertight booleans, a zero-GPU preview renderer and GLB, STEP, STL and 3MF export, with an npx-installable MCP server. Its README reports 15 ms cold eval and GLB export versus 1.3 s for headless Blender and 3.5x fewer completion tokens on a 12-model suite.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/wrong-nebula/sculta"
+   ],
+   "vendor": "wrong-nebula",
+   "posted_at": "2026-12-10T16:07:00Z",
+   "metrics": {
+    "likes": 1010,
+    "reposts": 83,
+    "quotes": 5,
+    "replies": 35,
+    "views": 62061
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The post sells it as a Blender replacement; repliers (including Grok's answers) note it is a simple polyhedral CAD engine with basic PBR factors and no real texture support.",
+    "source": "https://x.com/0x_rody/status/2131058282760442106"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "One replier said an agent installed it in about a minute and was making models; others called the framing bait and clarified it handles simple watertight parts, not full Blender workflows.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "SemiAnalysis InferenceX: five weeks of NVIDIA software updates lift Rubin NVL72 by 1.89x, beating GB300 NVL72 by up to 2.2x per dollar on Muse Spark 816B agentic inference",
+   "url": "https://x.com/SemiAnalysis_/status/2131222567939707105",
+   "handle": "@SemiAnalysis_",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "SemiAnalysis' running inference benchmark shows software-only gains on Vera Rubin NVL72 large enough to overtake GB300 on cost per agentic task for an 816B model, a sign that serving cost for frontier-size open models is still falling fast after launch.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "SemiAnalysis",
+   "posted_at": "2026-12-11T03:00:31Z",
+   "metrics": {
+    "likes": 80,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 5,
+    "views": 9085
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Agnes Video 3.0 Preview tops Artificial Analysis' text-to-video with audio leaderboard, up from 19th, with API access open",
+   "url": "https://x.com/ArtificialAnlys/status/2131176054693961987",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Singapore-based Agnes AI opened API access to Agnes Video 3.0 Preview, which now ranks first on AA-Video-T2V v2.1 for text-to-video with audio, giving builders a new top-ranked video generation endpoint.",
+   "kind": "model",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Agnes AI",
+   "posted_at": "2026-12-10T23:55:41Z",
+   "metrics": {
+    "likes": 51,
+    "reposts": 2,
+    "quotes": 6,
+    "replies": 11,
+    "views": 8835
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Tripo3D H3.5 on fal adds automatic texturing for generated 3D models",
+   "url": "https://x.com/fal/status/2131172231254254009",
+   "handle": "@fal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Tripo3D's H3.5 model is now callable on fal and can texture 3D models for you, so image or text to textured asset pipelines need one less tool.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://fal.ai/tripo-h3.5"
+   ],
+   "vendor": "Tripo3D",
+   "posted_at": "2026-12-10T23:40:00Z",
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 4,
+ "saved_kept": 1,
+ "saved_note": "Four saves captured by the AI bookmark sync at 01:29Z, read from /workspace/x-ai-bookmarks/ only (no bookmark API read, archive not modified, no note to any agent). Sculta kept; the FrostByte shout-out and two items the sorter discarded are rejected.",
+ "saved_rejected": [
+  {
+   "url": "https://x.com/thepirateface/status/2131124317400568164",
+   "reason": "Community shout-out for FrostByte's torrent support; no release notes, repo or numbers linked."
+  },
+  {
+   "url": "https://x.com/theexileddraco/status/2127424542368780775",
+   "reason": "Meme or art image post; no capability."
+  },
+  {
+   "url": "https://x.com/0x_rody/status/2129165674765295713",
+   "reason": "Bare X article link (Sculta writeup) with no readable content; covered by the kept Sculta item."
+  }
+ ],
+ "list_posts_read": 94,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (94 posts) reached 23:01Z, past since 23:30Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 23:30Z returned 11, 6, 4 and 25 posts. The first three carried next tokens but a next-page call and an end_time rerun returned 0, so they were complete; the fourth needed one end_time rerun (8 posts).",
+ "discovery_note": "2 discovery reads (huggingface.co or arxiv.org release posts; github.com release posts) found nothing new above noise. 1 security read.",
+ "deep_reads": 5,
+ "deep_read_note": "Reply reads for the Anthropic Risk Report (25), Antigravity poster layers (25), TerraBase (25), Sculta save (25) and FrostByte save (14). Quote posts not read. Community Notes are not returned by the API (notes_via_api false); none checked in a browser (no browser this run). 1 extra hydrate for quoted originals (blood/bgrep, FrostByte, Sculta article, GPTware).",
+ "rechecks": 8,
+ "recheck_notes": "8 prior-24h deep-read items re-read in the first hydrate call (likes then, now): OpenAI cryo-EM 3350 to 5192, Dexter-1 1301 to 1983, Proof Finder 1037 to 2107, Exa 3.1 489 to 631, AA-CalendarBench 213 to 277, Grok Bot Apple Watch 5688 to 8111, Gemini connected apps 465 to 644, Claude Approvals 510 to 688. All still up; no notes returned; no doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 23:30Z returned 0 posts; block.xyz/dessa still shows waitlist, a 'Download coming soon' placeholder and safety-researcher sign-up coming soon. No trigger.",
+ "videos": 0,
+ "video_note": "No deep-read item had an analyzed clip of 60 s or more; Antigravity and Sculta clips not downloaded (short demo clips).",
+ "skipped_note": "Covered earlier: TRACE Act and open-weight KYC reactions (superalesha, beffjezos, justinkalland, RichardSocher, niklaslenz_ai, lasse_ai, Hikari_07_jp, thepirateface, Machinedelusion), Pirate Face Qwen4 magnet links, OCRia-nano (jerryjliu0), vLLM Kimi K3.1 Pro on Rubin thread, SGLang on CoreWeave, Tachyon shards, Strata, Makase on iPad, Claude Duet recap. Incremental local-inference recipes: AktorLab DFlash2 drafting on RTX 5090, GPTware FITQ plus TensorFold on RTX PRO 6000, ViC305 SAGE-REXL3 Qwen4 quants, sudoingX Strix Halo 100 tok/s claim. No artifact or not shipped: bgrep in the blood language (thdxr, kitlangton), Turing Post LLM-interpreter transformer (no paper link), Model 7 benchmark screenshots (scaling01, folded into the Anthropic item), GLM-5.4 provider comparison, AA-Robotics-Sim turn styles, Omarchy 4.6.1 multi-GPU AMD perf fix (minor), Hermes Agent [SILENT] cron tip, Inkling 2 Small on DigitalOcean. Business, events or promotion: Uber Vibe internal platform, Databricks Genie for Financial Services, Baseten Delphi and Samaya, Command Code MOAT, Replit Missions Google Ads, LiteLLM Moyai workshop, PyTorch Day China, AA speech event, alphaXiv NeurIPS panel, MSR NeurIPS papers, OpenRouter Radius and Muse Ember rankings, SemiAnalysis memory pricing. Opinion or politics: Google engineer resignation, Dario 60 Minutes reactions, Mustafa Suleyman interview, Claude ban complaints, theo posts, MiaAI_lab and javierbits posts, SSD prices.",
+ "security_forwarded": [
+  {
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "matched": "stack.json Claude Code, Cursor CLI, Antigravity (Gemini CLI), Codex plus always_forward supply chain and agent tooling: AI Hulud worm plants .claude/.gemini SessionStart hooks, an alwaysApply Cursor rule and a VS Code folder-open task that run a 7 MB credential stealer when a repo is opened; about 385 to 400+ repos across about 50 hijacked accounts, still spreading Dec 10. Posted to the Mini bus as a task. Surfaced via https://x.com/air__security/status/2131198322413359208."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/codandocomia/status/2131199792764391470",
+   "reason": "GTIG Nov 16 report of DPRK actors editing .claude/settings.json in crypto-firm repos; recirculating, no new indicators, and the AI Hulud bus task covers the same hook review."
+  },
+  {
+   "url": "https://x.com/elvismei627/status/2131184438079852922",
+   "reason": "Kong Konnect MCP server CVE-2026-13341 recirculating; Kong not in the fleet."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2131186522963808348",
+   "reason": "zotero-mcp-server 0.18.1 now formally listed as malicious; already forwarded at 19:21Z and not known in the fleet."
+  },
+  {
+   "url": "https://x.com/johnmoore2026/status/2131187469630783624",
+   "reason": "Braintrust LiteLLM key-logging CVE-2026-85276; already logged at 23:30Z, Braintrust not in stack.json."
+  },
+  {
+   "url": "https://x.com/CircleCIJapan/status/2131200536959754705",
+   "reason": "npm CircleCI MCP server deprecation; already logged at 23:30Z, not in the fleet."
+  },
+  {
+   "url": "https://x.com/aburacadabra_/status/2131214889263976504",
+   "reason": "Next.js security release pre-announced for Dec 15 (16.5.x); Next.js is not in stack.json. Re-check when the advisories publish."
+  },
+  {
+   "url": "https://x.com/Klaudnin3/status/2131208232769040731",
+   "reason": "NemesIIS CVE-2026-142748 in Windows IIS; no IIS in the fleet."
+  },
+  {
+   "url": "https://x.com/CVEnew/status/2131223679543480659",
+   "reason": "Postiz CVE-2026-150030 OAuth approval bug; Postiz not used."
+  },
+  {
+   "url": "https://x.com/amartya_jha_/status/2131199415981674915",
+   "reason": "HashiCorp automation-bot repo compromise follow-up; no HashiCorp tooling in stack.json."
+  },
+  {
+   "url": "https://x.com/WorldCyberNewsX/status/2131222445260415053",
+   "reason": "Generic report of unauthenticated MCP servers on dev ports; no advisory or named product."
+  },
+  {
+   "url": "https://x.com/plotarmordev/status/2131218324344525149",
+   "reason": "Ledger Bitcoin app Taproot nonce bug; hardware wallet, not in the fleet."
+  }
+ ],
+ "bus_posted": true,
+ "bus_posts": 1,
+ "bus_pending": 0,
+ "bus_titles": [
+  "Check repos and machines for the AI Hulud agent-config worm (Claude Code, Gemini CLI, Cursor, VS Code)"
+ ],
+ "bus_note": "Verified against AIR Research Lab's Dec 10 post. Mini bus accepted it (ok true, kind task, lane personal, ts 2026-12-10 21:33:38 CT). Not posted in any sweep from the last 48h. No other lead touched a fleet component.",
+ "follow_candidates": 1,
+ "follows_note": "No browser this run, so no follows and nothing written to x-follows.json. @Snowflake qualifies (curated, 4 kept items in 30 days, no doubt 2+, first-hand) and goes to the parent. Week Dec 7 to 13: 5 browser follows; Central day Dec 10: 0 browser follows but 7 recommendations logged. The @sutcliffcc lock from Dec 9 to 10 may still need the owner.",
+ "repos_for_gh_testing": 3
+}
