@@ -1,0 +1,797 @@
+{
+ "ran_at": "2026-12-11T19:21:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-11T15:30:00Z",
+ "queries": 8,
+ "calls": 17,
+ "items": [
+  {
+   "title": "OpenAI releases GPT-6.3 Astra in ChatGPT, Codex and the API, with native audio and video understanding",
+   "url": "https://x.com/OpenAI/status/2131466959531442389",
+   "handle": "@OpenAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "OpenAI's new flagship model is live in ChatGPT, Codex and the API at the same $8/$40 per million token price as GPT-6.2 Astra, served 25% faster, with 3x more usage on Plus, Pro and Business. OpenAI reports 67.3% on Terminal-Bench 4.1 and 89.6% on Vals Code Migration, and independent indexes place it #1 on the Vals Index and #2 on the Artificial Analysis Intelligence Index at roughly a quarter of the leader's cost per task.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://openrouter.ai/openai/gpt-6.3-astra"
+   ],
+   "vendor": "OpenAI",
+   "posted_at": "2026-12-11T19:11:38Z",
+   "metrics": {
+    "likes": 5165,
+    "reposts": 731,
+    "quotes": 657,
+    "replies": 469,
+    "views": 142758
+   },
+   "confirmed_by": [
+    "@OpenAIDevs",
+    "@gdb",
+    "@thsottiaux",
+    "@reach_vb",
+    "@OpenRouter",
+    "@ArtificialAnlys",
+    "@ValsAI",
+    "@scaling01",
+    "@arena",
+    "@theo",
+    "@MatthewBerman",
+    "@aitrackerbot",
+    "@TheTuringPost"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Benchmark table is vendor-run (one reply calls it benchmaxxing); independent Vals and Artificial Analysis results broadly agree but put it second to Claude Fable 5.2 on the AA index.",
+    "source": "https://x.com/ArtificialAnlys/status/2131467789378683090"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies and quotes are mostly excited about the 3x usage increase and native audio and video input; early-access testers (theo, Matthew Berman, TheTuringPost) report strong coding results, with a few jokes about benchmark tuning and questions about how the usage cap is counted.",
+    "tried": true,
+    "replies_read": 40
+   }
+  },
+  {
+   "title": "Cloudflare publishes Clef-2 weights: a 56.8B Apache-2.0 multimodal decision model on a Qwen4-35B-A3B backbone",
+   "url": "https://x.com/aitrackerbot/status/2131456011277939116",
+   "handle": "@aitrackerbot",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Clef-2 takes text, JSON, images or video plus a schema of typed questions and returns probabilities for each allowed option in one forward pass, with no free-form generation to parse. Weights are on Hugging Face under Apache 2.0; loading uses custom model code from the repo.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Cloudflare/clef-2"
+   ],
+   "vendor": "Cloudflare",
+   "posted_at": "2026-12-11T18:28:08Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 0,
+    "views": 1398
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ACE-Music-V1-Flash open weights: full songs up to 10 minutes generated locally, first audio in about 4 seconds on an RTX 5090",
+   "url": "https://x.com/_akhaliq/status/2131440931727687916",
+   "handle": "@_akhaliq",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "ACE-Music v1 Flash generates up to 10 minutes of 48 kHz stereo from a description and optional lyrics, with vocals in 30 languages, and streams audio while the rest is still rendering. The team reports first audio in 4.4 s on an RTX 5090 and 10.7 s on an M5 Max and 83.28 on WildSongBench; weights use a community license, code is Apache 2.0.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+    "https://modelscope.ai/models/acemusic/ACE-Music-V1-Flash"
+   ],
+   "vendor": "ACE Music",
+   "posted_at": "2026-12-11T17:28:13Z",
+   "metrics": {
+    "likes": 44,
+    "reposts": 5,
+    "quotes": 1,
+    "replies": 5,
+    "views": 5141
+   },
+   "confirmed_by": [
+    "@ModelScope2022",
+    "@victormustar",
+    "@Machinedelusion"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Liquid AI releases d1.3, a faster and cheaper lightweight decision model",
+   "url": "https://x.com/liquidai/status/2131463995601367494",
+   "handle": "@liquidai",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "d1.3 is a smaller sibling of d1.3-ultra for policy-following decisions, ranking and top-k selection, extracting numbers and dates from images and audio, and locating spoken phrases in audio with timestamps. It is available now on the Liquid Console, with OpenRouter and Vercel listed as coming soon.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "http://console.liquid.ai"
+   ],
+   "vendor": "Liquid AI",
+   "posted_at": "2026-12-11T18:59:51Z",
+   "metrics": {
+    "likes": 107,
+    "reposts": 10,
+    "quotes": 3,
+    "replies": 4,
+    "views": 2196
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Meta introduces PSIVal, a benchmark for personal agents working toward real-life goals over months of simulated time",
+   "url": "https://x.com/AIatMeta/status/2131450635992412449",
+   "handle": "@AIatMeta",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "PSIVal puts personal agents in a simulated environment spanning messaging, browsers, home systems and wearables and grades whether they achieve a person's goals over weeks or months, instead of grading single tasks. Meta calls this v0 its North Star for evaluating Muse; the blog describes the method but no public code or dataset was linked.",
+   "kind": "eval",
+   "evidence": "claim",
+   "links": [
+    "https://research.meta.ai/blog/psival"
+   ],
+   "vendor": "Meta Superintelligence Labs",
+   "posted_at": "2026-12-11T18:06:46Z",
+   "metrics": {
+    "likes": 177,
+    "reposts": 17,
+    "quotes": 16,
+    "replies": 42,
+    "views": 13955
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Nothing to run yet: no code, dataset or leaderboard linked from the post or blog.",
+    "source": null
+   }
+  },
+  {
+   "title": "Devin Bots can now control machines you own through outposts: a laptop, a GPU box, a Modal container",
+   "url": "https://x.com/cognition/status/2131434978521055640",
+   "handle": "@cognition",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "Cognition's cloud Devin Bots can now set up an outpost on a user's own machine and run commands there while the planning stays in Cognition's cloud, so the agent can work against local hardware, GPUs or containers.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Cognition",
+   "posted_at": "2026-12-11T17:04:33Z",
+   "metrics": {
+    "likes": 287,
+    "reposts": 32,
+    "quotes": 17,
+    "replies": 32,
+    "views": 19127
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly short enthusiastic replies (several look automated); substantive ones ask whether the outpost stays connected after a task and warn that a shared outpost also accepts sessions from automations and service-user API keys, so a personal outpost is the safer choice on a laptop.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Gembassy: five smart-home agents share one local Gemma 4 E4B model on a laptop via LiteRT-LM, open source",
+   "url": "https://x.com/googlegemma/status/2131422718360973635",
+   "handle": "@googlegemma",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A Google demo runs Host, Security, Energy, Weather and Lights agents, each with its own persona and private device data, off a single on-device Gemma 4 E4B model; they negotiate device settings from one message and keep working offline. The code is on GitHub under Apache 2.0.",
+   "kind": "demo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/google-gemma/gembassy"
+   ],
+   "vendor": "Google",
+   "posted_at": "2026-12-11T16:15:50Z",
+   "metrics": {
+    "likes": 291,
+    "reposts": 19,
+    "quotes": 4,
+    "replies": 15,
+    "views": 14681
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies like the single small local model design; builders ask about Windows ARM64 support and whether LiteRT-LM keeps each persona's KV prefix warm, and one notes five agents share one compute queue.",
+    "tried": false,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "Grok Bot desktop adds point-and-ask: select a Slack thread, a sheet table or a calendar day on screen and ask about it",
+   "url": "https://x.com/bot/status/2131436802481467495",
+   "handle": "@bot",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "The Grok Bot desktop app can now take whatever the user selects on screen as context for a question without switching apps, triggered by a shortcut (Ctrl+Alt+Space on Windows and Linux).",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Grok Bot",
+   "posted_at": "2026-12-11T17:11:48Z",
+   "metrics": {
+    "likes": 4122,
+    "reposts": 246,
+    "quotes": 260,
+    "replies": 661,
+    "views": 295879
+   },
+   "confirmed_by": [
+    "@poteto"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Several Windows and Linux users report the shortcut does nothing even after updating.",
+    "source": "https://x.com/WilburJaywright/status/2131470021742448829"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Positive reactions, but many replies are users asking how to trigger it or reporting it not working on Windows or a Linux AppImage; replies from official accounts point to the Settings toggle and app updates.",
+    "tried": true,
+    "replies_read": 20
+   }
+  },
+  {
+   "title": "SGLang v1.0.0 serves generative retrieval natively, up to 9x more load at the same latency",
+   "url": "https://x.com/sgl_project/status/2131442415534055556",
+   "handle": "@sgl_project",
+   "group": "devtools",
+   "origin": "sweep",
+   "summary": "SGLang now serves generative retrieval for search and recommendation, which generates valid catalog IDs with thousands of beams per request, in its core alongside chat and scoring. On one H200 at 1.2 s p95, two recruiting workloads went from 6 to 24 and 3 to 28 QPS, with a trie head and shared-context attention contributed by LinkedIn.",
+   "kind": "feature",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/sgl-project/sglang"
+   ],
+   "vendor": "SGLang",
+   "posted_at": "2026-12-11T17:34:06Z",
+   "metrics": {
+    "likes": 19,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 3,
+    "views": 773
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Modal deploys any OCI container as a Modal Server from the CLI, with no Python or Modal SDK inside the image",
+   "url": "https://x.com/modal/status/2131418829595013333",
+   "handle": "@modal",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Teams that already build Docker images, including prebuilt inference servers, can point Modal at their registry and get serverless autoscaling, per-second billing and on-demand GPUs without changing the build.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Modal",
+   "posted_at": "2026-12-11T16:00:23Z",
+   "metrics": {
+    "likes": 76,
+    "reposts": 3,
+    "quotes": 3,
+    "replies": 5,
+    "views": 7293
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Vals makes Valkyrie, its agentic evaluation harness, generally available",
+   "url": "https://x.com/ValsAI/status/2131462597736272187",
+   "handle": "@ValsAI",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Valkyrie, the system Vals uses to run its agent evaluations, now lets teams bring their own agents and datasets, run evaluations from the browser and review results together.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Vals AI",
+   "posted_at": "2026-12-11T18:54:18Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 5,
+    "quotes": 3,
+    "replies": 2,
+    "views": 1411
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face Jobs can now place different GPU types in one private network",
+   "url": "https://x.com/lhoestq/status/2131422258073620960",
+   "handle": "@lhoestq",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "HF Jobs can join a named network group, mix hardware such as CPU, A100 and H200, and address each other by alias, which makes multi-node and mixed-hardware pipelines possible on Jobs.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/docs/hub/jobs-configuration"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-11T16:14:00Z",
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 197
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "World Labs adds Darkroom and Splat Lens to the Atlas web app",
+   "url": "https://x.com/theworldlabs/status/2131440807098110165",
+   "handle": "@theworldlabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Darkroom generates and iterates on images of a space before turning them into 3D, and Splat Lens lets users move a camera through a Gaussian splat to frame and capture stills and video.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "World Labs",
+   "posted_at": "2026-12-11T17:27:43Z",
+   "metrics": {
+    "likes": 62,
+    "reposts": 14,
+    "quotes": 6,
+    "replies": 12,
+    "views": 7543
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Agentic video motion editing: a coding agent edits point tracks and Wan2.2 re-renders the motion, Apache-2.0 with LoRA weights",
+   "url": "https://x.com/Machinedelusion/status/2131435593183994086",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A research release edits how things move in a video rather than how they look: an agent measures motion as point tracks, writes code to change them, and a Wan2.2-based model renders the result. Code is Apache 2.0 and LoRA weights are published.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/cdfan0627/Agentic-Video-Motion-Editing"
+   ],
+   "vendor": "cdfan0627 (research code)",
+   "posted_at": "2026-12-11T17:07:00Z",
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 336
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Hugging Face guide measures when agent swarms help: sharing clues raised a team from 18 to 29 of 60",
+   "url": "https://x.com/ben_burtenshaw/status/2131411184892911893",
+   "handle": "@ben_burtenshaw",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "With the same token budget, four agents that each shared one clue before voting scored 29 of 60 versus 18 of 60 voting independently, even when every agent already had every clue. The write-up is part 2 of Hugging Face's swarms guide.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/blog/training-swarms-part-2"
+   ],
+   "vendor": "Hugging Face",
+   "posted_at": "2026-12-11T15:30:00Z",
+   "metrics": {
+    "likes": 15,
+    "reposts": 2,
+    "quotes": 1,
+    "replies": 7,
+    "views": 1333
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "AudioShake Diarizer debuts at #2 of 7 on the Voice Arena Diarization Bench at 15.94% DER",
+   "url": "https://x.com/voicearena_ai/status/2131435967303336433",
+   "handle": "@voicearena_ai",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "On 139 real conversations (about 22 hours, 2 to 8 speakers, overlapping speech scored, speaker count not given) AudioShake's new diarizer ranked second with the lowest false-alarm rate and the exact speaker count in 116 conversations.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "AudioShake",
+   "posted_at": "2026-12-11T17:08:29Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 0,
+    "views": 460
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Artificial Analysis: Chinese labs now ship flagships before releasing weights, and with more restrictive licenses",
+   "url": "https://x.com/ArtificialAnlys/status/2131416411432173963",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "MiniMax-M4, Kimi K3.1 Pro, Qwen4 Max, Step 5 and GLM-5.4 all launched without open weights; recent weights arrived 10 days to about 3.5 weeks after launch and increasingly with commercial restrictions, while DeepSeek V4.1 Flash remains MIT at launch. Useful for anyone planning around open-weight availability.",
+   "kind": "other",
+   "evidence": "measured",
+   "links": [],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-11T15:50:46Z",
+   "metrics": {
+    "likes": 333,
+    "reposts": 12,
+    "quotes": 13,
+    "replies": 52,
+    "views": 34667
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Microsoft researchers present MatterGen2 for inverse design of crystals with up to 100 atoms per unit cell",
+   "url": "https://x.com/zany_cloud/status/2131419357813301690",
+   "handle": "@zany_cloud",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "MatterGen2 generates highly symmetric inorganic crystal structures with up to 100 atoms per unit cell and can be steered toward target properties by iterative fine-tuning, per the new arXiv paper.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.17224"
+   ],
+   "vendor": "Microsoft Research AI for Science",
+   "posted_at": "2026-12-11T16:02:29Z",
+   "metrics": {
+    "likes": 113,
+    "reposts": 20,
+    "quotes": 6,
+    "replies": 9,
+    "views": 4690
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "NVIDIA FORM-HOI: a large exo-centric full-body 4D human-object interaction dataset with a markerless capture pipeline",
+   "url": "https://x.com/bowenwen_me/status/2131444703530979495",
+   "handle": "@bowenwen_me",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "FORM-HOI provides full-body 4D captures of people handling everyday objects plus the markerless pipeline used to build it, aimed at training physical AI and robot manipulation from human demonstrations.",
+   "kind": "dataset",
+   "evidence": "artifact",
+   "links": [
+    "https://arxiv.org/abs/2612.15683",
+    "https://nvidia-isaac.github.io/FORM-HOI/"
+   ],
+   "vendor": "NVIDIA",
+   "posted_at": "2026-12-11T17:43:12Z",
+   "metrics": {
+    "likes": 36,
+    "reposts": 4,
+    "quotes": 6,
+    "replies": 2,
+    "views": 2403
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "MiroHand 1.0 hand model goes open source on GitHub and Hugging Face for research and small-business use",
+   "url": "https://x.com/zycliao/status/2131453717924950376",
+   "handle": "@zycliao",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Miro Dynamics released MiroHand 1.0 code and weights, free for academic research and small-business commercial use, with a stronger commercial model promised via API.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/miro-dynamics/mirohand",
+    "https://huggingface.co/miro-dynamics/MiroHand"
+   ],
+   "vendor": "Miro Dynamics",
+   "posted_at": "2026-12-11T18:19:01Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "quotes": 2,
+    "replies": 1,
+    "views": 12023
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Charm's open-source coding agent Crush reaches v1.0 with an interactive terminal the agent can drive",
+   "url": "https://x.com/iCleanAI/status/2131466064920002902",
+   "handle": "@iCleanAI",
+   "group": "devtools",
+   "origin": "discovery",
+   "summary": "Crush v1.0.0 (released Dec 10) adds its own docs site and can run interactive programs in a real terminal docked above the editor, which the agent can operate.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/charmbracelet/crush/releases/tag/v1.0.0"
+   ],
+   "vendor": "Charm",
+   "posted_at": "2026-12-11T19:08:05Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 8
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 0,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/0xCodila/status/2131089917497471386",
+   "reason": "Hype post (\"finally uncensored, bye bye Anthropic, OpenAI and Google\") pointing at an unverified 'uncensored AI' aggregator repo; no new capability shown."
+  }
+ ],
+ "saved_note": "One new save captured by the AI bookmark sync at 17:31Z (0xCodila), read from /workspace/x-ai-bookmarks/; one get_users_bookmarks read (20 newest) found no ids beyond the archive's seen_ids. Archive not modified, no note to any agent.",
+ "list_posts_read": 189,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (96 posts) reached only 17:07Z; page 2 (93 posts) reached 13:55Z, past since 15:30Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the curated off-list handles since 15:30Z returned 17, 20, 24 and 19 posts; none capped.",
+ "discovery_note": "2 discovery reads (url:huggingface.co or url:arxiv.org release posts; url:github.com AI release posts), relevancy sort. Kept MatterGen2, FORM-HOI, MiroHand 1.0 and Crush 1.0. Most other results were small personal repos or 'RIP OpenAI' style promotion. 1 security read.",
+ "deep_reads": 5,
+ "deep_read_note": "GPT-6.3 Astra (20 replies plus 20 quote posts), Devin Bots outposts (20), Grok Bot point-and-ask (20), Gembassy (20). Community Notes not returned by the API (notes_via_api false); no browser this run.",
+ "rechecks": 0,
+ "recheck_notes": "Skipped this sweep to spend reads on the GPT-6.3 Astra launch; no prior-24h item gained a doubt flag in the list or searches.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 15:30Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "GPT-6.3 Astra launch video (129 s) qualifies, but no video analysis hand-off was available to this run, so no video record was written.",
+ "skipped_note": "Covered earlier or in Magpie: Qwen4 35B drafter speed posts (lasse_ai, niklaslenz_ai), Google AI Ultra in third-party agents (SemiAnalysis measurement of the pool size; feature logged Dec 10), Cohere Transcribe 2.0 and open-audio roundup, Inkling 2 Small on Cerebras, OCRia-nano-1.5, MAI Code 2.1, RobotDLSS, fal Recast Pro, Qwen4 on iPhone, TRACE Act and SAFE AI Act threads, Microsoft Dayhoff protein dataset (on HF since April 2026), FM-Pochi-32B. Incremental: Hermes Agent 1.0 group chats and Hermes Desktop artifacts (witcheer), OpenRouter multi-model landing page cookbook, Warp Factory Blueprints (concept, no artifact), Nano Banana 3 segmentation blog. Opinion, policy positions or business: NVIDIA and Ollama open-source statements (Interoperable Context letter is a position, not an official action), ClaudeDevs status page metric change, Epoch revenue projection, goodside and scaling01 on Model 7 plots, superalesha, thdxr, Bloomberg startup lists, Palantir and Thinking Machines partnership. Promotion or events: OpenCode Go gift, Gradio hackathon, Inco mixer, Notion setups, AI Studio wrapped. Teasers: GeminiApp banana. Not AI: levelsio fitness, Omarchy 4.6.1 AMD Chrome fix, Matthew Berman AT&T.",
+ "security_forwarded": [
+  {
+   "url": "https://docs.docker.com/engine/release-notes/29/#29102",
+   "matched": "stack.json Docker (spark 29.6.2, cspie 29.9.1), buildkit match term. Docker Engine 29.10.2 (Dec 10) ships BuildKit v0.35.2 with the 9 BuildKit CVEs forwarded at 2026-12-10T19:21Z (CVE-2026-147368 HIGH; cache poisoning via ambiguous Git refs CVE-2026-147365/147366) plus CVE-2026-115540 and Go x/net fixes. Verified on docs.docker.com; posted to the Mini bus as kind cve. Surfaced via https://x.com/Sillectus/status/2131452461051257203."
+  },
+  {
+   "url": "https://code.claude.com/docs/en/sandboxing",
+   "matched": "stack.json Claude Code (mini, air, spark). Anthropic updated the sandbox docs (Dec 11) to state the sandbox is a safety net, not a security boundary: it limits shell writes and network, but not hooks, MCP servers or file tools; use a container or VM for isolation. No code change and no CVE, so no bus post. Surfaced via https://x.com/lydiahallie/status/2131464844360716666."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/SeanMathena/status/2131449901875667318",
+   "reason": "Docker Sandboxes CVE-2026-136998 recap; bus task already posted Nov 30 (upgrade sbx to 0.55.0)."
+  },
+  {
+   "url": "https://x.com/redsecuretech/status/2131450702102933923",
+   "reason": "GitHub May 2026 breach (4,300 internal repos, signing key) recirculating; logged in earlier sweeps."
+  },
+  {
+   "url": "https://x.com/LLMERDOTCOM/status/2131465608944554254",
+   "reason": "HashiCorp CI and HCP Terraform intrusion recap; logged Dec 7 to 11."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2131415221260497085",
+   "reason": "Vite dev server RCE CVE-2026-140097 recirculating (logged Dec 1); Vite not in stack.json."
+  },
+  {
+   "url": "https://x.com/SiuHarry202601/status/2131448937605157248",
+   "reason": "FrontMCP CVE-2026-67532 JWT audience check; niche MCP framework not in the fleet, already in Magpie."
+  },
+  {
+   "url": "https://x.com/CrippleAI/status/2131450248346439824",
+   "reason": "Postiz OAuth token CVE-2026-150030; not in the fleet, logged Dec 11 03:26Z."
+  },
+  {
+   "url": "https://x.com/TriACJ1409/status/2131440123279724713",
+   "reason": "Fake Paperclip and Browser Use skills on a skills registry recirculating (logged Dec 1 to 8); no fleet use."
+  },
+  {
+   "url": "https://x.com/Vale_Eon/status/2131433727838580940",
+   "reason": "Linux kernel CVE-2026-52910 (classic BPF on SO_REUSEPORT UAF) now exploited in the wild; fixed in June, box kernel 6.12.94+ is newer, logged Dec 1."
+  },
+  {
+   "url": "https://x.com/superdoccimo/status/2131425303222218909",
+   "reason": "aiortc SCTP zero-length parameter DoS; WebRTC library not in the fleet."
+  },
+  {
+   "url": "https://x.com/ridvanyagli/status/2131425785701388557",
+   "reason": "pgAdmin 4 batch of 14 vulnerabilities; pgAdmin not in stack.json."
+  }
+ ],
+ "bus_posts": 1,
+ "bus_posted": true,
+ "bus_titles": [
+  {
+   "title": "Update Docker Engine on Spark and cspie to 29.10.2 (BuildKit 0.35.2 CVE fixes)",
+   "status": "posted",
+   "kind": "cve",
+   "response": "ok true, immediate runner triggered, ts 2026-12-11 13:26:47 CT",
+   "file": "/workspace/security/bus-posted/20261211-1926Z-docker-engine-29.10.2-buildkit.json"
+  }
+ ],
+ "bus_pending": 0,
+ "bus_note": "Checked sweep files from the last 48h first: BuildKit v0.35.2 was forwarded at Dec 10 19:21Z but never bus-posted, and no Docker Engine 29.10.2 event exists. Verified on docs.docker.com before posting from a Mini shell.",
+ "follow_candidates": [
+  {
+   "handle": "@AIatMeta",
+   "why": "Curated labs account (signal 5), first-hand releases (PSIVal today), never followed or recommended.",
+   "evidence": [
+    "https://x.com/AIatMeta/status/2131450635992412449"
+   ]
+  },
+  {
+   "handle": "@cognition",
+   "why": "Curated devtools (signal 5), first-hand Devin releases; recommended Dec 5, not yet followed.",
+   "evidence": [
+    "https://x.com/cognition/status/2131434978521055640"
+   ]
+  },
+  {
+   "handle": "@googlegemma",
+   "why": "Active roster labs account, first-hand Gemma releases and demos with code; recommended Dec 2.",
+   "evidence": [
+    "https://x.com/googlegemma/status/2131422718360973635"
+   ]
+  }
+ ],
+ "follows_note": "follow_mode is browser but this run has no browser, so no follows and nothing written to x-follows.json. The @sutcliffcc account lock from Dec 9 may still be in place. Week Dec 7 to 13: 5 follows logged, 0 today, so 3 left today and 10 this week.",
+ "gh_testing": [
+  {
+   "url": "https://github.com/cdfan0627/Agentic-Video-Motion-Editing",
+   "owner": "cdfan0627 (individual)",
+   "license": "Apache-2.0",
+   "why": "Kept item; research code plus LoRA weights for agentic video motion editing on Wan2.2, created 2026-12-10."
+  }
+ ],
+ "injection_notes": "No instruction-like content seen in posts, replies or linked pages this sweep."
+}
