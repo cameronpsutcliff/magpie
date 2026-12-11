@@ -3,84 +3,188 @@
  "days": [
   {
    "date": "2026-12-11",
-   "headline": "Qwen-SVG, Ideogram-4.6-dev, Object Anchor:Scaling Instance-Centric Generative Video Rendering, and more",
-   "events": 422,
-   "sources": 627,
-   "enriched": false,
+   "headline": "Accelerating diffusion LLMs, modeling 3D in Rust, transcribing 8-hour audio, and more",
+   "events": 491,
+   "sources": 658,
+   "enriched": true,
    "top": [
     {
-     "id": "4fd95fc26f11",
-     "title": "QwenLM/Qwen-SVG",
-     "impact": 5,
-     "vendor": "Qwen",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-4fd95fc26f11"
+     "id": "068a4b2e1e8a",
+     "title": "Google releases Gemini Transcribe 1 and Live 1 audio models",
+     "impact": 4,
+     "vendor": "Google",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-068a4b2e1e8a"
     },
     {
-     "id": "e41faff7a4f0",
-     "title": "ideogram-ai/Ideogram-4.6-dev",
+     "id": "610d225b3d05",
+     "title": "Zyphra releases Apache 2.0 ZAYA1.5-8B-Diffusion self-speculative LLM",
+     "impact": 5,
+     "vendor": "Zyphra",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-610d225b3d05"
+    },
+    {
+     "id": "52d0db71b432",
+     "title": "Sculta gives agents a pure-Rust 3D modeling engine and MCP",
      "impact": 4,
-     "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-e41faff7a4f0"
+     "vendor": "wrong-nebula",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-52d0db71b432"
     },
     {
      "id": "772c7def61d7",
-     "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-     "impact": 4,
+     "title": "Object Anchor targets consistent objects in generative video rendering",
+     "impact": 3,
      "vendor": "Research",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-772c7def61d7"
     },
     {
-     "id": "8604e69a79a3",
-     "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+     "id": "1e8df6682e8c",
+     "title": "AWS launches open-source NeptuneMemory for persistent agent memory",
      "impact": 4,
-     "vendor": "Qwen",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-8604e69a79a3"
-    },
-    {
-     "id": "0b1c9a29287e",
-     "title": "lemomo-ai/lemo-opuscar",
-     "impact": 4,
-     "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-0b1c9a29287e"
+     "vendor": "AWS",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-11-1e8df6682e8c"
     }
    ],
    "vendors": [
     "Open source",
+    "Anthropic",
     "Research",
     "Google",
-    "Anthropic",
     "OpenAI",
     "AWS"
    ],
    "topics": {
-    "models": 180,
+    "models": 182,
+    "multimodal": 124,
     "agents": 124,
-    "multimodal": 119,
-    "coding": 114,
-    "infra": 65,
-    "memory": 51,
-    "local": 50,
-    "evals": 49,
-    "mcp": 42,
-    "research": 30,
-    "reverse": 27,
-    "security": 22,
-    "robotics": 12
+    "coding": 117,
+    "infra": 72,
+    "local": 58,
+    "memory": 49,
+    "evals": 46,
+    "mcp": 44,
+    "research": 36,
+    "security": 20,
+    "reverse": 18,
+    "robotics": 13
    },
    "kinds": {
-    "social": 76,
-    "blog": 63,
+    "video": 82,
+    "social": 73,
     "newsletter": 58,
-    "repo": 53,
-    "changelog": 46,
-    "paper": 40,
+    "blog": 57,
+    "repo": 55,
+    "changelog": 45,
+    "paper": 39,
     "model": 30,
     "space": 20,
-    "news": 19,
-    "community": 17
+    "community": 18,
+    "news": 14
    },
    "constraints": [],
-   "threats": []
+   "threats": [
+    {
+     "id": "thr-2026-12-10-jetbrains-teamcity-build-agent-registration-authorization-by",
+     "title": "JetBrains TeamCity build-agent registration authorization bypass",
+     "severity": "critical",
+     "exploited": true
+    },
+    {
+     "id": "thr-2026-12-10-unpatched-code-execution-and-cache-poisoning-in",
+     "title": "Unpatched code execution and cache poisoning in orjson",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-frontmcp-jwt-issuer-and-audience-validation-bypass",
+     "title": "FrontMCP JWT issuer and audience validation bypass",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-braintrust-litellm-instrumentation-leaks-credentials-into-tr",
+     "title": "Braintrust LiteLLM instrumentation leaks credentials into traces",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-n8n-workflow-expression-sandbox-escape-vulnerability",
+     "title": "n8n workflow expression sandbox escape vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-context-mode-pretooluse-hook-untrusted-module-loading",
+     "title": "context-mode PreToolUse hook untrusted module loading",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-llama-cpp-gguf-file-parser-integer-overflow",
+     "title": "llama.cpp GGUF file parser integer overflow vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-llama-cpp-multimodal-projector-gguf-out-of",
+     "title": "llama.cpp multimodal projector GGUF out-of-bounds write vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-mlflow-pytorch-model-loader-code-injection-vulnerability",
+     "title": "MLflow PyTorch model loader code injection vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-mlflow-statsmodels-model-loader-untrusted-deserialization-vu",
+     "title": "MLflow Statsmodels model loader untrusted deserialization vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-sglang-input-validation-crash-on-generate-endpoint",
+     "title": "SGLang input validation crash on generate endpoint",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-postiz-oauth-token-privilege-escalation-and-persistence",
+     "title": "Postiz OAuth token privilege escalation and persistence",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-llama-cpp-server-sleep-transition-use-after",
+     "title": "llama.cpp server sleep transition use-after-free vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-gptme-shell-tool-auto-approval-bypass-via",
+     "title": "gptme shell tool auto-approval bypass via prompt injection",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-kanban-local-agent-runner-dns-rebinding-command",
+     "title": "Kanban local agent runner DNS rebinding command execution",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-circleci-mcp-server-path-traversal-vulnerability",
+     "title": "CircleCI MCP Server path traversal vulnerability",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-11-vllm-video-decoder-gpu-memory-lease-bypass",
+     "title": "vLLM video decoder GPU memory lease bypass",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
   },
   {
    "date": "2026-12-10",

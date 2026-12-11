@@ -17,11 +17,11 @@
    "key": "policy:inbox:url:claude.com/changelog/cyber-safeguards-cryptanalysis",
    "headline": "Anthropic Usage Policy bars cryptanalysis work for all Claude customers",
    "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography",
-   "harder": "All Claude customers, including Cyber Verification Program members, can no longer use Claude Opus 5.5, Fable 5.2, or Mythos 5.2 to develop methods to break widely used cryptography, and safeguards may also block overlapping math and new cryptography design.",
+   "harder": "All Claude customers, including Cyber Verification Program members, cannot use Claude Opus 5.5, Fable 5.2, or Mythos 5.2 to develop methods that break widely used cryptography, and overlapping math or new cryptography design may trigger false positives.",
    "quote": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
-   "who": "All Claude customers, including Cyber Verification Program members and math researchers",
-   "why": "Teams using Claude Opus 5.5, Fable 5.2, or Mythos 5.2 for security research, new cryptography design, number theory, or computational complexity theory face policy blocks and false positives with no Cyber Verification Program exemption.",
-   "limits": "False-positive boundaries for permitted math and cryptography work are still being refined",
+   "who": "All Claude customers and cryptography or math researchers",
+   "why": "Security teams and researchers relying on Claude for cryptographic evaluation, new cipher design, or number theory may face blocked prompts even inside the Cyber Verification Program.",
+   "limits": "False-positive boundaries for non-violative math and cryptography design remain under refinement",
    "status": "in_force",
    "instrument": "company_notice",
    "layers": [
@@ -37,20 +37,19 @@
    "ripples": [
     {
      "topic": "security",
-     "effect": "Blocks offensive cryptanalysis workflows on Claude even for vetted researchers."
+     "effect": "Offensive cryptanalysis workflows and post-quantum attack research lose Claude access."
     },
     {
      "topic": "research",
-     "effect": "False positives may interrupt number theory, complexity theory, and cryptography design."
+     "effect": "Number theory, complexity theory, and new cryptography design risk false-positive blocks."
     }
    ],
    "hats": {
-    "architect": "Plan fallback models or local workflows if pipelines involve cryptography design, number theory, or computational complexity research.",
-    "quality": "Expect false positives on permitted cryptography code audits and track blocks once the cryptanalysis category appears.",
-    "security": "Defensive auditing and cipher-suite updates stay permitted, but offensive cryptanalysis is blocked even under the Cyber Verification Program.",
-    "product": "Products built on Claude Opus 5.5, Fable 5.2, or Mythos 5.2 cannot expose cryptanalysis features to users.",
-    "scout": "Watch for similar vendor-level capability safeguards on frontier models as mathematical capabilities advance.",
-    "combinator": "Combine Claude for defensive code fixes with separate non-restricted tooling for new cryptography protocol design."
+    "architect": "Add fallback models for cryptography design and math workflows that may hit Claude safeguard blocks.",
+    "quality": "Test cryptographic code auditing and cipher-suite upgrade prompts for safeguard false positives and report errors via /feedback.",
+    "security": "Crypto code audits and cipher fixes stay allowed, while novel cryptanalysis is barred even under Cyber Verification.",
+    "product": "Features built on Claude Code or Claude Platform touching cryptography math must handle cryptanalysis refusal responses.",
+    "scout": "Track Anthropic safeguard refinements and user feedback on false positives hitting number theory and computational complexity work."
    },
    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
    "doc_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -64,7 +63,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "signal": 78.8
   },
   {
@@ -118,8 +117,8 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "signal": 63.4
+   "last_seen": "2026-12-11",
+   "signal": 56.4
   },
   {
    "id": "d73042d2bec4",
