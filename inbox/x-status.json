@@ -46,7 +46,8 @@
   "Sweep 15:25Z: Trail of Bits' orjson disclosure (unpatched RCE, NVD CVE-2026-120506) was bus-posted because LiteLLM's proxy extra and chromadb require orjson. The vendor workaround is a fork (meteorjson, Apache-2.0), and the parent's rule bars bus posts that tell the fleet to install non-MIT repos; the first post named it, so a correction task followed. The prompt and bus rules could say how to handle vendor-recommended forks of trusted security orgs. stack.json has no entry for transitive Python libraries such as orjson; a per-env pip freeze for the LiteLLM and Chroma envs would let leads like this match directly. Job 1 step 8 still routes security only to Bouncer.",
   "Sweep 19:21Z: the list needed a third page for the first time (two pages of 92 and 93 reached only 15:29Z against since 15:25Z), so busy afternoons may need max_results 100 on page 3 or an earlier sweep. Cursor CVE-2026-149027 (deeplink MCP install dialog, no fix yet) went to the Mini bus as kind cve; stack.json lists Cursor CLI only, but the deeplink handler lives in the Cursor desktop app, so a separate Cursor IDE component with versions per machine would make matches like this exact. BuildKit v0.35.2 fixed 9 advisories today; the one HIGH needs untrusted access to the BuildKit API, so it was forwarded but not bus-posted; stack.json could note whether any machine exposes buildkitd. claude.com/changelog now has RSS across Claude apps, Claude Code and the Platform; a source lead for the next roster review. Job 1 step 8 still routes security only to Bouncer and has no Mini bus section.",
   "Sweep 23:30Z: search_posts_all rejects until_id together with start_time, so gap reruns for capped OR searches must use end_time; the 4 failed calls still counted. The 25-result cap leaves most roster OR searches incomplete on busy afternoons, so each needs a second call; splitting the curated off-list handles into 6 to 8 smaller groups may cost the same and avoid gaps. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; nothing qualified for the bus this run. A Braintrust SDK CVE matched stack.json only through the litellm term; stack.json could list observability SDKs if any machine uses them.",
-  "Sweep 03:26Z: roster OR searches that return fewer than 25 posts still carry a next_token; following it (or an end_time rerun) returned 0, so a short page can be treated as complete and the extra call saved. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run posted AI Hulud to the bus as kind task and listed it under security_forwarded."
+  "Sweep 03:26Z: roster OR searches that return fewer than 25 posts still carry a next_token; following it (or an end_time rerun) returned 0, so a short page can be treated as complete and the extra call saved. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run posted AI Hulud to the bus as kind task and listed it under security_forwarded.",
+  "Roster review: @HermesWatcher (2 owner saves) fails the aggregator/promotion screen; recommend adding to avoid list in config/x-accounts.json."
  ],
  "errors": [
   "03:26Z sweep: no X, GitHub, bus or credential failures. Community Notes not checked (no browser). Follow candidate not acted on (no browser).",
@@ -81,21 +82,20 @@
  "roster_review_calls": 10,
  "follows_note": "Central day Dec 10: 0 browser follows (no browser at 03:26Z); 7 recommendations logged earlier today. @Snowflake qualifies and was returned to the parent, not written to x-follows.json. Week Dec 7 to 13: 5 browser follows. The Dec 9 to 10 @sutcliffcc verification lock may still need the owner.",
  "roster_review": {
-  "ran_at": "2026-12-09T10:32:31Z",
-  "reads_used": 10,
-  "list_writes": 3,
-  "added": [
-   "@mhelcig",
-   "@kyutai_labs",
-   "@AISecurityInst"
+  "ran_at": "2026-12-11T10:36:00Z",
+  "reads_used": 20,
+  "list_writes": 0,
+  "added": [],
+  "promoted": [
+   "@MiaAI_lab",
+   "@superalesha"
   ],
-  "promoted": [],
   "retired": [],
   "flagged": [
-   "@_catwu and @trq212 (owner_requested) are past 45 days with no recorded qualifying post; @JensenHuang (owner_requested) no qualifying post since 2026-09-03; @superalesha still mixes first-hand capability work with preachy AI policy and politics posts, kept"
+   "@_catwu and @trq212 (owner_requested) still no recorded qualifying post since 2026-10-24; @superalesha promoted but still mixes preachy AI policy posts, watch"
   ],
   "sunday_drafts": false,
-  "notes": "Owner saves: no new off-roster author with 2+ kept saves in 30 days; @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_ and @alexmichael still fail the screen. Added 3 trials and to the List: @mhelcig (GSQ-RCO quants, 2 roster confirmers), @kyutai_labs (MIRAGE, Pocket TTS, REKI, AURA), @AISecurityInst (measured cyber-range evals). Skipped @mandarparikh (paper-summary aggregator), @ViduAI_official (discount and membership promotion), @WeightSpaceLabs (1 release plus a teaser), @rjwittams (1 post), @ChatGPT (mostly rollout marketing; @openai already curated). No promotions: no trial past 14 days had 2+ sweep items. No retirements. @bcherny last qualifying post refreshed to 2026-11-24; @_albertgu to 2026-12-07 (Ark). last_qualifying_post refreshed for 38 accounts. Source leads added: UK AI Security Institute blog, Hermes Agent releases. Pruned 5 sweep files dated 2026-11-24. List member count 164 (161 before, +3 added)."
+  "notes": "Owner saves: only new 2+ author off roster is @HermesWatcher; screened with 1 read of 20 posts: unofficial release-watch aggregator, engagement polls, hype and promotion, skipped (not addable to avoid, config is read-only). @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_, @alexmichael still fail the screen. No other candidates added. Promoted @MiaAI_lab and @superalesha (14+ days, 2+ sweep items). last_qualifying_post refreshed for 38 accounts. Pruned 5 sweep files older than 14 days."
  },
  "follows_skipped": "2026-12-10T15:27Z: browser check before following @simonw, @zxlzr, @sageai_official redirected to x.com/account/access (Cloudflare bot verification); account/settings still 403 code 326 'temporarily locked'. No follows made; logged as recommended. Owner must unlock @sutcliffcc via X's account-access flow. (Prior: 2026-12-09T23:40Z same lock.)",
  "calls_note": "Magpie share for UTC day 2026-12-11 (counter reset at 00:00Z, as prior sweeps did per UTC day): 03:26Z sweep 19 (1 list page, 4 roster OR searches, 1 next-page and 2 end_time reruns, 2 hydrates with 8 rechecks, 1 security, 2 discovery, 1 horizon, 5 deep reads) = 19 of 450. UTC day 2026-12-10 closed at 95. The X counter showed 988 of 1000 account reads left at 03:32Z."
