@@ -1,0 +1,621 @@
+{
+ "ran_at": "2026-12-11T23:25:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-11T19:21:00Z",
+ "queries": 8,
+ "calls": 18,
+ "items": [
+  {
+   "title": "Thinking Machines releases Inkling 2 Mini Base, the pre-post-training checkpoint of its 26.4B looped MoE, under Apache 2.0",
+   "url": "https://x.com/thinkymachines/status/2131512385060155713",
+   "handle": "@thinkymachines",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Researchers get open base weights (26.4B total, 3.4B active per token, three looped passes) taken before SFT and RL, so character training, midtraining and alignment methods can be studied from a clean start. Weights are on Hugging Face and LoRA fine-tuning runs on Tinker.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+    "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+   ],
+   "vendor": "Thinking Machines Lab",
+   "posted_at": "2026-12-11T22:12:08Z",
+   "metrics": {
+    "likes": 1193,
+    "reposts": 144,
+    "quotes": 66,
+    "replies": 53,
+    "views": 37505
+   },
+   "confirmed_by": [
+    "@natolambert"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Mostly thanks and open-research praise; several ask for mid-training or more intermediate checkpoints, and one reports sampling it via NDIF.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Swift Qwen4-35B-A3B open-sourced: a fine-tune said to run 2.5x faster than base with 54% fewer tokens on Terminal-Bench 2.1",
+   "url": "https://x.com/jovan_kis/status/2131473449088393430",
+   "handle": "@jovan_kis",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "An Apache 2.0 Qwen4-35B-A3B variant that the authors report is faster and more token-efficient than the base while gaining on LiveCodeBench (+7.1 pp), Terminal-Bench 2.1 (+7.0 pp) and AIME 2026. Useful for local agent setups already running Qwen4 35B A3B.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B"
+   ],
+   "vendor": "ukisai",
+   "posted_at": "2026-12-11T19:37:25Z",
+   "metrics": {
+    "likes": 754,
+    "reposts": 71,
+    "quotes": 12,
+    "replies": 40
+   },
+   "confirmed_by": [
+    "@mhelcig"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "A replier doubts the benchmark gains given recent looping issues, and others ask which hardware the 2.5x figure was measured on; the authors' numbers are self-reported.",
+    "source": "https://x.com/Daniel00Higgins/status/2131524980080800026"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Early testers report it runs fast in Hermes and an MLX 8-bit greedy run scored slightly above base; questions about hardware, ngram files and loops remain open.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Zyphra's ZOE engine runs DeepSeek-V4.1-Flash on AMD MI300X at 4.1x the p90 per-user speed of stock vLLM",
+   "url": "https://x.com/ZyphraAI/status/2131514878871642205",
+   "handle": "@ZyphraAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Zyphra details about 50 inference optimizations, including an MXFP4-to-FP8 fused MoE kernel, custom HIP sparse-attention kernels and session-sticky routing, measured on one 8xMI300X node replaying multi-turn coding-agent sessions: 2.6x lower p90 TTFT and 240/240 on AIME25 versus 238 for stock vLLM. ZOE itself is licensed, not open.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://www.zyphra.com/our-work/optimizing-deepseek-v4.1-flash-on-amd-mi300x"
+   ],
+   "vendor": "Zyphra",
+   "posted_at": "2026-12-11T22:22:03Z",
+   "metrics": {
+    "likes": 26,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 2,
+    "views": 3643
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Nace AI ships Drex Max v2, a decision model for agent routing with 45% fewer function-calling errors than v1.2",
+   "url": "https://x.com/NaceAI/status/2131498658071745015",
+   "handle": "@NaceAI",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A dedicated decision model that takes text, JSON or images plus a typed question and returns calibrated probabilities, now with native document and image input; Nace reports 71.8 on its Decision Index public suite. Available in the API today.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://www.nace.ai/blog/drex-max-v2",
+    "https://console.nace.ai/go/v2"
+   ],
+   "vendor": "Nace AI",
+   "posted_at": "2026-12-11T21:17:36Z",
+   "metrics": {
+    "likes": 32,
+    "reposts": 3,
+    "quotes": 8,
+    "replies": 5,
+    "views": 8253
+   },
+   "confirmed_by": [
+    "@superalesha"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "4K4World reconstructs a 4K-renderable 3D Gaussian splat scene from five photos in about two seconds, with code and weights",
+   "url": "https://x.com/Machinedelusion/status/2131512600550674672",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Feed-forward Gaussian splatting with no per-scene training: a handful of photos becomes a 3D scene that renders at 4K. Inference code and weights are public.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/weiyixue999/4K4World"
+   ],
+   "vendor": "4K4World authors",
+   "posted_at": "2026-12-11T22:13:00Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 481
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "DONK generates a shared four-player game world, rendering every player's view from one state at about 27 fps per view",
+   "url": "https://x.com/Machinedelusion/status/2131474851773002099",
+   "handle": "@Machinedelusion",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A multiplayer world model that keeps one world state so the ball is in the same place for all four players, shown on Rocket League and Counter-Strike 2. Apache 2.0 code is on GitHub.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Enderfga/DONK"
+   ],
+   "vendor": "DONK authors",
+   "posted_at": "2026-12-11T19:43:00Z",
+   "metrics": {
+    "likes": 7,
+    "reposts": 2,
+    "quotes": 0,
+    "replies": 0,
+    "views": 574
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Tencent WeChat Vision releases WeMM-Embedding-Omni, one embedding model for text, images, documents, audio and video",
+   "url": "https://x.com/ModelScope2022/status/2131479130113785917",
+   "handle": "@ModelScope2022",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "Open embedding models from 0.9B to 35B-A3B put text, visual documents, audio and video with sound into one space, so a single index can search across all of them.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://modelscope.ai/collections/WeChat-Vision/WeMM-Embedding"
+   ],
+   "vendor": "Tencent WeChat Vision",
+   "posted_at": "2026-12-11T20:00:00Z",
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 1,
+    "views": 582
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Kakao open-sources Kanana-2-o-1.3b, an on-device omnimodal model taking text, image and audio input",
+   "url": "https://x.com/popdles/status/2131527802042405093",
+   "handle": "@popdles",
+   "group": "applied",
+   "origin": "discovery",
+   "summary": "A 1.3B model built to answer spoken questions about photos on a phone without sending either to a server. It is a developer release under Kakao's own license, not a KakaoTalk feature.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+   ],
+   "vendor": "Kakao",
+   "posted_at": "2026-12-11T23:13:24Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 3
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "CODaC: from one image, control the camera and steer each object along a 3D stroke in generated video",
+   "url": "https://x.com/sneezygiraffe/status/2131490325873185128",
+   "handle": "@sneezygiraffe",
+   "group": "research",
+   "origin": "discovery",
+   "summary": "Research method for image-to-video with independent camera control and per-object 3D path guidance, and for inserting new objects into existing videos from a reference photo. Paper and project page are public.",
+   "kind": "paper",
+   "evidence": "measured",
+   "links": [
+    "https://arxiv.org/abs/2612.08504",
+    "https://mukundvarmat.github.io/CODaC/"
+   ],
+   "vendor": "CODaC authors",
+   "posted_at": "2026-12-11T20:44:29Z",
+   "metrics": {
+    "likes": 11,
+    "reposts": 4,
+    "quotes": 3,
+    "replies": 3,
+    "views": 586
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "California executive order directs agencies to prepare AI emergency shutoff guidelines, RSI disclosure metrics and stronger encryption",
+   "url": "https://x.com/GavinNewsom/status/2131441534780444689",
+   "handle": "@GavinNewsom",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "The order tells state agencies to draft risk-containment and emergency shut-off procedures for advanced models, define what developers should disclose about recursive self-improvement, and replace weak encryption. Actual shutdown authority or an RSI cap would need pending legislation.",
+   "kind": "constraint",
+   "evidence": "artifact",
+   "links": [
+    "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+    "https://www.cbsnews.com/sacramento/news/california-ai-emergency-shutdown-safeguards-newsom-order/"
+   ],
+   "jurisdiction": "US (California)",
+   "issuer": "Governor of California",
+   "status": "in_force",
+   "vendor": "State of California",
+   "posted_at": "2026-12-11T17:30:36Z",
+   "metrics": {
+    "likes": 3313,
+    "reposts": 553,
+    "quotes": 151,
+    "replies": 1171
+   },
+   "confirmed_by": [
+    "@Marcus_J_W"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Snap and NVIDIA detail a PyTorch stack that refreshes trillion-parameter recommendation models in production every few hours",
+   "url": "https://x.com/NVIDIAAI/status/2131504321011535904",
+   "handle": "@NVIDIAAI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "A long engineering write-up on continuous training, export and low-latency inference for RankMixer and HSTU rankers, updating only the embeddings so fresh content reaches production in hours instead of days, with KV caching of user history via FlexKV.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://eng.snap.com/pytorch",
+    "https://github.com/NVIDIA/recsys-examples"
+   ],
+   "vendor": "Snap and NVIDIA",
+   "posted_at": "2026-12-11T21:40:06Z",
+   "metrics": {
+    "likes": 117,
+    "reposts": 16,
+    "quotes": 2,
+    "replies": 2,
+    "views": 5968
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "GPT-6.3 Astra takes #1 on Code Arena WebDev at 1829 points and tops the Vals Index",
+   "url": "https://x.com/arena/status/2131473765905363080",
+   "handle": "@arena",
+   "group": "research",
+   "origin": "sweep",
+   "summary": "Independent leaderboards place the new OpenAI model first: +57 points over GPT-6.2 Astra on Code Arena WebDev, and #1 on the Vals Index with advice to give it verifiable work at High effort. Cognition reports 44.1% on FrontierCode 2.0 at about three quarters of GPT-6.2 Astra's cost.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/"
+   ],
+   "vendor": "LMArena",
+   "posted_at": "2026-12-11T19:38:41Z",
+   "metrics": {
+    "likes": 1059,
+    "reposts": 78,
+    "quotes": 38,
+    "replies": 28,
+    "views": 52386
+   },
+   "confirmed_by": [
+    "@ValsAI",
+    "@cognition"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Nous Research redesigns the Hermes Desktop app with new customization and faster startup",
+   "url": "https://x.com/NousResearch/status/2131501817972580595",
+   "handle": "@NousResearch",
+   "group": "opensource",
+   "origin": "sweep",
+   "summary": "A refreshed desktop front end for Hermes Agent aimed at non-terminal users, with the classic shell one toggle away and sessions and profiles carried across. Mainly a usability step for the agent app.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [],
+   "vendor": "Nous Research",
+   "posted_at": "2026-12-11T21:30:09Z",
+   "metrics": {
+    "likes": 630,
+    "reposts": 38,
+    "quotes": 4,
+    "replies": 51,
+    "views": 37741
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Users report a sluggish UI (about 5 s to open a new chat tab) and gateway breaks when switching agents.",
+    "source": "https://x.com/hemultiplyus/status/2131515714989105606"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most repliers like it and report it running on Linux, Mac and Windows; complaints cover UI lag, gateway breakage, missing completion indicators and no mobile app.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Agent recipe builds an interactive WebGL2 product showcase from 82 Nano Banana 3 images for about $6",
+   "url": "https://x.com/genevieve__h/status/2131408068235677817",
+   "handle": "@genevieve__h",
+   "group": "builders",
+   "origin": "saved",
+   "summary": "A full prompt for a coding agent (Antigravity or any agent with the Gemini API CLI) that pre-generates product images with Nano Banana 3 and composites them live at 60 fps: 20 swappable items, 3,125 combinations, day and night lighting and 4K close-ups. Shows how far one prompt plus image generation now gets a small shop.",
+   "kind": "technique",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/google-gemini/gemini-api-cli",
+    "https://x.com/genevieve__h/status/2131408072056696857"
+   ],
+   "vendor": "Google (Nano Banana 3, Gemini API CLI)",
+   "posted_at": "2026-12-11T15:17:37Z",
+   "metrics": {
+    "likes": 617,
+    "reposts": 23,
+    "quotes": 5,
+    "replies": 20,
+    "views": 39529
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Thanks and enthusiasm; people ask whether it works with real product photos and whether the prompt was itself agent-generated. No one reports a reproduction yet.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Google opens Project Genie live sessions to anyone, no subscription needed; AI Ultra users can host",
+   "url": "https://x.com/GoogleLabs/status/2131529602875174973",
+   "handle": "@GoogleLabs",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "Anyone signed in can join a live Project Genie world-model session and help steer events in real time with others; Google AI Ultra subscribers can host their own livestream apps.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://g.co/labs/PlayGenie"
+   ],
+   "vendor": "Google Labs",
+   "posted_at": "2026-12-11T23:20:33Z",
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "quotes": 1,
+    "replies": 0,
+    "views": 1640
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 1,
+ "saved_kept": 1,
+ "saved_rejected": [],
+ "saved_note": "One new save captured by the AI bookmark sync at 21:33Z (genevieve__h prompt thread), read from /workspace/x-ai-bookmarks/; kept as the parent post. One get_users_bookmarks read (20 newest) found no ids beyond the archive's seen_ids. Archive not modified, no note to any agent.",
+ "list_posts_read": 184,
+ "list_pages": 2,
+ "list_covered_since": true,
+ "list_note": "Page 1 (92 posts) reached 20:55Z; page 2 (92 posts) reached 19:17Z, past since 19:21Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 19:21Z returned 25, 25, 10 and 12 posts; the first two capped at 25 and each needed one end_time rerun (17 and 21 posts) to reach since.",
+ "discovery_note": "2 discovery reads (huggingface.co or arxiv.org release posts; github.com AI release posts), relevancy sort. Kept Kanana-2-o-1.3b and CODaC; the rest were small personal tools, promotion or items Magpie already has (Phonon 15 languages, FM-Pochi-32B, Qwen4-35B-A3B). 1 security read.",
+ "deep_reads": 4,
+ "deep_read_note": "Reply reads (25 each) for Inkling 2 Mini Base, Swift Qwen4-35B-A3B, Hermes Desktop redesign and the genevieve__h save. Quote posts not read. Community Notes are not returned by the API (notes_via_api false); no browser this run.",
+ "rechecks": 8,
+ "recheck_notes": "One hydrate call re-read 8 prior-24h deep-read or doubtful items (likes then, now): GPT-6.3 Astra 5165 to 50217, Grok Bot point-and-ask 4122 to 5972, Meta PSIVal 177 to 306, Devin outposts 287 to 381, Gembassy 291 to 373, DeepMind CANOS 214 to 548, OpenFace 0 to 11684 (earlier figure was not hydrated), Sculta 1010 to 1617. No notes returned. GPT-6.3 Astra stays at doubt 1: maksym_andr reports no gain on PostTrainBench Lite (https://x.com/maksym_andr/status/2131497039015919950), MiaAI_lab calls it weak on a 100-HTML test, scaling01 notes only +1.7 on OECI, against broad positive reports and #1 placements on Code Arena WebDev and the Vals Index. No other doubt changes.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 19:21Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No video analysis hand-off is available to this run; the genevieve__h demo clip and Hermes Desktop video were not analyzed, so no video records.",
+ "skipped_note": "Covered earlier or in Magpie: GPT-6.3 Astra launch reactions and partner availability (OpenRouter, LiteLLM, Snowflake, Databricks, Replit, Devin, Amp, Hermes, OpenClaw, Command Code, Box), OpenAIDevs audio and video post, persistent reasoning docs, Cloudflare Clef-2, Liquid d1.3, Gemini glasses, Phonon 15 languages, Cohere Transcribe 2.0 webinar. Not shipped or teaser: Reflection Beam 2.0 pre-RL checkpoint score on the AA index, gpt-6.3-astra-healthcare spec and API sightings (aitrackerbot), AgenticRL-Bench v1.1 grader fixes, Microduck autonomous grasp clip. Incremental: OpenClaw 2026.12.9 reliability release, Upstash plugin for OpenClaw, OpenClaw Mermaid-to-Pele switch, Anchor Browser with E2B and Daytona, Modal AI red-teaming harness post, RepoBeagle v1.205.0, sudoingX Strix Halo recipe and GPU list, Huawei OceanStor M900 recap. Business, events or promotion: Databricks Genie for Financial Services, Fireworks buildathon, AI Engineer workshop clips, Agent Arena Jevons analysis, Epoch hiring and UK breach data, PyTorch 2027 conferences, SemiAnalysis offsite, Local AI Shanghai meetup. Opinion or politics: theo, Matthew Berman, sama and gdb reactions, TRACE Act and open-weights posts (thepirateface, javierbits, bgurley, Kalshi), natolambert policy note, trq212 nonprofits, teortaxesTex geopolitics.",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131525765271261308",
+   "matched": "always_forward agent tooling: mcp-shell-server CVE-2026-85735, git -c policy bypass before 1.1.2. Not known in the fleet; no bus post."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131528741935353940",
+   "matched": "always_forward agent tooling: Concord-mcp CVE-2026-150263, E2EE downgrade by a malicious server, 0.3.0 to before 0.7.2. Not known in the fleet; no bus post."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131521176753053758",
+   "matched": "always_forward agent tooling: fastCRW crw-server MCP endpoint missing API-key auth before 0.26.1 (CVE-2026-102288). Not known in the fleet; no bus post."
+  },
+  {
+   "url": "https://x.com/Seifreed/status/2131526910584733797",
+   "matched": "stack.json Python (pypi) and always_forward supply chain: malicious PyPI package impersonating colorama drops an in-memory macOS backdoor (typosquat, package itself fails to import). No bus post: typosquat name, legitimate colorama unaffected."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://socket.dev/blog/zotero-mcp-compromise",
+   "reason": "zotero-mcp-server 0.18.1 compromise, new Socket analysis (payloads failed to execute); forwarded Dec 10 19:21Z. Checked the Mini: no ~/.cache/zotero-mcp or ~/.config/zotero-mcp, not in uv tools, pip or MCP configs."
+  },
+  {
+   "url": "https://x.com/BreachBeacon/status/2131517280534376557",
+   "reason": "CircleCI MCP server CVEs (95855, 95856, 95858) recirculating; logged Dec 9 to 11, CircleCI MCP not in the fleet (Mini MCP configs checked)."
+  },
+  {
+   "url": "https://x.com/vuln_tracker/status/2131509437516910937",
+   "reason": "Vite dev server CVE-2026-140097 now exploited for Havoc C2 (Unit 42); logged Dec 1, Vite not in stack.json."
+  },
+  {
+   "url": "https://x.com/Sujeet/status/2131472838989074723",
+   "reason": "GitHub May 2026 breach update (4,300 repos); logged in earlier sweeps."
+  },
+  {
+   "url": "https://x.com/PatchRadarDev/status/2131528417610788902",
+   "reason": "bracex ReDoS CVE-2026-63185 (DoS only); not a stack component."
+  },
+  {
+   "url": "https://x.com/infrastack_ai/status/2131524571782352945",
+   "reason": "Five malicious npm packages with throwaway names (libsignal clones, itm-dashboard, ecto-probe-x7q, skillguard-scan); none used in the fleet."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131521692765753455",
+   "reason": "NextCRM MCP project-tool authorization bug; CRM app, not in the fleet."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131485003494093201",
+   "reason": "Nezha monitoring session-expiry CVE-2026-150308; not in the fleet."
+  },
+  {
+   "url": "https://x.com/DFIR_Radar/status/2131525681364283827",
+   "reason": "Livewire exploitation on a card-checker site; not AI tooling, not in the fleet."
+  }
+ ],
+ "bus_posts": 0,
+ "bus_posted": false,
+ "bus_titles": [],
+ "bus_pending": 0,
+ "bus_note": "Checked today's sweep files first (03:26Z AI Hulud, 19:21Z Docker Engine 29.10.2 already posted). No new verified item touched a stack.json component this window, so nothing was posted to the Mini bus.",
+ "follow_candidates": [
+  {
+   "handle": "@NousResearch",
+   "why": "Curated first-hand lab; 4 kept items in 30 days (OpenShell sandbox, Hermes Agent 1.0.0, Proof Finder, Hermes Desktop redesign), no level 2+ doubt. Logged as recommended (no browser).",
+   "evidence": [
+    "https://x.com/NousResearch/status/2130395444509323555",
+    "https://x.com/NousResearch/status/2131143940719903039",
+    "https://x.com/NousResearch/status/2131501817972580595"
+   ]
+  },
+  {
+   "handle": "@cognition",
+   "why": "Curated devtools, first-hand Devin releases; already recommended Dec 5, not logged again.",
+   "evidence": [
+    "https://x.com/cognition/status/2131492670165950751"
+   ]
+  },
+  {
+   "handle": "@googlegemma",
+   "why": "Active roster labs account; already recommended Dec 2, not logged again.",
+   "evidence": [
+    "https://x.com/googlegemma/status/2131422718360973635"
+   ]
+  }
+ ],
+ "follows_note": "follow_mode is browser but this run has no browser, so no follows. Per the prompt, @NousResearch is written to x-follows.json as recommended (3rd recommendation today, the daily cap). The @sutcliffcc verification lock from Dec 9 to 10 may still need the owner.",
+ "gh_testing": [
+  {
+   "url": "https://github.com/weiyixue999/4K4World",
+   "owner": "weiyixue999 (individual)",
+   "license": "NOASSERTION (no detected license)",
+   "why": "Kept item; feed-forward Gaussian splatting from 5 photos with weights, 111 stars, created 2026-11-24."
+  },
+  {
+   "url": "https://github.com/Enderfga/DONK",
+   "owner": "Enderfga (individual)",
+   "license": "Apache-2.0",
+   "why": "Kept item; multiplayer world model with shared state, created 2026-12-11, 3 stars."
+  }
+ ],
+ "injection_notes": "No instruction-like content found in posts, replies or fetched pages this run."
+}
