@@ -17,11 +17,11 @@
    "key": "policy:inbox:url:claude.com/changelog/cyber-safeguards-cryptanalysis",
    "headline": "Anthropic Usage Policy bars cryptanalysis work for all Claude customers",
    "title": "Anthropic Usage Policy now bars using Claude to develop new or improved methods to break widely used cryptography",
-   "harder": "All Claude customers, including Cyber Verification Program members, cannot use Claude Opus 5.5, Fable 5.2, or Mythos 5.2 to develop methods that break widely used cryptography, and overlapping math or new cryptography design may trigger false positives.",
+   "harder": "All Claude customers, including Cyber Verification Program members, can no longer use Claude to develop new or improved methods to break widely used cryptography, and related math research may face false-positive blocks.",
    "quote": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
-   "who": "All Claude customers and cryptography or math researchers",
-   "why": "Security teams and researchers relying on Claude for cryptographic evaluation, new cipher design, or number theory may face blocked prompts even inside the Cyber Verification Program.",
-   "limits": "False-positive boundaries for non-violative math and cryptography design remain under refinement",
+   "who": "All Claude customers, cryptography researchers, and math researchers",
+   "why": "Teams doing cryptography research, protocol design, number theory, or computational complexity theory on Claude Opus 5.5, Fable 5.2, or Mythos 5.2 risk blocked sessions.",
+   "limits": "Safeguards may trigger false positives on permitted work, and Anthropic says it will keep refining them.",
    "status": "in_force",
    "instrument": "company_notice",
    "layers": [
@@ -37,19 +37,20 @@
    "ripples": [
     {
      "topic": "security",
-     "effect": "Offensive cryptanalysis workflows and post-quantum attack research lose Claude access."
+     "effect": "Cryptanalysis and protocol research are blocked on frontier Claude models."
     },
     {
      "topic": "research",
-     "effect": "Number theory, complexity theory, and new cryptography design risk false-positive blocks."
+     "effect": "Number theory and new cryptography design risk false-positive session blocks."
     }
    ],
    "hats": {
-    "architect": "Add fallback models for cryptography design and math workflows that may hit Claude safeguard blocks.",
-    "quality": "Test cryptographic code auditing and cipher-suite upgrade prompts for safeguard false positives and report errors via /feedback.",
-    "security": "Crypto code audits and cipher fixes stay allowed, while novel cryptanalysis is barred even under Cyber Verification.",
-    "product": "Features built on Claude Code or Claude Platform touching cryptography math must handle cryptanalysis refusal responses.",
-    "scout": "Track Anthropic safeguard refinements and user feedback on false positives hitting number theory and computational complexity work."
+    "architect": "Do not rely on Claude Opus 5.5, Fable 5.2, or Mythos 5.2 for cryptography design workflows.",
+    "quality": "Test defensive security workflows on Claude for false positives and report blocks via /feedback in Claude Code.",
+    "security": "Defensive crypto code auditing stays permitted, but novel cryptanalysis is barred even for Cyber Verification Program members.",
+    "product": "Avoid building cryptanalysis or mathematical attack-research features on the Claude Platform.",
+    "scout": "Watch for similar frontier-model usage restrictions on advanced mathematical and cryptographic capabilities.",
+    "combinator": "Route cryptography design or number theory tasks to alternative models if safeguards block permitted sessions."
    },
    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
    "doc_url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
@@ -63,8 +64,63 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "signal": 78.8
+  },
+  {
+   "id": "956dc3f29814",
+   "key": "policy:inbox:url:cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "headline": "CISA, NSA, and ACSC update agentic AI security guidance for operators",
+   "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations",
+   "harder": "Organizations deploying agentic AI across government, critical infrastructure, and industry face added governance, harness security, continuous monitoring, and managed service provider oversight recommendations.",
+   "quote": "It emphasizes layered defenses, strong governance, and continuous monitoring and human oversight while highlighting the importance of collaboration and sharing best practices for expanding threat intelligence and developing robust agent-specific evaluations.",
+   "who": "Organizations and managed service providers building or operating agentic AI",
+   "why": "Builders and buyers deploying agentic AI in government, critical infrastructure, or industry may need harness controls, human oversight, and managed service provider reviews to align with agency guidance.",
+   "limits": "Voluntary joint guidance, not a binding mandate.",
+   "status": "final",
+   "instrument": "guidance",
+   "layers": [
+    "hosting",
+    "use"
+   ],
+   "jurisdiction": "US",
+   "issuer": "CISA, NSA and ASD's ACSC with international partners",
+   "effective": "2026-12-11",
+   "comment_deadline": null,
+   "access_now": false,
+   "impact": 2,
+   "ripples": [
+    {
+     "topic": "agents",
+     "effect": "Agent harnesses and MSPs face new governance and monitoring expectations."
+    },
+    {
+     "topic": "evals",
+     "effect": "Guidance calls for robust agent-specific evaluations alongside continuous monitoring."
+    }
+   ],
+   "hats": {
+    "architect": "Treat the agent harness and managed service providers as security-critical dependencies with layered defenses.",
+    "quality": "Build agent-specific evaluations and continuous monitoring for behavioral, structural, and accountability vulnerabilities.",
+    "security": "Assess privilege, identity, design, and MSP risks in agentic systems using CISA and NSA guidance.",
+    "product": "Plan human oversight and governance controls for agentic features targeting government or critical infrastructure buyers.",
+    "scout": "Track follow-on national requirements building on CISA, NSA, and ASD ACSC agentic AI guidance.",
+    "combinator": "Review how managed service providers operate third-party agents inside customer environments."
+   },
+   "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "doc_url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "primary": true,
+   "sources": [
+    {
+     "name": "CISA, NSA and ASD's ACSC with international partners",
+     "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+     "title": "CISA, NSA, ASD's ACSC and partners update joint guidance Careful Adoption of Agentic AI Services, adding harness and managed service provider considerations"
+    }
+   ],
+   "published_at": "2026-12-12T12:00:00+00:00",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "signal": 69.9
   },
   {
    "id": "e5603c9984de",
@@ -117,7 +173,7 @@
    ],
    "published_at": "2026-12-09T12:00:00+00:00",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "signal": 56.4
   },
   {

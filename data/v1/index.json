@@ -3,84 +3,136 @@
  "days": [
   {
    "date": "2026-12-12",
-   "headline": "LangBot, 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications, Understanding and Harnessing Latent Knowledge in Large Foundation Models, and more",
-   "events": 380,
-   "sources": 627,
-   "enriched": false,
+   "headline": "Shipping GPT-6.3 Astra, feeding 600-page PDFs to Claude, shrinking agent context, and more",
+   "events": 409,
+   "sources": 660,
+   "enriched": true,
    "top": [
     {
-     "id": "39e26b6af927",
-     "title": "langbot-app/LangBot",
-     "impact": 4,
-     "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-39e26b6af927"
-    },
-    {
-     "id": "0e51bcbefaa9",
-     "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-     "impact": 4,
-     "vendor": "Research",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-0e51bcbefaa9"
-    },
-    {
-     "id": "2b69df920760",
-     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-     "impact": 4,
-     "vendor": "Research",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-2b69df920760"
-    },
-    {
-     "id": "f5f75fe2fd05",
-     "title": "Niko1221/Strata",
-     "impact": 5,
-     "vendor": "Open source",
-     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-f5f75fe2fd05"
+     "id": "11ac0765b980",
+     "title": "ukisai open-sources faster Swift-Qwen4-35B-A3B fine-tune",
+     "impact": 3,
+     "vendor": "ukisai",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-11ac0765b980"
     },
     {
      "id": "e41faff7a4f0",
-     "title": "ideogram-ai/Ideogram-4.6-dev",
-     "impact": 4,
+     "title": "Ideogram-4.6-dev keeps drawing Hugging Face attention",
+     "impact": 3,
      "vendor": "Open source",
      "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-e41faff7a4f0"
+    },
+    {
+     "id": "6b6041427b81",
+     "title": "Unsloth adds Qwen4 GGUF training, MTP, and monitoring",
+     "impact": 4,
+     "vendor": "Unsloth",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-6b6041427b81"
+    },
+    {
+     "id": "b050768220f8",
+     "title": "context-mode keeps coding agent tool output out of context",
+     "impact": 4,
+     "vendor": "Open source",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-b050768220f8"
+    },
+    {
+     "id": "00378d5f013f",
+     "title": "Claude on Bedrock accepts 600 PDF pages in 1M context",
+     "impact": 4,
+     "vendor": "Anthropic",
+     "page_url": "https://www.cameronsutcliff.com/magpie/c/2026-12-12-00378d5f013f"
     }
    ],
    "vendors": [
     "Open source",
     "Research",
-    "Google",
     "OpenAI",
+    "Google",
     "Anthropic",
-    "AWS"
+    "Qwen"
    ],
    "topics": {
-    "models": 158,
-    "coding": 113,
-    "agents": 112,
-    "multimodal": 96,
-    "infra": 67,
-    "mcp": 46,
-    "memory": 46,
-    "local": 42,
-    "evals": 39,
-    "research": 28,
-    "security": 16,
+    "models": 144,
+    "agents": 107,
+    "coding": 102,
+    "multimodal": 89,
+    "infra": 60,
+    "local": 48,
+    "memory": 39,
+    "mcp": 34,
+    "evals": 33,
+    "research": 32,
+    "security": 15,
     "robotics": 13,
-    "reverse": 13
+    "reverse": 10
    },
    "kinds": {
-    "social": 61,
-    "newsletter": 58,
-    "repo": 52,
-    "changelog": 48,
-    "blog": 45,
+    "video": 80,
+    "newsletter": 54,
+    "social": 53,
+    "repo": 42,
     "paper": 40,
-    "model": 30,
-    "space": 20,
-    "community": 15,
-    "news": 11
+    "changelog": 40,
+    "blog": 31,
+    "model": 29,
+    "space": 19,
+    "community": 17,
+    "news": 4,
+    "constraint": 1
    },
-   "constraints": [],
-   "threats": []
+   "constraints": [
+    {
+     "id": "956dc3f29814",
+     "headline": "CISA, NSA, and ACSC update agentic AI security guidance for operators",
+     "status": "final",
+     "jurisdiction": "US"
+    }
+   ],
+   "threats": [
+    {
+     "id": "thr-2026-12-11-compromised-zotero-mcp-server-package-ships-hidden",
+     "title": "Compromised zotero-mcp-server package ships hidden malware downloader",
+     "severity": "critical",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-12-red-hat-lightspeed-operator-agenticrun-api-privilege",
+     "title": "Red Hat Lightspeed Operator AgenticRun API privilege escalation",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-12-mcp-shell-server-git-validation-allows-arbitrary",
+     "title": "mcp-shell-server Git validation allows arbitrary command execution",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-12-fastcrw-mcp-server-exposes-admin-and-metrics",
+     "title": "fastCRW MCP server exposes admin and metrics routes unauthenticated",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-12-nextcrm-mcp-project-tools-allow-unauthorized-board",
+     "title": "NextCRM MCP project tools allow unauthorized board modifications",
+     "severity": "high",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-12-mlflow-trace-tag-overwrite-exposes-unauthorized-experiment",
+     "title": "MLflow trace tag overwrite exposes unauthorized experiment data",
+     "severity": "medium",
+     "exploited": null
+    },
+    {
+     "id": "thr-2026-12-12-enclave-ai-javascript-sandbox-bypasses-composite-reference",
+     "title": "Enclave AI JavaScript sandbox bypasses composite reference restriction",
+     "severity": "medium",
+     "exploited": null
+    }
+   ]
   },
   {
    "date": "2026-12-11",
