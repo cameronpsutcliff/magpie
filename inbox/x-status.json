@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T03:40:00Z",
- "job": "sweep",
+ "updated_at": "2026-12-12T10:45:00Z",
+ "job": "roster",
  "prompt": "v6.1",
  "calls_used_today": 14,
  "notes_via_api": false,
@@ -21,7 +21,7 @@
   "bus_pending": 0
  },
  "roster": {
-  "active": 102,
+  "active": 104,
   "trial": 62,
   "retired": 11,
   "note": "accounts total incl curated entries in x-roster.json"
@@ -29,39 +29,16 @@
  "follows_this_week": 5,
  "unfollow_suggestions": [],
  "prompt_feedback": [
-  "Sweep 11:20Z (Dec 8 UTC): the list needed 2 pages again overnight (98 posts reached only 04:57Z). Job 1 step 8 and Fleet stack still say forward security leads to Bouncer, while the owner's 2026-11-23 X Recon layout sends verified stack CVEs to the Mini event bus and routes nothing to Bouncer; this run listed leads under security_forwarded and prepared bus bodies only for the parent. Consider aligning the prompt text with the bus routing. No new saves (20 newest bookmarks all in seen_ids).",
-  "Sweep 19:36Z (Dec 8 UTC): the first security query form (quoted phrases plus an unquoted two-word term inside a long OR group, sort relevancy) returned 0 results with no error; a simpler form returned 25, so keep security queries short. Weight Space Labs Theta (13:00Z, 3.4k likes) was missed by the 15:22Z sweep because it only reached the list as a later repost; it was added here although it predates since. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; this run listed leads under security_forwarded and bus-posted nothing (no verified fleet match). The deep-read cap of 10 left Magenta RealTime 3 and Notion Custom Blocks unread.",
-  "Sweep 23:17Z: Anthropic's Dec 8 cryptanalysis Usage Policy change is a company restricting access on its own (citing the Dec 2 government advisory context, not complying with a rule). Kept as kind constraint with issuer Anthropic and jurisdiction 'Anthropic (company policy)'; the Constraints section could say whether voluntary lab usage-policy restrictions count.",
-  "Sweep 23:17Z: bus posts are framed for CVEs and tool breaks; Hermes Agent v1.0.0 (stack.json component) changes defaults (dashboard.sessions to gateway) and removes plugin modules, and the Mini is on v0.23.1, so it went to the bus as kind task. The prompt has no section on the Mini event bus; consider adding the lane, kinds and the bar for a task post.",
-  "Sweep 23:17Z: hydrate (get_posts_by_ids) often returns entities without unwound_url for t.co links; primary links were resolved with a plain HTTP redirect check (no X read).",
-  "Sweep 03:20Z (Dec 9 UTC): saves were read from the local archive only (parent instruction; the 01:35Z sync matched the prior snapshot), while Job 1 step 5 and The owner's saves still say to call get_users_bookmarks each sweep; consider saying the archive suffices when the sync ran after the last sweep. Node.js Dec 9 security releases are pre-announced but not shipped; the next sweep should check nodejs.org and bus-post if the Mini's node@22 is affected. Job 1 still routes security leads to Bouncer only and has no Mini bus section (see 19:36Z note).",
-  "Roster review 2026-12-09 (Wednesday, no Sunday drafts): 10 X reads (9 searches, 1 batched users lookup) and 3 list writes. Owner saves: no new off-roster author with 2+ kept saves in 30 days; previously screened failures unchanged. Added trials @mhelcig, @kyutai_labs and @AISecurityInst and added them to the List. Skipped @mandarparikh (aggregator of other papers), @ViduAI_official (credit-pack and membership discounts), @WeightSpaceLabs (one Theta release), @rjwittams (one browser transcription demo), @ChatGPT (rollout marketing). No promotions. No retirements. Flags only, owner_requested: @_catwu, @trq212, @JensenHuang. @bcherny posted qualifying capability posts on 2026-11-23 and 2026-11-24, so last_qualifying_post set to 2026-11-24. @_albertgu posted Ark on 2026-12-07. Source leads added: UK AISI blog, Hermes Agent releases. Pruned 5 inbox/x files dated 2026-11-24.",
-  "Sweep 11:25Z: Node.js Dec 9 security releases shipped (22.24.0, 24.24.0, 26.15.0); the Mini bus POST could not run because the Mini was not connected, so the event sits in /workspace/security/bus-pending/. The prompt still has no Mini bus section and still routes security only to Bouncer (see 19:36Z note). Job 1 has no schema for deferred follow candidates; this sweep used follow_candidates with status pending and reason, and did not write them to x-follows.json since its status enum is followed | recommended.",
-  "Sweep 15:25Z: Job 1 still has no Mini bus section and routes security only to Bouncer; this run used the parent's bus-pending convention (none new). The deep-read rule has no allowance for a below-threshold thread read to check a specific regression claim; one was spent on Qwen4-35B-A3B-pi-adapted (50 likes). Follow candidates still have no schema in Job 1; used follow_candidates with status pending as at 11:25Z.",
-  "Sweep 19:21Z: follow counts in the status file lagged the follow log (x-follows.json showed 2 browser follows on Dec 9 after the 15:25Z sweep while follows_today stayed 0); the prompt could say which file is authoritative for daily and weekly follow limits. Job 1 still has no Mini bus section; this run used the parent's bus rules (no POST needed).",
-  "Sweep 23:24Z: the search min_likes operator appears to be ignored by search_posts_all (a min_likes:50 discovery query returned zero-like posts), so discovery searches return mostly tiny accounts; consider a different discovery method. The prompt still routes security leads to Bouncer via security_forwarded while the parent run instructions send verified stack items to the Mini event bus; both were followed (forwarded list kept, no bus post needed this sweep).",
-  "Sweep 03:21Z (Dec 10 UTC): calls_used_today restarted at 16 for the new UTC day. Job 1 still routes security leads only to Bouncer via security_forwarded, while the parent run posts verified stack items to the Mini bus; this sweep did both (Hermes CVE-2026-144411 bus post). stack.json has no glibc entry; glibc local privesc CVE-2026-136270 was logged N/A, but the owner may want a glibc component for the Linux machines (Spark, csdesktop Omarchy, box).",
-  "Roster review 2026-12-10: 0 X reads used. Promoted @Marcus_J_W, @thecsguy, @theo (14+ days, 2+ sweep items). Owner_saves candidates not added: @0xCodez and @0xCodila (engagement-bait hype threads), @aibuilderclub_ (aggregator), @alexmichael (promotes own bot), @treg_ai (product promo); @OrcaRouter retired so skipped. No retirements: @_catwu, @trq212 and @JensenHuang have no qualifying post in 45 days but are owner_requested, flagged only. No new source leads. Not Sunday, no drafts.",
-  "Sweep 11:25Z (Dec 10 UTC): the list needed 2 pages again (90 posts covered only 06:17Z to 11:17Z overnight). The open-weight KYC bill reaction flooded the list with policy posts; nothing new beyond the TRACE Act and SAFE AI Act items. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; this run bus-posted one (LiteLLM GHSA-mr5r-2ffj-28wp, a Dec 5 repo advisory that no earlier sweep had logged), which suggests a periodic direct check of GitHub advisories for stack.json repos would catch items X never surfaces. stack.json still has no versions for LiteLLM or Hermes.",
-  "Sweep 15:25Z: Trail of Bits' orjson disclosure (unpatched RCE, NVD CVE-2026-120506) was bus-posted because LiteLLM's proxy extra and chromadb require orjson. The vendor workaround is a fork (meteorjson, Apache-2.0), and the parent's rule bars bus posts that tell the fleet to install non-MIT repos; the first post named it, so a correction task followed. The prompt and bus rules could say how to handle vendor-recommended forks of trusted security orgs. stack.json has no entry for transitive Python libraries such as orjson; a per-env pip freeze for the LiteLLM and Chroma envs would let leads like this match directly. Job 1 step 8 still routes security only to Bouncer.",
-  "Sweep 19:21Z: the list needed a third page for the first time (two pages of 92 and 93 reached only 15:29Z against since 15:25Z), so busy afternoons may need max_results 100 on page 3 or an earlier sweep. Cursor CVE-2026-149027 (deeplink MCP install dialog, no fix yet) went to the Mini bus as kind cve; stack.json lists Cursor CLI only, but the deeplink handler lives in the Cursor desktop app, so a separate Cursor IDE component with versions per machine would make matches like this exact. BuildKit v0.35.2 fixed 9 advisories today; the one HIGH needs untrusted access to the BuildKit API, so it was forwarded but not bus-posted; stack.json could note whether any machine exposes buildkitd. claude.com/changelog now has RSS across Claude apps, Claude Code and the Platform; a source lead for the next roster review. Job 1 step 8 still routes security only to Bouncer and has no Mini bus section.",
-  "Sweep 23:30Z: search_posts_all rejects until_id together with start_time, so gap reruns for capped OR searches must use end_time; the 4 failed calls still counted. The 25-result cap leaves most roster OR searches incomplete on busy afternoons, so each needs a second call; splitting the curated off-list handles into 6 to 8 smaller groups may cost the same and avoid gaps. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack CVEs to the Mini bus; nothing qualified for the bus this run. A Braintrust SDK CVE matched stack.json only through the litellm term; stack.json could list observability SDKs if any machine uses them.",
-  "Sweep 03:26Z: roster OR searches that return fewer than 25 posts still carry a next_token; following it (or an end_time rerun) returned 0, so a short page can be treated as complete and the extra call saved. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run posted AI Hulud to the bus as kind task and listed it under security_forwarded.",
   "Roster review: @HermesWatcher (2 owner saves) fails the aggregator/promotion screen; recommend adding to avoid list in config/x-accounts.json.",
   "Sweep 11:17Z: the list again needed 2 pages overnight (98 posts reached only 04:23Z). calls_used_today 52 counts 19 (03:26Z sweep) + 20 (roster review 10:36Z) + 13 (this sweep); the X read meter reported 970 of 1000 left for the account after this sweep's 12th call, so the shared meter appears to count fewer reads than our tally. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; nothing qualified this run.",
   "Sweep 15:30Z: min_likes: inside search_posts_all queries did not filter (0-like posts came back), so discovery queries with min_likes act like plain queries; consider dropping that advice or using sort relevancy plus a post-filter. Job 1 step 8 still routes security leads to Bouncer, while the owner's layout sends verified stack CVEs to the Mini bus.",
   "Sweep 19:21Z: GPT-6.3 Astra launched minutes before the sweep; list page 1 covered only 2h15m (96 posts), so launch days need 2 list pages. Videos: kept deep-read clips over 60 s (Astra launch video) cannot be analyzed in runs without a video hand-off; consider saying what to record when analysis is unavailable.",
   "Sweep 23:25Z: the zotero-mcp-server and CircleCI MCP leads keep recirculating with new analyses; the prompt could say whether a fresh primary analysis of an already-forwarded lead should be re-forwarded or logged N/A. This run logged them N/A after checking the Mini had neither installed. Job 1 step 8 still routes security leads to Bouncer, while the owner's layout sends verified stack items to the Mini bus.",
-  "Sweep 03:24Z (Dec 12 UTC): calls_used_today restarted at 14 for the new UTC day while the Central day (and the follow cap day) is still Dec 11; the prompt could say which day the read budget uses. Both new saves (ACE Music v1 Flash, OpenFace) were items already delivered from other posts; re-listed as saved per earlier practice. Job 1 step 8 still says forward security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run listed 2 leads under security_forwarded, none touched a stack.json component, and nothing was bus-posted."
+  "Sweep 03:24Z (Dec 12 UTC): calls_used_today restarted at 14 for the new UTC day while the Central day (and the follow cap day) is still Dec 11; the prompt could say which day the read budget uses. Both new saves (ACE Music v1 Flash, OpenFace) were items already delivered from other posts; re-listed as saved per earlier practice. Job 1 step 8 still says forward security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run listed 2 leads under security_forwarded, none touched a stack.json component, and nothing was bus-posted.",
+  "Roster review 2026-12-12: 2 reads for owner-save author screen plus 1 for official-account screen (about 44 posts of the 80-read budget). Of 7 authors with 2+ saves in 30 days not on the roster (0xCodila, 0xCodez, HermesWatcher, alexmichael, aibuilderclub_, treg_ai, openface_ai) none were added: the first four fail the AI-only screen (hype recaps, listicles, course and funnel promotion, streamer content); aibuilderclub_ and treg_ai are aggregator or launch-only; openface_ai is an unverified project already routed to GH Testing. Suggest adding 0xCodila, 0xCodez, alexmichael and HermesWatcher to config avoid (inbox cannot edit config).",
+  "@JensenHuang (owner_requested trial) has had no qualifying post since 2026-09-03 (over 45 days); not auto-retired per rule, flagged for the owner. No trials met the 14-day, 2-sweep-post promotion test from the retained 14 days of sweep files."
  ],
- "errors": [
-  "03:24Z sweep: no X, GitHub or credential failures. Community Notes not checked (no browser). Videos not analyzed (no hand-off). No injection attempts seen.",
-  {
-   "at": "2026-12-09T23:40:00Z",
-   "what": "browser_follow_blocked",
-   "detail": "2026-12-09T23:40Z: browser follow of @GeminiApp stopped. X redirected to x.com/account/access ('Let's confirm you are a human', phone QR scan) and account/settings returned 403 code 326 'account is temporarily locked'. No follow made; follows stopped for the day per prompt. Owner must clear the @sutcliffcc verification on his phone."
-  }
- ],
+ "errors": [],
  "follows_today": 0,
  "last_roster_review": {
   "date": "2026-12-09",
@@ -73,14 +50,8 @@
  "x_list": {
   "id": "2113850075931713585",
   "name": "Magpie roster",
-  "description": "Magpie Scout watch list",
-  "owner": "@CameronSutcliff",
-  "owner_id": "1521986356721123328",
   "private": true,
-  "member_count": 164,
-  "members": "every trial/active entry in inbox/x-roster.json (x_user_id, on_list)",
-  "created_at": "2026-10-24T04:35:00Z",
-  "updated_at": "2026-12-09T10:32:31Z"
+  "member_count": 166
  },
  "horizon_triggered": [],
  "calls_day": "2026-12-12",
