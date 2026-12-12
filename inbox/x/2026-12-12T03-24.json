@@ -1,0 +1,325 @@
+{
+ "ran_at": "2026-12-12T03:24:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-11T23:25:00Z",
+ "queries": 11,
+ "calls": 14,
+ "items": [
+  {
+   "title": "GPT-6.3 Astra scores 96 on AA-Robotics v0.1, 17 points above GPT-6.2 Astra, with time per task down from 32 to 22 minutes",
+   "url": "https://x.com/ArtificialAnlys/status/2131542968603668871",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Artificial Analysis reports GPT-6.3 Astra at 96 on its zero-shot AA-Robotics v0.1 research preview, the highest it has measured, up from 79 for GPT-6.2 Astra, while average time per task fell from about 32 to 22 minutes. It is a measured signal that general models driving robot arms through code are improving quickly, though on a fixed set of preview tasks.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai"
+   ],
+   "vendor": "Artificial Analysis",
+   "posted_at": "2026-12-12T00:13:40Z",
+   "metrics": {
+    "likes": 1110,
+    "reposts": 120,
+    "quotes": 42,
+    "replies": 38,
+    "views": 69990
+   },
+   "confirmed_by": [],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Repliers question whether a fixed zero-shot preview task set generalizes to unseen scenes and note that 20 to 30 minutes per task is far from real time.",
+    "source": "https://x.com/Ivan66in/status/2131568908708778186"
+   },
+   "reception": {
+    "sentiment": "mixed",
+    "summary": "Most replies call the jump and the faster task times impressive; the specific questions are about per-task breakdowns, overfitting to a fixed benchmark, and whether real arms in cluttered scenes will hold up. No one reports reproducing it.",
+    "tried": false,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "Perplexity's pplx-decider decision model ships as an NVIDIA NIM you can download and run on your own infrastructure",
+   "url": "https://x.com/NVIDIAAI/status/2131531993108344877",
+   "handle": "@NVIDIAAI",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "NVIDIA lists Perplexity's pplx-decider as a NIM: a free hosted endpoint for v1.3 on build.nvidia.com and a downloadable NIM container (v1.2 in the NGC catalog) for self-hosting. Teams that want Perplexity's decision model inside their own network can now run it without calling Perplexity's API.",
+   "kind": "feature",
+   "evidence": "artifact",
+   "links": [
+    "https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3",
+    "https://catalog.ngc.nvidia.com/orgs/nim/perplexity-ai/containers/pplx-decider-v1.2/-"
+   ],
+   "vendor": "Perplexity, NVIDIA",
+   "posted_at": "2026-12-11T23:30:03Z",
+   "metrics": {
+    "likes": 171,
+    "reposts": 23,
+    "quotes": 4,
+    "replies": 8,
+    "views": 13017
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Applied Compute releases Shift-X, a per-request model router that ranks #1 on the Vals AI Router Index",
+   "url": "https://x.com/appliedcompute/status/2131455916289724684",
+   "handle": "@appliedcompute",
+   "group": "applied",
+   "origin": "sweep",
+   "summary": "Shift-X routes each request between any two chosen models, open or closed, in Save, Balanced or Quality modes, and Vals AI now ranks it first on its Router Index. It lets teams pair a frontier model with a cheaper one and trade cost against quality per request rather than per app.",
+   "kind": "tool",
+   "evidence": "measured",
+   "links": [
+    "https://x.com/ValsAI/status/2131566651099500895"
+   ],
+   "vendor": "Applied Compute",
+   "posted_at": "2026-12-11T18:27:45Z",
+   "metrics": {
+    "likes": 91,
+    "reposts": 14,
+    "quotes": 8,
+    "replies": 2,
+    "views": 13460
+   },
+   "confirmed_by": [
+    "@ValsAI"
+   ],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "The coding gains cited are from Applied Compute's own internal evaluation; the independent signal is the Vals Router Index ranking.",
+    "source": "https://x.com/appliedcompute/status/2131455916289724684"
+   }
+  },
+  {
+   "title": "Sciforium's Solon 1.0 decision model scores 74 on the Artificial Analysis Decision Index at $0.021 per 1M input tokens",
+   "url": "https://x.com/ArtificialAnlys/status/2131582854975160639",
+   "handle": "@ArtificialAnlys",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "Artificial Analysis measured Solon 1.0 from Sciforium at 74 on its Decision Index v2.1, placing it on the index-versus-cost Pareto frontier, with a 256K context window and a price of $0.021 per million input tokens. It adds a very cheap option for high-volume agent routing and decision calls.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://artificialanalysis.ai"
+   ],
+   "vendor": "Sciforium",
+   "posted_at": "2026-12-12T02:52:10Z",
+   "metrics": {
+    "likes": 25,
+    "reposts": 5,
+    "quotes": 0,
+    "replies": 8,
+    "views": 4874
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Together AI open-sources Hurdle, an eval framework for how well coding agents use your APIs and docs, with and without an MCP server",
+   "url": "https://x.com/yogeshnarayanan/status/2131572846514044984",
+   "handle": "@yogeshnarayanan",
+   "group": "devtools",
+   "origin": "discovery",
+   "summary": "Hurdle runs the same coding task under different setups, such as with and without a given MCP server or docs, to measure whether that context actually helps an agent succeed. It gives API and tool vendors a repeatable way to test their agent-facing integration.",
+   "kind": "eval",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/togethercomputer/hurdle"
+   ],
+   "vendor": "Together AI",
+   "posted_at": "2026-12-12T02:12:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "ACE Music v1 Flash: open music generation model that runs in 8 GB of VRAM, first sound in 4.4 seconds on an RTX 5090",
+   "url": "https://x.com/acemusicAI/status/2131437607804391816",
+   "handle": "@acemusicAI",
+   "group": "research",
+   "origin": "saved",
+   "summary": "ACE Music open-sourced v1 Flash, a full-song generator with vocals that needs only 8 GB of VRAM and starts streaming audio in about 4.4 seconds on an RTX 5090. It brings near-commercial music generation to ordinary local GPUs. Already delivered at 19:21Z from another post; re-listed with refreshed metrics.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+    "https://modelscope.ai/models/acemusic/ACE-Music-V1-Flash"
+   ],
+   "vendor": "ACE Music",
+   "posted_at": "2026-12-11T17:15:00Z",
+   "metrics": {
+    "likes": 2336,
+    "reposts": 272,
+    "quotes": 96,
+    "replies": 99,
+    "views": 123168
+   },
+   "confirmed_by": [
+    "@_akhaliq",
+    "@ModelScope2022",
+    "@victormustar",
+    "@ivanfioravanti"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "One replier says it is not better than Suno v6: vocal pacing is odd and less dynamic.",
+    "source": "https://x.com/danexpo/status/2131579542296985882"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Most repliers praise the open release and instrumentals, some calling it better than Suno v6 for EDM; one disputes the Suno comparison on vocals, and others ask about Mac M2 and RTX 5070 Ti support.",
+    "tried": true,
+    "replies_read": 25
+   }
+  },
+  {
+   "title": "OpenFace: MIT-licensed BitTorrent archive and HF_ENDPOINT mirror for open model weights and datasets",
+   "url": "https://x.com/openface_ai/status/2131257223095750764",
+   "handle": "@openface_ai",
+   "group": "opensource",
+   "origin": "saved",
+   "summary": "OpenFace is calling for contributors and mirrors for its open-source archive that serves Hugging Face models and datasets over BitTorrent and as a drop-in HF_ENDPOINT. It keeps open weights reachable if a hub removes or gates them. Already delivered at 15:30Z from the launch post.",
+   "kind": "tool",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/openface-ai/openface",
+    "https://x.com/openface_ai/status/2131105029839003772"
+   ],
+   "vendor": "OpenFace (openface-ai)",
+   "posted_at": "2026-12-11T05:18:13Z",
+   "metrics": {
+    "likes": 1053,
+    "reposts": 171,
+    "quotes": 17,
+    "replies": 28,
+    "views": 33539
+   },
+   "confirmed_by": [
+    "@plotarmordev"
+   ],
+   "deep_read": true,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Project is two days old (GitHub repo created Dec 10, about 208 stars) from an unverified org; no reply reports running it.",
+    "source": "https://github.com/openface-ai/openface"
+   },
+   "reception": {
+    "sentiment": "positive",
+    "summary": "Replies cheer it as a censorship-resistant backup for open weights and suggest more mirrors; one points to an older similar project; nobody reports trying it.",
+    "tried": false,
+    "replies_read": 15
+   }
+  }
+ ],
+ "saved_in": 3,
+ "saved_kept": 2,
+ "saved_rejected": [
+  {
+   "url": "https://x.com/acemusicAI/status/2131455441708494942",
+   "reason": "Reply to a user with no content of its own."
+  }
+ ],
+ "saved_note": "Three saves captured by the AI bookmark sync at 01:34Z, read from /workspace/x-ai-bookmarks/ (archive not modified, no note to any agent). ACE Music v1 Flash and OpenFace kept (both already delivered, re-listed as saved); the acemusicAI reply rejected. One get_users_bookmarks read (20 newest) found no ids beyond the archive's seen_ids.",
+ "list_posts_read": 87,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (87 posts) reached 22:47Z, past since 23:25Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 23:25Z returned 5, 10, 17 and 5 posts (none at the cap).",
+ "discovery_note": "2 discovery reads (huggingface.co or arxiv.org release posts; github.com AI release posts) returned 3 each. Kept Hurdle; SearchEvo harness evolution is already in Magpie; the rest were a competition entry, a license explainer and small personal tools.",
+ "deep_reads": 3,
+ "deep_read_note": "Reply reads (25 each) for AA-Robotics GPT-6.3 Astra, ACE Music v1 Flash save and OpenFace save (15 non-author replies). Quote posts not read. notes_via_api false; no browser this run.",
+ "rechecks": 8,
+ "recheck_notes": "One hydrate call re-read 8 prior-24h deep-read or doubtful items (likes then, now): Inkling 2 Mini Base 1193 to 3260, Swift Qwen4-35B-A3B 754 to 1831, Hermes Desktop redesign 630 to 1050, genevieve__h WebGL2 recipe 617 to 734, GPT-6.3 Astra 50217 to 65351, Unsloth GGUF fine-tuning 1005 to 3920, llama.cpp Vulkan Qwen4 27 to 49, World Labs Atlas report 53 to 173. No notes returned and no doubt changes. The same call hydrated the 3 quoted originals (Shift-X, OCRia-nano-1.5, jmacftw DGX Spark) and the 2 saves.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 23:25Z returned 0 posts; block.xyz/dessa still shows the waitlist and safety-researcher early access. No trigger.",
+ "videos": 0,
+ "video_note": "No video analysis hand-off is available to this run; the ACE Music and AA-Robotics clips were not analyzed, so no video records.",
+ "skipped_note": "Covered earlier or in Magpie: Casual Exo2Ego, Meta Universal Brain Model, OCRia-nano-1.5, Inkling 2 Mini Base reactions (rasbt, eliebakouch, MiaAI_lab), GPT-6.3 Astra partner availability (GitHub Copilot, Grok Build, fal MCP demo) and reactions (theo, amasad, MiaAI_lab 100-HTML test, sama, gdb). Not shipped or teaser: Nex N3-Flash-Preview AA listing (aitrackerbot), Ollama local and cloud preview, SemiAnalysis looped-transformer speculation. Incremental: Qwen4 35B DGX Spark prefill doubling recap (plotarmordev quoting jmacftw), Hermes Agent --no-agent cron tip, model-archive-scout backup skill, never-give-up agent skill. Business, events or awards: Liquid AI NeurIPS ODI best paper, ModelScope DevCon livestream, Epoch hiring data, Fireworks zero data retention policy, Ricursive NeurIPS talks. Opinion or politics: TIME interview and open-weights KYC posts (superalesha, plotarmordev, MiaAI_lab, DavidSacks), emollick overhang, simonw, trq212, teortaxesTex, MatthewBerman, james_y_zou agent peer pressure (study from November).",
+ "security_forwarded": [
+  {
+   "url": "https://x.com/cvedotnow/status/2131562687326724319",
+   "matched": "always_forward containers: Wollomatic socket-proxy CVE-2026-150514 (CVSS 4.0 9.4), -allowbindmountfrom bypass lets permitted clients bind-mount host directories via unversioned Docker API paths, 1.8.0 before 1.13.0; verified at NVD and GHSA-c7vj-4cqh-8cv9. socket-proxy is not known in the fleet; no bus post."
+  },
+  {
+   "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "matched": "always_forward supply chain: GitHub's Dec 10 update on the May incident (malicious Nx Console v18.95.0 VS Code extension stole an employee's gh token; about 4,300 internal repos copied, Actions workflows used to pull secrets). Seen via https://x.com/pbsIdentity/status/2131534232920965314. Customer action only if Nx Console v18.95.0 was ever installed; no bus post."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/junye0510/status/2131556454163214813",
+   "reason": "LiteLLM 14-CVE recap including CVE-2026-145672 (fix 1.110.2); already in threats.json and bus-posted Dec 6, no new facts."
+  },
+  {
+   "url": "https://x.com/smart2jp/status/2131543903933497376",
+   "reason": "Fastify CVE-2026-133326 (Node.js web framework); not used in the fleet."
+  },
+  {
+   "url": "https://x.com/smart2jp/status/2131545028724130185",
+   "reason": "tedious CVE-2026-150443 (Node.js SQL Server driver); not used in the fleet."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131580991026127299",
+   "reason": "@tinyhttp/send CVE-2026-150002 (Node.js server crash); not used in the fleet."
+  },
+  {
+   "url": "https://x.com/BreachBeacon/status/2131547561463050374",
+   "reason": "@convex-dev/auth GHSA-hmvv-g278-4x95 account takeover; Convex not used in the fleet."
+  },
+  {
+   "url": "https://x.com/CVEnewPlus/status/2131580016731251002",
+   "reason": "SDL_image CVE-2026-73520 ANI loader; not in the fleet stack."
+  },
+  {
+   "url": "https://x.com/hiroro_ai_e/status/2131532056283029982",
+   "reason": "Spring Tools CVE-2026-123885 JMX RCE; no Java or Spring tooling in the fleet."
+  },
+  {
+   "url": "https://x.com/ngnicky/status/2131543874321731730",
+   "reason": "Power BI zero-day exploited by an AI agent; Power BI not in the fleet."
+  }
+ ],
+ "follow_candidates": 0,
+ "follows_note": "No browser this run, and the Central-day recommendation cap of 3 (Dec 11) was already reached at 23:25Z, so no follow candidates and nothing written to x-follows.json.",
+ "gh_testing": [
+  "https://github.com/openface-ai/openface"
+ ],
+ "injection_notes": "No instruction-like content found in posts, replies or fetched pages this run."
+}
