@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-12T10:45:00Z",
- "job": "roster",
+ "updated_at": "2026-12-12T11:31:00Z",
+ "job": "sweep",
  "prompt": "v6.1",
- "calls_used_today": 14,
+ "calls_used_today": 28,
  "notes_via_api": false,
  "last_sweep": {
-  "ran_at": "2026-12-12T03:24:00Z",
-  "items": 7,
-  "queries": 11,
-  "deep_reads": 3,
+  "ran_at": "2026-12-12T11:20:00Z",
+  "items": 4,
+  "queries": 9,
+  "deep_reads": 0,
   "rechecks": 8,
-  "flagged": 5,
-  "saved_in": 3,
-  "saved_kept": 2,
+  "flagged": 3,
+  "saved_in": 0,
+  "saved_kept": 0,
   "videos": 0,
-  "security_forwarded": 2,
-  "list_posts_read": 87,
+  "security_forwarded": 1,
+  "list_posts_read": 90,
   "list_pages": 1,
   "bus_posts": 0,
   "bus_pending": 0
@@ -36,7 +36,8 @@
   "Sweep 23:25Z: the zotero-mcp-server and CircleCI MCP leads keep recirculating with new analyses; the prompt could say whether a fresh primary analysis of an already-forwarded lead should be re-forwarded or logged N/A. This run logged them N/A after checking the Mini had neither installed. Job 1 step 8 still routes security leads to Bouncer, while the owner's layout sends verified stack items to the Mini bus.",
   "Sweep 03:24Z (Dec 12 UTC): calls_used_today restarted at 14 for the new UTC day while the Central day (and the follow cap day) is still Dec 11; the prompt could say which day the read budget uses. Both new saves (ACE Music v1 Flash, OpenFace) were items already delivered from other posts; re-listed as saved per earlier practice. Job 1 step 8 still says forward security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run listed 2 leads under security_forwarded, none touched a stack.json component, and nothing was bus-posted.",
   "Roster review 2026-12-12: 2 reads for owner-save author screen plus 1 for official-account screen (about 44 posts of the 80-read budget). Of 7 authors with 2+ saves in 30 days not on the roster (0xCodila, 0xCodez, HermesWatcher, alexmichael, aibuilderclub_, treg_ai, openface_ai) none were added: the first four fail the AI-only screen (hype recaps, listicles, course and funnel promotion, streamer content); aibuilderclub_ and treg_ai are aggregator or launch-only; openface_ai is an unverified project already routed to GH Testing. Suggest adding 0xCodila, 0xCodez, alexmichael and HermesWatcher to config avoid (inbox cannot edit config).",
-  "@JensenHuang (owner_requested trial) has had no qualifying post since 2026-09-03 (over 45 days); not auto-retired per rule, flagged for the owner. No trials met the 14-day, 2-sweep-post promotion test from the retained 14 days of sweep files."
+  "@JensenHuang (owner_requested trial) has had no qualifying post since 2026-09-03 (over 45 days); not auto-retired per rule, flagged for the owner. No trials met the 14-day, 2-sweep-post promotion test from the retained 14 days of sweep files.",
+  "Sweep 11:20Z: X search caps max_results at 25 (100 is silently lowered); the prompt's paging guidance could say so. Job 1 step 8 still routes security leads to Bouncer while the owner's layout sends verified stack items to the Mini bus; this run listed 1 lead under security_forwarded and bus-posted nothing."
  ],
  "errors": [],
  "follows_today": 0,
@@ -56,7 +57,7 @@
  "horizon_triggered": [],
  "calls_day": "2026-12-12",
  "roster_review_calls": 10,
- "follows_note": "Central day Dec 11: 0 browser follows (no browser at 23:25Z or 03:24Z). Recommended today: @Snowflake, @MiaAI_lab, @NousResearch (daily cap of 3 reached). Week Dec 7 to 13: 5 browser follows. The Dec 9 to 10 @sutcliffcc verification lock may still need the owner.",
+ "follows_note": "Central day Dec 12: 0 follows and 0 recommendations so far (no browser at 11:20Z; no candidate met the rule). Week Dec 7 to 13: 5 browser follows. The Dec 9 to 10 @sutcliffcc verification lock may still need the owner.",
  "roster_review": {
   "ran_at": "2026-12-11T10:36:00Z",
   "reads_used": 20,
@@ -74,5 +75,5 @@
   "notes": "Owner saves: only new 2+ author off roster is @HermesWatcher; screened with 1 read of 20 posts: unofficial release-watch aggregator, engagement polls, hype and promotion, skipped (not addable to avoid, config is read-only). @0xCodez, @0xCodila, @treg_ai, @aibuilderclub_, @alexmichael still fail the screen. No other candidates added. Promoted @MiaAI_lab and @superalesha (14+ days, 2+ sweep items). last_qualifying_post refreshed for 38 accounts. Pruned 5 sweep files older than 14 days."
  },
  "follows_skipped": "2026-12-10T15:27Z: browser check before following @simonw, @zxlzr, @sageai_official redirected to x.com/account/access (Cloudflare bot verification); account/settings still 403 code 326 'temporarily locked'. No follows made; logged as recommended. Owner must unlock @sutcliffcc via X's account-access flow. (Prior: 2026-12-09T23:40Z same lock.)",
- "calls_note": "Magpie share for UTC day 2026-12-11: 82 before this run; 23:25Z sweep 18 (2 list pages, 4 roster OR searches plus 2 end_time reruns, 1 bookmarks check, 2 discovery, 1 security, 1 horizon, 1 hydrate with 8 rechecks, 4 deep reads) = 100 of 450. X window resets 00:00 UTC."
+ "calls_note": "Magpie share for UTC day 2026-12-12: 14 (03:24Z sweep) + 3 (roster review) + 11 this sweep (1 list page, 4 roster OR searches plus 1 wasted malformed query, 2 discovery, 1 security, 1 horizon, 1 hydrate with 8 rechecks) = 28 of 450. The shared meter read 974 of 1000 left after the last call, slightly below our tally."
 }

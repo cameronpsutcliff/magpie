@@ -1,0 +1,217 @@
+{
+ "ran_at": "2026-12-12T11:20:00Z",
+ "bot": "magpie-scout",
+ "prompt": "v6.1",
+ "since": "2026-12-12T03:24:00Z",
+ "queries": 9,
+ "calls": 11,
+ "items": [
+  {
+   "title": "Aleph Alpha releases Bienenelfe-Mini, an 11.9B-total, 0.65B-active English-German MoE under Apache 2.0 with checkpoints from every training stage",
+   "url": "https://x.com/Aleph__Alpha/status/2131677390208405511",
+   "handle": "@Aleph__Alpha",
+   "group": "labs",
+   "origin": "sweep",
+   "summary": "A small English-German mixture-of-experts model that runs on one GPU, released with pre-training, mid-training, SFT and RL checkpoints (including intermediate RL steps) plus GGUF quantizations, so researchers can start their own training from any stage and run it locally.",
+   "kind": "model",
+   "evidence": "artifact",
+   "links": [
+    "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini",
+    "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini-GGUF",
+    "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+    "https://aleph-alpha.com/downloads/bienenelfe_mini_-_tech_report.pdf"
+   ],
+   "vendor": "Aleph Alpha",
+   "posted_at": "2026-12-12T09:07:49Z",
+   "metrics": {
+    "likes": 183,
+    "reposts": 34,
+    "quotes": 14,
+    "replies": 19,
+    "views": 8840
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 0,
+    "community_note": null,
+    "pushback": null,
+    "source": null
+   }
+  },
+  {
+   "title": "Enterprise AI Arena: a 36-document board-prep agent benchmark finds Ling-3.2-Air finds more hidden issues while Qwen4-35B-A3B runs about 6x faster",
+   "url": "https://x.com/ViC305/status/2131705643623199095",
+   "handle": "@ViC305",
+   "group": "builders",
+   "origin": "sweep",
+   "summary": "A builder ran both open models as agents on a simulated board-meeting audit (36 corporate documents, 12 hidden issues, 5 deliverables, 12 graded runs) using his own published quantizations on RTX PRO 6000 GPUs. Overall scores were statistically tied (85.6 vs 84.4), but Ling found 11.0 of 12 issues against 9.2 for Qwen4, while Qwen4 averaged 7.3 minutes per run against 44.1.",
+   "kind": "eval",
+   "evidence": "measured",
+   "links": [
+    "https://huggingface.co/vcruz305/Ling-3.2-Air-SAGE-REXL3-5.01bpw",
+    "https://huggingface.co/vcruz305/Qwen4-35B-A3B-SAGE-REXL3-5.64bpw"
+   ],
+   "vendor": "Independent (vcruz305)",
+   "posted_at": "2026-12-12T11:00:05Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Single-author benchmark with no published harness or task set, run on the author's own quantizations rather than the official weights.",
+    "source": null
+   }
+  },
+  {
+   "title": "LayerFS 2.0 ships shared agent filesystems: agents on different machines work in one project through a PostgreSQL store",
+   "url": "https://x.com/yifanxu_ephai/status/2131705629085499741",
+   "handle": "@yifanxu_ephai",
+   "group": "opensource",
+   "origin": "discovery",
+   "summary": "The MIT-licensed agent filesystem moves from ideas in 1.0 to working features in 2.0, including a PostgreSQL-backed store that lets agents running on separate computers share one project workspace.",
+   "kind": "repo",
+   "evidence": "artifact",
+   "links": [
+    "https://github.com/Ephemeral-AI-Lab/layerfs"
+   ],
+   "vendor": "Ephemeral AI Lab",
+   "posted_at": "2026-12-12T11:00:00Z",
+   "metrics": {
+    "likes": 48,
+    "reposts": 19,
+    "quotes": 12,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Release announcement only; no benchmarks or third-party reports yet.",
+    "source": null
+   }
+  },
+  {
+   "title": "kvbranch forks a local LLM's KV cache into parallel agent branches on MLX, fitting 8 branches of a 32K-token context in 10.3 GB",
+   "url": "https://x.com/akshaysanthosh_/status/2131649948974453046",
+   "handle": "@akshaysanthosh_",
+   "group": "builders",
+   "origin": "discovery",
+   "summary": "An MIT tool for Apple Silicon that loads a codebase context once and forks it into several agent branches decoded together, sharing the cached prefix instead of copying it: about 10.3 GB for 8 branches versus roughly 40 GB with per-branch copies, so it fits on a 24 GB MacBook.",
+   "kind": "repo",
+   "evidence": "measured",
+   "links": [
+    "https://github.com/Akshaysanthosh/kvbranch"
+   ],
+   "vendor": "Independent (Akshay Santhosh)",
+   "posted_at": "2026-12-12T07:18:00Z",
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "quotes": 1,
+    "replies": 0,
+    "views": 0
+   },
+   "confirmed_by": [],
+   "deep_read": false,
+   "doubt": {
+    "level": 1,
+    "community_note": null,
+    "pushback": "Brand-new repo (created the same day, 1 star); memory figures are the author's own single test.",
+    "source": null
+   }
+  }
+ ],
+ "saved_in": 0,
+ "saved_kept": 0,
+ "saved_rejected": [],
+ "saved_note": "No new saves since 03:24Z in /workspace/x-ai-bookmarks/ (bookmarks_ai.jsonl and discarded.jsonl newest capture 01:34Z; the sync routine is idle overnight). No get_users_bookmarks read this run; archive not modified; no note to any agent.",
+ "list_posts_read": 90,
+ "list_pages": 1,
+ "list_covered_since": true,
+ "list_note": "Page 1 (90 posts) reached 02:36Z, past since 03:24Z. Every list member is covered.",
+ "fallback_note": "4 OR searches over the 204 curated off-list handles since 03:24Z returned 3, 9, 15 and 6 posts (none at the 25 cap). One extra search call was wasted on a malformed placeholder query (0 results) and is counted.",
+ "discovery_note": "2 discovery reads (huggingface.co or arxiv.org release posts; github.com AI release posts, relevancy sort) returned 12 and 25. Kept LayerFS 2.0 and kvbranch; the rest were listicles, promotion, items Magpie already has (ACE Music v1 Flash, Qwen4-35B-A3B) or small unvetted tools (Dhir 2B/5B Thinking, Solfird-Translate-EU, Dexbotic, VOLT editor, nexo, Pablo).",
+ "deep_reads": 0,
+ "deep_read_note": "No kept item met the deep-read rule (no claim-only items; Bienenelfe-Mini at 183 likes and 34 reposts is under the thresholds; no saves).",
+ "rechecks": 8,
+ "recheck_notes": "One hydrate call re-read 8 prior-24h doubtful or deep-read items (likes then, now): GPT-6.3 Astra launch 5165 to 78232, AA-Robotics 1110 to 2015, ACE Music v1 Flash 2336 to 4266, OpenFace 1053 to 1191, Swift Qwen4-35B-A3B 754 to 2767, Grok Bot point-and-ask 4122 to 7838, Shift-X 91 to 122, Solon 1.0 25 to 94. No notes returned and no doubt changes. The same call hydrated Bienenelfe-Mini.",
+ "horizon_checks": 1,
+ "horizon_note": "block-dessa: 1 X search since 03:24Z returned 0 posts. No trigger.",
+ "videos": 0,
+ "video_note": "No kept item qualified (no deep reads; Bienenelfe-Mini clip is 4 s).",
+ "skipped_note": "Covered earlier or in Magpie: Cloudflare Clef-2 (victormustar), Qwen-SVG (Machinedelusion), Inkling 2 Mini Base (plotarmordev), Hermes Desktop v1.0.2 catch-up (witcheer; redesign delivered Dec 11), ACE Music v1 Flash reposts, TensorFold praise (ashxhart). Incremental: Makase 0.4.0 5x speedup (thecsguy), OpenClaw 2026.12.10 Astra subscription patch, Amp sidebar groups (sqs), Omarchy 4.6.1 webcam fix and 4.6 Secure Boot caution (OmarchyUpdates), Qwen4 vs Inkling 2 Mini car-game test (niklaslenz_ai). Not shipped or rumor: DeepSeek V4.1 Flash 2x DGX Spark recipe 'coming soon' (MiaAI_lab), Kimi Flash LatePost report (superalesha), anomalyco/blood teaser (kitlangton, thdxr). Reactions or usage tips with no new capability: GPT-6.3 Astra posts (thsottiaux time-constraint tip, theo Bellmore, levelsio Blender video, emollick shader, wenhaocha1 Penalty Bench, OfirPress quoting FaceBench, latentspacepod recap, reach_vb reset), Liquid AI on the Muse Charm (already in Magpie). Business, events or promotion: ModelScope DevCon posts, Hy4 flash Fireworks eval thanks, ChatGPT promo price (MiaAI_lab). Opinion or politics: open-weights and Amodei posts (thdxr, DavidSacks via ClementDelangue, thepirateface, superalesha, plotarmordev, sudoingX), gdb, mitsuhiko, levie, jerryjliu0, emollick, levelsio travel and food posts.",
+ "security_forwarded": [
+  {
+   "url": "https://github.com/advisories/GHSA-pwmf-wpm2-3jgm",
+   "matched": "always_forward agent tooling and supply chain: malicious @zebbern/hacktricks-mcp 0.3.2 on npm (MAL-2026-21794, published 2026-12-12 08:27Z; treat any host that ran it as fully compromised and rotate secrets). Seen via https://x.com/infrastack_ai/status/2131686500035371490. Read-only check found it in no Mini MCP config (Cursor, Claude, Codex, opencode, Claude Desktop), no Mini npx cache or global install, and not on the box; no bus post."
+  }
+ ],
+ "security_na": [
+  {
+   "url": "https://x.com/superalesha/status/2131694557762859255",
+   "reason": "HashiCorp HCSEC-2026-64 CI breach and GitLab hidden agent-prompt recap; both logged Dec 7 to 11, HashiCorp tools not in stack.json and GitLab is checked_not_present."
+  },
+  {
+   "url": "https://x.com/next4i/status/2131615285052428698",
+   "reason": "Node.js December security releases (CVE-2026-144283) recap; same Dec 9 release already bus-posted Dec 9."
+  },
+  {
+   "url": "https://x.com/quantumaisafe/status/2131681925266035115",
+   "reason": "Node.js brotli CVE-2026-111497 recap; part of the Dec 9 Node.js release, already covered."
+  },
+  {
+   "url": "https://x.com/chenYijl/status/2131649556991607272",
+   "reason": "Cursor DeepJack CVE-2026-149027 recap; already bus-posted Dec 10."
+  },
+  {
+   "url": "https://x.com/Madrobot_/status/2131698078113821019",
+   "reason": "Vite CVE-2026-140097 on CISA KEV recirculating (logged Dec 1 to 11); Vite not in stack.json."
+  },
+  {
+   "url": "https://x.com/Joshua_WD/status/2131621295997481055",
+   "reason": "PostHog MCP server breach exposing AI provider keys in traces; PostHog not used in the fleet."
+  },
+  {
+   "url": "https://x.com/0xWatkin/status/2131619306287071424",
+   "reason": "Pluto Security 'MCPocalypse' localhost MCP research recap (Black Hat Europe); general research with no specific CVE for a fleet component."
+  },
+  {
+   "url": "https://x.com/thecodexe/status/2131710580268654601",
+   "reason": "GitHub May incident via Nx Console recap; forwarded at 03:24Z."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2131705546373792218",
+   "reason": "node-wkhtmltopdf CVE-2026-18407; not used in the fleet."
+  },
+  {
+   "url": "https://x.com/UpwindMDR/status/2131700296359276956",
+   "reason": "tedious CVE-2026-150443 recirculating; not used in the fleet."
+  },
+  {
+   "url": "https://x.com/HugoValters/status/2131606217667592311",
+   "reason": "Amelia WordPress plugin CVE-2026-14311; no WordPress in the fleet."
+  },
+  {
+   "url": "https://x.com/_pksharma/status/2131688373165105609",
+   "reason": "orjson disclosure timeline commentary; orjson RCE already bus-posted Dec 10."
+  }
+ ],
+ "bus_posts": 0,
+ "bus_titles": [],
+ "bus_pending": 0,
+ "bus_note": "No new verified CVE, security issue or breaking tool change touching stack.json this sweep: Node.js, Cursor DeepJack and orjson leads were recirculations of items already bus-posted, and the malicious hacktricks-mcp package (verified via GHSA/OSV) is not installed on the Mini or the box.",
+ "follow_candidates": [],
+ "follows_note": "No browser this run; nothing followed or written to x-follows.json. No candidate met the follow rule: the most frequent unfollowed curated accounts (_akhaliq, askalphaxiv, omarsar0, dair_ai, aitrackerbot) are aggregators, superalesha drifts into preachy and promotional posts, @bot is an owner_follow account, and the rest are still trial.",
+ "gh_testing": 0,
+ "injection_notes": "No instruction-like content found in posts or fetched pages this run."
+}
