@@ -13,6 +13,29 @@
  ],
  "items": [
   {
+   "id": "2026-12-12",
+   "url": "https://www.cameronsutcliff.com/magpie/2026-12-12",
+   "title": "LangBot, 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications, Understanding and Harnessing Latent Knowledge in Large Foundation Models, and more",
+   "summary": "380 capability events from 166 sources. Ranked by code; the editor did not run this edition, so copy is the sources' own words.",
+   "content_html": "<p>380 capability events from 166 sources. Ranked by code; the editor did not run this edition, so copy is the sources&#x27; own words.</p><ol><li><a href=\"https://github.com/langbot-app/LangBot\">langbot-app/LangBot</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-12-39e26b6af927\">on Magpie</a>)</li><li><a href=\"https://huggingface.co/papers/2612.17181\">3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-12-0e51bcbefaa9\">on Magpie</a>)</li><li><a href=\"https://huggingface.co/papers/2612.17246\">Understanding and Harnessing Latent Knowledge in Large Foundation Models</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-12-2b69df920760\">on Magpie</a>)</li><li><a href=\"https://github.com/Niko1221/Strata\">Niko1221/Strata</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-12-f5f75fe2fd05\">on Magpie</a>)</li><li><a href=\"https://huggingface.co/ideogram-ai/Ideogram-4.6-dev\">ideogram-ai/Ideogram-4.6-dev</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-12-12-e41faff7a4f0\">on Magpie</a>)</li></ol><p><strong>Possibilities:</strong> No new possibility today. Latest: Clerks and court reporters can verify quotes from 8-hour hearings without re-listening to everything (2026-12-11)</p><p><strong>Worth watching:</strong> No new video pick today. Latest: Introducing Nano Banana 3: What’s new in image generation (2026-12-11)</p><p><strong>Still open:</strong> <a href=\"https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply\">EU AI Act bans nudification AI systems and queries app stores</a> (2026-12-02); <a href=\"https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors\">Commerce rule restricts chip exports to data centers serving D:5 firms</a> (2026-11-19); <a href=\"https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate\">EU consults AI providers and deployers on draft prohibited practices guidelines</a> (2026-12-02)</p><p><strong>Threats still open:</strong> <a href=\"https://www.cve.org/CVERecord?id=CVE-2026-148141\">Pydantic AI Harness browser egress policy bypass</a> (high (editor&#x27;s estimate), patched); <a href=\"https://osv.dev/vulnerability/GHSA-g5ff-637f-6q2m\">LiteLLM arbitrary local file read via vertex_ai_credentials</a> (high, patched); <a href=\"https://osv.dev/vulnerability/GHSA-hhww-mrg2-969h\">LiteLLM reflected XSS in SSO debug callback</a> (medium, patched)</p>",
+   "content_text": "380 capability events from 166 sources. Ranked by code; the editor did not run this edition, so copy is the sources' own words. langbot-app/LangBot 3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications Understanding and Harnessing Latent Knowledge in Large Foundation Models Niko1221/Strata ideogram-ai/Ideogram-4.6-dev",
+   "date_published": "2026-12-12T06:31:41Z",
+   "tags": [
+    "agents",
+    "coding",
+    "evals",
+    "infra",
+    "local",
+    "models",
+    "multimodal"
+   ],
+   "_magpie": {
+    "day": "https://www.cameronsutcliff.com/magpie-data/days/2026-12-12.json",
+    "backfilled": false,
+    "capabilities": 380
+   }
+  },
+  {
    "id": "2026-12-11",
    "url": "https://www.cameronsutcliff.com/magpie/2026-12-11",
    "title": "Accelerating diffusion LLMs, modeling 3D in Rust, transcribing 8-hour audio, and more",
@@ -692,28 +715,6 @@
     "day": "https://www.cameronsutcliff.com/magpie-data/days/2026-11-13.json",
     "backfilled": false,
     "capabilities": 490
-   }
-  },
-  {
-   "id": "2026-11-12",
-   "url": "https://www.cameronsutcliff.com/magpie/2026-11-12",
-   "title": "Run open robot models, train on work footage, fit Qwen in 12GB, and more",
-   "summary": "Robotics leads the day, with Runway's Apache 2.0 Praxis-1 model and the 10,000-hour RoboCap-10k dataset both landing in LeRobot. Local inference also keeps getting cheaper, from Unsloth's 12GB Qwen3.8-27B quants to a PyTorch-free Metal port of MiniMax H3 Image and a large first-token speedup in TensorFold.",
-   "content_html": "<p>Robotics leads the day, with Runway&#x27;s Apache 2.0 Praxis-1 model and the 10,000-hour RoboCap-10k dataset both landing in LeRobot. Local inference also keeps getting cheaper, from Unsloth&#x27;s 12GB Qwen3.8-27B quants to a PyTorch-free Metal port of MiniMax H3 Image and a large first-token speedup in TensorFold.</p><p><strong>Amazon has put a CC0-licensed AWS emulator in its own GitHub org and ties it to autonomous agents.</strong> Agents and test suites could run cloud code against a local stand-in instead of a real account. For builders, that could mean cheaper and safer agent loops that never touch production. Which services it covers, and how closely it matches real AWS, is not shown yet.</p><p><strong>A capable agentic model now fits on modest local hardware.</strong> Unsloth&#x27;s Dynamic v3.1 GGUFs run Qwen3.8-27B in 12GB of RAM, which puts local coding agents within reach of more machines. Unsloth says they lead by 5 to 10% on average across agent benchmarks, but those are its own numbers. On Macs, a Metal-only port of MiniMax H3 Image cut a cold 2048x2048 image from 229 to 61 seconds with byte-identical pixels, though that is one developer&#x27;s test on one machine.</p><p><strong>Open robot models and open robot data now sit in the same tools.</strong> Teams can pair Runway&#x27;s Apache 2.0 Praxis-1, which takes LoRA fine-tuning and serves in vLLM-Omni down to Jetson Thor, with RoboCap-10k&#x27;s 10,000 hours of real work video from 21 industries. That lowers the cost of trying robot policies on the kind of data they usually lack. Praxis-1&#x27;s 80.0% on SimplerEnv is a simulation result, and no models trained on RoboCap-10k are reported yet.</p><ol><li><a href=\"https://github.com/aws/aws-emulator\">Amazon publishes an AWS emulator on GitHub</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-12-a5690f7e6bd7\">on Magpie</a>): Developers can pull an AWS emulator from Amazon&#x27;s own GitHub org under a CC0 license, and Amazon&#x27;s linked posts connect it to autonomous AI agents.</li><li><a href=\"https://huggingface.co/unsloth/Qwen3.8-27B-GGUF\">Unsloth Dynamic v3.1 quants run Qwen3.8-27B in 12GB</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-12-6aa2f8180935\">on Magpie</a>): You can run Qwen3.8-27B in 12GB of RAM with Unsloth&#x27;s Dynamic v3.1 GGUFs, which Unsloth says lead by 5 to 10% on average across agent benchmarks.</li><li><a href=\"https://x.com/LeRobotHF/status/2120534963657322584\">Runway releases Praxis-1 open robot world action model</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-12-94638e28a659\">on Magpie</a>): Robotics teams can fine-tune Runway&#x27;s Apache 2.0 Praxis-1 checkpoint with LoRA and serve it in vLLM-Omni, turning camera, state and instructions into action chunks.</li><li><a href=\"https://x.com/LeRobotHF/status/2120603414174503032\">RoboCap-10k opens 10,000 hours of egocentric work video</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-12-1b723f63fa29\">on Magpie</a>): Robotics teams can train on 10,000 hours of open egocentric work data with 3D head and hand tracking, released on Hugging Face via LeRobot.</li><li><a href=\"https://x.com/plotarmordev/status/2120762252504559664\">MiniMax H3 Image ported to Apple Metal without PyTorch</a> (<a href=\"https://www.cameronsutcliff.com/magpie/c/2026-11-12-4034720df03a\">on Magpie</a>): Mac users can run MiniMax H3 Image on Metal alone, with a cold 2048x2048 image falling from 229 to 61 seconds on an M5 Ultra and byte-identical pixels.</li></ol><p><strong>New possibility:</strong> Cloud coding agents can test AWS changes in sandboxes that hold no AWS credentials</p><p><strong>Worth watching:</strong> <a href=\"https://www.youtube.com/watch?v=uND6iY2qp_c\">AlphaGenome 2: Teaching AI to read the entire human genome</a>; <a href=\"https://www.youtube.com/watch?v=vlfCjWuv4es\">Rethinking Claude Code Best Practices, Lydia Hallie, Anthropic</a>; <a href=\"https://www.youtube.com/watch?v=nAubbmlhPfI\">What Comes After Loops?: Deep Dive Into Agentic Architecture | DevDay 2026</a></p><p><strong>Constraints:</strong> No new constraint today. Latest: DHS order bars DeepSeek products from federal civilian agencies (2026-10-20)</p><p><strong>Threats still open:</strong> <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-123158\">OpenSSH Password Authentication Bypass on Linux</a> (high, exploited, active)</p>",
-   "content_text": "Robotics leads the day, with Runway's Apache 2.0 Praxis-1 model and the 10,000-hour RoboCap-10k dataset both landing in LeRobot. Local inference also keeps getting cheaper, from Unsloth's 12GB Qwen3.8-27B quants to a PyTorch-free Metal port of MiniMax H3 Image and a large first-token speedup in TensorFold. Amazon publishes an AWS emulator on GitHub Unsloth Dynamic v3.1 quants run Qwen3.8-27B in 12GB Runway releases Praxis-1 open robot world action model RoboCap-10k opens 10,000 hours of egocentric work video MiniMax H3 Image ported to Apple Metal without PyTorch",
-   "date_published": "2026-11-12T11:52:38Z",
-   "tags": [
-    "agents",
-    "infra",
-    "local",
-    "models",
-    "multimodal",
-    "robotics"
-   ],
-   "_magpie": {
-    "day": "https://www.cameronsutcliff.com/magpie-data/days/2026-11-12.json",
-    "backfilled": false,
-    "capabilities": 438
    }
   }
  ]
