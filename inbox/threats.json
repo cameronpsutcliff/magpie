@@ -1451,6 +1451,142 @@
    "official": true,
    "note": "CVSS 7.8, fixed in context-mode 2.0.0.",
    "also": []
+  },
+  {
+   "url": "https://socket.dev/blog/zotero-mcp-compromise",
+   "source": "Socket",
+   "title": "Compromised zotero-mcp-server 0.18.1 on PyPI shipped a hidden downloader that fetches Windows and macOS malware when the MCP server starts",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": false,
+   "note": "Socket blog dated 2026-12-11. Malicious commits and release pushed from the maintainer's GitHub account; maintainer confirmed on 2026-12-11 and suspects stolen credentials (not forensically confirmed). Socket says both payloads failed to execute as intended. Package has 10,000+ weekly downloads.",
+   "also": [
+    {"url": "https://x.com/SocketSecurity/status/2131529948129050674", "name": "Socket on X"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149781",
+   "source": "NVD",
+   "title": "Pydantic AI rebuilds tool-returned data into file types by shape, letting attacker data trigger SSRF or credentialed s3:// reads by the model provider (CVE-2026-149781)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 6.8. Affects tool returns, CodeMode snippets and deferred tool call answers.",
+   "also": [
+    {"url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-985j-fggj-xw7r", "name": "Pydantic AI repo advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129313",
+   "source": "NVD",
+   "title": "Enclave AI agent JavaScript sandbox skips allowComposites policy when resolving composite handles at STRICT and SECURE levels (CVE-2026-129313)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 6.3, fixed in Enclave 2.19.0.",
+   "also": [
+    {"url": "https://github.com/agentfront/enclave/security/advisories/GHSA-5hp9-7522-fv96", "name": "Enclave repo advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735",
+   "source": "NVD",
+   "title": "mcp-shell-server git allowlist bypass via core.fsmonitor and diff.external config keys runs external commands (CVE-2026-85735)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.7, fixed in 1.1.2. Exploitable when git is allowed and an attacker (for example via prompt injection) influences shell_execute arguments.",
+   "also": [
+    {"url": "https://github.com/tumf/mcp-shell-server/security/advisories/GHSA-56qh-7rgp-wfgr", "name": "mcp-shell-server repo advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72002",
+   "source": "NVD",
+   "title": "Homarr MCP OAuth authorize endpoint CSRF lets attackers mint a persistent API key bound to a logged-in user (CVE-2026-72002)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 8.8, affects 1.65.0 before 2.5.0. No consent step or origin check, and dynamic client registration is unauthenticated.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343",
+   "source": "NVD",
+   "title": "chrome-devtools-axi loopback bridge exposes chrome-devtools-mcp tools without auth or Host/Origin checks (CVE-2026-102343)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 8.3, fixed in 0.1.27. Unauthenticated POST /call invokes caller-chosen browser tools.",
+   "also": [
+    {"url": "https://github.com/kunchenguid/chrome-devtools-axi/security/advisories/GHSA-x439-jhfh-v9x2", "name": "chrome-devtools-axi repo advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150496",
+   "source": "NVD",
+   "title": "Red Hat Lightspeed Operator AgenticRun API may let tenant Secret refs, skills images and MCP endpoints run under a privileged agentic controller (CVE-2026-150496)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 8.8. Red Hat describes it as found in source review, potential privilege escalation.",
+   "also": [
+    {"url": "https://access.redhat.com/security/vulnerabilities/RHSB-2026-022", "name": "Red Hat bulletin RHSB-2026-022"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347",
+   "source": "NVD",
+   "title": "NextCRM MCP project tools authorize board writes with a read predicate, letting low-privilege MCP token holders alter shared boards (CVE-2026-102347)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.6, fixed in NextCRM 0.18.0.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97386",
+   "source": "NVD",
+   "title": "AbstractIntegratedModule ML framework calls pickle.loads on peer data before signature verification, giving unauthenticated RCE (CVE-2026-97386)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 9.2, affects 0.1.0 until 0.8.2. Pickle deserialization before auth.",
+   "also": [
+    {"url": "https://github.com/Micro-Novelty/IntegratedPipeline-Framework-for-Continual-learning-Machine-Learning-Models/security/advisories/GHSA-cj6c-8r52-wgg4", "name": "Repo advisory"}
+   ]
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150441",
+   "source": "NVD",
+   "title": "MLflow trace tag overwrite lets authenticated users read trace data and attachments from unauthorized experiments (CVE-2026-150441)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 6.5, affects 3.7.0 before 3.18.0.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261",
+   "source": "NVD",
+   "title": "Agenta LLM gateway Vertex AI token_uri SSRF via redirect or DNS rebinding reaches internal and cloud metadata services (CVE-2026-150261)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 5.0, affects 0.119.0 before 0.133.3.",
+   "also": []
+  },
+  {
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288",
+   "source": "NVD",
+   "title": "fastCRW MCP scraper server leaves admin breaker reset and metrics routes unauthenticated even with API keys set (CVE-2026-102288)",
+   "added": "2026-12-12",
+   "by": "grok-scout",
+   "official": true,
+   "note": "CVSS 7.3, fixed in 0.26.1.",
+   "also": [
+    {"url": "https://github.com/fastcrw/crw/security/advisories/GHSA-qq8c-fch4-cxq7", "name": "fastCRW repo advisory"}
+   ]
   }
  ]
 }
